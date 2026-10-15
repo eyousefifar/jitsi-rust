@@ -1,0 +1,4676 @@
+{
+ "repo": "jicofo",
+ "commit": "67a77c63e711daa2ab8fd4bdfb8dcd061e7220a5",
+ "generated": "2026-10-15T15:45:28+00:00",
+ "file_count": 228,
+ "total_loc": 38792,
+ "files": [
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/Main.java",
+   "lang": "java",
+   "loc": 147,
+   "imports": [],
+   "declares": [
+    "Main"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java",
+   "lang": "java",
+   "loc": 531,
+   "imports": [
+    " field of the request\n     * with given <tt>AuthenticationSession</tt>(based on supplied session-id).\n     * When called it means that the request sent by <tt>peerJid</tt> is\n     * valid and has been authenticated for given <tt>session</tt>.\n     * Authentication process is specific to {@link AuthenticationAuthority}\n     * implementation.\n     *\n     * @param session <tt>AuthenticationSession</tt> which corresponds to the\n     *                session id supplied in the request.\n     * @param peerJid user"
+   ],
+   "declares": [
+    "AbstractAuthAuthority",
+    "ExpireTask",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.java",
+   "lang": "java",
+   "loc": 119,
+   "imports": [],
+   "declares": [
+    "AuthenticationAuthority",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationListener.java",
+   "lang": "java",
+   "loc": 40,
+   "imports": [],
+   "declares": [
+    "AuthenticationListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationSession.java",
+   "lang": "java",
+   "loc": 173,
+   "imports": [],
+   "declares": [
+    "AuthenticationSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/auth/ErrorFactory.java",
+   "lang": "java",
+   "loc": 88,
+   "imports": [],
+   "declares": [
+    "ErrorFactory",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/auth/ExternalJWTAuthority.java",
+   "lang": "java",
+   "loc": 72,
+   "imports": [],
+   "declares": [
+    "ExternalJWTAuthority"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/auth/XMPPDomainAuthAuthority.java",
+   "lang": "java",
+   "loc": 127,
+   "imports": [],
+   "declares": [
+    "XMPPDomainAuthAuthority"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java",
+   "lang": "java",
+   "loc": 187,
+   "imports": [],
+   "declares": [
+    "JingleOfferFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConference.java",
+   "lang": "java",
+   "loc": 189,
+   "imports": [
+    "org.jitsi.jicofo.MediaType"
+   ],
+   "declares": [
+    "JitsiMeetConference",
+    "extracted"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java",
+   "lang": "java",
+   "loc": 3255,
+   "imports": [
+    " + bridge.getJid());\n        ColibriSessionManager colibriSessionManager = this.colibriSessionManager;\n        if (colibriSessionManager == null)\n        {\n            return 0;\n        }\n        List<String> participantIds\n                = colibriSessionManager.getParticipants(bridge).stream().limit(numEps).collect(Collectors.toList());\n        for (String participantId : participantIds)\n        {\n            colibriSessionManager.removeParticipant(participantId);\n        }\n        return reInviteParticipantsById(participantIds);\n    }\n\n    /**\n     * Checks whether a request for a new endpoint to join this conference should be redirected to a visitor node.\n     * @return the name of the visitor node if it should be redirected, and null otherwise.\n     */\n    @Override\n    @Nullable\n    public String redirectVisitor(boolean visitorRequested, @Nullable String userId, @Nullable String groupId)\n        throws Exception\n    {\n        logger.debug(",
+    " + participant.getEndpointId() + ",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.metrics.IceRestartMetrics",
+    "org.jitsi.jicofo.util.TracingUtil",
+    "org.jitsi.jicofo.xmpp.UtilKt",
+    "org.jitsi.jicofo.xmpp.jingle.JingleSession",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "BridgeSelectorEventHandler",
+    "ChatRoomListenerImpl",
+    "ColibriSessionManagerListener",
+    "ConferenceListener",
+    "InvalidBridgeSessionIdException",
+    "JitsiMeetConferenceImpl",
+    "SenderCountExceededException",
+    "SinglePersonTimeout",
+    "VisitorChatRoomListenerImpl",
+    "for",
+    "used",
+    "uses"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/conference/MuteResult.java",
+   "lang": "java",
+   "loc": 26,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java",
+   "lang": "java",
+   "loc": 497,
+   "imports": [
+    "org.jitsi.xmpp.extensions.jingle.JingleUtils"
+   ],
+   "declares": [
+    "ParticipantInviteRunnable"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java",
+   "lang": "java",
+   "loc": 1050,
+   "imports": [
+    " + jibriJid +\n                    ",
+    "org.jetbrains.annotations.Nullable"
+   ],
+   "declares": [
+    "AllBusy",
+    "InternalServerError",
+    "JibriDetectorEventHandler",
+    "JibriSession",
+    "NotAvailable",
+    "NotRetryable",
+    "OneBusy",
+    "PendingStatusTimeout",
+    "StartException",
+    "StateListener",
+    "UnexpectedResponse",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/util/ErrorResponse.java",
+   "lang": "java",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "ErrorResponse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/java/org/jitsi/jicofo/version/CurrentVersionImpl.java",
+   "lang": "java",
+   "loc": 101,
+   "imports": [],
+   "declares": [
+    "CurrentVersionImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/ClientRequirementsConfig.kt",
+   "lang": "kt",
+   "loc": 152,
+   "imports": [
+    "com.typesafe.config.ConfigObject",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.clientrequirements.RequirementLevel"
+   ],
+   "declares": [
+    "ClientRequirement",
+    "ClientRequirementsConfig",
+    "Override"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt",
+   "lang": "kt",
+   "loc": 161,
+   "imports": [
+    "com.typesafe.config.ConfigObject",
+    "java.time.Duration",
+    "java.util.TreeMap",
+    "org.jitsi.config.JitsiConfig.Companion.legacyConfig",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.metaconfig.config",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ConferenceConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceRequest.kt",
+   "lang": "kt",
+   "loc": 94,
+   "imports": [
+    "com.fasterxml.jackson.annotation.JsonIgnoreProperties",
+    "com.fasterxml.jackson.annotation.JsonInclude",
+    "com.fasterxml.jackson.core.JsonProcessingException",
+    "com.fasterxml.jackson.databind.JsonMappingException",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "kotlin.jvm.Throws",
+    "org.jitsi.xmpp.extensions.jitsimeet.ConferenceIq",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.stringprep.XmppStringprepException"
+   ],
+   "declares": [
+    "ConferenceRequest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceStore.kt",
+   "lang": "kt",
+   "loc": 47,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jxmpp.jid.EntityBareJid"
+   ],
+   "declares": [
+    "ConferenceStore",
+    "Listener",
+    "PinnedConference"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt",
+   "lang": "kt",
+   "loc": 400,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.time.Clock",
+    "java.time.Duration",
+    "java.time.Instant",
+    "java.time.temporal.ChronoUnit",
+    "java.util.concurrent.ConcurrentHashMap",
+    "java.util.concurrent.CopyOnWriteArrayList",
+    "java.util.logging.Level",
+    "org.jitsi.jicofo.conference.ConferenceMetrics",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl.ConferenceListener",
+    "org.jitsi.jicofo.jibri.JibriSession",
+    "org.jitsi.jicofo.jibri.JibriStats",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.utils.queue.QueueStatistics.Companion.getStatistics",
+    "org.jitsi.utils.stats.ConferenceSizeBuckets",
+    "org.jxmpp.jid.EntityBareJid"
+   ],
+   "declares": [
+    "FocusManager",
+    "PinnedConferenceState",
+    "used"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt",
+   "lang": "kt",
+   "loc": 265,
+   "imports": [
+    "com.fasterxml.jackson.databind.JsonNode",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "org.jitsi.jicofo.auth.AbstractAuthAuthority",
+    "org.jitsi.jicofo.auth.AuthConfig",
+    "org.jitsi.jicofo.auth.ExternalJWTAuthority",
+    "org.jitsi.jicofo.auth.XMPPDomainAuthAuthority",
+    "org.jitsi.jicofo.bridge.BridgeConfig",
+    "org.jitsi.jicofo.bridge.BridgeMucDetector",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.bridge.JvbDoctor",
+    "org.jitsi.jicofo.bridgeload.LoadRedistributor",
+    "org.jitsi.jicofo.health.HealthConfig",
+    "org.jitsi.jicofo.health.JicofoHealthChecker",
+    "org.jitsi.jicofo.jibri.JibriConfig",
+    "org.jitsi.jicofo.jibri.JibriDetector",
+    "org.jitsi.jicofo.jibri.JibriDetectorMetrics",
+    "org.jitsi.jicofo.ktor.RestConfig",
+    "org.jitsi.jicofo.metrics.GlobalMetrics",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.jicofo.version.CurrentVersionImpl",
+    "org.jitsi.jicofo.xmpp.XmppServices",
+    "org.jitsi.jicofo.xmpp.initializeSmack",
+    "org.jitsi.jicofo.xmpp.jingle.JingleStats",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "JicofoServices",
+    "disabled"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/Offer.kt",
+   "lang": "kt",
+   "loc": 27,
+   "imports": [
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension"
+   ],
+   "declares": [
+    "Offer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/ReinviteMethod.kt",
+   "lang": "kt",
+   "loc": 20,
+   "imports": [],
+   "declares": [
+    "ReinviteMethod"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/auth/AuthConfig.kt",
+   "lang": "kt",
+   "loc": 92,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig.Companion.legacyConfig",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "AuthConfig",
+    "Type"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt",
+   "lang": "kt",
+   "loc": 273,
+   "imports": [
+    "java.time.Instant",
+    "java.util.concurrent.TimeUnit",
+    "kotlin.jvm.Throws",
+    "kotlin.math.min",
+    "kotlin.math.roundToInt",
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "BridgeNotFoundException",
+    "ConferenceNotFoundException",
+    "InvalidParameterException",
+    "LoadRedistributor",
+    "MissingParameterException",
+    "MoveFailedException",
+    "MoveResult",
+    "serves"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.kt",
+   "lang": "kt",
+   "loc": 226,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.util.UUID",
+    "org.jitsi.jicofo.ClientRequirement",
+    "org.jitsi.jicofo.ClientRequirementsConfig",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember",
+    "org.jitsi.jicofo.xmpp.tryToSendStanza",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger",
+    "org.jitsi.xmpp.extensions.clientrequirements.ClientRequirementsIq",
+    "org.jitsi.xmpp.extensions.clientrequirements.MissingFeatureExtension",
+    "org.jitsi.xmpp.extensions.clientrequirements.RequirementLevel",
+    "org.jitsi.xmpp.extensions.clientrequirements.RequirementsAction",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Message",
+    "org.jivesoftware.smack.packet.MessageBuilder",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jxmpp.jid.EntityFullJid"
+   ],
+   "declares": [
+    "ClientRequirementsHandler",
+    "Verdict"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceMetrics.kt",
+   "lang": "kt",
+   "loc": 149,
+   "imports": [
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings",
+    "org.jitsi.utils.stats.ConferenceSizeBuckets"
+   ],
+   "declares": [
+    "ConferenceMetrics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceUtil.kt",
+   "lang": "kt",
+   "loc": 97,
+   "imports": [
+    "kotlin.IllegalStateException",
+    "org.jitsi.jicofo.visitors.VisitorsConfig",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri2.Media",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceRtcpmuxPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.RtpDescriptionPacketExtension",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/JitsiMeetConfig.kt",
+   "lang": "kt",
+   "loc": 64,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.lang.Boolean.parseBoolean",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "JitsiMeetConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt",
+   "lang": "kt",
+   "loc": 589,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.time.Clock",
+    "java.time.Duration",
+    "java.time.Instant",
+    "java.util.concurrent.ScheduledFuture",
+    "java.util.concurrent.TimeUnit",
+    "org.jitsi.jicofo.ConferenceConfig",
+    "org.jitsi.jicofo.TaskPools.Companion.scheduledPool",
+    "org.jitsi.jicofo.codec.Config",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl.InvalidBridgeSessionIdException",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl.SenderCountExceededException",
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet.Companion.fromJingle",
+    "org.jitsi.jicofo.conference.source.ValidationFailedException",
+    "org.jitsi.jicofo.metrics.IceRestartMetrics",
+    "org.jitsi.jicofo.util.Cancelable",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jitsi.jicofo.xmpp.jingle.JingleIqRequestHandler",
+    "org.jitsi.jicofo.xmpp.jingle.JingleRequestHandler",
+    "org.jitsi.jicofo.xmpp.jingle.JingleSession",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole",
+    "org.jitsi.jicofo.xmpp.muc.hasModeratorRights",
+    "org.jitsi.utils.RateLimit",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.xmpp.extensions.colibri2.InitialLastN",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.JingleAction",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jitsi.xmpp.extensions.jingle.Reason",
+    "org.jitsi.xmpp.extensions.jitsimeet.BridgeSessionPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.IceStatePacketExtension",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.EntityFullJid"
+   ],
+   "declares": [
+    "JingleRequestHandlerImpl",
+    "Participant"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourceSignaling.kt",
+   "lang": "kt",
+   "loc": 103,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ArrayNode",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.conference.AddOrRemove.Add",
+    "org.jitsi.jicofo.conference.AddOrRemove.Remove",
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap",
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "SourceSignaling"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourcesToAddOrRemove.kt",
+   "lang": "kt",
+   "loc": 40,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap"
+   ],
+   "declares": [
+    "AddOrRemove",
+    "SourcesToAddOrRemove"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt",
+   "lang": "kt",
+   "loc": 133,
+   "imports": [
+    "org.jitsi.jicofo.TranslationConfig",
+    "org.jitsi.jicofo.bridge.colibri.ColibriSessionManager",
+    "org.jitsi.jicofo.bridge.colibri.TranslationRequest",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.conference.source.Source",
+    "org.jitsi.jicofo.conference.source.ValidatingConferenceSourceMap",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "ConferenceTranslationManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/TranslationSourceManager.kt",
+   "lang": "kt",
+   "loc": 132,
+   "imports": [
+    "java.util.concurrent.ThreadLocalRandom",
+    "org.jitsi.jicofo.conference.source.Source",
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "TranslationSourceManager",
+    "TranslationSources",
+    "holds"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/health/HealthConfig.kt",
+   "lang": "kt",
+   "loc": 51,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig.Companion.legacyConfig",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "HealthConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/health/JicofoHealthChecker.kt",
+   "lang": "kt",
+   "loc": 187,
+   "imports": [
+    "java.time.Clock",
+    "java.time.Duration",
+    "java.util.concurrent.CountDownLatch",
+    "java.util.concurrent.TimeUnit",
+    "java.util.logging.Level",
+    "kotlin.random.Random",
+    "org.jitsi.health.HealthCheckService",
+    "org.jitsi.health.HealthChecker",
+    "org.jitsi.health.Result",
+    "org.jitsi.jicofo.FocusManager",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.jicofo.xmpp.XmppConfig",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jivesoftware.smack.SmackException",
+    "org.jivesoftware.smack.StanzaListener",
+    "org.jivesoftware.smackx.ping.packet.Ping",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.jid.parts.Localpart"
+   ],
+   "declares": [
+    "JicofoHealthChecker"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/BaseJibri.kt",
+   "lang": "kt",
+   "loc": 243,
+   "imports": [
+    "io.opentelemetry.api.trace.StatusCode",
+    "io.opentelemetry.api.trace.Tracer",
+    "java.lang.Exception",
+    "java.time.Clock",
+    "kotlin.use",
+    "org.jitsi.jicofo.ConferenceConfig",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl",
+    "org.jitsi.jicofo.jibri.JibriSession.StateListener",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.AcceptedWithNoResponse",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.NotProcessed",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.RejectedWithError",
+    "org.jitsi.jicofo.xmpp.IqRequest",
+    "org.jitsi.jicofo.xmpp.muc.hasModeratorRights",
+    "org.jitsi.jicofo.xmpp.tryToSendStanza",
+    "org.jitsi.tracing.TracingGlobal",
+    "org.jitsi.utils.RateLimit",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq.Action",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "BaseJibri",
+    "can",
+    "shared",
+    "should"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriConfig.kt",
+   "lang": "kt",
+   "loc": 82,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig.Companion.legacyConfig",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.jicofo.xmpp.XmppConnectionEnum",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "JibriConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt",
+   "lang": "kt",
+   "loc": 194,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.time.Clock",
+    "java.time.Duration",
+    "java.time.Instant",
+    "java.util.concurrent.ConcurrentHashMap",
+    "java.util.concurrent.Executors",
+    "org.jitsi.jicofo.xmpp.BaseBrewery",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.utils.concurrent.CustomizableThreadFactory",
+    "org.jitsi.utils.event.AsyncEventEmitter",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "EventHandler",
+    "JibriDetector",
+    "JibriInstance",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetectorMetrics.kt",
+   "lang": "kt",
+   "loc": 79,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer"
+   ],
+   "declares": [
+    "JibriDetectorMetrics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.kt",
+   "lang": "kt",
+   "loc": 202,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl",
+    "org.jitsi.jicofo.jibri.JibriConfig.Companion.config",
+    "org.jitsi.jicofo.jibri.JibriSession.StartException",
+    "org.jitsi.jicofo.jibri.JibriSession.StartException.AllBusy",
+    "org.jitsi.jicofo.jibri.JibriSession.StartException.NotAvailable",
+    "org.jitsi.jicofo.jibri.JibriSession.StartException.NotRetryable",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq.RecordingMode",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq.Status",
+    "org.jitsi.xmpp.extensions.jibri.RecordingStatus",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "JibriRecorder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriSipGateway.kt",
+   "lang": "kt",
+   "loc": 157,
+   "imports": [
+    "java.util.UUID",
+    "kotlin.collections.HashMap",
+    "org.apache.commons.lang3.StringUtils",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl",
+    "org.jitsi.jicofo.jibri.JibriConfig.Companion.config",
+    "org.jitsi.jicofo.jibri.JibriSession.StartException",
+    "org.jitsi.jicofo.jibri.JibriSession.StartException.AllBusy",
+    "org.jitsi.jicofo.jibri.JibriSession.StartException.NotAvailable",
+    "org.jitsi.jicofo.jibri.JibriSession.StartException.NotRetryable",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jitsi.xmpp.extensions.jibri.SipCallState",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "JibriSipGateway"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriStats.kt",
+   "lang": "kt",
+   "loc": 87,
+   "imports": [
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer"
+   ],
+   "declares": [
+    "JibriStats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiConfig.kt",
+   "lang": "kt",
+   "loc": 52,
+   "imports": [
+    "org.jitsi.config.JitsiConfig.Companion.legacyConfig",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.jicofo.xmpp.XmppConnectionEnum",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "JigasiConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.kt",
+   "lang": "kt",
+   "loc": 167,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.JicofoConfig",
+    "org.jitsi.jicofo.bridge.BridgeConfig",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.jicofo.xmpp.BaseBrewery",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "JigasiDetector",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt",
+   "lang": "kt",
+   "loc": 354,
+   "imports": [
+    "com.fasterxml.jackson.databind.JsonNode",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "io.ktor.http.ContentType",
+    "io.ktor.http.HttpStatusCode",
+    "io.ktor.http.parseHeaderValue",
+    "io.ktor.serialization.jackson.jackson",
+    "io.ktor.server.application.install",
+    "io.ktor.server.engine.EmbeddedServer",
+    "io.ktor.server.engine.embeddedServer",
+    "io.ktor.server.netty.Netty",
+    "io.ktor.server.netty.NettyApplicationEngine",
+    "io.ktor.server.plugins.contentnegotiation.ContentNegotiation",
+    "io.ktor.server.plugins.statuspages.StatusPages",
+    "io.ktor.server.request.receive",
+    "io.ktor.server.response.respond",
+    "io.ktor.server.response.respondText",
+    "io.ktor.server.routing.Route",
+    "io.ktor.server.routing.RoutingCall",
+    "io.ktor.server.routing.RoutingRequest",
+    "io.ktor.server.routing.get",
+    "io.ktor.server.routing.options",
+    "io.ktor.server.routing.post",
+    "io.ktor.server.routing.route",
+    "io.ktor.server.routing.routing",
+    "java.time.Duration",
+    "org.jitsi.health.HealthCheckService",
+    "org.jitsi.jicofo.ConferenceRequest",
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.jicofo.bridgeload.BridgeNotFoundException",
+    "org.jitsi.jicofo.bridgeload.ConferenceNotFoundException",
+    "org.jitsi.jicofo.bridgeload.InvalidParameterException",
+    "org.jitsi.jicofo.bridgeload.LoadRedistributor",
+    "org.jitsi.jicofo.bridgeload.MissingParameterException",
+    "org.jitsi.jicofo.bridgeload.MoveFailedException",
+    "org.jitsi.jicofo.bridgeload.MoveResult",
+    "org.jitsi.jicofo.ktor.exception.BadRequest",
+    "org.jitsi.jicofo.ktor.exception.ExceptionHandler",
+    "org.jitsi.jicofo.ktor.exception.Forbidden",
+    "org.jitsi.jicofo.ktor.exception.MissingParameter",
+    "org.jitsi.jicofo.ktor.exception.NotFound",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.jicofo.version.CurrentVersionImpl",
+    "org.jitsi.jicofo.xmpp.ConferenceIqHandler",
+    "org.jitsi.jicofo.xmpp.XmppCapsStats",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jitsimeet.ConferenceIq",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.stringprep.XmppStringprepException"
+   ],
+   "declares": [
+    "Application",
+    "PinJson",
+    "UnpinJson",
+    "VersionInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/RestConfig.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "org.jitsi.config.JitsiConfig",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "RestConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/exception/Exceptions.kt",
+   "lang": "kt",
+   "loc": 48,
+   "imports": [
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings",
+    "io.ktor.http.ContentType",
+    "io.ktor.http.HttpStatusCode",
+    "io.ktor.server.application.ApplicationCall",
+    "io.ktor.server.response.respondText"
+   ],
+   "declares": [
+    "BadRequest",
+    "ExceptionHandler",
+    "Forbidden",
+    "InternalError",
+    "JicofoKtorException",
+    "MissingParameter",
+    "NotFound"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/util/Cancelable.kt",
+   "lang": "kt",
+   "loc": 22,
+   "imports": [],
+   "declares": [
+    "Cancelable"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.kt",
+   "lang": "kt",
+   "loc": 31,
+   "imports": [
+    "org.jitsi.jicofo.codec.OfferOptions",
+    "org.jitsi.jicofo.conference.Participant"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/util/PreferenceAggregator.kt",
+   "lang": "kt",
+   "loc": 151,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ArrayNode",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "PreferenceAggregator",
+    "ValueInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/util/RateLimitedStat.kt",
+   "lang": "kt",
+   "loc": 107,
+   "imports": [
+    "java.time.Clock",
+    "java.time.Duration",
+    "java.time.Instant",
+    "java.util.concurrent.Future",
+    "java.util.concurrent.TimeUnit",
+    "org.jitsi.jicofo.TaskPools.Companion.scheduledPool"
+   ],
+   "declares": [
+    "RateLimitedStat"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt",
+   "lang": "kt",
+   "loc": 55,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "VisitorsConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt",
+   "lang": "kt",
+   "loc": 101,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jitsi.jicofo.auth.AuthenticationAuthority",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jitsimeet.LoginUrlIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.LogoutIq",
+    "org.jivesoftware.smack.iqrequest.AbstractIqRequestHandler",
+    "org.jivesoftware.smack.iqrequest.IQRequestHandler",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "AuthenticationIqHandler",
+    "LoginUrlIqHandler",
+    "LogoutIqHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.kt",
+   "lang": "kt",
+   "loc": 130,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.lang.IllegalArgumentException",
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jitsimeet.JsonMessageExtension",
+    "org.jivesoftware.smack.StanzaListener",
+    "org.jivesoftware.smack.filter.MessageTypeFilter",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "AvModerationHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt",
+   "lang": "kt",
+   "loc": 351,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "io.opentelemetry.api.trace.StatusCode",
+    "io.opentelemetry.api.trace.Tracer",
+    "java.lang.Boolean.parseBoolean",
+    "org.jitsi.jicofo.FocusManager",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.auth.AuthenticationAuthority",
+    "org.jitsi.jicofo.auth.ErrorFactory",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.jwt.JitsiToken",
+    "org.jitsi.tracing.TracingGlobal.Companion.sdk",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jitsimeet.ConferenceIq",
+    "org.jivesoftware.smack.iqrequest.AbstractIqRequestHandler",
+    "org.jivesoftware.smack.iqrequest.IQRequestHandler",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ConferenceIqHandler",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilter.kt",
+   "lang": "kt",
+   "loc": 105,
+   "imports": [
+    "org.jitsi.jicofo.ConferenceConfig",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.EntityBareJid"
+   ],
+   "declares": [
+    "ConferenceRoomFilter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt",
+   "lang": "kt",
+   "loc": 74,
+   "imports": [
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.jicofo.jibri.BaseJibri",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.AcceptedWithNoResponse",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.AcceptedWithResponse",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.RejectedWithError",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.iqrequest.IQRequestHandler",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "JibriIqHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.kt",
+   "lang": "kt",
+   "loc": 272,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.util.concurrent.atomic.AtomicInteger",
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.jigasi.JigasiDetector",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.AcceptedWithNoResponse",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.RejectedWithError",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.rayo.DialIq",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.SmackException",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jivesoftware.smack.packet.id.StandardStanzaIdSource",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "JigasiIqHandler",
+    "Stats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.kt",
+   "lang": "kt",
+   "loc": 184,
+   "imports": [
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.conference.MuteResult",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.AcceptedWithNoResponse",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.RejectedWithError",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.xmpp.extensions.jitsimeet.AbstractMuteIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteDesktopIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteVideoIq",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.iqrequest.IQRequestHandler",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "AudioMuteIqHandler",
+    "DesktopMuteIqHandler",
+    "MuteRequest",
+    "VideoMuteIqHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.kt",
+   "lang": "kt",
+   "loc": 101,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jitsimeet.JsonMessageExtension",
+    "org.jivesoftware.smack.StanzaListener",
+    "org.jivesoftware.smack.filter.MessageTypeFilter",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "RoomMetadataHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt",
+   "lang": "kt",
+   "loc": 171,
+   "imports": [
+    "org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider",
+    "org.jitsi.xmpp.extensions.clientrequirements.ClientRequirementsIq",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsIqProvider",
+    "org.jitsi.xmpp.extensions.colibri.ForcefulShutdownIqProvider",
+    "org.jitsi.xmpp.extensions.colibri.GracefulShutdownIqProvider",
+    "org.jitsi.xmpp.extensions.colibri2.IqProviderUtils",
+    "org.jitsi.xmpp.extensions.health.HealthCheckIQProvider",
+    "org.jitsi.xmpp.extensions.health.HealthStatusPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.BadRequestPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.JibriBusyStatusPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jitsi.xmpp.extensions.jibri.JibriIqProvider",
+    "org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQProvider",
+    "org.jitsi.xmpp.extensions.jitsimeet.AudioMutedExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.BridgeSessionPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.ClientVersionPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.ConferenceIqProvider",
+    "org.jitsi.xmpp.extensions.jitsimeet.FeatureExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.FeaturesExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.IceStatePacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.JitsiParticipantCodecList",
+    "org.jitsi.xmpp.extensions.jitsimeet.JitsiParticipantRegionPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.JsonMessageExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.LoginUrlIqProvider",
+    "org.jitsi.xmpp.extensions.jitsimeet.LogoutIqProvider",
+    "org.jitsi.xmpp.extensions.jitsimeet.StartMutedProvider",
+    "org.jitsi.xmpp.extensions.jitsimeet.StatsId",
+    "org.jitsi.xmpp.extensions.jitsimeet.UserInfoPacketExt",
+    "org.jitsi.xmpp.extensions.jitsimeet.VideoMutedExtension",
+    "org.jitsi.xmpp.extensions.rayo.RayoIqProvider",
+    "org.jivesoftware.smack.ReconnectionManager",
+    "org.jivesoftware.smack.SASLAuthentication",
+    "org.jivesoftware.smack.SmackConfiguration",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jivesoftware.smack.tcp.XMPPTCPConnection",
+    "org.jivesoftware.smackx.caps.EntityCapsManager"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorConnectionMonitor.kt",
+   "lang": "kt",
+   "loc": 68,
+   "imports": [
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jivesoftware.smack.ConnectionListener",
+    "org.jivesoftware.smack.XMPPConnection"
+   ],
+   "declares": [
+    "VisitorConnectionMonitor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt",
+   "lang": "kt",
+   "loc": 119,
+   "imports": [
+    "java.lang.Exception",
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.visitors.VisitorsConfig",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.visitors.VisitorsIq",
+    "org.jivesoftware.smack.StanzaListener",
+    "org.jivesoftware.smack.filter.StanzaFilter",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "VisitorsIqFilter",
+    "VisitorsManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt",
+   "lang": "kt",
+   "loc": 173,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.jicofo.FocusManager",
+    "org.jitsi.jicofo.auth.AbstractAuthAuthority",
+    "org.jitsi.jicofo.bridge.BridgeConfig",
+    "org.jitsi.jicofo.jibri.JibriConfig",
+    "org.jitsi.jicofo.jigasi.JigasiConfig",
+    "org.jitsi.jicofo.jigasi.JigasiDetector",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.jicofo.xmpp.jingle.JingleIqRequestHandler",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "XmppServices"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt",
+   "lang": "kt",
+   "loc": 171,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.auth.AuthenticationAuthority",
+    "org.jitsi.jicofo.auth.AuthenticationListener",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.utils.queue.PacketQueue"
+   ],
+   "declares": [
+    "AuthenticationRoleManager",
+    "AutoOwnerRoleManager",
+    "ChatRoomRoleManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceConfigTest.kt",
+   "lang": "kt",
+   "loc": 58,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withNewConfig"
+   ],
+   "declares": [
+    "ConferenceConfigTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceIqHandlerTest.kt",
+   "lang": "kt",
+   "loc": 177,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.xmpp.ConferenceIqHandler",
+    "org.jitsi.jicofo.xmpp.ConferenceRoomFilter",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.xmpp.extensions.jitsimeet.ConferenceIq",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ConferenceIqHandlerTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceRequestTest.kt",
+   "lang": "kt",
+   "loc": 89,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe"
+   ],
+   "declares": [
+    "ConferenceRequestTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceRequest.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/DebugStateTest.kt",
+   "lang": "kt",
+   "loc": 102,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.util.logging.Level",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.jibri.JibriChatRoomMember",
+    "org.jitsi.jicofo.jibri.JibriDetector",
+    "org.jitsi.jicofo.jigasi.JigasiDetector",
+    "org.jitsi.jicofo.util.shouldBeValidJson",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomImpl",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMemberImpl",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "DebugStateTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/FocusManagerTest.kt",
+   "lang": "kt",
+   "loc": 59,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.conference.ConferenceMetrics",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "FocusManagerTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/KotestProjectConfig.kt",
+   "lang": "kt",
+   "loc": 29,
+   "imports": [
+    "io.kotest.core.config.AbstractProjectConfig",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.metaconfig.MetaconfigSettings"
+   ],
+   "declares": [
+    "KotestProjectConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/auth/AuthConfigTest.kt",
+   "lang": "kt",
+   "loc": 86,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.time.Duration",
+    "org.jitsi.config.withLegacyConfig",
+    "org.jitsi.config.withNewConfig"
+   ],
+   "declares": [
+    "AuthConfigTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/auth/AuthConfig.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/auth/XMPPDomainAuthAuthorityTest.kt",
+   "lang": "kt",
+   "loc": 224,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.time.Duration",
+    "org.jitsi.jicofo.FocusManager",
+    "org.jitsi.jicofo.auth.XMPPDomainAuthAuthority",
+    "org.jitsi.jicofo.xmpp.ConferenceIqHandler",
+    "org.jitsi.jicofo.xmpp.ConferenceRoomFilter",
+    "org.jitsi.xmpp.extensions.jitsimeet.ConferenceIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.SessionInvalidPacketExtension",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError.Condition",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "XMPPDomainAuthAuthorityTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/bridge/BridgePinTest.kt",
+   "lang": "kt",
+   "loc": 114,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.mockk",
+    "java.time.Duration",
+    "org.jitsi.jicofo.FocusManager",
+    "org.jitsi.utils.time.FakeClock",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "BridgePinTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributorTest.kt",
+   "lang": "kt",
+   "loc": 140,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.bridge.ConferenceBridgeProperties",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.util.ListConferenceStore",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "LoadRedistributorTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/codec/JingleOfferFactoryTest.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.PayloadTypePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.RtpDescriptionPacketExtension"
+   ],
+   "declares": [
+    "JingleOfferFactoryTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandlerTest.kt",
+   "lang": "kt",
+   "loc": 252,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.ClientRequirementsConfig",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.xmpp.extensions.clientrequirements.ClientRequirementsIq",
+    "org.jitsi.xmpp.extensions.clientrequirements.RequirementLevel",
+    "org.jitsi.xmpp.extensions.clientrequirements.RequirementsAction",
+    "org.jivesoftware.smack.packet.Message",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ClientRequirementsHandlerTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ConferenceTest.kt",
+   "lang": "kt",
+   "loc": 391,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.ConferenceConfig",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet.Companion.fromJingle",
+    "org.jitsi.jicofo.conference.source.Source",
+    "org.jitsi.jicofo.conference.source.ValidationFailedException",
+    "org.jitsi.jicofo.mock.ConferenceHarness",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.mock.inPlaceScheduledExecutor",
+    "org.jitsi.jicofo.util.shouldBeValidJson",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomInfo",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.jingle.JingleAction",
+    "org.jivesoftware.smack.packet.IQ"
+   ],
+   "declares": [
+    "ConferenceTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ConferenceUtilTest.kt",
+   "lang": "kt",
+   "loc": 95,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContain",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.mock.MockXmppProvider",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ConferenceUtilTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceUtil.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ConferenceVisitorsTest.kt",
+   "lang": "kt",
+   "loc": 178,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.collections.shouldContain",
+    "io.kotest.matchers.collections.shouldContainExactly",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.every",
+    "io.mockk.verify",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.mock.ConferenceHarness",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.mock.inPlaceScheduledExecutor",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomInfo",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole",
+    "org.jivesoftware.smack.SmackException"
+   ],
+   "declares": [
+    "ConferenceVisitorsTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/conference/IceRestartTest.kt",
+   "lang": "kt",
+   "loc": 194,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.nulls.shouldNotBeNull",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.mock.ConferenceHarness",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.mock.inPlaceScheduledExecutor",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.JingleAction",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jitsi.xmpp.extensions.jitsimeet.BridgeSessionPacketExtension",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "IceRestartTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ParticipantInviteRunnableTest.kt",
+   "lang": "kt",
+   "loc": 179,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "org.jitsi.jicofo.bridge.colibri.ColibriAllocation",
+    "org.jitsi.jicofo.bridge.colibri.ColibriSessionManager",
+    "org.jitsi.jicofo.bridge.colibri.SSRC_OWNER_JVB",
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.conference.source.Source",
+    "org.jitsi.jicofo.conference.source.SsrcGroup",
+    "org.jitsi.jicofo.conference.source.SsrcGroupSemantics",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jitsi.jicofo.xmpp.jingle.JingleSession",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ParticipantInviteRunnableTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceSignalingTest.kt",
+   "lang": "kt",
+   "loc": 164,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.jicofo.conference.AddOrRemove.Add",
+    "org.jitsi.jicofo.conference.AddOrRemove.Remove",
+    "org.jitsi.jicofo.conference.SourceSignaling",
+    "org.jitsi.jicofo.util.shouldBeValidJson",
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "SourceSignalingTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourceSignaling.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/conference/translation/TranslationSourceManagerTest.kt",
+   "lang": "kt",
+   "loc": 140,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContainExactly",
+    "io.kotest.matchers.collections.shouldContainExactlyInAnyOrder",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "TranslationSourceManagerTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/TranslationSourceManager.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/BaseJibriRateLimitTest.kt",
+   "lang": "kt",
+   "loc": 131,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.time.Duration",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl",
+    "org.jitsi.jicofo.xmpp.IqRequest",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.utils.time.FakeClock",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "BaseJibriRateLimitTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/JibriDetectorTest.kt",
+   "lang": "kt",
+   "loc": 181,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.jibri.JibriDetector.Companion.FAILURE_TIMEOUT",
+    "org.jitsi.jicofo.jibri.JibriDetector.Companion.SELECT_TIMEOUT",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole",
+    "org.jitsi.jicofo.xmpp.muc.SourceInfo",
+    "org.jitsi.utils.mins",
+    "org.jitsi.utils.ms",
+    "org.jitsi.utils.time.FakeClock",
+    "org.jitsi.xmpp.extensions.health.HealthStatusPacketExt",
+    "org.jitsi.xmpp.extensions.health.HealthStatusPacketExt.Health.HEALTHY",
+    "org.jitsi.xmpp.extensions.health.HealthStatusPacketExt.Health.UNHEALTHY",
+    "org.jitsi.xmpp.extensions.jibri.JibriBusyStatusPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.packet.Presence",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "JibriChatRoomMember",
+    "JibriDetectorTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/JibriSessionTest.kt",
+   "lang": "kt",
+   "loc": 245,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldHaveSize",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.mockkStatic",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "org.jitsi.jicofo.xmpp.RoomMetadata",
+    "org.jitsi.jicofo.xmpp.sendIqAndGetResponse",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.xmpp.extensions.jibri.BadRequestPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jitsi.xmpp.extensions.jibri.RecordingParamsPacketExt",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "JibriSessionTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/jigasi/JigasiSelectorTest.kt",
+   "lang": "kt",
+   "loc": 143,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.jigasi.JigasiDetector",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "JigasiSelectorTest",
+    "JigasiTestDetector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/mock/ColibriAndJingleXmppConnection.kt",
+   "lang": "kt",
+   "loc": 138,
+   "imports": [
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.conference.source.Source",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.DtlsFingerprintPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceRtcpmuxPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.JingleAction",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jitsi.xmpp.extensions.jingle.RtpDescriptionPacketExtension",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "ColibriAndJingleXmppConnection",
+    "RemoteParticipant"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/mock/ConferenceHarness.kt",
+   "lang": "kt",
+   "loc": 138,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.util.logging.Level",
+    "org.jitsi.jicofo.conference.JitsiMeetConferenceImpl",
+    "org.jitsi.jicofo.conference.Participant",
+    "org.jitsi.jicofo.xmpp.VisitorsManager",
+    "org.jitsi.jicofo.xmpp.jingle.JingleSession",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember",
+    "org.jitsi.xmpp.extensions.visitors.ConnectVnodePacketExtension",
+    "org.jitsi.xmpp.extensions.visitors.DisconnectVnodePacketExtension",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ConferenceHarness"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/util/ListConferenceStore.kt",
+   "lang": "kt",
+   "loc": 32,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.jicofo.ConferenceStore",
+    "org.jitsi.jicofo.PinnedConference",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jxmpp.jid.EntityBareJid"
+   ],
+   "declares": [
+    "ListConferenceStore"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/util/PreferenceAggregatorTest.kt",
+   "lang": "kt",
+   "loc": 109,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContainExactly",
+    "io.kotest.matchers.collections.shouldContainExactlyInAnyOrder",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "PreferenceAggregatorTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/util/PreferenceAggregator.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/util/RateLimitedStatTest.kt",
+   "lang": "kt",
+   "loc": 102,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.time.Duration",
+    "java.util.concurrent.ScheduledExecutorService",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.utils.time.FakeClock"
+   ],
+   "declares": [
+    "RateLimitedStatTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/util/RateLimitedStat.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandlerTest.kt",
+   "lang": "kt",
+   "loc": 114,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.util.ListConferenceStore",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jitsi.xmpp.extensions.jitsimeet.JsonMessageExtension",
+    "org.jivesoftware.smack.packet.StanzaBuilder",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "AvModerationHandlerTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilterTest.kt",
+   "lang": "kt",
+   "loc": 130,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ConferenceRoomFilterTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilter.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandlerTest.kt",
+   "lang": "kt",
+   "loc": 145,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.conference.MuteResult",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.util.ListConferenceStore",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.AcceptedWithNoResponse",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.RejectedWithError",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteVideoIq",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "MuteIqHandlerTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandlerTest.kt",
+   "lang": "kt",
+   "loc": 95,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.util.ListConferenceStore",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jitsi.xmpp.extensions.jitsimeet.JsonMessageExtension",
+    "org.jivesoftware.smack.packet.StanzaBuilder",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "RoomMetadataHandlerTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/VisitorConnectionMonitorTest.kt",
+   "lang": "kt",
+   "loc": 82,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.collections.shouldContainExactly",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.mock.MockXmppProvider",
+    "org.jitsi.jicofo.mock.inPlaceExecutor"
+   ],
+   "declares": [
+    "VisitorConnectionMonitorTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorConnectionMonitor.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/jigasi/JigasiIqHandlerTest.kt",
+   "lang": "kt",
+   "loc": 194,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.Spec",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.conference.JitsiMeetConference",
+    "org.jitsi.jicofo.jigasi.JigasiDetector",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.util.ListConferenceStore",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.AcceptedWithNoResponse",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.RejectedWithError",
+    "org.jitsi.jicofo.xmpp.IqRequest",
+    "org.jitsi.jicofo.xmpp.JigasiIqHandler",
+    "org.jitsi.xmpp.extensions.rayo.DialIq",
+    "org.jivesoftware.smack.packet.EmptyResultIQ",
+    "org.jivesoftware.smack.packet.ErrorIQ",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jivesoftware.smack.packet.StanzaError.Condition",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "JigasiIqHandlerTest",
+    "JigasiXmppConnection",
+    "Response"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberDiarizeTest.kt",
+   "lang": "kt",
+   "loc": 63,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.mockk",
+    "java.util.logging.Level",
+    "org.jivesoftware.smack.packet.StandardExtensionElement",
+    "org.jivesoftware.smack.packet.StanzaBuilder",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ChatRoomMemberDiarizeTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberTranslationLanguageTest.kt",
+   "lang": "kt",
+   "loc": 125,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.mockk",
+    "java.util.logging.Level",
+    "org.jivesoftware.smack.packet.StandardExtensionElement",
+    "org.jivesoftware.smack.packet.StanzaBuilder",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ChatRoomMemberTranslationLanguageTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManagerTest.kt",
+   "lang": "kt",
+   "loc": 145,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.auth.AuthenticationAuthority",
+    "org.jitsi.jicofo.auth.AuthenticationListener",
+    "org.jitsi.jicofo.mock.MockChatRoom",
+    "org.jitsi.jicofo.mock.MockXmppProvider",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ChatRoomRoleManagerTest"
+   ],
+   "test_of": "jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt"
+  },
+  {
+   "path": "jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomTranslationLanguagesTest.kt",
+   "lang": "kt",
+   "loc": 65,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk"
+   ],
+   "declares": [
+    "ChatRoomTranslationLanguagesTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/ExcludeXmppPackets.java",
+   "lang": "java",
+   "loc": 33,
+   "imports": [],
+   "declares": [
+    "ExcludeXmppPackets"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/IncludeXmppPackets.java",
+   "lang": "java",
+   "loc": 33,
+   "imports": [],
+   "declares": [
+    "IncludeXmppPackets"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/PacketDebugger.java",
+   "lang": "java",
+   "loc": 104,
+   "imports": [
+    "org.jitsi.xmpp.util.RedactColibri"
+   ],
+   "declares": [
+    "PacketDebugger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/XmppPacketsFileHandler.java",
+   "lang": "java",
+   "loc": 56,
+   "imports": [],
+   "declares": [
+    "Formatter",
+    "XmppPacketsFileHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/java/org/jitsi/jicofo/xmpp/BaseBrewery.java",
+   "lang": "java",
+   "loc": 425,
+   "imports": [
+    " + jid + "
+   ],
+   "declares": [
+    "BaseBrewery",
+    "BrewInstance",
+    "ChatRoomListenerImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/JicofoConfig.kt",
+   "lang": "kt",
+   "loc": 52,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig.Companion.legacyConfig",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.optionalconfig"
+   ],
+   "declares": [
+    "JicofoConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/MediaType.kt",
+   "lang": "kt",
+   "loc": 24,
+   "imports": [],
+   "declares": [
+    "MediaType"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/OctoConfig.kt",
+   "lang": "kt",
+   "loc": 40,
+   "imports": [
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "OctoConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/TaskPools.kt",
+   "lang": "kt",
+   "loc": 57,
+   "imports": [
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings",
+    "java.util.concurrent.ExecutorService",
+    "java.util.concurrent.Executors",
+    "java.util.concurrent.ScheduledExecutorService",
+    "org.jitsi.utils.concurrent.CustomizableThreadFactory"
+   ],
+   "declares": [
+    "TaskPools"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.kt",
+   "lang": "kt",
+   "loc": 183,
+   "imports": [
+    "org.jitsi.config.JitsiConfig",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "CodecConfig",
+    "Config",
+    "OpusConfig",
+    "RtpExtensionConfig",
+    "RtpExtensionConfigWithLegacy",
+    "RtxCodecConfig",
+    "RtxCodecConfigWithLegacy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt",
+   "lang": "kt",
+   "loc": 326,
+   "imports": [
+    "java.net.URI",
+    "org.jitsi.jicofo.codec.Config.Companion.config",
+    "org.jitsi.xmpp.extensions.jingle.ParameterPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.PayloadTypePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.RTPHdrExtPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.RtcpFbPacketExtension"
+   ],
+   "declares": [
+    "CodecUtil"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.kt",
+   "lang": "kt",
+   "loc": 31,
+   "imports": [],
+   "declares": [
+    "OfferOptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.kt",
+   "lang": "kt",
+   "loc": 222,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.lang.UnsupportedOperationException",
+    "java.util.concurrent.ConcurrentHashMap",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.SourceGroupPacketExtension"
+   ],
+   "declares": [
+    "ConferenceSourceMap",
+    "UnmodifiableConferenceSourceMap"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt",
+   "lang": "kt",
+   "loc": 283,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.lang.IllegalArgumentException",
+    "kotlin.jvm.Throws",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.utils.MediaType.AUDIO",
+    "org.jitsi.utils.MediaType.VIDEO",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.RtpDescriptionPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.SourceGroupPacketExtension"
+   ],
+   "declares": [
+    "EndpointSourceSet"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt",
+   "lang": "kt",
+   "loc": 120,
+   "imports": [
+    "a=ssrc",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.ParameterPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.SSRCInfoPacketExtension",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "Source"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt",
+   "lang": "kt",
+   "loc": 89,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.lang.IllegalArgumentException",
+    "kotlin.jvm.Throws",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.SourceGroupPacketExtension"
+   ],
+   "declares": [
+    "SsrcGroup"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupSemantics.kt",
+   "lang": "kt",
+   "loc": 36,
+   "imports": [
+    "kotlin.jvm.Throws"
+   ],
+   "declares": [
+    "SsrcGroupSemantics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMap.kt",
+   "lang": "kt",
+   "loc": 358,
+   "imports": [
+    "java.lang.IllegalStateException",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "GroupContainsUnknownSourceException",
+    "GroupMsidMismatchException",
+    "InvalidFidGroupException",
+    "InvalidSsrcException",
+    "MsidConflictException",
+    "RequiredParameterMissingException",
+    "SourceDoesNotExistException",
+    "SourceGroupDoesNotExistException",
+    "SsrcAlreadyUsedException",
+    "SsrcGroupLimitExceededException",
+    "SsrcLimitExceededException",
+    "ValidatingConferenceSourceMap",
+    "ValidationFailedException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/VideoType.kt",
+   "lang": "kt",
+   "loc": 27,
+   "imports": [],
+   "declares": [
+    "VideoType"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/GlobalMetrics.kt",
+   "lang": "kt",
+   "loc": 40,
+   "imports": [
+    "java.lang.management.ManagementFactory"
+   ],
+   "declares": [
+    "GlobalMetrics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/IceRestartMetrics.kt",
+   "lang": "kt",
+   "loc": 67,
+   "imports": [],
+   "declares": [
+    "IceRestartMetrics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/JicofoMetricsContainer.kt",
+   "lang": "kt",
+   "loc": 38,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metrics.MetricsContainer",
+    "org.jitsi.metrics.MetricsUpdater"
+   ],
+   "declares": [
+    "JicofoMetricsContainer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/PendingCount.kt",
+   "lang": "kt",
+   "loc": 58,
+   "imports": [
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings",
+    "java.time.Clock",
+    "java.time.Duration",
+    "org.jitsi.utils.ms",
+    "org.jitsi.utils.stats.RateTracker"
+   ],
+   "declares": [
+    "PendingCount"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/SynchronizedDelegate.kt",
+   "lang": "kt",
+   "loc": 33,
+   "imports": [
+    "kotlin.properties.ReadWriteProperty",
+    "kotlin.reflect.KProperty"
+   ],
+   "declares": [
+    "SynchronizedDelegate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/TracingUtil.kt",
+   "lang": "kt",
+   "loc": 25,
+   "imports": [
+    "io.opentelemetry.api.common.Attributes",
+    "java.util.Objects",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember"
+   ],
+   "declares": [
+    "TracingUtil"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/WeakValueMap.kt",
+   "lang": "kt",
+   "loc": 51,
+   "imports": [
+    "java.lang.ref.WeakReference",
+    "java.util.concurrent.ConcurrentHashMap"
+   ],
+   "declares": [
+    "WeakValueMap"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandler.kt",
+   "lang": "kt",
+   "loc": 137,
+   "imports": [
+    "java.lang.IllegalArgumentException",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.AcceptedWithResponse",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.XMPPConnection",
+    "org.jivesoftware.smack.iqrequest.AbstractIqRequestHandler",
+    "org.jivesoftware.smack.iqrequest.IQRequestHandler",
+    "org.jivesoftware.smack.packet.ErrorIQ",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "AbstractIqHandler",
+    "AcceptedWithNoResponse",
+    "AcceptedWithResponse",
+    "IQRequestHandlerImpl",
+    "IqProcessingResult",
+    "IqRequest",
+    "NotProcessed",
+    "RejectedWithError"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt",
+   "lang": "kt",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "FeatureDiscoveryResult",
+    "Features"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JingleUtils.kt",
+   "lang": "kt",
+   "loc": 43,
+   "imports": [
+    "org.jitsi.jicofo.xmpp.jingle.JingleSession",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.JingleAction",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.kt",
+   "lang": "kt",
+   "loc": 153,
+   "imports": [
+    "com.fasterxml.jackson.annotation.JsonIgnoreProperties",
+    "com.fasterxml.jackson.annotation.JsonSubTypes",
+    "com.fasterxml.jackson.annotation.JsonTypeInfo",
+    "com.fasterxml.jackson.core.JsonParser",
+    "com.fasterxml.jackson.core.JsonProcessingException",
+    "com.fasterxml.jackson.databind.JsonMappingException",
+    "com.fasterxml.jackson.databind.MapperFeature",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "com.fasterxml.jackson.module.kotlin.readValue",
+    "org.jitsi.jicofo.MediaType"
+   ],
+   "declares": [
+    "AvModerationMessage",
+    "JsonMessage",
+    "Metadata",
+    "Recording",
+    "RecordingParams",
+    "RoomMetadata",
+    "StartMuted",
+    "Transcription",
+    "Translation",
+    "Visitors"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt",
+   "lang": "kt",
+   "loc": 76,
+   "imports": [
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.SmackException",
+    "org.jivesoftware.smack.XMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.stringprep.XmppStringprepException"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppCapsStats.kt",
+   "lang": "kt",
+   "loc": 69,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ArrayNode",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "FeaturesAndCount",
+    "XmppCapsStats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConfig.kt",
+   "lang": "kt",
+   "loc": 298,
+   "imports": [
+    "com.typesafe.config.ConfigObject",
+    "com.typesafe.config.ConfigValue",
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig.Companion.legacyConfig",
+    "org.jitsi.config.JitsiConfig.Companion.newConfig",
+    "org.jitsi.metaconfig.ConfigException",
+    "org.jitsi.metaconfig.ConfigException.UnableToRetrieve.NotFound",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jitsi.utils.secs",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.jid.parts.Resourcepart"
+   ],
+   "declares": [
+    "XmppClientConnectionConfig",
+    "XmppConfig",
+    "XmppConnectionConfig",
+    "XmppServiceConnectionConfig",
+    "XmppVisitorConnectionConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConnectionEnum.kt",
+   "lang": "kt",
+   "loc": 18,
+   "imports": [],
+   "declares": [
+    "XmppConnectionEnum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.kt",
+   "lang": "kt",
+   "loc": 412,
+   "imports": [
+    "java.security.cert.X509Certificate",
+    "java.util.concurrent.CopyOnWriteArraySet",
+    "java.util.concurrent.ScheduledFuture",
+    "java.util.concurrent.TimeUnit",
+    "java.util.concurrent.atomic.AtomicBoolean",
+    "java.util.logging.Level",
+    "javax.net.ssl.X509TrustManager",
+    "org.jitsi.impl.protocol.xmpp.log.PacketDebugger",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.metrics.GlobalMetrics",
+    "org.jitsi.jicofo.xmpp.XmppProvider.RoomExistsException",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomImpl",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.ConnectionConfiguration",
+    "org.jivesoftware.smack.ConnectionListener",
+    "org.jivesoftware.smack.ReconnectionListener",
+    "org.jivesoftware.smack.ReconnectionManager",
+    "org.jivesoftware.smack.SmackException",
+    "org.jivesoftware.smack.XMPPConnection",
+    "org.jivesoftware.smack.tcp.XMPPTCPConnection",
+    "org.jivesoftware.smack.tcp.XMPPTCPConnectionConfiguration",
+    "org.jivesoftware.smackx.caps.EntityCapsManager",
+    "org.jivesoftware.smackx.disco.ServiceDiscoveryManager",
+    "org.jxmpp.jid.DomainBareJid",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.EntityFullJid"
+   ],
+   "declares": [
+    "Component",
+    "Listener",
+    "Muc",
+    "RoomExistsException",
+    "XmppProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleIqRequestHandler.kt",
+   "lang": "kt",
+   "loc": 69,
+   "imports": [
+    "org.jitsi.jicofo.util.WeakValueMap",
+    "org.jitsi.jicofo.xmpp.AbstractIqHandler",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult.RejectedWithError",
+    "org.jitsi.jicofo.xmpp.IqRequest",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "JingleIqRequestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleRequestHandler.kt",
+   "lang": "kt",
+   "loc": 90,
+   "imports": [
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jivesoftware.smack.packet.StanzaError"
+   ],
+   "declares": [
+    "JingleRequestHandler",
+    "NoOpJingleRequestHandler",
+    "notified"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt",
+   "lang": "kt",
+   "loc": 472,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "io.opentelemetry.api.trace.Span",
+    "io.opentelemetry.api.trace.SpanContext",
+    "io.opentelemetry.api.trace.StatusCode",
+    "io.opentelemetry.api.trace.TraceFlags",
+    "io.opentelemetry.api.trace.TraceState",
+    "io.opentelemetry.api.trace.Tracer",
+    "io.opentelemetry.context.Context",
+    "java.util.Objects",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap",
+    "org.jitsi.jicofo.xmpp.IqProcessingResult",
+    "org.jitsi.jicofo.xmpp.createSessionInitiate",
+    "org.jitsi.jicofo.xmpp.createTransportReplace",
+    "org.jitsi.jicofo.xmpp.sendIqAndGetResponse",
+    "org.jitsi.jicofo.xmpp.tryToSendStanza",
+    "org.jitsi.tracing.TracingGlobal",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.utils.queue.PacketQueue",
+    "org.jitsi.xmpp.extensions.TraceParent",
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.GroupPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.JingleAction",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jitsi.xmpp.extensions.jingle.JinglePacketFactory",
+    "org.jitsi.xmpp.extensions.jingle.Reason",
+    "org.jitsi.xmpp.extensions.jingle.RtpDescriptionPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.ClientVersionPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.JsonMessageExtension",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.SmackException",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "JingleSession",
+    "State"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleStats.kt",
+   "lang": "kt",
+   "loc": 68,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "java.util.concurrent.ConcurrentHashMap",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.metrics.CounterMetric",
+    "org.jitsi.xmpp.extensions.jingle.JingleAction"
+   ],
+   "declares": [
+    "JingleStats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoom.kt",
+   "lang": "kt",
+   "loc": 216,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.xmpp.RoomMetadata",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jivesoftware.smack.SmackException",
+    "org.jivesoftware.smack.XMPPException",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "ChatRoom",
+    "ChatRoomInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt",
+   "lang": "kt",
+   "loc": 906,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ArrayNode",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings",
+    "java.util.concurrent.CompletableFuture",
+    "java.util.concurrent.ConcurrentHashMap",
+    "java.util.concurrent.CountDownLatch",
+    "java.util.concurrent.ExecutionException",
+    "java.util.concurrent.TimeUnit",
+    "java.util.concurrent.TimeoutException",
+    "java.util.concurrent.atomic.AtomicBoolean",
+    "java.util.logging.Level",
+    "org.jitsi.jicofo.JicofoConfig",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.TaskPools.Companion.ioPool",
+    "org.jitsi.jicofo.util.PendingCount",
+    "org.jitsi.jicofo.xmpp.RoomMetadata",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole.Companion.fromSmack",
+    "org.jitsi.jicofo.xmpp.sendIqAndGetResponse",
+    "org.jitsi.jicofo.xmpp.tryToSendStanza",
+    "org.jitsi.utils.event.EventEmitter",
+    "org.jitsi.utils.event.SyncEventEmitter",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.utils.observableWhenChanged",
+    "org.jitsi.utils.queue.PacketQueue",
+    "org.jivesoftware.smack.PresenceListener",
+    "org.jivesoftware.smack.SmackException",
+    "org.jivesoftware.smack.XMPPConnection",
+    "org.jivesoftware.smack.XMPPException",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Presence",
+    "org.jivesoftware.smack.packet.PresenceBuilder",
+    "org.jivesoftware.smack.util.Consumer",
+    "org.jivesoftware.smackx.muc.MUCAffiliation",
+    "org.jivesoftware.smackx.muc.MUCRole",
+    "org.jivesoftware.smackx.muc.MultiUserChat",
+    "org.jivesoftware.smackx.muc.MultiUserChatManager",
+    "org.jivesoftware.smackx.muc.Occupant",
+    "org.jivesoftware.smackx.muc.UserStatusListener",
+    "org.jivesoftware.smackx.muc.packet.MUCAdmin",
+    "org.jivesoftware.smackx.muc.packet.MUCInitialPresence",
+    "org.jivesoftware.smackx.muc.packet.MUCItem",
+    "org.jivesoftware.smackx.muc.packet.MUCUser",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.jid.parts.Resourcepart"
+   ],
+   "declares": [
+    "AvModerationForMediaType",
+    "ChatRoomImpl",
+    "LocalUserStatusListener",
+    "MemberListener",
+    "MucConfigFields"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomListener.kt",
+   "lang": "kt",
+   "loc": 50,
+   "imports": [],
+   "declares": [
+    "ChatRoomListener",
+    "DefaultChatRoomListener",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMember.kt",
+   "lang": "kt",
+   "loc": 96,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jivesoftware.smack.packet.Presence",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "ChatRoomMember",
+    "and",
+    "represents"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt",
+   "lang": "kt",
+   "loc": 325,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "org.jitsi.jicofo.xmpp.FeatureDiscoveryResult",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jitsi.jicofo.xmpp.XmppCapsStats",
+    "org.jitsi.jicofo.xmpp.XmppConfig",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole.Companion.fromSmack",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger",
+    "org.jitsi.xmpp.extensions.jitsimeet.AudioMutedExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.FeaturesExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.JitsiParticipantCodecList",
+    "org.jitsi.xmpp.extensions.jitsimeet.JitsiParticipantRegionPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.StatsId",
+    "org.jitsi.xmpp.extensions.jitsimeet.VideoMutedExtension",
+    "org.jivesoftware.smack.packet.Presence",
+    "org.jivesoftware.smack.packet.StandardExtensionElement",
+    "org.jivesoftware.smackx.caps.packet.CapsExtension",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "ChatRoomMemberImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.kt",
+   "lang": "kt",
+   "loc": 55,
+   "imports": [
+    "org.jivesoftware.smackx.muc.MUCAffiliation",
+    "org.jivesoftware.smackx.muc.MUCRole"
+   ],
+   "declares": [
+    "MemberRole"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.kt",
+   "lang": "kt",
+   "loc": 80,
+   "imports": [
+    "com.fasterxml.jackson.core.JsonProcessingException",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "org.jitsi.jicofo.conference.source.VideoType",
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "SourceInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/impl/protocol/xmpp/log/PacketDebuggerTest.kt",
+   "lang": "kt",
+   "loc": 42,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.string.shouldContain",
+    "io.kotest.matchers.string.shouldNotContain",
+    "org.jitsi.xmpp.extensions.jitsimeet.ConferenceIq",
+    "org.jitsi.xmpp.util.RedactColibri.Companion.redactToken",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "PacketDebuggerTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/JicofoCommonKotestProjectConfig.kt",
+   "lang": "kt",
+   "loc": 33,
+   "imports": [
+    "io.kotest.core.config.AbstractProjectConfig",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.metaconfig.MetaconfigSettings"
+   ],
+   "declares": [
+    "JicofoCommonKotestProjectConfig",
+    "name"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/JicofoConfigTest.kt",
+   "lang": "kt",
+   "loc": 60,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withLegacyConfig",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.JicofoConfig.Companion.config"
+   ],
+   "declares": [
+    "JicofoConfigTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/JicofoConfig.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/OctoConfigTest.kt",
+   "lang": "kt",
+   "loc": 43,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withNewConfig"
+   ],
+   "declares": [
+    "OctoConfigTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/OctoConfig.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecConfigTest.kt",
+   "lang": "kt",
+   "loc": 288,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withLegacyConfig",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.codec.Config.Companion.config"
+   ],
+   "declares": [
+    "CodecConfigTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecUtilTest.kt",
+   "lang": "kt",
+   "loc": 175,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "java.net.URI",
+    "org.jitsi.config.withNewConfig"
+   ],
+   "declares": [
+    "CodecUtilTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMapTest.kt",
+   "lang": "kt",
+   "loc": 261,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings",
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "java.lang.UnsupportedOperationException",
+    "org.jitsi.jicofo.util.shouldBeValidJson",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.RtpDescriptionPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.SourceGroupPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.SSRCInfoPacketExtension"
+   ],
+   "declares": [
+    "ConferenceSourceMapTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSetTest.kt",
+   "lang": "kt",
+   "loc": 164,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ArrayNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "org.jitsi.utils.MediaType.AUDIO",
+    "org.jitsi.utils.MediaType.VIDEO",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.RtpDescriptionPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.SourceGroupPacketExtension"
+   ],
+   "declares": [
+    "EndpointSourceSetTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceTest.kt",
+   "lang": "kt",
+   "loc": 79,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.ParameterPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.SSRCInfoPacketExtension"
+   ],
+   "declares": [
+    "SourceTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupTest.kt",
+   "lang": "kt",
+   "loc": 77,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.SourceGroupPacketExtension"
+   ],
+   "declares": [
+    "SsrcGroupTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SsrcValidationPerfTest.kt",
+   "lang": "kt",
+   "loc": 129,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.time.Clock",
+    "java.time.Duration",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "SsrcValidationPerfTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMapTest.kt",
+   "lang": "kt",
+   "loc": 417,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.utils.MediaType.AUDIO",
+    "org.jitsi.utils.MediaType.VIDEO"
+   ],
+   "declares": [
+    "ValidatingConferenceSourceMapTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMap.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/InPlaceExecutors.kt",
+   "lang": "kt",
+   "loc": 44,
+   "imports": [
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.util.concurrent.CompletableFuture",
+    "java.util.concurrent.ExecutorService",
+    "java.util.concurrent.ScheduledExecutorService"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/MockChatRoom.kt",
+   "lang": "kt",
+   "loc": 103,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.lang.IllegalArgumentException",
+    "javax.xml.namespace.QName",
+    "org.jitsi.jicofo.xmpp.Features",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoom",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomInfo",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomListener",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomMember",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "MockChatRoom"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/MockXmppConnection.kt",
+   "lang": "kt",
+   "loc": 54,
+   "imports": [
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jivesoftware.smack.packet.StanzaFactory",
+    "org.jivesoftware.smack.packet.id.StanzaIdSource"
+   ],
+   "declares": [
+    "MockXmppConnection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/MockXmppProvider.kt",
+   "lang": "kt",
+   "loc": 70,
+   "imports": [
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.ConnectionListener",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "MockXmppProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/PendingExecutor.kt",
+   "lang": "kt",
+   "loc": 47,
+   "imports": [
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.util.concurrent.CompletableFuture",
+    "java.util.concurrent.ExecutorService"
+   ],
+   "declares": [
+    "PendingExecutor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/ConfigHelpers.kt",
+   "lang": "kt",
+   "loc": 25,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "org.jitsi.config.withNewConfig"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/JsonAssertions.kt",
+   "lang": "kt",
+   "loc": 27,
+   "imports": [
+    "com.fasterxml.jackson.databind.JsonNode",
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/PendingCountTest.kt",
+   "lang": "kt",
+   "loc": 100,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.time.Duration",
+    "org.jitsi.utils.time.FakeClock"
+   ],
+   "declares": [
+    "PendingCountTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/PendingCount.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/WeakValueMapTest.kt",
+   "lang": "kt",
+   "loc": 86,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.lang.ref.WeakReference"
+   ],
+   "declares": [
+    "Value",
+    "WeakValueMapTest",
+    "returns"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/WeakValueMap.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandlerTest.kt",
+   "lang": "kt",
+   "loc": 117,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.mockk",
+    "java.util.concurrent.CountDownLatch",
+    "java.util.concurrent.TimeUnit",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Nonza",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.jid.parts.Resourcepart"
+   ],
+   "declares": [
+    "AbstractIqHandlerTest",
+    "DummyIq",
+    "DummyIqHandler",
+    "TestXmppConnection"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandler.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/FeaturesTest.kt",
+   "lang": "kt",
+   "loc": 30,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe"
+   ],
+   "declares": [
+    "FeaturesTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/JsonMessageTest.kt",
+   "lang": "kt",
+   "loc": 385,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.nulls.shouldNotBeNull",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "org.jitsi.jicofo.MediaType"
+   ],
+   "declares": [
+    "JsonMessageTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/MucTest.kt",
+   "lang": "kt",
+   "loc": 94,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.mock.PendingExecutor",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.xmpp.muc.ChatRoomImpl",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "MucTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/XmppConfigTest.kt",
+   "lang": "kt",
+   "loc": 189,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.maps.shouldBeEmpty",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "org.jitsi.config.withLegacyConfig",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.metaconfig.ConfigException",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.jid.parts.Resourcepart"
+   ],
+   "declares": [
+    "XmppConfigTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConfig.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImplTest.kt",
+   "lang": "kt",
+   "loc": 354,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.mockkStatic",
+    "io.mockk.slot",
+    "io.mockk.unmockkStatic",
+    "io.mockk.verify",
+    "java.time.Duration",
+    "java.util.concurrent.CompletableFuture",
+    "java.util.concurrent.atomic.AtomicBoolean",
+    "java.util.logging.Level",
+    "kotlin.concurrent.thread",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.xmpp.RoomMetadata",
+    "org.jitsi.jicofo.xmpp.XmppConnectionConfig",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jivesoftware.smack.packet.Presence",
+    "org.jivesoftware.smack.packet.PresenceBuilder",
+    "org.jivesoftware.smack.packet.StandardExtensionElement",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jivesoftware.smack.packet.StanzaBuilder",
+    "org.jivesoftware.smack.util.Consumer",
+    "org.jivesoftware.smackx.muc.MUCAffiliation",
+    "org.jivesoftware.smackx.muc.MUCRole",
+    "org.jivesoftware.smackx.muc.MultiUserChat",
+    "org.jivesoftware.smackx.muc.MultiUserChatManager",
+    "org.jivesoftware.smackx.muc.Occupant",
+    "org.jivesoftware.smackx.muc.packet.MUCUser",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.jid.parts.Resourcepart"
+   ],
+   "declares": [
+    "ChatRoomImplTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImplTest.kt",
+   "lang": "kt",
+   "loc": 187,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.xmpp.extensions.jitsimeet.AudioMutedExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.FeatureExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.FeaturesExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.JitsiParticipantCodecList",
+    "org.jitsi.xmpp.extensions.jitsimeet.JitsiParticipantRegionPacketExtension",
+    "org.jitsi.xmpp.extensions.jitsimeet.StatsId",
+    "org.jitsi.xmpp.extensions.jitsimeet.VideoMutedExtension",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jivesoftware.smack.packet.Presence",
+    "org.jivesoftware.smack.packet.StandardExtensionElement",
+    "org.jivesoftware.smack.packet.StanzaBuilder",
+    "org.jivesoftware.smackx.muc.MUCAffiliation",
+    "org.jivesoftware.smackx.muc.MUCRole",
+    "org.jivesoftware.smackx.muc.Occupant",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ChatRoomMemberImplTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRoleTest.kt",
+   "lang": "kt",
+   "loc": 77,
+   "imports": [
+    "io.kotest.assertions.withClue",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.booleans.shouldBeFalse",
+    "io.kotest.matchers.booleans.shouldBeTrue",
+    "io.kotest.matchers.ints.shouldBeGreaterThan",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole.MODERATOR",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole.OWNER",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole.PARTICIPANT",
+    "org.jitsi.jicofo.xmpp.muc.MemberRole.VISITOR",
+    "org.jivesoftware.smackx.muc.MUCAffiliation",
+    "org.jivesoftware.smackx.muc.MUCRole"
+   ],
+   "declares": [
+    "MemberRoleTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.kt"
+  },
+  {
+   "path": "jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfoTest.kt",
+   "lang": "kt",
+   "loc": 89,
+   "imports": [
+    "-v3",
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.jicofo.conference.source.VideoType",
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "SourceInfoTest"
+   ],
+   "test_of": "jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.kt"
+  },
+  {
+   "path": "jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java",
+   "lang": "java",
+   "loc": 398,
+   "imports": [],
+   "declares": [
+    "AbstractHealthCheckTask",
+    "HealthCheckPresenceTask",
+    "HealthCheckTask",
+    "JvbDoctor",
+    "PeriodicHealthCheckTask",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranscriptionConfig.kt",
+   "lang": "kt",
+   "loc": 106,
+   "imports": [
+    "com.typesafe.config.ConfigObject",
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jitsi.utils.TemplatedUrl",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "TranscriptionConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt",
+   "lang": "kt",
+   "loc": 127,
+   "imports": [
+    "com.typesafe.config.ConfigObject",
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jitsi.utils.TemplatedUrl",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "Mode",
+    "TranslationConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt",
+   "lang": "kt",
+   "loc": 390,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings",
+    "java.time.Clock",
+    "java.time.Duration",
+    "java.time.Instant",
+    "java.util.concurrent.atomic.AtomicBoolean",
+    "java.util.concurrent.atomic.AtomicInteger",
+    "kotlin.math.max",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.utils.stats.RateTracker",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "Bridge"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt",
+   "lang": "kt",
+   "loc": 231,
+   "imports": [
+    "com.typesafe.config.ConfigList",
+    "com.typesafe.config.ConfigObject",
+    "com.typesafe.config.ConfigValue",
+    "java.time.Duration",
+    "org.jitsi.config.JitsiConfig",
+    "org.jitsi.jicofo.xmpp.XmppConnectionEnum",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "BridgeConfig",
+    "IceFailureDetectionConfig",
+    "LoadRedistributionConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMetrics.kt",
+   "lang": "kt",
+   "loc": 33,
+   "imports": [],
+   "declares": [
+    "BridgeMetrics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMucDetector.kt",
+   "lang": "kt",
+   "loc": 54,
+   "imports": [
+    "org.jitsi.jicofo.xmpp.BaseBrewery",
+    "org.jitsi.jicofo.xmpp.XmppProvider",
+    "org.jitsi.utils.logging2.LoggerImpl",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension",
+    "org.jxmpp.jid.EntityBareJid",
+    "org.jxmpp.jid.EntityFullJid",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "BridgeMucDetector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt",
+   "lang": "kt",
+   "loc": 364,
+   "imports": [
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "BridgeSelectionStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt",
+   "lang": "kt",
+   "loc": 302,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.time.Clock",
+    "java.util.concurrent.ConcurrentHashMap",
+    "java.util.concurrent.Executors",
+    "org.jitsi.jicofo.OctoConfig",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.utils.concurrent.CustomizableThreadFactory",
+    "org.jitsi.utils.event.AsyncEventEmitter",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "BridgeSelector",
+    "ConferenceBridgeProperties",
+    "EventHandler",
+    "ParticipantProperties"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt",
+   "lang": "kt",
+   "loc": 326,
+   "imports": [
+    "kotlin.collections.HashSet"
+   ],
+   "declares": [
+    "Cascade",
+    "CascadeLink",
+    "CascadeNode",
+    "CascadeRepair"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/HealthCheckListener.kt",
+   "lang": "kt",
+   "loc": 26,
+   "imports": [
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "HealthCheckListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/IntraRegionBridgeSelectionStrategy.kt",
+   "lang": "kt",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "IntraRegionBridgeSelectionStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.kt",
+   "lang": "kt",
+   "loc": 123,
+   "imports": [
+    "org.jitsi.jicofo.JicofoConfig",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl"
+   ],
+   "declares": [
+    "RegionBasedBridgeSelectionStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleBridgeSelectionStrategy.kt",
+   "lang": "kt",
+   "loc": 57,
+   "imports": [
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl"
+   ],
+   "declares": [
+    "SingleBridgeSelectionStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleMeshTopologyStrategy.kt",
+   "lang": "kt",
+   "loc": 36,
+   "imports": [
+    "org.jitsi.jicofo.bridge.colibri.Colibri2CascadeRepair",
+    "org.jitsi.jicofo.bridge.colibri.Colibri2Session",
+    "org.jitsi.jicofo.bridge.colibri.ColibriV2SessionManager"
+   ],
+   "declares": [
+    "SingleMeshTopologyStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SplitBridgeSelectionStrategy.kt",
+   "lang": "kt",
+   "loc": 63,
+   "imports": [
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl"
+   ],
+   "declares": [
+    "SplitBridgeSelectionStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/TopologySelectionStrategy.kt",
+   "lang": "kt",
+   "loc": 36,
+   "imports": [
+    "org.jitsi.jicofo.bridge.colibri.Colibri2CascadeRepair",
+    "org.jitsi.jicofo.bridge.colibri.Colibri2Session",
+    "org.jitsi.jicofo.bridge.colibri.ColibriV2SessionManager"
+   ],
+   "declares": [
+    "TopologySelectionResult",
+    "TopologySelectionStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Util.kt",
+   "lang": "kt",
+   "loc": 24,
+   "imports": [
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorSelectionStrategy.kt",
+   "lang": "kt",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "VisitorSelectionStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.kt",
+   "lang": "kt",
+   "loc": 99,
+   "imports": [
+    "org.jitsi.jicofo.bridge.colibri.Colibri2CascadeRepair",
+    "org.jitsi.jicofo.bridge.colibri.Colibri2Session",
+    "org.jitsi.jicofo.bridge.colibri.ColibriV2SessionManager"
+   ],
+   "declares": [
+    "VisitorTopologyStrategy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt",
+   "lang": "kt",
+   "loc": 717,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "io.opentelemetry.api.trace.Span",
+    "io.opentelemetry.context.Context",
+    "java.time.Duration",
+    "java.util.Collections.singletonList",
+    "java.util.UUID",
+    "kotlin.math.ceil",
+    "org.jitsi.jicofo.OctoConfig",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.BridgeConfig",
+    "org.jitsi.jicofo.bridge.CascadeLink",
+    "org.jitsi.jicofo.bridge.CascadeNode",
+    "org.jitsi.jicofo.codec.CodecUtil",
+    "org.jitsi.jicofo.codec.Config",
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger",
+    "org.jitsi.utils.stats.RateTracker",
+    "org.jitsi.xmpp.extensions.TraceParent",
+    "org.jitsi.xmpp.extensions.colibri.WebSocketPacketExtension",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Endpoint",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Error",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Relay",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifiedIQ",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.colibri2.Endpoints",
+    "org.jitsi.xmpp.extensions.colibri2.InitialLastN",
+    "org.jitsi.xmpp.extensions.colibri2.Media",
+    "org.jitsi.xmpp.extensions.colibri2.Sctp",
+    "org.jitsi.xmpp.extensions.colibri2.Transport",
+    "org.jitsi.xmpp.extensions.jingle.DtlsFingerprintPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.ExtmapAllowMixedPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jivesoftware.smack.StanzaCollector",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smackx.muc.MUCRole"
+   ],
+   "declares": [
+    "Colibri2Session",
+    "Relay"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriAllocation.kt",
+   "lang": "kt",
+   "loc": 35,
+   "imports": [
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension"
+   ],
+   "declares": [
+    "ColibriAllocation"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.kt",
+   "lang": "kt",
+   "loc": 184,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.ConferenceBridgeProperties",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.utils.TemplatedUrl",
+    "org.jitsi.xmpp.extensions.colibri2.InitialLastN",
+    "org.jitsi.xmpp.extensions.colibri2.Media",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension"
+   ],
+   "declares": [
+    "ColibriSessionManager",
+    "Listener",
+    "ParticipantAllocationParameters",
+    "TranslationRequest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt",
+   "lang": "kt",
+   "loc": 1127,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "edu.umd.cs.findbugs.annotations.SuppressFBWarnings",
+    "io.opentelemetry.api.trace.Span",
+    "io.opentelemetry.api.trace.StatusCode",
+    "java.net.URI",
+    "java.net.URLEncoder",
+    "java.time.Clock",
+    "java.util.Collections.singletonList",
+    "org.jitsi.jicofo.MediaType",
+    "org.jitsi.jicofo.OctoConfig",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.TranscriptionConfig",
+    "org.jitsi.jicofo.TranslationConfig",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.BridgeConfig.Companion.config",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.bridge.Cascade",
+    "org.jitsi.jicofo.bridge.CascadeRepair",
+    "org.jitsi.jicofo.bridge.ConferenceBridgeProperties",
+    "org.jitsi.jicofo.bridge.ParticipantProperties",
+    "org.jitsi.jicofo.bridge.addNodeToMesh",
+    "org.jitsi.jicofo.bridge.getNodesBehind",
+    "org.jitsi.jicofo.bridge.getPathsFrom",
+    "org.jitsi.jicofo.bridge.removeNode",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.metrics.IceRestartMetrics",
+    "org.jitsi.tracing.TracingGlobal",
+    "org.jitsi.utils.TemplatedUrl",
+    "org.jitsi.utils.event.AsyncEventEmitter",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Error",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifiedIQ",
+    "org.jitsi.xmpp.extensions.colibri2.Connect",
+    "org.jitsi.xmpp.extensions.colibri2.InitialLastN",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.StanzaCollector",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError.Condition.bad_request",
+    "org.jivesoftware.smack.packet.StanzaError.Condition.conflict",
+    "org.jivesoftware.smack.packet.StanzaError.Condition.item_not_found",
+    "org.jivesoftware.smack.packet.StanzaError.Condition.service_unavailable"
+   ],
+   "declares": [
+    "ColibriV2SessionManager",
+    "logger",
+    "of",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.kt",
+   "lang": "kt",
+   "loc": 69,
+   "imports": [
+    "java.net.URI",
+    "org.jitsi.xmpp.extensions.colibri2.Connect"
+   ],
+   "declares": [
+    "ConnectSpec",
+    "Ping"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Exceptions.kt",
+   "lang": "kt",
+   "loc": 39,
+   "imports": [],
+   "declares": [
+    "BridgeSelectionFailedException",
+    "ColibriAllocationFailedException",
+    "ColibriConferenceNotFoundException",
+    "ColibriStateOutOfSyncException",
+    "ConferenceAlreadyExistsException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Extensions.kt",
+   "lang": "kt",
+   "loc": 149,
+   "imports": [
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.conference.source.ConferenceSourceMap",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.conference.source.Source",
+    "org.jitsi.jicofo.conference.source.SsrcGroup",
+    "org.jitsi.xmpp.extensions.colibri2.Capability",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Endpoint",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifiedIQ",
+    "org.jitsi.xmpp.extensions.colibri2.MediaSource",
+    "org.jitsi.xmpp.extensions.colibri2.Sources",
+    "org.jitsi.xmpp.extensions.colibri2.Transport",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jivesoftware.smack.AbstractXMPPConnection",
+    "org.jivesoftware.smack.packet.IQ"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ParticipantInfo.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension"
+   ],
+   "declares": [
+    "ParticipantInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/JicofoSelectorKotestProjectConfig.kt",
+   "lang": "kt",
+   "loc": 33,
+   "imports": [
+    "io.kotest.core.config.AbstractProjectConfig",
+    "org.jitsi.jicofo.metrics.JicofoMetricsContainer",
+    "org.jitsi.metaconfig.MetaconfigSettings"
+   ],
+   "declares": [
+    "JicofoSelectorKotestProjectConfig",
+    "name"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/TranscriptionConfigTest.kt",
+   "lang": "kt",
+   "loc": 257,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.time.Duration",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.xmpp.RoomMetadata"
+   ],
+   "declares": [
+    "TranscriptionConfigTest"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranscriptionConfig.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/TranslationConfigTest.kt",
+   "lang": "kt",
+   "loc": 93,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.xmpp.RoomMetadata"
+   ],
+   "declares": [
+    "TranslationConfigTest"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeConfigTest.kt",
+   "lang": "kt",
+   "loc": 128,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "org.jitsi.config.withLegacyConfig",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.bridge.BridgeConfig.Companion.config",
+    "org.jitsi.metaconfig.MetaconfigSettings",
+    "org.jitsi.utils.mins",
+    "org.jitsi.utils.secs"
+   ],
+   "declares": [
+    "BridgeConfigTest"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeReleaseTest.kt",
+   "lang": "kt",
+   "loc": 218,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.Spec",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.setNewConfig",
+    "org.jitsi.utils.time.FakeClock",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "BridgeReleaseTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategyTest.kt",
+   "lang": "kt",
+   "loc": 176,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withNewConfig",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "BridgeSelectionStrategyTest"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeSelectorTest.kt",
+   "lang": "kt",
+   "loc": 289,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldBeIn",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.util.context",
+    "org.jitsi.metaconfig.MetaconfigSettings",
+    "org.jitsi.utils.ms",
+    "org.jitsi.utils.time.FakeClock",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "BridgeSelectorTest"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeTest.kt",
+   "lang": "kt",
+   "loc": 147,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.ints.shouldBeLessThan",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.utils.time.FakeClock",
+    "org.jitsi.utils.times",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "BridgeTest"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/CascadeTest.kt",
+   "lang": "kt",
+   "loc": 414,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContainExactly",
+    "io.kotest.matchers.collections.shouldContainExactlyInAnyOrder",
+    "io.kotest.matchers.shouldBe"
+   ],
+   "declares": [
+    "CascadeTest",
+    "TestCascade",
+    "TestCascadeLink",
+    "TestCascadeNode"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/MaxParticipantsPerIntervalTest.kt",
+   "lang": "kt",
+   "loc": 148,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.config.withNewConfig",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "MaxParticipantsPerIntervalTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/RegionBasedSelectionTest.kt",
+   "lang": "kt",
+   "loc": 216,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.bridge.Regions.ApSouth",
+    "org.jitsi.jicofo.bridge.Regions.EuCentral",
+    "org.jitsi.jicofo.bridge.Regions.EuWest",
+    "org.jitsi.jicofo.bridge.Regions.UsEast",
+    "org.jitsi.jicofo.bridge.Regions.UsWest",
+    "org.jitsi.jicofo.bridge.StressLevels.High",
+    "org.jitsi.jicofo.bridge.StressLevels.Low",
+    "org.jitsi.jicofo.bridge.StressLevels.Medium"
+   ],
+   "declares": [
+    "RegionBasedSelectionTest",
+    "RegionToBridgesMap",
+    "Regions",
+    "StressLevels",
+    "StressToBridgeMap"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/UtilTest.kt",
+   "lang": "kt",
+   "loc": 41,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.xmpp.extensions.colibri.ColibriStatsExtension"
+   ],
+   "declares": [
+    "UtilTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriTextTranslationTest.kt",
+   "lang": "kt",
+   "loc": 217,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.mock.TestColibri2Server",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.mock.inPlaceScheduledExecutor",
+    "org.jitsi.utils.TemplatedUrl",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.colibri2.Connect",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ColibriTextTranslationTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriTranscriptionTest.kt",
+   "lang": "kt",
+   "loc": 243,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.string.shouldContain",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.mock.TestColibri2Server",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.mock.inPlaceScheduledExecutor",
+    "org.jitsi.utils.TemplatedUrl",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ColibriTranscriptionTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriTranslationTest.kt",
+   "lang": "kt",
+   "loc": 217,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.mock.TestColibri2Server",
+    "org.jitsi.jicofo.mock.inPlaceExecutor",
+    "org.jitsi.jicofo.mock.inPlaceScheduledExecutor",
+    "org.jitsi.utils.TemplatedUrl",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.colibri2.Connect",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ColibriTranslationTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManagerTest.kt",
+   "lang": "kt",
+   "loc": 595,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.core.test.TestResult",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.nulls.shouldNotBeNull",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.jicofo.TaskPools",
+    "org.jitsi.jicofo.bridge.Bridge",
+    "org.jitsi.jicofo.bridge.BridgeConfig",
+    "org.jitsi.jicofo.bridge.BridgeSelector",
+    "org.jitsi.jicofo.bridge.ParticipantProperties",
+    "org.jitsi.jicofo.conference.source.EndpointSourceSet",
+    "org.jitsi.jicofo.mock.MockXmppConnection",
+    "org.jitsi.jicofo.mock.PendingExecutor",
+    "org.jitsi.jicofo.mock.TestColibri2Server",
+    "org.jitsi.jicofo.mock.inPlaceScheduledExecutor",
+    "org.jitsi.utils.TemplatedUrl",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.utils.ms",
+    "org.jitsi.utils.time.FakeClock",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.jingle.DtlsFingerprintPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceCandidatePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "ColibriV2SessionManagerTest"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpecTest.kt",
+   "lang": "kt",
+   "loc": 87,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.net.URI",
+    "org.jitsi.xmpp.extensions.colibri2.Connect"
+   ],
+   "declares": [
+    "ConnectSpecTest"
+   ],
+   "test_of": "jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.kt"
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/PerSourceTranslatorSpecsTest.kt",
+   "lang": "kt",
+   "loc": 101,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContainExactly",
+    "io.kotest.matchers.shouldBe",
+    "java.net.URI",
+    "org.jitsi.xmpp.extensions.colibri2.Connect"
+   ],
+   "declares": [
+    "PerSourceTranslatorSpecsTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jicofo-selector/src/test/kotlin/org/jitsi/jicofo/mock/TestColibri2Server.kt",
+   "lang": "kt",
+   "loc": 326,
+   "imports": [
+    "java.lang.Exception",
+    "kotlin.jvm.Throws",
+    "kotlin.random.Random",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.colibri.WebSocketPacketExtension",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Endpoint",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Error",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Relay",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifiedIQ",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.colibri2.MediaSource",
+    "org.jitsi.xmpp.extensions.colibri2.Sctp",
+    "org.jitsi.xmpp.extensions.colibri2.Sources",
+    "org.jitsi.xmpp.extensions.colibri2.Transport",
+    "org.jitsi.xmpp.extensions.jingle.DtlsFingerprintPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jivesoftware.smack.packet.StanzaError.Condition.bad_request",
+    "org.jivesoftware.smack.packet.StanzaError.Condition.conflict",
+    "org.jivesoftware.smack.packet.StanzaError.Condition.feature_not_implemented",
+    "org.jivesoftware.smack.packet.StanzaError.Condition.item_not_found"
+   ],
+   "declares": [
+    "Conference",
+    "Endpoint",
+    "IqProcessingException",
+    "Relay",
+    "TestColibri2Server"
+   ],
+   "test_of": null
+  }
+ ]
+}

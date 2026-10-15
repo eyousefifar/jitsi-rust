@@ -1,0 +1,110 @@
+{
+ "repo": "docker-jitsi-meet",
+ "commit": "93eb3893ab33087b6e39ad1c4133ba4d593d6132",
+ "generated": "2026-10-15T15:45:26+00:00",
+ "file_count": 10,
+ "total_loc": 2520,
+ "files": [
+  {
+   "path": "prosody/rootfs/defaults/conf.d/brewery.cfg.lua",
+   "lang": "lua",
+   "loc": 37,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua",
+   "lang": "lua",
+   "loc": 519,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "prosody/rootfs/defaults/conf.d/visitors.cfg.lua",
+   "lang": "lua",
+   "loc": 202,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "prosody/rootfs/defaults/prosody.cfg.lua",
+   "lang": "lua",
+   "loc": 451,
+   "imports": [],
+   "declares": [
+    "on"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "prosody/rootfs/prosody-plugins/mod_auth_cyrus.lua",
+   "lang": "lua",
+   "loc": 85,
+   "imports": [],
+   "declares": [
+    "handler",
+    "handler.require_provisioning",
+    "provider",
+    "provider.create_user",
+    "provider.get_password",
+    "provider.get_sasl_handler",
+    "provider.set_password",
+    "provider.test_password",
+    "provider.user_exists"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "prosody/rootfs/prosody-plugins/mod_http_health.lua",
+   "lang": "lua",
+   "loc": 39,
+   "imports": [],
+   "declares": [
+    "is_permitted"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "prosody/rootfs/prosody-plugins/mod_muc_moderation.lua",
+   "lang": "lua",
+   "loc": 242,
+   "imports": [],
+   "declares": [
+    "moderate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "prosody/rootfs/prosody-plugins/sasl_cyrus.lua",
+   "lang": "lua",
+   "loc": 169,
+   "imports": [],
+   "declares": [
+    "init",
+    "method",
+    "new",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "web/rootfs/defaults/settings-config.js",
+   "lang": "js",
+   "loc": 706,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "web/rootfs/defaults/system-config.js",
+   "lang": "js",
+   "loc": 70,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "repo": "dcsctp4j",
+ "commit": "b59f6da882e06dd68901d6261413cd1b2a98ab37",
+ "generated": "2026-10-15T15:45:26+00:00",
+ "file_count": 29,
+ "total_loc": 4561,
+ "files": [
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/DcSctp4j.java",
+   "lang": "java",
+   "loc": 48,
+   "imports": [
+    "java.lang.ref.Cleaner",
+    "org.jitsi.utils.JNIUtils",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl"
+   ],
+   "declares": [
+    "DcSctp4j",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/DcSctpMessage.java",
+   "lang": "java",
+   "loc": 63,
+   "imports": [
+    "org.jetbrains.annotations.NotNull",
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [
+    "DcSctpMessage"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/DcSctpOptions.java",
+   "lang": "java",
+   "loc": 378,
+   "imports": [
+    "org.jetbrains.annotations.Nullable",
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [
+    "DcSctpOptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/DcSctpSocketCallbacks.java",
+   "lang": "java",
+   "loc": 232,
+   "imports": [
+    "java.time.Instant",
+    "org.jetbrains.annotations.NotNull"
+   ],
+   "declares": [
+    "DcSctpSocketCallbacks",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/DcSctpSocketFactory.java",
+   "lang": "java",
+   "loc": 241,
+   "imports": [
+    "java.util.Arrays",
+    "java.util.List",
+    "java.util.stream.Collectors",
+    "org.jetbrains.annotations.NotNull",
+    "org.jetbrains.annotations.Nullable",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [
+    "DcSctpSocketFactory",
+    "NativeSctpSocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/DcSctpSocketInterface.java",
+   "lang": "java",
+   "loc": 164,
+   "imports": [
+    "java.util.List",
+    "org.jetbrains.annotations.NotNull",
+    "org.jetbrains.annotations.Nullable"
+   ],
+   "declares": [
+    "DcSctpSocketInterface",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/ErrorKind.java",
+   "lang": "java",
+   "loc": 60,
+   "imports": [
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/LogProxy.java",
+   "lang": "java",
+   "loc": 150,
+   "imports": [
+    "java.time.Instant",
+    "java.util.logging.Level",
+    "java.util.logging.LogRecord",
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [
+    "LogProxy",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/Metrics.java",
+   "lang": "java",
+   "loc": 141,
+   "imports": [
+    "org.jetbrains.annotations.NotNull",
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [
+    "Metrics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/PacketObserver.java",
+   "lang": "java",
+   "loc": 42,
+   "imports": [
+    "org.jetbrains.annotations.NotNull",
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [
+    "PacketObserver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/ResetStreamsStatus.java",
+   "lang": "java",
+   "loc": 34,
+   "imports": [
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/SendOptions.java",
+   "lang": "java",
+   "loc": 54,
+   "imports": [
+    "org.jetbrains.annotations.Nullable",
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [
+    "SendOptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/SendPacketStatus.java",
+   "lang": "java",
+   "loc": 48,
+   "imports": [
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/SendStatus.java",
+   "lang": "java",
+   "loc": 89,
+   "imports": [
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/SocketState.java",
+   "lang": "java",
+   "loc": 41,
+   "imports": [
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/dcsctp4j/Timeout.java",
+   "lang": "java",
+   "loc": 62,
+   "imports": [
+    "smjni.jnigen.CalledByNative",
+    "smjni.jnigen.ExposeToNative"
+   ],
+   "declares": [
+    "Timeout"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/dcsctp4j.cpp",
+   "lang": "cpp",
+   "loc": 92,
+   "imports": [
+    "all_classes.h",
+    "dcsctp4j.h",
+    "native_sctp_socket.h",
+    "net/dcsctp/public/dcsctp_socket_factory.h",
+    "smjni/smjni.h",
+    "wrapped_objects.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/dcsctp4j.h",
+   "lang": "h",
+   "loc": 44,
+   "imports": [
+    "all_classes.h",
+    "enum_members.h",
+    "extra_classes.h",
+    "net/dcsctp/public/dcsctp_socket_factory.h",
+    "smjni/smjni.h",
+    "wrapped_objects.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/enum_members.cpp",
+   "lang": "cpp",
+   "loc": 261,
+   "imports": [
+    "dcsctp4j.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/enum_members.h",
+   "lang": "h",
+   "loc": 228,
+   "imports": [
+    "net/dcsctp/public/dcsctp_socket_factory.h",
+    "rtc_base/logging.h",
+    "type_mapping.h"
+   ],
+   "declares": [
+    "DelayPrecision_members",
+    "ErrorKind_members",
+    "LoggingSeverity_members",
+    "ResetStreamsStatus_members",
+    "SctpImplementation_members",
+    "SendPacketStatus_members",
+    "SendStatus_members",
+    "SocketState_members",
+    "enum_members_table",
+    "table"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/extra_classes.h",
+   "lang": "h",
+   "loc": 116,
+   "imports": [
+    "net/dcsctp/public/dcsctp_socket.h",
+    "type_mapping.h"
+   ],
+   "declares": [
+    "Instant_class",
+    "Integer_class",
+    "Long_class"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/log_proxy.cpp",
+   "lang": "cpp",
+   "loc": 92,
+   "imports": [
+    "log_proxy.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/log_proxy.h",
+   "lang": "h",
+   "loc": 36,
+   "imports": [
+    "dcsctp4j.h",
+    "rtc_base/logging.h"
+   ],
+   "declares": [
+    "LogProxy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/mapped_objects.cpp",
+   "lang": "cpp",
+   "loc": 806,
+   "imports": [
+    "all_classes.h",
+    "dcsctp4j.h",
+    "net/dcsctp/public/dcsctp_options.h",
+    "smjni/smjni.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/native_sctp_socket.cpp",
+   "lang": "cpp",
+   "loc": 283,
+   "imports": [
+    "all_classes.h",
+    "dcsctp4j.h",
+    "native_sctp_socket.h",
+    "net/dcsctp/public/dcsctp_socket.h",
+    "smjni/smjni.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/native_sctp_socket.h",
+   "lang": "h",
+   "loc": 34,
+   "imports": [
+    "all_classes.h",
+    "smjni/smjni.h",
+    "wrapped_objects.h"
+   ],
+   "declares": [
+    "NativeSctpSocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/wrapped_objects.cpp",
+   "lang": "cpp",
+   "loc": 308,
+   "imports": [
+    "dcsctp4j.h",
+    "wrapped_objects.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/wrapped_objects.h",
+   "lang": "h",
+   "loc": 105,
+   "imports": [
+    "all_classes.h",
+    "net/dcsctp/public/dcsctp_socket.h",
+    "smjni/smjni.h"
+   ],
+   "declares": [
+    "WrappedPacketObserver",
+    "WrappedSocketCallbacks",
+    "WrappedTimeout"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/dcsctp4j/DcSctp4jTest.java",
+   "lang": "java",
+   "loc": 309,
+   "imports": [
+    "java.nio.ByteBuffer",
+    "java.nio.charset.StandardCharsets",
+    "java.time.Clock",
+    "java.time.Instant",
+    "java.util.stream.Collectors",
+    "java.util.stream.IntStream",
+    "org.jetbrains.annotations.NotNull",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl"
+   ],
+   "declares": [
+    "DcSctp4jTest",
+    "SocketWrapper",
+    "TestCallbacks",
+    "TestTimeout"
+   ],
+   "test_of": "src/main/java/org/jitsi/dcsctp4j/DcSctp4j.java"
+  }
+ ]
+}

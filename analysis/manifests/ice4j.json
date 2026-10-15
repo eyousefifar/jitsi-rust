@@ -1,0 +1,2606 @@
+{
+ "repo": "ice4j",
+ "commit": "3d9cdaa78976bb122d09d49d7dd935faf1b86e34",
+ "generated": "2026-10-15T15:45:27+00:00",
+ "file_count": 225,
+ "total_loc": 62654,
+ "files": [
+  {
+   "path": "src/main/java/org/ice4j/AbstractResponseCollector.java",
+   "lang": "java",
+   "loc": 62,
+   "imports": [],
+   "declares": [
+    "AbstractResponseCollector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/BaseStunMessageEvent.java",
+   "lang": "java",
+   "loc": 134,
+   "imports": [],
+   "declares": [
+    "BaseStunMessageEvent",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ChannelDataMessageEvent.java",
+   "lang": "java",
+   "loc": 132,
+   "imports": [],
+   "declares": [
+    "ChannelDataMessageEvent",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/PeerUdpMessageEvent.java",
+   "lang": "java",
+   "loc": 119,
+   "imports": [],
+   "declares": [
+    "PeerUdpMessageEvent",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ResponseCollector.java",
+   "lang": "java",
+   "loc": 44,
+   "imports": [],
+   "declares": [
+    "ResponseCollector",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/StackProperties.java",
+   "lang": "java",
+   "loc": 247,
+   "imports": [],
+   "declares": [
+    "StackProperties",
+    "contains",
+    "logger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/StunException.java",
+   "lang": "java",
+   "loc": 166,
+   "imports": [],
+   "declares": [
+    "StunException",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/StunFailureEvent.java",
+   "lang": "java",
+   "loc": 107,
+   "imports": [],
+   "declares": [
+    "StunFailureEvent",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/StunMessageEvent.java",
+   "lang": "java",
+   "loc": 112,
+   "imports": [],
+   "declares": [
+    "StunMessageEvent",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/StunResponseEvent.java",
+   "lang": "java",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "StunResponseEvent",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/StunTimeoutEvent.java",
+   "lang": "java",
+   "loc": 87,
+   "imports": [],
+   "declares": [
+    "StunTimeoutEvent",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/Transport.java",
+   "lang": "java",
+   "loc": 123,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/TransportAddress.java",
+   "lang": "java",
+   "loc": 419,
+   "imports": [],
+   "declares": [
+    "TransportAddress",
+    "against",
+    "is",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/AddressAttribute.java",
+   "lang": "java",
+   "loc": 332,
+   "imports": [],
+   "declares": [
+    "AddressAttribute",
+    "is",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/AlternateServerAttribute.java",
+   "lang": "java",
+   "loc": 59,
+   "imports": [],
+   "declares": [
+    "AlternateServerAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/Attribute.java",
+   "lang": "java",
+   "loc": 393,
+   "imports": [],
+   "declares": [
+    "Attribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/AttributeDecoder.java",
+   "lang": "java",
+   "loc": 150,
+   "imports": [],
+   "declares": [
+    "AttributeDecoder",
+    "provides",
+    "representing"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/AttributeFactory.java",
+   "lang": "java",
+   "loc": 670,
+   "imports": [],
+   "declares": [
+    "AttributeFactory",
+    "and",
+    "or",
+    "provides",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ChangeRequestAttribute.java",
+   "lang": "java",
+   "loc": 221,
+   "imports": [],
+   "declares": [
+    "ChangeRequestAttribute",
+    "represents",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ChangedAddressAttribute.java",
+   "lang": "java",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "ChangedAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ChannelNumberAttribute.java",
+   "lang": "java",
+   "loc": 181,
+   "imports": [],
+   "declares": [
+    "ChannelNumberAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ConnectionIdAttribute.java",
+   "lang": "java",
+   "loc": 175,
+   "imports": [
+    "org.ice4j.StunException"
+   ],
+   "declares": [
+    "ConnectionIdAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ContentDependentAttribute.java",
+   "lang": "java",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "ContentDependentAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/DataAttribute.java",
+   "lang": "java",
+   "loc": 189,
+   "imports": [],
+   "declares": [
+    "DataAttribute",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/DestinationAddressAttribute.java",
+   "lang": "java",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "DestinationAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/DontFragmentAttribute.java",
+   "lang": "java",
+   "loc": 120,
+   "imports": [],
+   "declares": [
+    "DontFragmentAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ErrorCodeAttribute.java",
+   "lang": "java",
+   "loc": 538,
+   "imports": [],
+   "declares": [
+    "ErrorCodeAttribute",
+    "and",
+    "encapsulates",
+    "of",
+    "represents",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/EvenPortAttribute.java",
+   "lang": "java",
+   "loc": 160,
+   "imports": [],
+   "declares": [
+    "EvenPortAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/FingerprintAttribute.java",
+   "lang": "java",
+   "loc": 259,
+   "imports": [],
+   "declares": [
+    "FingerprintAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/IceControlAttribute.java",
+   "lang": "java",
+   "loc": 185,
+   "imports": [],
+   "declares": [
+    "IceControlAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/IceControlledAttribute.java",
+   "lang": "java",
+   "loc": 34,
+   "imports": [],
+   "declares": [
+    "IceControlledAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/IceControllingAttribute.java",
+   "lang": "java",
+   "loc": 34,
+   "imports": [],
+   "declares": [
+    "IceControllingAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/LifetimeAttribute.java",
+   "lang": "java",
+   "loc": 169,
+   "imports": [],
+   "declares": [
+    "LifetimeAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/MagicCookieAttribute.java",
+   "lang": "java",
+   "loc": 151,
+   "imports": [],
+   "declares": [
+    "MagicCookieAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/MappedAddressAttribute.java",
+   "lang": "java",
+   "loc": 55,
+   "imports": [],
+   "declares": [
+    "MappedAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/MessageIntegrityAttribute.java",
+   "lang": "java",
+   "loc": 364,
+   "imports": [],
+   "declares": [
+    "MessageIntegrityAttribute",
+    "and",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/NonceAttribute.java",
+   "lang": "java",
+   "loc": 148,
+   "imports": [],
+   "declares": [
+    "NonceAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/OptionalAttribute.java",
+   "lang": "java",
+   "loc": 145,
+   "imports": [],
+   "declares": [
+    "OptionalAttribute",
+    "for",
+    "is",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/PriorityAttribute.java",
+   "lang": "java",
+   "loc": 185,
+   "imports": [],
+   "declares": [
+    "PriorityAttribute",
+    "is",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/RealmAttribute.java",
+   "lang": "java",
+   "loc": 158,
+   "imports": [],
+   "declares": [
+    "RealmAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ReflectedFromAttribute.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "ReflectedFromAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/RemoteAddressAttribute.java",
+   "lang": "java",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "RemoteAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/RequestedAddressFamilyAttribute.java",
+   "lang": "java",
+   "loc": 188,
+   "imports": [
+    "org.ice4j.StunException"
+   ],
+   "declares": [
+    "RequestedAddressFamilyAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/RequestedTransportAttribute.java",
+   "lang": "java",
+   "loc": 175,
+   "imports": [],
+   "declares": [
+    "RequestedTransportAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ReservationTokenAttribute.java",
+   "lang": "java",
+   "loc": 279,
+   "imports": [],
+   "declares": [
+    "ReservationTokenAttribute",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/ResponseAddressAttribute.java",
+   "lang": "java",
+   "loc": 42,
+   "imports": [],
+   "declares": [
+    "ResponseAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/SoftwareAttribute.java",
+   "lang": "java",
+   "loc": 168,
+   "imports": [],
+   "declares": [
+    "SoftwareAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/SourceAddressAttribute.java",
+   "lang": "java",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "SourceAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/UnknownAttributesAttribute.java",
+   "lang": "java",
+   "loc": 236,
+   "imports": [],
+   "declares": [
+    "UnknownAttributesAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/UseCandidateAttribute.java",
+   "lang": "java",
+   "loc": 125,
+   "imports": [],
+   "declares": [
+    "UseCandidateAttribute",
+    "implements",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/UsernameAttribute.java",
+   "lang": "java",
+   "loc": 165,
+   "imports": [],
+   "declares": [
+    "UsernameAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/XorMappedAddressAttribute.java",
+   "lang": "java",
+   "loc": 175,
+   "imports": [],
+   "declares": [
+    "XorMappedAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/XorOnlyAttribute.java",
+   "lang": "java",
+   "loc": 127,
+   "imports": [],
+   "declares": [
+    "XorOnlyAttribute",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/XorPeerAddressAttribute.java",
+   "lang": "java",
+   "loc": 42,
+   "imports": [],
+   "declares": [
+    "XorPeerAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/attribute/XorRelayedAddressAttribute.java",
+   "lang": "java",
+   "loc": 42,
+   "imports": [],
+   "declares": [
+    "XorRelayedAddressAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/Agent.java",
+   "lang": "java",
+   "loc": 2803,
+   "imports": [
+    " + oldState + ",
+    "org.ice4j.util.PeriodicRunnable",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "Agent",
+    "StunKeepAliveRunner",
+    "name",
+    "to",
+    "used"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/Candidate.java",
+   "lang": "java",
+   "loc": 1073,
+   "imports": [],
+   "declares": [
+    "Candidate",
+    "SHOULD",
+    "and",
+    "is",
+    "only",
+    "should",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/CandidateExtendedType.java",
+   "lang": "java",
+   "loc": 150,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/CandidatePair.java",
+   "lang": "java",
+   "loc": 811,
+   "imports": [],
+   "declares": [
+    "CandidatePair",
+    "PairComparator",
+    "for",
+    "is",
+    "reference",
+    "thus",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/CandidatePairState.java",
+   "lang": "java",
+   "loc": 95,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/CandidatePrioritizer.java",
+   "lang": "java",
+   "loc": 102,
+   "imports": [],
+   "declares": [
+    "CandidatePrioritizer",
+    "is",
+    "reference",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/CandidateTcpType.java",
+   "lang": "java",
+   "loc": 93,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/CandidateType.java",
+   "lang": "java",
+   "loc": 148,
+   "imports": [],
+   "declares": [
+    "on"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/CheckList.java",
+   "lang": "java",
+   "loc": 618,
+   "imports": [
+    "java.util.concurrent.atomic.AtomicBoolean"
+   ],
+   "declares": [
+    "CheckList",
+    "therefore"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/CheckListState.java",
+   "lang": "java",
+   "loc": 87,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/Component.java",
+   "lang": "java",
+   "loc": 1602,
+   "imports": [],
+   "declares": [
+    "AddressAndSocket",
+    "Component",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/ComponentSocket.java",
+   "lang": "java",
+   "loc": 202,
+   "imports": [],
+   "declares": [
+    "ComponentSocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/ConnectivityCheckClient.java",
+   "lang": "java",
+   "loc": 1054,
+   "imports": [
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "ConnectivityCheckClient",
+    "PaceMaker",
+    "can",
+    "that",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/ConnectivityCheckServer.java",
+   "lang": "java",
+   "loc": 443,
+   "imports": [],
+   "declares": [
+    "ConnectivityCheckServer",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/DefaultNominator.java",
+   "lang": "java",
+   "loc": 403,
+   "imports": [],
+   "declares": [
+    "DefaultNominator",
+    "RelayedCandidateTask"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/FoundationsRegistry.java",
+   "lang": "java",
+   "loc": 133,
+   "imports": [],
+   "declares": [
+    "FoundationsRegistry"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/GoogleRelayedCandidate.java",
+   "lang": "java",
+   "loc": 231,
+   "imports": [],
+   "declares": [
+    "GoogleRelayedCandidate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/HostCandidate.java",
+   "lang": "java",
+   "loc": 143,
+   "imports": [],
+   "declares": [
+    "HostCandidate",
+    "only",
+    "should"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/IceMediaStream.java",
+   "lang": "java",
+   "loc": 931,
+   "imports": [],
+   "declares": [
+    "IceMediaStream",
+    "represents"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/IceProcessingState.java",
+   "lang": "java",
+   "loc": 131,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/KeepAliveStrategy.java",
+   "lang": "java",
+   "loc": 71,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/LocalCandidate.java",
+   "lang": "java",
+   "loc": 462,
+   "imports": [],
+   "declares": [
+    "LocalCandidate",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/NetworkUtils.java",
+   "lang": "java",
+   "loc": 84,
+   "imports": [],
+   "declares": [
+    "NetworkUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/NominationStrategy.java",
+   "lang": "java",
+   "loc": 111,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/PeerReflexiveCandidate.java",
+   "lang": "java",
+   "loc": 75,
+   "imports": [],
+   "declares": [
+    "PeerReflexiveCandidate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/RelayedCandidate.java",
+   "lang": "java",
+   "loc": 149,
+   "imports": [],
+   "declares": [
+    "RelayedCandidate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/RemoteCandidate.java",
+   "lang": "java",
+   "loc": 175,
+   "imports": [],
+   "declares": [
+    "RemoteCandidate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/ServerReflexiveCandidate.java",
+   "lang": "java",
+   "loc": 129,
+   "imports": [],
+   "declares": [
+    "ServerReflexiveCandidate",
+    "does"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/TcpHostCandidate.java",
+   "lang": "java",
+   "loc": 103,
+   "imports": [],
+   "declares": [
+    "TcpHostCandidate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/UPNPCandidate.java",
+   "lang": "java",
+   "loc": 108,
+   "imports": [],
+   "declares": [
+    "UPNPCandidate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/AbstractCandidateHarvester.java",
+   "lang": "java",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "AbstractCandidateHarvester"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/AbstractTcpListener.java",
+   "lang": "java",
+   "loc": 934,
+   "imports": [],
+   "declares": [
+    "AbstractTcpListener",
+    "AcceptThread",
+    "ChannelDesc",
+    "PushBackIceSocketWrapper",
+    "ReadThread",
+    "logger",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/AbstractUdpListener.java",
+   "lang": "java",
+   "loc": 828,
+   "imports": [
+    "java.util.logging.Logger"
+   ],
+   "declares": [
+    "AbstractUdpListener",
+    "MySocket",
+    "constructor",
+    "logger",
+    "may",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/AwsCandidateHarvester.java",
+   "lang": "java",
+   "loc": 274,
+   "imports": [],
+   "declares": [
+    "AwsCandidateHarvester",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/CandidateHarvester.java",
+   "lang": "java",
+   "loc": 74,
+   "imports": [],
+   "declares": [
+    "CandidateHarvester"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/CandidateHarvesterSet.java",
+   "lang": "java",
+   "loc": 335,
+   "imports": [
+    " + harvester);\n                    break;\n                }\n                catch (CancellationException ce)\n                {\n                    logger.info("
+   ],
+   "declares": [
+    "CandidateHarvesterSet",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/CandidateHarvesterSetElement.java",
+   "lang": "java",
+   "loc": 177,
+   "imports": [],
+   "declares": [
+    "CandidateHarvesterSetElement",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/CandidateHarvesterSetTask.java",
+   "lang": "java",
+   "loc": 129,
+   "imports": [],
+   "declares": [
+    "CandidateHarvesterSetTask",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/GoogleTurnCandidateHarvest.java",
+   "lang": "java",
+   "loc": 413,
+   "imports": [],
+   "declares": [
+    "GoogleTurnCandidateHarvest",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/GoogleTurnCandidateHarvester.java",
+   "lang": "java",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "GoogleTurnCandidateHarvester"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/GoogleTurnSSLCandidateHarvester.java",
+   "lang": "java",
+   "loc": 289,
+   "imports": [],
+   "declares": [
+    "GoogleTurnSSLCandidateHarvester"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/HarvestStatistics.java",
+   "lang": "java",
+   "loc": 182,
+   "imports": [],
+   "declares": [
+    "HarvestStatistics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/HostCandidateHarvester.java",
+   "lang": "java",
+   "loc": 586,
+   "imports": [],
+   "declares": [
+    "HostCandidateHarvester",
+    "is",
+    "logger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/MappingCandidateHarvesters.java",
+   "lang": "java",
+   "loc": 334,
+   "imports": [],
+   "declares": [
+    "MappingCandidateHarvesters",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/SinglePortUdpHarvester.java",
+   "lang": "java",
+   "loc": 416,
+   "imports": [],
+   "declares": [
+    "MyCandidate",
+    "SinglePortUdpHarvester",
+    "logger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/StunCandidateHarvest.java",
+   "lang": "java",
+   "loc": 1478,
+   "imports": [],
+   "declares": [
+    "SendKeepAliveMessageThread",
+    "StunCandidateHarvest",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/StunCandidateHarvester.java",
+   "lang": "java",
+   "loc": 484,
+   "imports": [],
+   "declares": [
+    "StunCandidateHarvester",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/StunMappingCandidateHarvester.java",
+   "lang": "java",
+   "loc": 134,
+   "imports": [],
+   "declares": [
+    "StunMappingCandidateHarvester",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/TcpHarvester.java",
+   "lang": "java",
+   "loc": 598,
+   "imports": [],
+   "declares": [
+    "TcpHarvester",
+    "logger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/TrickleCallback.java",
+   "lang": "java",
+   "loc": 59,
+   "imports": [],
+   "declares": [
+    "TrickleCallback",
+    "provides"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/TurnCandidateHarvest.java",
+   "lang": "java",
+   "loc": 581,
+   "imports": [],
+   "declares": [
+    "TurnCandidateHarvest",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/TurnCandidateHarvester.java",
+   "lang": "java",
+   "loc": 138,
+   "imports": [],
+   "declares": [
+    "TurnCandidateHarvester"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/harvest/UPNPHarvester.java",
+   "lang": "java",
+   "loc": 323,
+   "imports": [],
+   "declares": [
+    "UPNPHarvester",
+    "UPNPThread"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/sdp/CandidateAttribute.java",
+   "lang": "java",
+   "loc": 191,
+   "imports": [],
+   "declares": [
+    "CandidateAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/ice/sdp/IceSdpUtils.java",
+   "lang": "java",
+   "loc": 348,
+   "imports": [],
+   "declares": [
+    "IceSdpUtils",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/message/ChannelData.java",
+   "lang": "java",
+   "loc": 253,
+   "imports": [],
+   "declares": [
+    "ChannelData",
+    "constructed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/message/Indication.java",
+   "lang": "java",
+   "loc": 61,
+   "imports": [],
+   "declares": [
+    "Indication"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/message/Message.java",
+   "lang": "java",
+   "loc": 1360,
+   "imports": [],
+   "declares": [
+    "Message",
+    "and",
+    "constructed",
+    "represents",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/message/MessageFactory.java",
+   "lang": "java",
+   "loc": 1392,
+   "imports": [],
+   "declares": [
+    "MessageFactory",
+    "and",
+    "provides"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/message/Request.java",
+   "lang": "java",
+   "loc": 55,
+   "imports": [],
+   "declares": [
+    "Request",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/message/Response.java",
+   "lang": "java",
+   "loc": 79,
+   "imports": [],
+   "declares": [
+    "Response",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/security/CredentialsAuthority.java",
+   "lang": "java",
+   "loc": 72,
+   "imports": [],
+   "declares": [
+    "CredentialsAuthority",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/security/CredentialsManager.java",
+   "lang": "java",
+   "loc": 185,
+   "imports": [],
+   "declares": [
+    "CredentialsManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/security/LongTermCredential.java",
+   "lang": "java",
+   "loc": 180,
+   "imports": [],
+   "declares": [
+    "LongTermCredential",
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/security/LongTermCredentialSession.java",
+   "lang": "java",
+   "loc": 282,
+   "imports": [],
+   "declares": [
+    "LongTermCredentialSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/BaseDelegatingServerSocketChannel.java",
+   "lang": "java",
+   "loc": 255,
+   "imports": [],
+   "declares": [
+    "BaseDelegatingServerSocketChannel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/BaseDelegatingSocketChannel.java",
+   "lang": "java",
+   "loc": 336,
+   "imports": [],
+   "declares": [
+    "BaseDelegatingSocketChannel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/DTLSDatagramFilter.java",
+   "lang": "java",
+   "loc": 72,
+   "imports": [],
+   "declares": [
+    "DTLSDatagramFilter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/DatagramPacketFilter.java",
+   "lang": "java",
+   "loc": 42,
+   "imports": [],
+   "declares": [
+    "DatagramPacketFilter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/DatagramSocketFactory.java",
+   "lang": "java",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "DatagramSocketFactory",
+    "and",
+    "follow"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/DelegatingDatagramSocket.java",
+   "lang": "java",
+   "loc": 949,
+   "imports": [],
+   "declares": [
+    "DelegatingDatagramSocket",
+    "associated",
+    "before",
+    "contains",
+    "must",
+    "needs",
+    "or",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/DelegatingServerSocket.java",
+   "lang": "java",
+   "loc": 290,
+   "imports": [],
+   "declares": [
+    "DelegatingServerSocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/DelegatingSocket.java",
+   "lang": "java",
+   "loc": 941,
+   "imports": [],
+   "declares": [
+    "DelegatingSocket",
+    "contains",
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/GoogleRelayedCandidateDatagramSocket.java",
+   "lang": "java",
+   "loc": 252,
+   "imports": [],
+   "declares": [
+    "GoogleRelayedCandidateDatagramSocket",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/GoogleRelayedCandidateDelegate.java",
+   "lang": "java",
+   "loc": 500,
+   "imports": [],
+   "declares": [
+    "GoogleRelayedCandidateDelegate",
+    "and",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/GoogleRelayedCandidateSocket.java",
+   "lang": "java",
+   "loc": 348,
+   "imports": [],
+   "declares": [
+    "GoogleRelayedCandidateSocket",
+    "TCPOutputStream",
+    "and",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/HttpDemuxFilter.java",
+   "lang": "java",
+   "loc": 279,
+   "imports": [],
+   "declares": [
+    "HttpDemuxFilter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/IceSocketWrapper.java",
+   "lang": "java",
+   "loc": 98,
+   "imports": [],
+   "declares": [
+    "IceSocketWrapper",
+    "if"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/IceTcpServerSocketWrapper.java",
+   "lang": "java",
+   "loc": 215,
+   "imports": [],
+   "declares": [
+    "IceTcpServerSocketWrapper",
+    "ThreadAccept",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/IceTcpSocketWrapper.java",
+   "lang": "java",
+   "loc": 180,
+   "imports": [],
+   "declares": [
+    "IceTcpSocketWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/IceUdpSocketWrapper.java",
+   "lang": "java",
+   "loc": 118,
+   "imports": [],
+   "declares": [
+    "IceUdpSocketWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/MergingDatagramSocket.java",
+   "lang": "java",
+   "loc": 1101,
+   "imports": [],
+   "declares": [
+    "Buffer",
+    "MergingDatagramSocket",
+    "SocketContainer",
+    "in"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/MultiplexedDatagramSocket.java",
+   "lang": "java",
+   "loc": 153,
+   "imports": [],
+   "declares": [
+    "MultiplexedDatagramSocket",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/MultiplexedSocket.java",
+   "lang": "java",
+   "loc": 296,
+   "imports": [],
+   "declares": [
+    "InputStreamImpl",
+    "MultiplexedSocket",
+    "and",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/MultiplexedXXXSocket.java",
+   "lang": "java",
+   "loc": 39,
+   "imports": [],
+   "declares": [
+    "MultiplexedXXXSocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/MultiplexingDatagramSocket.java",
+   "lang": "java",
+   "loc": 509,
+   "imports": [],
+   "declares": [
+    "MultiplexingDatagramSocket",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/MultiplexingSocket.java",
+   "lang": "java",
+   "loc": 436,
+   "imports": [],
+   "declares": [
+    "MultiplexingSocket",
+    "and",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/MultiplexingXXXSocketSupport.java",
+   "lang": "java",
+   "loc": 703,
+   "imports": [],
+   "declares": [
+    "MultiplexingXXXSocketSupport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/MuxServerSocketChannelFactory.java",
+   "lang": "java",
+   "loc": 104,
+   "imports": [],
+   "declares": [
+    "MuxServerSocketChannelFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/RelayedCandidateDatagramSocket.java",
+   "lang": "java",
+   "loc": 1560,
+   "imports": [
+    "\n                                    + "
+   ],
+   "declares": [
+    "Channel",
+    "RelayedCandidateDatagramSocket",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/RtcpDemuxPacketFilter.java",
+   "lang": "java",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "RtcpDemuxPacketFilter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/SafeCloseDatagramSocket.java",
+   "lang": "java",
+   "loc": 180,
+   "imports": [],
+   "declares": [
+    "SafeCloseDatagramSocket",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/SocketClosedException.java",
+   "lang": "java",
+   "loc": 37,
+   "imports": [],
+   "declares": [
+    "SocketClosedException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/SocketReceiveBuffer.java",
+   "lang": "java",
+   "loc": 287,
+   "imports": [],
+   "declares": [
+    "DatagramSizeTracker",
+    "SocketReceiveBuffer",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/StunDatagramPacketFilter.java",
+   "lang": "java",
+   "loc": 217,
+   "imports": [],
+   "declares": [
+    "StunDatagramPacketFilter",
+    "for",
+    "is",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/TCPInputStream.java",
+   "lang": "java",
+   "loc": 263,
+   "imports": [],
+   "declares": [
+    "TCPInputStream",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/TCPOutputStream.java",
+   "lang": "java",
+   "loc": 112,
+   "imports": [],
+   "declares": [
+    "TCPOutputStream",
+    "to",
+    "wraps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/socket/TurnDatagramPacketFilter.java",
+   "lang": "java",
+   "loc": 125,
+   "imports": [],
+   "declares": [
+    "TurnDatagramPacketFilter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/ChannelDataEventHandler.java",
+   "lang": "java",
+   "loc": 39,
+   "imports": [],
+   "declares": [
+    "ChannelDataEventHandler",
+    "is",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/Connector.java",
+   "lang": "java",
+   "loc": 374,
+   "imports": [],
+   "declares": [
+    "Connector",
+    "logger",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/ErrorHandler.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "ErrorHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/EventDispatcher.java",
+   "lang": "java",
+   "loc": 514,
+   "imports": [],
+   "declares": [
+    "EventDispatcher",
+    "IndicationEventHandler",
+    "MessageTypeEventHandler",
+    "OldIndicationEventHandler",
+    "RequestListenerMessageEventHandler",
+    "mainly",
+    "used"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/MessageEventHandler.java",
+   "lang": "java",
+   "loc": 37,
+   "imports": [],
+   "declares": [
+    "MessageEventHandler",
+    "is",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/MessageProcessingTask.java",
+   "lang": "java",
+   "loc": 216,
+   "imports": [],
+   "declares": [
+    "MessageProcessingTask",
+    "is",
+    "logger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/NetAccessManager.java",
+   "lang": "java",
+   "loc": 644,
+   "imports": [],
+   "declares": [
+    "NetAccessManager",
+    "SocketNotFoundException",
+    "logger",
+    "per",
+    "pool",
+    "serves",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/PacketLogger.java",
+   "lang": "java",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "PacketLogger",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/PeerUdpMessageEventHandler.java",
+   "lang": "java",
+   "loc": 39,
+   "imports": [],
+   "declares": [
+    "PeerUdpMessageEventHandler",
+    "is",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/RawMessage.java",
+   "lang": "java",
+   "loc": 142,
+   "imports": [],
+   "declares": [
+    "RawMessage",
+    "members",
+    "represents"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/RequestListener.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "RequestListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/StunClientTransaction.java",
+   "lang": "java",
+   "loc": 499,
+   "imports": [
+    "\n                    + localAddress + ",
+    "org.ice4j.util.PeriodicRunnable"
+   ],
+   "declares": [
+    "Retransmitter",
+    "StunClientTransaction",
+    "generated",
+    "logger",
+    "retransmits"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/StunServerTransaction.java",
+   "lang": "java",
+   "loc": 334,
+   "imports": [],
+   "declares": [
+    "StunServerTransaction"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/StunStack.java",
+   "lang": "java",
+   "loc": 1616,
+   "imports": [],
+   "declares": [
+    "ExpiredServerTransactionsCollector",
+    "StunStack",
+    "and",
+    "does",
+    "is",
+    "that",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stack/TransactionID.java",
+   "lang": "java",
+   "loc": 313,
+   "imports": [],
+   "declares": [
+    "TransactionID",
+    "encapsulates",
+    "that",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stunclient/BlockingRequestSender.java",
+   "lang": "java",
+   "loc": 235,
+   "imports": [],
+   "declares": [
+    "BlockingRequestSender",
+    "logger",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stunclient/NetworkConfigurationDiscoveryProcess.java",
+   "lang": "java",
+   "loc": 491,
+   "imports": [
+    "\n                                    +"
+   ],
+   "declares": [
+    "NetworkConfigurationDiscoveryProcess",
+    "description",
+    "for",
+    "implements",
+    "is",
+    "logger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stunclient/SimpleAddressDetector.java",
+   "lang": "java",
+   "loc": 168,
+   "imports": [],
+   "declares": [
+    "SimpleAddressDetector",
+    "containing",
+    "for",
+    "logger",
+    "provides"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/stunclient/StunDiscoveryReport.java",
+   "lang": "java",
+   "loc": 156,
+   "imports": [],
+   "declares": [
+    "StunDiscoveryReport",
+    "is",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/util/Ice4jLogFormatter.java",
+   "lang": "java",
+   "loc": 159,
+   "imports": [],
+   "declares": [
+    "Ice4jLogFormatter",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/ice4j/util/PeriodicRunnable.java",
+   "lang": "java",
+   "loc": 263,
+   "imports": [],
+   "declares": [
+    "PeriodicRunnable",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/ice4j/ice/AgentConfig.kt",
+   "lang": "kt",
+   "loc": 108,
+   "imports": [
+    "java.time.Duration",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "AgentConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/ice4j/ice/harvest/HarvestConfig.kt",
+   "lang": "kt",
+   "loc": 197,
+   "imports": [
+    "com.typesafe.config.Config",
+    "java.net.InetAddress",
+    "java.time.Duration",
+    "org.jitsi.metaconfig.ConfigException",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "HarvestConfig",
+    "StaticMapping"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/ice4j/ice/harvest/MappingCandidateHarvester.kt",
+   "lang": "kt",
+   "loc": 104,
+   "imports": [
+    "org.ice4j.TransportAddress",
+    "org.ice4j.ice.CandidateExtendedType",
+    "org.ice4j.ice.Component",
+    "org.ice4j.ice.HostCandidate",
+    "org.ice4j.ice.LocalCandidate",
+    "org.ice4j.ice.ServerReflexiveCandidate"
+   ],
+   "declares": [
+    "MappingCandidateHarvester"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/ice4j/ice/harvest/StaticMappingCandidateHarvester.kt",
+   "lang": "kt",
+   "loc": 29,
+   "imports": [
+    "org.ice4j.TransportAddress"
+   ],
+   "declares": [
+    "StaticMappingCandidateHarvester"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/ice4j/socket/SocketPool.kt",
+   "lang": "kt",
+   "loc": 114,
+   "imports": [
+    "java.net.DatagramPacket",
+    "java.net.DatagramSocket",
+    "java.net.DatagramSocketImpl",
+    "java.net.SocketAddress",
+    "java.nio.channels.DatagramChannel"
+   ],
+   "declares": [
+    "SocketAndIndex",
+    "SocketPool"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/ice4j/util/BufferPool.kt",
+   "lang": "kt",
+   "loc": 49,
+   "imports": [
+    "java.net.SocketAddress",
+    "java.time.Instant"
+   ],
+   "declares": [
+    "Buffer",
+    "BufferHandler",
+    "BufferPool"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/MessageEventDispatchingTest.java",
+   "lang": "java",
+   "loc": 364,
+   "imports": [],
+   "declares": [
+    "MessageEventDispatchingTest",
+    "PlainRequestCollector",
+    "PlainResponseCollector",
+    "to",
+    "we"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/MsgFixture.java",
+   "lang": "java",
+   "loc": 246,
+   "imports": [],
+   "declares": [
+    "MsgFixture"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/TestExecutionListener.java",
+   "lang": "java",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "TestExecutionListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/TransactionSupportTests.java",
+   "lang": "java",
+   "loc": 633,
+   "imports": [],
+   "declares": [
+    "PlainRequestCollector",
+    "PlainResponseCollector",
+    "TransactionSupportTests"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/AddressAttributeTest.java",
+   "lang": "java",
+   "loc": 522,
+   "imports": [],
+   "declares": [
+    "AddressAttributeTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/AddressAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/AttributeDecoderTest.java",
+   "lang": "java",
+   "loc": 190,
+   "imports": [],
+   "declares": [
+    "AttributeDecoderTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/AttributeDecoder.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/ChangeRequestAttributeTest.java",
+   "lang": "java",
+   "loc": 188,
+   "imports": [],
+   "declares": [
+    "ChangeRequestAttributeTest",
+    "has"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/ChangeRequestAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/ConnectionIdAttributeTest.java",
+   "lang": "java",
+   "loc": 158,
+   "imports": [],
+   "declares": [
+    "ConnectionIdAttributeTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/ConnectionIdAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/ErrorCodeAttributeTest.java",
+   "lang": "java",
+   "loc": 220,
+   "imports": [],
+   "declares": [
+    "ErrorCodeAttributeTest",
+    "and",
+    "was"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/ErrorCodeAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/NonceAttributeTest.java",
+   "lang": "java",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "NonceAttributeTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/NonceAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/OptionalAttributeAttributeTest.java",
+   "lang": "java",
+   "loc": 128,
+   "imports": [],
+   "declares": [
+    "OptionalAttributeAttributeTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/RealmAttributeTest.java",
+   "lang": "java",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "RealmAttributeTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/RealmAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/RequestedAddressFamilyAttributeTest.java",
+   "lang": "java",
+   "loc": 218,
+   "imports": [],
+   "declares": [
+    "RequestedAddressFamilyAttributeTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/RequestedAddressFamilyAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/SoftwareAttributeTest.java",
+   "lang": "java",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "SoftwareAttributeTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/SoftwareAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/UnknownAttributesAttributeTest.java",
+   "lang": "java",
+   "loc": 290,
+   "imports": [],
+   "declares": [
+    "UnknownAttributesAttributeTest",
+    "has"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/UnknownAttributesAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/UsernameAttributeTest.java",
+   "lang": "java",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "UsernameAttributeTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/attribute/UsernameAttribute.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/attribute/XorOnlyTest.java",
+   "lang": "java",
+   "loc": 111,
+   "imports": [],
+   "declares": [
+    "XorOnlyTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/ice/ComponentKeepAliveTest.java",
+   "lang": "java",
+   "loc": 477,
+   "imports": [],
+   "declares": [
+    "ComponentKeepAliveTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/ice/ComponentSendTest.java",
+   "lang": "java",
+   "loc": 213,
+   "imports": [],
+   "declares": [
+    "ComponentSendTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/ice/RoleConflictResolutionTest.java",
+   "lang": "java",
+   "loc": 196,
+   "imports": [],
+   "declares": [
+    "RoleConflictResolutionTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/ice/harvest/SinglePortUdpHarvesterTest.java",
+   "lang": "java",
+   "loc": 96,
+   "imports": [],
+   "declares": [
+    "SinglePortUdpHarvesterTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/ice/harvest/SinglePortUdpHarvester.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/message/MessageFactoryTest.java",
+   "lang": "java",
+   "loc": 181,
+   "imports": [],
+   "declares": [
+    "MessageFactoryTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/message/MessageFactory.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/message/MessageIntegrityTest.java",
+   "lang": "java",
+   "loc": 424,
+   "imports": [],
+   "declares": [
+    "MessageIntegrityTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/message/MessageTest.java",
+   "lang": "java",
+   "loc": 282,
+   "imports": [],
+   "declares": [
+    "MessageTest"
+   ],
+   "test_of": "src/main/java/org/ice4j/message/Message.java"
+  },
+  {
+   "path": "src/test/java/org/ice4j/stack/DatagramCollector.java",
+   "lang": "java",
+   "loc": 100,
+   "imports": [
+    "java.io.IOException"
+   ],
+   "declares": [
+    "DatagramCollector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/stack/ShallowStackTest.java",
+   "lang": "java",
+   "loc": 509,
+   "imports": [],
+   "declares": [
+    "ShallowStackTest",
+    "SimpleRequestCollector",
+    "SimpleResponseCollector",
+    "and",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/stunclient/ResponseSequenceServer.java",
+   "lang": "java",
+   "loc": 157,
+   "imports": [],
+   "declares": [
+    "ResponseSequenceServer",
+    "and",
+    "implements"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/stunclient/StunAddressDiscovererTest.java",
+   "lang": "java",
+   "loc": 294,
+   "imports": [],
+   "declares": [
+    "StunAddressDiscovererTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/stunclient/StunAddressDiscovererTest_v4v6.java",
+   "lang": "java",
+   "loc": 253,
+   "imports": [],
+   "declares": [
+    "StunAddressDiscovererTest_v4v6"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/stunclient/StunAddressDiscovererTest_v6.java",
+   "lang": "java",
+   "loc": 289,
+   "imports": [],
+   "declares": [
+    "StunAddressDiscovererTest_v6"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/ice4j/util/PeriodicRunnableTests.java",
+   "lang": "java",
+   "loc": 163,
+   "imports": [],
+   "declares": [
+    "PeriodicRunnableTests"
+   ],
+   "test_of": "src/main/java/org/ice4j/util/PeriodicRunnable.java"
+  },
+  {
+   "path": "src/test/java/test/AwsTest.java",
+   "lang": "java",
+   "loc": 84,
+   "imports": [],
+   "declares": [
+    "AwsTest",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/test/Ice.java",
+   "lang": "java",
+   "loc": 412,
+   "imports": [],
+   "declares": [
+    "Ice",
+    "IceProcessingListener",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/test/IceDistributed.java",
+   "lang": "java",
+   "loc": 115,
+   "imports": [],
+   "declares": [
+    "IceDistributed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/test/IceLite.java",
+   "lang": "java",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "IceLite",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/test/MappingTest.java",
+   "lang": "java",
+   "loc": 92,
+   "imports": [],
+   "declares": [
+    "MappingTest",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/test/SdpUtils.java",
+   "lang": "java",
+   "loc": 215,
+   "imports": [],
+   "declares": [
+    "SdpUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/test/TrickleIce.java",
+   "lang": "java",
+   "loc": 160,
+   "imports": [],
+   "declares": [
+    "CandidatePrinter",
+    "TrickleIce",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/test/signalling/Signalling.java",
+   "lang": "java",
+   "loc": 69,
+   "imports": [],
+   "declares": [
+    "Signalling"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/test/signalling/SignallingCallback.java",
+   "lang": "java",
+   "loc": 34,
+   "imports": [],
+   "declares": [
+    "SignallingCallback",
+    "where"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/ice4j/ConfigTest.kt",
+   "lang": "kt",
+   "loc": 42,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.Spec",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.extensions.system.withSystemProperties",
+    "org.jitsi.config.withNewConfig",
+    "org.jitsi.metaconfig.MetaconfigSettings"
+   ],
+   "declares": [
+    "ConfigTest",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/ice4j/ice/AgentConfigTest.kt",
+   "lang": "kt",
+   "loc": 93,
+   "imports": [
+    "io.kotest.matchers.shouldBe",
+    "org.ice4j.ConfigTest",
+    "org.ice4j.ice.AgentConfig.Companion.config",
+    "org.jitsi.utils.ms",
+    "org.jitsi.utils.secs"
+   ],
+   "declares": [
+    "AgentConfigTest"
+   ],
+   "test_of": "src/main/kotlin/org/ice4j/ice/AgentConfig.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/ice4j/ice/harvest/HarvestConfigTest.kt",
+   "lang": "kt",
+   "loc": 189,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.matchers.shouldBe",
+    "org.ice4j.ConfigTest",
+    "org.ice4j.ice.harvest.HarvestConfig.Companion.config",
+    "org.jitsi.utils.secs"
+   ],
+   "declares": [
+    "HarvestConfigTest"
+   ],
+   "test_of": "src/main/kotlin/org/ice4j/ice/harvest/HarvestConfig.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/ice4j/ice/harvest/StaticMappingCandidateHarvesterTest.kt",
+   "lang": "kt",
+   "loc": 143,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.ice4j.Transport",
+    "org.ice4j.TransportAddress",
+    "org.ice4j.ice.Component",
+    "org.ice4j.ice.HostCandidate",
+    "org.ice4j.ice.ServerReflexiveCandidate",
+    "org.ice4j.ice.harvest.StaticMappingCandidateHarvester",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "StaticMappingCandidateHarvesterTest"
+   ],
+   "test_of": "src/main/kotlin/org/ice4j/ice/harvest/StaticMappingCandidateHarvester.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/ice4j/socket/SocketPoolTest.kt",
+   "lang": "kt",
+   "loc": 266,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.Enabled",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.matchers.comparables.shouldBeLessThan",
+    "io.kotest.matchers.should",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.types.beInstanceOf",
+    "java.net.DatagramPacket",
+    "java.net.DatagramSocket",
+    "java.net.InetSocketAddress",
+    "java.net.SocketAddress",
+    "java.time.Clock",
+    "java.time.Duration",
+    "java.time.Instant",
+    "java.util.concurrent.CyclicBarrier"
+   ],
+   "declares": [
+    "Sender",
+    "SocketPoolTest"
+   ],
+   "test_of": "src/main/kotlin/org/ice4j/socket/SocketPool.kt"
+  }
+ ]
+}

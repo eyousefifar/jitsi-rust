@@ -1,0 +1,2811 @@
+{
+ "repo": "jitsi-xmpp-extensions",
+ "commit": "1223d2e57dc8e75e0a438585e2a2d80f1df99243",
+ "generated": "2026-10-15T15:45:34+00:00",
+ "file_count": 233,
+ "total_loc": 33515,
+ "files": [
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java",
+   "lang": "java",
+   "loc": 555,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "AbstractPacketExtension",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/DefaultPacketExtensionProvider.java",
+   "lang": "java",
+   "loc": 164,
+   "imports": [],
+   "declares": [
+    "DefaultPacketExtensionProvider",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/EmptyElementIqProvider.java",
+   "lang": "java",
+   "loc": 85,
+   "imports": [],
+   "declares": [
+    "EmptyElementIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/SafeParseIqProvider.java",
+   "lang": "java",
+   "loc": 77,
+   "imports": [],
+   "declares": [
+    "OtherSmackParsingException",
+    "SafeParseIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/CallInfoPacketExtension.java",
+   "lang": "java",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "CallInfoPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/CoinIQ.java",
+   "lang": "java",
+   "loc": 183,
+   "imports": [],
+   "declares": [
+    "CoinIQ",
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/CoinIQProvider.java",
+   "lang": "java",
+   "loc": 194,
+   "imports": [],
+   "declares": [
+    "CoinIQProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/ConferenceMediaPacketExtension.java",
+   "lang": "java",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "ConferenceMediaPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/ConferenceMediumPacketExtension.java",
+   "lang": "java",
+   "loc": 161,
+   "imports": [],
+   "declares": [
+    "ConferenceMediumPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/ConferenceMediumProvider.java",
+   "lang": "java",
+   "loc": 99,
+   "imports": [],
+   "declares": [
+    "ConferenceMediumProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/DescriptionPacketExtension.java",
+   "lang": "java",
+   "loc": 168,
+   "imports": [],
+   "declares": [
+    "DescriptionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/DescriptionProvider.java",
+   "lang": "java",
+   "loc": 90,
+   "imports": [],
+   "declares": [
+    "DescriptionProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/DisconnectionType.java",
+   "lang": "java",
+   "loc": 91,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/EndpointPacketExtension.java",
+   "lang": "java",
+   "loc": 197,
+   "imports": [],
+   "declares": [
+    "EndpointPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/EndpointProvider.java",
+   "lang": "java",
+   "loc": 128,
+   "imports": [],
+   "declares": [
+    "EndpointProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/EndpointStatusType.java",
+   "lang": "java",
+   "loc": 116,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/ExecutionPacketExtension.java",
+   "lang": "java",
+   "loc": 171,
+   "imports": [],
+   "declares": [
+    "ExecutionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/HostInfoPacketExtension.java",
+   "lang": "java",
+   "loc": 120,
+   "imports": [],
+   "declares": [
+    "HostInfoPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/JoiningType.java",
+   "lang": "java",
+   "loc": 86,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/MediaPacketExtension.java",
+   "lang": "java",
+   "loc": 223,
+   "imports": [],
+   "declares": [
+    "MediaPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/MediaProvider.java",
+   "lang": "java",
+   "loc": 104,
+   "imports": [],
+   "declares": [
+    "MediaProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/MediaStatusType.java",
+   "lang": "java",
+   "loc": 44,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/ParsingUtils.java",
+   "lang": "java",
+   "loc": 61,
+   "imports": [
+    "java.io.IOException",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jivesoftware.smack.xml.XmlPullParserException"
+   ],
+   "declares": [
+    "ParsingUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/SIPDialogIDPacketExtension.java",
+   "lang": "java",
+   "loc": 104,
+   "imports": [],
+   "declares": [
+    "SIPDialogIDPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/SidebarsByValPacketExtension.java",
+   "lang": "java",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "SidebarsByValPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/StatePacketExtension.java",
+   "lang": "java",
+   "loc": 164,
+   "imports": [],
+   "declares": [
+    "StatePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/StateProvider.java",
+   "lang": "java",
+   "loc": 92,
+   "imports": [],
+   "declares": [
+    "StateProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/StateType.java",
+   "lang": "java",
+   "loc": 60,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/URIPacketExtension.java",
+   "lang": "java",
+   "loc": 124,
+   "imports": [],
+   "declares": [
+    "URIPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/URIsPacketExtension.java",
+   "lang": "java",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "URIsPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/UserLanguagesPacketExtension.java",
+   "lang": "java",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "UserLanguagesPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/UserLanguagesProvider.java",
+   "lang": "java",
+   "loc": 82,
+   "imports": [],
+   "declares": [
+    "UserLanguagesProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/UserPacketExtension.java",
+   "lang": "java",
+   "loc": 103,
+   "imports": [],
+   "declares": [
+    "UserPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/UserProvider.java",
+   "lang": "java",
+   "loc": 102,
+   "imports": [],
+   "declares": [
+    "UserProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/UserRolesPacketExtension.java",
+   "lang": "java",
+   "loc": 96,
+   "imports": [],
+   "declares": [
+    "UserRolesPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/UsersPacketExtension.java",
+   "lang": "java",
+   "loc": 50,
+   "imports": [],
+   "declares": [
+    "UsersPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/coin/UsersProvider.java",
+   "lang": "java",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "UsersProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriConferenceIQ.java",
+   "lang": "java",
+   "loc": 39,
+   "imports": [],
+   "declares": [
+    "ColibriConferenceIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java",
+   "lang": "java",
+   "loc": 701,
+   "imports": [],
+   "declares": [
+    "ColibriStatsExtension",
+    "Stat",
+    "as",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIQ.java",
+   "lang": "java",
+   "loc": 67,
+   "imports": [],
+   "declares": [
+    "ColibriStatsIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIqProvider.java",
+   "lang": "java",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "ColibriStatsIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIQ.java",
+   "lang": "java",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "ForcefulShutdownIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIqProvider.java",
+   "lang": "java",
+   "loc": 56,
+   "imports": [],
+   "declares": [
+    "ForcefulShutdownIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIQ.java",
+   "lang": "java",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "GracefulShutdownIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIqProvider.java",
+   "lang": "java",
+   "loc": 56,
+   "imports": [],
+   "declares": [
+    "GracefulShutdownIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/SourcePacketExtension.java",
+   "lang": "java",
+   "loc": 315,
+   "imports": [],
+   "declares": [
+    "SourcePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/WebSocketPacketExtension.java",
+   "lang": "java",
+   "loc": 107,
+   "imports": [],
+   "declares": [
+    "WebSocketPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONDeserializer.java",
+   "lang": "java",
+   "loc": 666,
+   "imports": [],
+   "declares": [
+    "JSONDeserializer",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONSerializer.java",
+   "lang": "java",
+   "loc": 629,
+   "imports": [],
+   "declares": [
+    "JSONSerializer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceEntity.java",
+   "lang": "java",
+   "loc": 263,
+   "imports": [],
+   "declares": [
+    "AbstractConferenceEntity",
+    "Builder",
+    "Provider",
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.java",
+   "lang": "java",
+   "loc": 107,
+   "imports": [],
+   "declares": [
+    "AbstractConferenceModificationIQ",
+    "Builder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Capability.java",
+   "lang": "java",
+   "loc": 103,
+   "imports": [
+    "javax.xml.namespace.QName",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider"
+   ],
+   "declares": [
+    "Capability",
+    "Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java",
+   "lang": "java",
+   "loc": 320,
+   "imports": [
+    "java.util.LinkedList",
+    "java.util.List"
+   ],
+   "declares": [
+    "Builder",
+    "Colibri2Endpoint",
+    "Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Error.java",
+   "lang": "java",
+   "loc": 115,
+   "imports": [],
+   "declares": [
+    "Colibri2Error",
+    "Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Relay.java",
+   "lang": "java",
+   "loc": 145,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "Colibri2Relay",
+    "Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifiedIQ.java",
+   "lang": "java",
+   "loc": 110,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "ConferenceModifiedIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifiedIQProvider.java",
+   "lang": "java",
+   "loc": 43,
+   "imports": [],
+   "declares": [
+    "ConferenceModifiedIQProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.java",
+   "lang": "java",
+   "loc": 284,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "ConferenceModifyIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQProvider.java",
+   "lang": "java",
+   "loc": 73,
+   "imports": [],
+   "declares": [
+    "ConferenceModifyIQProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Endpoints.java",
+   "lang": "java",
+   "loc": 98,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "Endpoints"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/ForceMute.java",
+   "lang": "java",
+   "loc": 102,
+   "imports": [],
+   "declares": [
+    "ForceMute",
+    "Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/IqProviderUtils.java",
+   "lang": "java",
+   "loc": 191,
+   "imports": [],
+   "declares": [
+    "IqProviderUtils",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Media.java",
+   "lang": "java",
+   "loc": 239,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "Media",
+    "Provider",
+    "being"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java",
+   "lang": "java",
+   "loc": 288,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "MediaSource",
+    "Provider",
+    "being"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.java",
+   "lang": "java",
+   "loc": 167,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "Provider",
+    "Sctp"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Sources.java",
+   "lang": "java",
+   "loc": 117,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "Sources"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Transport.java",
+   "lang": "java",
+   "loc": 233,
+   "imports": [],
+   "declares": [
+    "Builder",
+    "Transport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/condesc/CallIdExtension.java",
+   "lang": "java",
+   "loc": 57,
+   "imports": [
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension"
+   ],
+   "declares": [
+    "CallIdExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/condesc/ConferenceDescriptionExtension.java",
+   "lang": "java",
+   "loc": 262,
+   "imports": [],
+   "declares": [
+    "ConferenceDescriptionExtension",
+    "in"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/condesc/ConferenceDescriptionExtensionProvider.java",
+   "lang": "java",
+   "loc": 96,
+   "imports": [
+    "org.jivesoftware.smack.provider.ExtensionElementProvider"
+   ],
+   "declares": [
+    "ConferenceDescriptionExtensionProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/condesc/TransportExtension.java",
+   "lang": "java",
+   "loc": 41,
+   "imports": [
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension"
+   ],
+   "declares": [
+    "TransportExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQ.java",
+   "lang": "java",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "HealthCheckIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQProvider.java",
+   "lang": "java",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "HealthCheckIQProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/health/HealthStatusPacketExt.java",
+   "lang": "java",
+   "loc": 117,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider",
+    "org.jivesoftware.smack.provider.ProviderManager"
+   ],
+   "declares": [
+    "HealthStatusPacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/inputevt/InputEvtAction.java",
+   "lang": "java",
+   "loc": 89,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/inputevt/InputEvtIQ.java",
+   "lang": "java",
+   "loc": 163,
+   "imports": [],
+   "declares": [
+    "InputEvtIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/inputevt/InputEvtIQProvider.java",
+   "lang": "java",
+   "loc": 74,
+   "imports": [],
+   "declares": [
+    "InputEvtIQProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/inputevt/RemoteControlExtension.java",
+   "lang": "java",
+   "loc": 213,
+   "imports": [],
+   "declares": [
+    "RemoteControlExtension",
+    "implements"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/inputevt/RemoteControlExtensionProvider.java",
+   "lang": "java",
+   "loc": 416,
+   "imports": [],
+   "declares": [
+    "RemoteControlExtensionProvider",
+    "parses"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/BadRequestPacketExt.java",
+   "lang": "java",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "BadRequestPacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/JibriBusyStatusPacketExt.java",
+   "lang": "java",
+   "loc": 117,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider",
+    "org.jivesoftware.smack.provider.ProviderManager"
+   ],
+   "declares": [
+    "JibriBusyStatusPacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java",
+   "lang": "java",
+   "loc": 781,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jxmpp.jid.EntityBareJid"
+   ],
+   "declares": [
+    "JibriIq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.java",
+   "lang": "java",
+   "loc": 147,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jitsi.xmpp.extensions.colibri2.IqProviderUtils"
+   ],
+   "declares": [
+    "JibriIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.java",
+   "lang": "java",
+   "loc": 92,
+   "imports": [
+    "org.jitsi.xmpp.extensions.health.HealthStatusPacketExt"
+   ],
+   "declares": [
+    "JibriStatusPacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.java",
+   "lang": "java",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "RecordingParamsPacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.java",
+   "lang": "java",
+   "loc": 209,
+   "imports": [],
+   "declares": [
+    "RecordingStatus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/SipCallState.java",
+   "lang": "java",
+   "loc": 138,
+   "imports": [],
+   "declares": [
+    "SipCallState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jibri/StanzaErrorPE.java",
+   "lang": "java",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "StanzaErrorPE"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/BandwidthPacketExtension.java",
+   "lang": "java",
+   "loc": 96,
+   "imports": [],
+   "declares": [
+    "BandwidthPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/CandidatePacketExtension.java",
+   "lang": "java",
+   "loc": 437,
+   "imports": [],
+   "declares": [
+    "CandidatePacketExtension",
+    "is",
+    "that",
+    "would"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/CandidateType.java",
+   "lang": "java",
+   "loc": 71,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/CoinPacketExtension.java",
+   "lang": "java",
+   "loc": 63,
+   "imports": [],
+   "declares": [
+    "CoinPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/ContentPacketExtension.java",
+   "lang": "java",
+   "loc": 288,
+   "imports": [],
+   "declares": [
+    "ContentPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/CryptoPacketExtension.java",
+   "lang": "java",
+   "loc": 316,
+   "imports": [
+    "java.util.Objects"
+   ],
+   "declares": [
+    "CryptoPacketExtension",
+    "in",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/DtlsFingerprintPacketExtension.java",
+   "lang": "java",
+   "loc": 198,
+   "imports": [],
+   "declares": [
+    "DtlsFingerprintPacketExtension",
+    "utilized"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/EncryptionPacketExtension.java",
+   "lang": "java",
+   "loc": 148,
+   "imports": [],
+   "declares": [
+    "EncryptionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/ExtmapAllowMixedPacketExtension.java",
+   "lang": "java",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "ExtmapAllowMixedPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/GroupPacketExtension.java",
+   "lang": "java",
+   "loc": 173,
+   "imports": [],
+   "declares": [
+    "GroupPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/IceCandidatePacketExtension.java",
+   "lang": "java",
+   "loc": 44,
+   "imports": [],
+   "declares": [
+    "IceCandidatePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/IceRtcpmuxPacketExtension.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "IceRtcpmuxPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/IceUdpTransportPacketExtension.java",
+   "lang": "java",
+   "loc": 369,
+   "imports": [],
+   "declares": [
+    "IceUdpTransportPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/InputEvtPacketExtension.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "InputEvtPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/JingleAction.java",
+   "lang": "java",
+   "loc": 236,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.java",
+   "lang": "java",
+   "loc": 405,
+   "imports": [
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "JingleIQ",
+    "is",
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java",
+   "lang": "java",
+   "loc": 387,
+   "imports": [],
+   "declares": [
+    "JingleIQProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.java",
+   "lang": "java",
+   "loc": 488,
+   "imports": [],
+   "declares": [
+    "JinglePacketFactory",
+    "containing",
+    "have"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/JingleRtcpmuxPacketExtension.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "JingleRtcpmuxPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/JingleUtils.java",
+   "lang": "java",
+   "loc": 80,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "JingleUtils",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/MuteSessionInfoPacketExtension.java",
+   "lang": "java",
+   "loc": 70,
+   "imports": [],
+   "declares": [
+    "MuteSessionInfoPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/ParameterPacketExtension.java",
+   "lang": "java",
+   "loc": 109,
+   "imports": [],
+   "declares": [
+    "ParameterPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtension.java",
+   "lang": "java",
+   "loc": 282,
+   "imports": [],
+   "declares": [
+    "PayloadTypePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/RTPHdrExtPacketExtension.java",
+   "lang": "java",
+   "loc": 216,
+   "imports": [
+    "org.jitsi.xmpp.extensions.jingle.ContentPacketExtension.SendersEnum"
+   ],
+   "declares": [
+    "RTPHdrExtPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/RawUdpTransportPacketExtension.java",
+   "lang": "java",
+   "loc": 50,
+   "imports": [],
+   "declares": [
+    "RawUdpTransportPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/Reason.java",
+   "lang": "java",
+   "loc": 182,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/ReasonPacketExtension.java",
+   "lang": "java",
+   "loc": 200,
+   "imports": [],
+   "declares": [
+    "ReasonPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/ReasonProvider.java",
+   "lang": "java",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "ReasonProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectPacketExtension.java",
+   "lang": "java",
+   "loc": 71,
+   "imports": [],
+   "declares": [
+    "RedirectPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectProvider.java",
+   "lang": "java",
+   "loc": 73,
+   "imports": [],
+   "declares": [
+    "RedirectProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/RemoteCandidatePacketExtension.java",
+   "lang": "java",
+   "loc": 43,
+   "imports": [],
+   "declares": [
+    "RemoteCandidatePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/RtcpFbPacketExtension.java",
+   "lang": "java",
+   "loc": 98,
+   "imports": [],
+   "declares": [
+    "RtcpFbPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java",
+   "lang": "java",
+   "loc": 333,
+   "imports": [],
+   "declares": [
+    "RtpDescriptionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtension.java",
+   "lang": "java",
+   "loc": 170,
+   "imports": [],
+   "declares": [
+    "SctpMapExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtensionProvider.java",
+   "lang": "java",
+   "loc": 61,
+   "imports": [],
+   "declares": [
+    "SctpMapExtensionProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoPacketExtension.java",
+   "lang": "java",
+   "loc": 59,
+   "imports": [],
+   "declares": [
+    "SessionInfoPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoType.java",
+   "lang": "java",
+   "loc": 63,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/SourceGroupPacketExtension.java",
+   "lang": "java",
+   "loc": 158,
+   "imports": [],
+   "declares": [
+    "SourceGroupPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/SourceRidGroupPacketExtension.java",
+   "lang": "java",
+   "loc": 35,
+   "imports": [],
+   "declares": [
+    "SourceRidGroupPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/TransferPacketExtension.java",
+   "lang": "java",
+   "loc": 138,
+   "imports": [
+    " attribute of the ",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.stringprep.XmppStringprepException"
+   ],
+   "declares": [
+    "TransferPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/TransferredPacketExtension.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "TransferredPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/UdpCandidatePacketExtension.java",
+   "lang": "java",
+   "loc": 44,
+   "imports": [],
+   "declares": [
+    "UdpCandidatePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingle/ZrtpHashPacketExtension.java",
+   "lang": "java",
+   "loc": 95,
+   "imports": [],
+   "declares": [
+    "ZrtpHashPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingleinfo/JingleInfoQueryIQ.java",
+   "lang": "java",
+   "loc": 56,
+   "imports": [],
+   "declares": [
+    "JingleInfoQueryIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingleinfo/JingleInfoQueryIQProvider.java",
+   "lang": "java",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "JingleInfoQueryIQProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingleinfo/RelayPacketExtension.java",
+   "lang": "java",
+   "loc": 100,
+   "imports": [],
+   "declares": [
+    "RelayPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingleinfo/RelayProvider.java",
+   "lang": "java",
+   "loc": 87,
+   "imports": [],
+   "declares": [
+    "RelayProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingleinfo/ServerPacketExtension.java",
+   "lang": "java",
+   "loc": 105,
+   "imports": [],
+   "declares": [
+    "ServerPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingleinfo/StunPacketExtension.java",
+   "lang": "java",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "StunPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jingleinfo/StunProvider.java",
+   "lang": "java",
+   "loc": 82,
+   "imports": [],
+   "declares": [
+    "StunProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIq.java",
+   "lang": "java",
+   "loc": 143,
+   "imports": [],
+   "declares": [
+    "AbstractMuteIq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIqProvider.java",
+   "lang": "java",
+   "loc": 107,
+   "imports": [],
+   "declares": [
+    "AbstractMuteIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java",
+   "lang": "java",
+   "loc": 70,
+   "imports": [],
+   "declares": [
+    "AudioMutedExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AvatarIdPacketExtension.java",
+   "lang": "java",
+   "loc": 73,
+   "imports": [],
+   "declares": [
+    "AvatarIdPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AvatarUrl.java",
+   "lang": "java",
+   "loc": 119,
+   "imports": [],
+   "declares": [
+    "AvatarUrl",
+    "Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeNotAvailablePacketExt.java",
+   "lang": "java",
+   "loc": 38,
+   "imports": [],
+   "declares": [
+    "BridgeNotAvailablePacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.java",
+   "lang": "java",
+   "loc": 148,
+   "imports": [],
+   "declares": [
+    "BridgeSessionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ComponentVersionsExtension.java",
+   "lang": "java",
+   "loc": 140,
+   "imports": [],
+   "declares": [
+    "Component",
+    "ComponentVersionsExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java",
+   "lang": "java",
+   "loc": 401,
+   "imports": [],
+   "declares": [
+    "ConferenceIq",
+    "Property"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.java",
+   "lang": "java",
+   "loc": 220,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "ConferenceIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceProperties.java",
+   "lang": "java",
+   "loc": 239,
+   "imports": [],
+   "declares": [
+    "ConferenceProperties",
+    "ConferenceProperty",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/Email.java",
+   "lang": "java",
+   "loc": 116,
+   "imports": [],
+   "declares": [
+    "Email",
+    "Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/EtherpadPacketExt.java",
+   "lang": "java",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "EtherpadPacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/FeatureExtension.java",
+   "lang": "java",
+   "loc": 34,
+   "imports": [],
+   "declares": [
+    "FeatureExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/FeaturesExtension.java",
+   "lang": "java",
+   "loc": 37,
+   "imports": [],
+   "declares": [
+    "FeaturesExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IceStatePacketExtension.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "IceStatePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IdentityPacketExtension.java",
+   "lang": "java",
+   "loc": 310,
+   "imports": [],
+   "declares": [
+    "IdentityPacketExtension",
+    "Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.java",
+   "lang": "java",
+   "loc": 62,
+   "imports": [],
+   "declares": [
+    "JitsiParticipantRegionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java",
+   "lang": "java",
+   "loc": 70,
+   "imports": [],
+   "declares": [
+    "JsonMessageExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIq.java",
+   "lang": "java",
+   "loc": 205,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "LoginUrlIq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIqProvider.java",
+   "lang": "java",
+   "loc": 104,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "LoginUrlIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.java",
+   "lang": "java",
+   "loc": 136,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "LogoutIq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIqProvider.java",
+   "lang": "java",
+   "loc": 90,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "LogoutIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ReservationErrorPacketExt.java",
+   "lang": "java",
+   "loc": 85,
+   "imports": [],
+   "declares": [
+    "ReservationErrorPacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.java",
+   "lang": "java",
+   "loc": 126,
+   "imports": [
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.stringprep.XmppStringprepException"
+   ],
+   "declares": [
+    "SSRCInfoPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SessionInvalidPacketExtension.java",
+   "lang": "java",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "SessionInvalidPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.java",
+   "lang": "java",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "StartMutedPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.java",
+   "lang": "java",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "StartMutedProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.java",
+   "lang": "java",
+   "loc": 119,
+   "imports": [],
+   "declares": [
+    "Provider",
+    "StatsId"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionLanguageExtension.java",
+   "lang": "java",
+   "loc": 64,
+   "imports": [],
+   "declares": [
+    "TranscriptionLanguageExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.java",
+   "lang": "java",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "TranscriptionRequestExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java",
+   "lang": "java",
+   "loc": 114,
+   "imports": [],
+   "declares": [
+    "TranscriptionStatusExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranslationLanguageExtension.java",
+   "lang": "java",
+   "loc": 63,
+   "imports": [],
+   "declares": [
+    "TranslationLanguageExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.java",
+   "lang": "java",
+   "loc": 83,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "UserInfoPacketExt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/VideoMutedExtension.java",
+   "lang": "java",
+   "loc": 69,
+   "imports": [],
+   "declares": [
+    "VideoMutedExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/rayo/DialIq.java",
+   "lang": "java",
+   "loc": 152,
+   "imports": [
+    ";\n\n    /**\n     * The name of destination URI/address attribute. Referred as "
+   ],
+   "declares": [
+    "DialIq",
+    "as",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/rayo/EndExtension.java",
+   "lang": "java",
+   "loc": 118,
+   "imports": [
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "EndExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/rayo/HangUp.java",
+   "lang": "java",
+   "loc": 75,
+   "imports": [],
+   "declares": [
+    "HangUp"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/rayo/HeaderExtension.java",
+   "lang": "java",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "HeaderExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIq.java",
+   "lang": "java",
+   "loc": 102,
+   "imports": [],
+   "declares": [
+    "RayoIq",
+    "as",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIqProvider.java",
+   "lang": "java",
+   "loc": 219,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "RayoIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/rayo/ReasonExtension.java",
+   "lang": "java",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "ReasonExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/rayo/RefIq.java",
+   "lang": "java",
+   "loc": 124,
+   "imports": [
+    ", "
+   ],
+   "declares": [
+    "RefIq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/thumbnail/Thumbnail.java",
+   "lang": "java",
+   "loc": 268,
+   "imports": [],
+   "declares": [
+    "Thumbnail"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/thumbnail/ThumbnailFile.java",
+   "lang": "java",
+   "loc": 136,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jivesoftware.smackx.si.packet.StreamInitiation"
+   ],
+   "declares": [
+    "ThumbnailFile"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/thumbnail/ThumbnailStreamInitiationProvider.java",
+   "lang": "java",
+   "loc": 164,
+   "imports": [
+    "org.jxmpp.util.XmppDateTime"
+   ],
+   "declares": [
+    "ThumbnailStreamInitiationProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/vcardavatar/VCardTempXUpdateInterceptor.java",
+   "lang": "java",
+   "loc": 52,
+   "imports": [
+    "org.jivesoftware.smack.StanzaListener",
+    "org.jivesoftware.smack.packet.Stanza"
+   ],
+   "declares": [
+    "VCardTempXUpdateInterceptor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/xmpp/extensions/vcardavatar/VCardTempXUpdatePresenceExtension.java",
+   "lang": "java",
+   "loc": 184,
+   "imports": [
+    "java.util.Objects"
+   ],
+   "declares": [
+    "VCardTempXUpdatePresenceExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/Smack.kt",
+   "lang": "kt",
+   "loc": 65,
+   "imports": [
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jitsimeet.AbstractMuteIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteDesktopIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteDesktopIqProvider",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteIqProvider",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteVideoIq",
+    "org.jitsi.xmpp.extensions.jitsimeet.MuteVideoIqProvider",
+    "org.jitsi.xmpp.stringprep.JitsiXmppStringprep",
+    "org.jivesoftware.smack.SmackConfiguration",
+    "org.jivesoftware.smack.parsing.ExceptionLoggingCallback",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jivesoftware.smackx.bytestreams.socks5.Socks5Proxy",
+    "org.jxmpp.JxmppContext",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "Smack"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/StringValueEnum.kt",
+   "lang": "kt",
+   "loc": 29,
+   "imports": [],
+   "declares": [
+    "StringValueEnum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/TraceParent.kt",
+   "lang": "kt",
+   "loc": 59,
+   "imports": [
+    "java.io.IOException",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jivesoftware.smack.xml.XmlPullParserException"
+   ],
+   "declares": [
+    "TraceParent",
+    "TraceParentProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.kt",
+   "lang": "kt",
+   "loc": 114,
+   "imports": [
+    "org.jitsi.xmpp.extensions.SafeParseIqProvider",
+    "org.jitsi.xmpp.extensions.StringValueEnum",
+    "org.jitsi.xmpp.extensions.colibri2.IqProviderUtils",
+    "org.jitsi.xmpp.extensions.parseStringValue",
+    "org.jivesoftware.smack.XMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.IqBuilder",
+    "org.jivesoftware.smack.packet.IqData",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jivesoftware.smack.xml.XmlPullParser"
+   ],
+   "declares": [
+    "Builder",
+    "ClientRequirementsIq",
+    "ClientRequirementsIqProvider",
+    "RequirementsAction"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.kt",
+   "lang": "kt",
+   "loc": 96,
+   "imports": [
+    "java.io.IOException",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jitsi.xmpp.extensions.StringValueEnum",
+    "org.jitsi.xmpp.extensions.parseStringValue",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jivesoftware.smack.xml.XmlPullParserException"
+   ],
+   "declares": [
+    "MissingFeatureExtension",
+    "MissingFeatureExtensionProvider",
+    "RequirementLevel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.kt",
+   "lang": "kt",
+   "loc": 376,
+   "imports": [
+    "java.io.IOException",
+    "java.net.URI",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jivesoftware.smack.xml.XmlPullParserException"
+   ],
+   "declares": [
+    "Connect",
+    "ConnectProvider",
+    "Export",
+    "Exports",
+    "HttpHeader",
+    "Ping",
+    "Protocols",
+    "Request",
+    "Requests",
+    "Types"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connects.kt",
+   "lang": "kt",
+   "loc": 32,
+   "imports": [
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider"
+   ],
+   "declares": [
+    "Connects",
+    "ConnectsProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/InitialLastN.kt",
+   "lang": "kt",
+   "loc": 48,
+   "imports": [
+    "java.io.IOException",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jivesoftware.smack.xml.XmlPullParserException"
+   ],
+   "declares": [
+    "InitialLastN",
+    "InitialLastNProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt",
+   "lang": "kt",
+   "loc": 431,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ArrayNode",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "java.lang.IllegalArgumentException",
+    "java.net.URI",
+    "org.jitsi.utils.MediaType",
+    "org.jitsi.xmpp.extensions.colibri.json.JSONDeserializer",
+    "org.jitsi.xmpp.extensions.colibri2.AbstractConferenceEntity",
+    "org.jitsi.xmpp.extensions.colibri2.AbstractConferenceModificationIQ",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Endpoint",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Relay",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifiedIQ",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.colibri2.Connect",
+    "org.jitsi.xmpp.extensions.colibri2.Connects",
+    "org.jitsi.xmpp.extensions.colibri2.Endpoints",
+    "org.jitsi.xmpp.extensions.colibri2.ForceMute",
+    "org.jitsi.xmpp.extensions.colibri2.InitialLastN",
+    "org.jitsi.xmpp.extensions.colibri2.Media",
+    "org.jitsi.xmpp.extensions.colibri2.MediaSource",
+    "org.jitsi.xmpp.extensions.colibri2.Sctp",
+    "org.jitsi.xmpp.extensions.colibri2.Sources",
+    "org.jitsi.xmpp.extensions.colibri2.Transport",
+    "org.jitsi.xmpp.extensions.jingle.ExtmapAllowMixedPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jivesoftware.smackx.muc.MUCRole"
+   ],
+   "declares": [
+    "Colibri2JSONDeserializer",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt",
+   "lang": "kt",
+   "loc": 294,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ArrayNode",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.xmpp.extensions.colibri.SourcePacketExtension",
+    "org.jitsi.xmpp.extensions.colibri.json.JSONSerializer",
+    "org.jitsi.xmpp.extensions.colibri2.AbstractConferenceEntity",
+    "org.jitsi.xmpp.extensions.colibri2.AbstractConferenceModificationIQ",
+    "org.jitsi.xmpp.extensions.colibri2.Capability",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Endpoint",
+    "org.jitsi.xmpp.extensions.colibri2.Colibri2Relay",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifiedIQ",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.colibri2.Connect",
+    "org.jitsi.xmpp.extensions.colibri2.Connects",
+    "org.jitsi.xmpp.extensions.colibri2.ForceMute",
+    "org.jitsi.xmpp.extensions.colibri2.InitialLastN",
+    "org.jitsi.xmpp.extensions.colibri2.Media",
+    "org.jitsi.xmpp.extensions.colibri2.MediaSource",
+    "org.jitsi.xmpp.extensions.colibri2.Sctp",
+    "org.jitsi.xmpp.extensions.colibri2.Sources",
+    "org.jitsi.xmpp.extensions.colibri2.Transport",
+    "org.jitsi.xmpp.extensions.jingle.ExtmapAllowMixedPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.IceUdpTransportPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.PayloadTypePacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.RTPHdrExtPacketExtension",
+    "org.jitsi.xmpp.extensions.jingle.SourceGroupPacketExtension"
+   ],
+   "declares": [
+    "Colibri2JSONSerializer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.kt",
+   "lang": "kt",
+   "loc": 50,
+   "imports": [
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider",
+    "org.jivesoftware.smack.provider.ProviderManager"
+   ],
+   "declares": [
+    "ClientVersionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecList.kt",
+   "lang": "kt",
+   "loc": 31,
+   "imports": [
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension"
+   ],
+   "declares": [
+    "JitsiParticipantCodecList"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIq.kt",
+   "lang": "kt",
+   "loc": 43,
+   "imports": [],
+   "declares": [
+    "MuteDesktopIq",
+    "MuteDesktopIqProvider",
+    "MuteIq",
+    "MuteIqProvider",
+    "MuteVideoIq",
+    "MuteVideoIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/visitors/BroadcastPacketExtension.kt",
+   "lang": "kt",
+   "loc": 44,
+   "imports": [
+    "java.io.IOException",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jivesoftware.smack.xml.XmlPullParserException"
+   ],
+   "declares": [
+    "BroadcastPacketExtension",
+    "BroadcastPacketExtensionProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/visitors/ConnectVnodePacketExtension.kt",
+   "lang": "kt",
+   "loc": 45,
+   "imports": [
+    "java.io.IOException",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jivesoftware.smack.xml.XmlPullParserException"
+   ],
+   "declares": [
+    "ConnectVnodePacketExtension",
+    "ConnectVnodePacketExtensionProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/visitors/DisconnectVnodePacketExtension.kt",
+   "lang": "kt",
+   "loc": 45,
+   "imports": [
+    "java.io.IOException",
+    "org.jitsi.xmpp.extensions.AbstractPacketExtension",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jivesoftware.smack.xml.XmlPullParserException"
+   ],
+   "declares": [
+    "DisconnectVnodePacketExtension",
+    "DisconnectVnodePacketExtensionProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt",
+   "lang": "kt",
+   "loc": 107,
+   "imports": [
+    "java.lang.IllegalArgumentException",
+    "org.jitsi.xmpp.extensions.SafeParseIqProvider",
+    "org.jitsi.xmpp.extensions.colibri2.IqProviderUtils",
+    "org.jitsi.xmpp.extensions.jitsimeet.ConferenceIqProvider",
+    "org.jivesoftware.smack.XMPPConnection",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.IqBuilder",
+    "org.jivesoftware.smack.packet.IqData",
+    "org.jivesoftware.smack.packet.XmlEnvironment",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jivesoftware.smack.xml.XmlPullParser",
+    "org.jxmpp.jid.EntityBareJid"
+   ],
+   "declares": [
+    "Builder",
+    "VisitorsIq",
+    "VisitorsIqProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/stringprep/JitsiXmppStringprep.kt",
+   "lang": "kt",
+   "loc": 113,
+   "imports": [
+    "java.net.IDN",
+    "java.text.Normalizer",
+    "java.util.regex.Pattern",
+    "org.jxmpp.stringprep.XmppStringprep",
+    "org.jxmpp.stringprep.XmppStringprepException",
+    "org.jxmpp.stringprep.rocksxmppprecis.RocksXmppPrecisStringprep",
+    "rocks.xmpp.precis.PrecisProfile"
+   ],
+   "declares": [
+    "IDNWithUnderscoreProfile",
+    "JitsiXmppStringprep"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/xmpp/util/RedactColibri.kt",
+   "lang": "kt",
+   "loc": 176,
+   "imports": [
+    "java.io.StringReader",
+    "java.io.StringWriter",
+    "javax.xml.XMLConstants",
+    "javax.xml.transform.Templates",
+    "javax.xml.transform.TransformerFactory",
+    "javax.xml.transform.stream.StreamResult",
+    "javax.xml.transform.stream.StreamSource"
+   ],
+   "declares": [
+    "RedactColibri"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/ExtensionElementQNameDeclaredTest.java",
+   "lang": "java",
+   "loc": 81,
+   "imports": [
+    "java.lang.reflect.Modifier",
+    "java.util.HashMap",
+    "java.util.Map",
+    "java.util.Set",
+    "org.jivesoftware.smack.util.XmppElementUtil",
+    "org.reflections.Reflections",
+    "org.reflections.scanners.SubTypesScanner"
+   ],
+   "declares": [
+    "ExtensionElementQNameDeclaredTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/IQUtils.java",
+   "lang": "java",
+   "loc": 116,
+   "imports": [
+    ");\n                String to = parser.getAttributeValue("
+   ],
+   "declares": [
+    "IQUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtensionTest.java",
+   "lang": "java",
+   "loc": 77,
+   "imports": [
+    "org.junit.jupiter.api.Test"
+   ],
+   "declares": [
+    "ColibriStatsExtensionTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/colibri2/CapabilityTest.java",
+   "lang": "java",
+   "loc": 50,
+   "imports": [
+    "org.jivesoftware.smack.util.PacketParserUtils",
+    "org.junit.jupiter.api.Test",
+    "org.xmlunit.builder.DiffBuilder",
+    "org.xmlunit.diff.Diff"
+   ],
+   "declares": [
+    "CapabilityTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Capability.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2EndpointTest.java",
+   "lang": "java",
+   "loc": 66,
+   "imports": [],
+   "declares": [
+    "Colibri2EndpointTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2ErrorExtensionTest.java",
+   "lang": "java",
+   "loc": 48,
+   "imports": [],
+   "declares": [
+    "Colibri2ErrorExtensionTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.java",
+   "lang": "java",
+   "loc": 231,
+   "imports": [
+    "java.util.List",
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "Colibri2IQTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/colibri2/ForceMuteTest.java",
+   "lang": "java",
+   "loc": 56,
+   "imports": [],
+   "declares": [
+    "ForceMuteTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/colibri2/ForceMute.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/colibri2/MediaSourceTest.java",
+   "lang": "java",
+   "loc": 81,
+   "imports": [
+    "org.jitsi.utils.MediaType"
+   ],
+   "declares": [
+    "MediaSourceTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/colibri2/SctpTest.java",
+   "lang": "java",
+   "loc": 53,
+   "imports": [],
+   "declares": [
+    "SctpTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java",
+   "lang": "java",
+   "loc": 370,
+   "imports": [],
+   "declares": [
+    "JibriIqProviderTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtensionTest.java",
+   "lang": "java",
+   "loc": 128,
+   "imports": [
+    "org.junit.jupiter.api.Test"
+   ],
+   "declares": [
+    "PayloadTypePacketExtensionTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtension.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProviderTest.java",
+   "lang": "java",
+   "loc": 190,
+   "imports": [],
+   "declares": [
+    "ConferenceIqProviderTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProviderTest.java",
+   "lang": "java",
+   "loc": 51,
+   "imports": [],
+   "declares": [
+    "StartMutedProviderTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/rayo/DialIqProviderTest.java",
+   "lang": "java",
+   "loc": 141,
+   "imports": [
+    " is optional(might be used to select source SIP account)\n        // otherwise default one will be used.\n        Assertions.assertNull(\n            IQUtils.parse(getDialIqXML("
+   ],
+   "declares": [
+    "DialIqProviderTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/xmpp/extensions/rayo/RefIqProviderTest.java",
+   "lang": "java",
+   "loc": 83,
+   "imports": [],
+   "declares": [
+    "RefIqProviderTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/JidTest.kt",
+   "lang": "kt",
+   "loc": 254,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.assertions.withClue",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.core.test.TestCase",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "org.jitsi.xmpp.stringprep.IDNWithUnderscoreProfile",
+    "org.jitsi.xmpp.stringprep.JitsiXmppStringprep",
+    "org.jxmpp.JxmppContext",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.stringprep.XmppStringprepException"
+   ],
+   "declares": [
+    "JidTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/TraceParentTest.kt",
+   "lang": "kt",
+   "loc": 74,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.xmpp.extensions.colibri2.IqProviderUtils",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.util.PacketParserUtils"
+   ],
+   "declares": [
+    "TraceParentTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/extensions/TraceParent.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/XmlStringBuilderPerfTest.kt",
+   "lang": "kt",
+   "loc": 114,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jivesoftware.smack.util.Supplier",
+    "org.jivesoftware.smack.util.XmlStringBuilder"
+   ],
+   "declares": [
+    "XmlStringBuilderPerfTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIqTest.kt",
+   "lang": "kt",
+   "loc": 207,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "org.jitsi.xmpp.extensions.IQUtils",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.xmlunit.builder.DiffBuilder"
+   ],
+   "declares": [
+    "ClientRequirementsIqTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQTest.kt",
+   "lang": "kt",
+   "loc": 81,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "org.jitsi.xmpp.extensions.IQUtils",
+    "org.jitsi.xmpp.extensions.TraceParent",
+    "org.jivesoftware.smack.parsing.SmackParsingException"
+   ],
+   "declares": [
+    "ConferenceModifyIQTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConnectTest.kt",
+   "lang": "kt",
+   "loc": 562,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.string.shouldContain",
+    "java.net.URI",
+    "org.jivesoftware.smack.parsing.SmackParsingException",
+    "org.jivesoftware.smack.util.PacketParserUtils"
+   ],
+   "declares": [
+    "ConnectTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt",
+   "lang": "kt",
+   "loc": 727,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "io.kotest.assertions.asClue",
+    "io.kotest.assertions.json.shouldEqualJson",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.should",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.beInstanceOf",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "java.lang.IllegalStateException",
+    "kotlin.reflect.KClass",
+    "org.jitsi.xmpp.extensions.colibri2.AbstractConferenceModificationIQ",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifiedIQ",
+    "org.jitsi.xmpp.extensions.colibri2.ConferenceModifyIQ",
+    "org.jitsi.xmpp.extensions.colibri2.IqProviderUtils",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.util.PacketParserUtils",
+    "org.xmlunit.builder.DiffBuilder"
+   ],
+   "declares": [
+    "Colibri2JSONSerializerTest",
+    "Mapping"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtensionTest.kt",
+   "lang": "kt",
+   "loc": 65,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.nulls.shouldNotBeNull",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQ",
+    "org.jitsi.xmpp.extensions.jingle.JingleIQProvider",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jivesoftware.smack.util.PacketParserUtils"
+   ],
+   "declares": [
+    "ClientVersionPacketExtensionTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecListTest.kt",
+   "lang": "kt",
+   "loc": 79,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContainExactly",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "org.jitsi.xmpp.extensions.DefaultPacketExtensionProvider",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jivesoftware.smack.util.PacketParserUtils"
+   ],
+   "declares": [
+    "JitsiParticipantCodecListTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecList.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIqTest.kt",
+   "lang": "kt",
+   "loc": 75,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.xmpp.extensions.IQUtils",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "MuteIqTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIq.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIqTest.kt",
+   "lang": "kt",
+   "loc": 133,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "org.jitsi.xmpp.extensions.IQUtils",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.xmlunit.builder.DiffBuilder"
+   ],
+   "declares": [
+    "VisitorsIqTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/xmpp/util/RedactColibriTest.kt",
+   "lang": "kt",
+   "loc": 326,
+   "imports": [
+    "io.kotest.assertions.asClue",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.xmpp.util.RedactColibri.Companion.redactHttpHeaderValues",
+    "org.jitsi.xmpp.util.RedactColibri.Companion.redactIp",
+    "org.jitsi.xmpp.util.RedactColibri.Companion.redactToken",
+    "org.xmlunit.builder.DiffBuilder"
+   ],
+   "declares": [
+    "RedactColibriTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/xmpp/util/RedactColibri.kt"
+  }
+ ]
+}

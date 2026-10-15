@@ -1,0 +1,444 @@
+{
+ "repo": "jitsi-srtp",
+ "commit": "fe5d2f6c9998df4436e749a0cc3b6df2d5543d17",
+ "generated": "2026-10-15T15:45:32+00:00",
+ "file_count": 37,
+ "total_loc": 8873,
+ "files": [
+  {
+   "path": "src/main/java/org/jitsi/srtp/BaseSrtpCryptoContext.java",
+   "lang": "java",
+   "loc": 267,
+   "imports": [],
+   "declares": [
+    "BaseSrtpCryptoContext",
+    "acts",
+    "and",
+    "is",
+    "of",
+    "to",
+    "we"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/SrtcpCryptoContext.java",
+   "lang": "java",
+   "loc": 548,
+   "imports": [],
+   "declares": [
+    "SrtcpCryptoContext",
+    "acts",
+    "and",
+    "is",
+    "of",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/SrtpContextFactory.java",
+   "lang": "java",
+   "loc": 196,
+   "imports": [],
+   "declares": [
+    "SrtpContextFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/SrtpCryptoContext.java",
+   "lang": "java",
+   "loc": 973,
+   "imports": [],
+   "declares": [
+    "SrtpCryptoContext",
+    "acts",
+    "and",
+    "is",
+    "of",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/SrtpErrorStatus.java",
+   "lang": "java",
+   "loc": 35,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/SrtpKdf.java",
+   "lang": "java",
+   "loc": 141,
+   "imports": [],
+   "declares": [
+    "SrtpKdf"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/SrtpPolicy.java",
+   "lang": "java",
+   "loc": 375,
+   "imports": [],
+   "declares": [
+    "SrtpPolicy",
+    "acts",
+    "based"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/Aes.java",
+   "lang": "java",
+   "loc": 934,
+   "imports": [],
+   "declares": [
+    "Aes",
+    "BenchmarkOperation",
+    "BouncyCastleCipherFactory",
+    "CtrBenchmark",
+    "EcbBenchmark",
+    "GcmBenchmark",
+    "OpenSSLCipherFactory",
+    "SunJCECipherFactory",
+    "SunPKCS11CipherFactory",
+    "among",
+    "for",
+    "name",
+    "to",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/CipherFactory.java",
+   "lang": "java",
+   "loc": 76,
+   "imports": [],
+   "declares": [
+    "CipherFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/HmacSha1.java",
+   "lang": "java",
+   "loc": 112,
+   "imports": [],
+   "declares": [
+    "HmacSha1",
+    "MacWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/JitsiOpenSslProvider.java",
+   "lang": "java",
+   "loc": 93,
+   "imports": [],
+   "declares": [
+    "JitsiOpenSslProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/OpenSslAesCipherSpi.java",
+   "lang": "java",
+   "loc": 331,
+   "imports": [],
+   "declares": [
+    "OpenSslAesCipherSpi",
+    "OpenSslAesCipherSpiCleanable",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/OpenSslAesCtrCipherSpi.java",
+   "lang": "java",
+   "loc": 87,
+   "imports": [],
+   "declares": [
+    "OpenSslAesCtrCipherSpi"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/OpenSslAesEcbCipherSpi.java",
+   "lang": "java",
+   "loc": 68,
+   "imports": [],
+   "declares": [
+    "OpenSslAesEcbCipherSpi"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/OpenSslAesGcmAuthOnlyCipherSpi.java",
+   "lang": "java",
+   "loc": 358,
+   "imports": [],
+   "declares": [
+    "OpenSslAesGcmAuthOnlyCipherSpi",
+    "OpenSslAesGcmAuthOnlyCipherSpiCleanable"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/OpenSslAesGcmCipherSpi.java",
+   "lang": "java",
+   "loc": 248,
+   "imports": [],
+   "declares": [
+    "OpenSslAesGcmCipherSpi"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/OpenSslHmacSpi.java",
+   "lang": "java",
+   "loc": 228,
+   "imports": [],
+   "declares": [
+    "OpenSslHmacSpi",
+    "OpenSslHmacSpiCleanable",
+    "for",
+    "method"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/SrtpCipher.java",
+   "lang": "java",
+   "loc": 59,
+   "imports": [],
+   "declares": [
+    "SrtpCipher"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/SrtpCipherCtr.java",
+   "lang": "java",
+   "loc": 69,
+   "imports": [],
+   "declares": [
+    "SrtpCipherCtr"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/SrtpCipherF8.java",
+   "lang": "java",
+   "loc": 212,
+   "imports": [],
+   "declares": [
+    "F8Context",
+    "SrtpCipherF8"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/crypto/SrtpCipherGcm.java",
+   "lang": "java",
+   "loc": 66,
+   "imports": [],
+   "declares": [
+    "SrtpCipherGcm"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/utils/SrtcpPacketUtils.java",
+   "lang": "java",
+   "loc": 73,
+   "imports": [],
+   "declares": [
+    "SrtcpPacketUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/srtp/utils/SrtpPacketUtils.java",
+   "lang": "java",
+   "loc": 255,
+   "imports": [],
+   "declares": [
+    "SrtpPacketUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/JitsiCipherOpenSsl.c",
+   "lang": "c",
+   "loc": 339,
+   "imports": [
+    "openssl/evp.h",
+    "org_jitsi_srtp_crypto_OpenSslAesCipherSpi.h",
+    "org_jitsi_srtp_crypto_OpenSslAesCtrCipherSpi.h",
+    "org_jitsi_srtp_crypto_OpenSslAesEcbCipherSpi.h",
+    "org_jitsi_srtp_crypto_OpenSslAesGcmCipherSpi.h",
+    "stdint.h",
+    "stdlib.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/JitsiHmacOpenSsl.c",
+   "lang": "c",
+   "loc": 190,
+   "imports": [
+    "openssl/evp.h",
+    "openssl/hmac.h",
+    "org_jitsi_srtp_crypto_OpenSslHmacSpi.h",
+    "stdint.h",
+    "stdlib.h"
+   ],
+   "declares": [
+    "doesn"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/JitsiOpenSslProvider.c",
+   "lang": "c",
+   "loc": 38,
+   "imports": [
+    "openssl/err.h",
+    "openssl/evp.h",
+    "org_jitsi_srtp_crypto_JitsiOpenSslProvider.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/native/SrtpCipherGcmAuthOnlyOpenSsl.c",
+   "lang": "c",
+   "loc": 256,
+   "imports": [
+    "assert.h",
+    "openssl/crypto.h",
+    "openssl/evp.h",
+    "openssl/modes.h",
+    "org_jitsi_srtp_crypto_OpenSslAesGcmAuthOnlyCipherSpi.h",
+    "stdint.h",
+    "stdio.h",
+    "stdlib.h",
+    "string.h"
+   ],
+   "declares": [
+    "signature"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/Assertions.java",
+   "lang": "java",
+   "loc": 42,
+   "imports": [
+    "org.junit.platform.commons.util.StringUtils"
+   ],
+   "declares": [
+    "Assertions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/ByteArrayBufferImpl.java",
+   "lang": "java",
+   "loc": 236,
+   "imports": [],
+   "declares": [
+    "ByteArrayBufferImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/SrtpCipherCtrTest.java",
+   "lang": "java",
+   "loc": 99,
+   "imports": [],
+   "declares": [
+    "SrtpCipherCtrTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/srtp/crypto/SrtpCipherCtr.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/SrtpCipherF8Test.java",
+   "lang": "java",
+   "loc": 86,
+   "imports": [
+    "java.util.Arrays"
+   ],
+   "declares": [
+    "SrtpCipherF8Test"
+   ],
+   "test_of": "src/main/java/org/jitsi/srtp/crypto/SrtpCipherF8.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/SrtpCipherGcmTest.java",
+   "lang": "java",
+   "loc": 209,
+   "imports": [],
+   "declares": [
+    "SrtpCipherGcmTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/srtp/crypto/SrtpCipherGcm.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/SrtpKeyDerivationTest.java",
+   "lang": "java",
+   "loc": 96,
+   "imports": [],
+   "declares": [
+    "SrtpKeyDerivationTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/SrtpPerfTest.java",
+   "lang": "java",
+   "loc": 323,
+   "imports": [],
+   "declares": [
+    "SrtpPerfTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/SrtpReplayTest.java",
+   "lang": "java",
+   "loc": 152,
+   "imports": [],
+   "declares": [
+    "SrtpReplayTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/SrtpValidationTest.java",
+   "lang": "java",
+   "loc": 939,
+   "imports": [],
+   "declares": [
+    "SrtpValidationTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/srtp/UtSim.java",
+   "lang": "java",
+   "loc": 64,
+   "imports": [],
+   "declares": [
+    "UtSim"
+   ],
+   "test_of": null
+  }
+ ]
+}

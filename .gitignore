@@ -1,0 +1,6 @@
+# Cloned upstream repositories are reference material, not project source.
+reference/
+
+# Local scratch
+*.swp
+.DS_Store

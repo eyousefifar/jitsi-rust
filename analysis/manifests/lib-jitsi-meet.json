@@ -1,0 +1,4060 @@
+{
+ "repo": "lib-jitsi-meet",
+ "commit": "572f49c8eb8083da3dd8fa5358c38a2343c2d0bf",
+ "generated": "2026-10-15T15:45:35+00:00",
+ "file_count": 250,
+ "total_loc": 73541,
+ "files": [
+  {
+   "path": ".eslintrc.js",
+   "lang": "js",
+   "loc": 33,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiAudioTranslationErrors.ts",
+   "lang": "ts",
+   "loc": 31,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConference.spec.ts",
+   "lang": "ts",
+   "loc": 481,
+   "imports": [
+    "./JitsiConference",
+    "./JitsiConferenceEventManager",
+    "./JitsiConferenceEvents",
+    "./modules/qualitycontrol/QualityController",
+    "./service/RTC/TransportCost",
+    "./service/xmpp/XMPPEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConference.ts",
+   "lang": "ts",
+   "loc": 5451,
+   "imports": [
+    "./JitsiAudioTranslationErrors",
+    "./JitsiConferenceErrors",
+    "./JitsiConferenceEventManager",
+    "./JitsiConferenceEvents",
+    "./JitsiConnection",
+    "./JitsiConnectionEvents",
+    "./JitsiParticipant",
+    "./JitsiTrackError",
+    "./JitsiTrackErrors",
+    "./JitsiTrackEvents",
+    "./modules/RTC/JitsiLocalTrack",
+    "./modules/RTC/JitsiRemoteTrack",
+    "./modules/RTC/JitsiTrack",
+    "./modules/RTC/RTC",
+    "./modules/RTC/ScreenObtainer",
+    "./modules/RTC/TraceablePeerConnection",
+    "./modules/browser",
+    "./modules/connectivity/ConnectionQuality",
+    "./modules/connectivity/IceFailedHandling",
+    "./modules/detection/DetectionEvents",
+    "./modules/detection/NoAudioSignalDetection",
+    "./modules/detection/P2PDominantSpeakerDetection",
+    "./modules/detection/VADAudioAnalyser",
+    "./modules/detection/VADNoiseDetection",
+    "./modules/detection/VADTalkMutedDetection",
+    "./modules/e2ee/E2EEncryption",
+    "./modules/e2eping/e2eping",
+    "./modules/flags/FeatureFlags",
+    "./modules/litemode/LiteModeContext",
+    "./modules/qualitycontrol/QualityController",
+    "./modules/qualitycontrol/ReceiveVideoController",
+    "./modules/recording/JibriSession",
+    "./modules/recording/RecordingManager",
+    "./modules/settings/Settings",
+    "./modules/statistics/AvgRTPStatsReporter",
+    "./modules/statistics/LocalStatsCollector",
+    "./modules/statistics/SpeakerStats",
+    "./modules/statistics/SpeakerStatsCollector",
+    "./modules/statistics/statistics",
+    "./modules/util/Listenable",
+    "./modules/util/MathUtil",
+    "./modules/util/RandomUtil",
+    "./modules/util/Retry",
+    "./modules/util/XMLUtils",
+    "./modules/version/ComponentsVersions",
+    "./modules/videosipgw/JitsiVideoSIPGWSession",
+    "./modules/videosipgw/VideoSIPGW",
+    "./modules/videosipgw/VideoSIPGWConstants",
+    "./modules/xmpp/BreakoutRooms",
+    "./modules/xmpp/ChatRoom",
+    "./modules/xmpp/FileSharing",
+    "./modules/xmpp/JingleSessionPC",
+    "./modules/xmpp/MediaSessionEvents",
+    "./modules/xmpp/Polls",
+    "./modules/xmpp/RoomMetadata",
+    "./modules/xmpp/SignalingLayerImpl",
+    "./modules/xmpp/xmpp",
+    "./service/RTC/BridgeVideoType",
+    "./service/RTC/CodecMimeType",
+    "./service/RTC/IceRestartReason",
+    "./service/RTC/MediaType",
+    "./service/RTC/RTCEvents",
+    "./service/RTC/ReceiverAudioSubscription",
+    "./service/RTC/SignalingEvents",
+    "./service/RTC/SignalingLayer",
+    "./service/RTC/TransportCost",
+    "./service/RTC/VideoType",
+    "./service/connectivity/Constants",
+    "./service/statistics/AnalyticsEvents",
+    "./service/xmpp/XMPPEvents",
+    "@jitsi/logger",
+    "lodash-es",
+    "strophe.js"
+   ],
+   "declares": [
+    "IAuthenticateAndUpgradeRoleOptions",
+    "IConferenceOptions",
+    "IConferenceProperties",
+    "IProcessWithCancel",
+    "IStartMutedPolicy",
+    "IStatisticsOptions",
+    "IStopSessionOptions",
+    "IUpgradeRoleError",
+    "JitsiConference",
+    "_getCodecMimeType",
+    "for",
+    "or",
+    "passed",
+    "properties",
+    "related",
+    "to",
+    "we",
+    "which",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConferenceErrors.spec.ts",
+   "lang": "ts",
+   "loc": 92,
+   "imports": [
+    "./JitsiConferenceErrors"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConferenceErrors.ts",
+   "lang": "ts",
+   "loc": 153,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConferenceEventManager.ts",
+   "lang": "ts",
+   "loc": 775,
+   "imports": [
+    "./JitsiConference",
+    "./JitsiConferenceErrors",
+    "./JitsiConferenceEvents",
+    "./JitsiTrackEvents",
+    "./modules/RTC/JitsiRemoteTrack",
+    "./modules/RTC/TraceablePeerConnection",
+    "./modules/RTCStats/RTCStats",
+    "./modules/RTCStats/RTCStatsEvents",
+    "./modules/qualitycontrol/QualityController",
+    "./modules/recording/JibriSession",
+    "./modules/statistics/constants",
+    "./modules/statistics/statistics",
+    "./modules/util/EventEmitterForwarder",
+    "./modules/xmpp/JingleSessionPC",
+    "./service/RTC/MediaType",
+    "./service/RTC/RTCEvents",
+    "./service/RTC/VideoType",
+    "./service/authentication/AuthenticationEvents",
+    "./service/statistics/AnalyticsEvents",
+    "./service/xmpp/XMPPEvents",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "JitsiConferenceEventManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConferenceEvents.spec.ts",
+   "lang": "ts",
+   "loc": 107,
+   "imports": [
+    "./JitsiConferenceEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConferenceEvents.ts",
+   "lang": "ts",
+   "loc": 586,
+   "imports": [],
+   "declares": [
+    "containing",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConnection.ts",
+   "lang": "ts",
+   "loc": 263,
+   "imports": [
+    "./JitsiConference",
+    "./JitsiConnectionEvents",
+    "./modules/RTCStats/RTCStats",
+    "./modules/flags/FeatureFlags",
+    "./modules/statistics/statistics",
+    "./modules/xmpp/xmpp",
+    "./service/statistics/AnalyticsEvents",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IAttachOptions",
+    "IConnectOptions",
+    "IConnectionOptions",
+    "JitsiConnection",
+    "for",
+    "that",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConnectionErrors.spec.ts",
+   "lang": "ts",
+   "loc": 44,
+   "imports": [
+    "./JitsiConnectionErrors"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConnectionErrors.ts",
+   "lang": "ts",
+   "loc": 68,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConnectionEvents.spec.ts",
+   "lang": "ts",
+   "loc": 42,
+   "imports": [
+    "./JitsiConnectionEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiConnectionEvents.ts",
+   "lang": "ts",
+   "loc": 69,
+   "imports": [],
+   "declares": [
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiMediaDevices.ts",
+   "lang": "ts",
+   "loc": 270,
+   "imports": [
+    "./JitsiMediaDevicesEvents",
+    "./modules/RTC/RTC",
+    "./modules/browser",
+    "./modules/util/Listenable",
+    "./service/RTC/MediaType",
+    "./service/RTC/RTCEvents"
+   ],
+   "declares": [
+    "JitsiMediaDevices",
+    "and",
+    "retrieved"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiMediaDevicesEvents.spec.ts",
+   "lang": "ts",
+   "loc": 23,
+   "imports": [
+    "./JitsiMediaDevicesEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiMediaDevicesEvents.ts",
+   "lang": "ts",
+   "loc": 30,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiMeetJS.spec.ts",
+   "lang": "ts",
+   "loc": 39,
+   "imports": [
+    "./JitsiMeetJS",
+    "./JitsiTrackErrors",
+    "./service/RTC/MediaType",
+    "./service/RTC/VideoType"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiMeetJS.ts",
+   "lang": "ts",
+   "loc": 665,
+   "imports": [
+    "./JitsiAudioTranslationErrors",
+    "./JitsiConference",
+    "./JitsiConferenceErrors",
+    "./JitsiConferenceEvents",
+    "./JitsiConnection",
+    "./JitsiConnectionErrors",
+    "./JitsiConnectionEvents",
+    "./JitsiMediaDevices",
+    "./JitsiMediaDevicesEvents",
+    "./JitsiTrackError",
+    "./JitsiTrackErrors",
+    "./JitsiTrackEvents",
+    "./JitsiTranscriptionStatus",
+    "./modules/RTC/JitsiLocalTrack",
+    "./modules/RTC/RTC",
+    "./modules/RTCStats/RTCStats",
+    "./modules/RTCStats/RTCStatsEvents",
+    "./modules/browser",
+    "./modules/connectivity/NetworkInfo",
+    "./modules/connectivity/TrackStreamingStatus",
+    "./modules/detection/ActiveDeviceDetector",
+    "./modules/detection/DetectionEvents",
+    "./modules/detection/TrackVADEmitter",
+    "./modules/proxyconnection/ProxyConnectionService",
+    "./modules/recording/recordingConstants",
+    "./modules/settings/Settings",
+    "./modules/statistics/LocalStatsCollector",
+    "./modules/statistics/PreCallTest",
+    "./modules/statistics/statistics",
+    "./modules/util/Deferred",
+    "./modules/util/ScriptUtil",
+    "./modules/videosipgw/VideoSIPGWConstants",
+    "./modules/webaudio/AudioMixer",
+    "./service/RTC/IceRestartReason",
+    "./service/RTC/MediaType",
+    "./service/RTC/VideoType",
+    "./service/connectivity/ConnectionQualityEvents",
+    "./service/e2eping/E2ePingEvents",
+    "./service/statistics/AnalyticsEvents",
+    "./version",
+    "@jitsi/logger",
+    "ProxyConnectionService",
+    "lodash-es"
+   ],
+   "declares": [
+    "ICreateLocalTrackFromMediaStreamOptions",
+    "ICreateLocalTrackOptions",
+    "IJitsiMeetJSOptions",
+    "IJoinConferenceOptions",
+    "cleanupListeners",
+    "getAnalyticsAttributesFromOptions",
+    "onConnectionEstablished",
+    "onConnectionFailed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiParticipant.ts",
+   "lang": "ts",
+   "loc": 434,
+   "imports": [
+    "./JitsiConference",
+    "./JitsiConferenceEvents",
+    "./modules/RTC/JitsiRemoteTrack",
+    "./service/RTC/MediaType",
+    "./service/RTC/SignalingLayer",
+    "./service/RTC/VideoType",
+    "strophe.js"
+   ],
+   "declares": [
+    "ISourceInfo",
+    "JitsiParticipant"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiTrackError.ts",
+   "lang": "ts",
+   "loc": 153,
+   "imports": [
+    "./JitsiTrackErrors"
+   ],
+   "declares": [
+    "IGum",
+    "IGumError",
+    "IGumOptions",
+    "IVideoConstraints",
+    "JitsiTrackError",
+    "or"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "JitsiTrackErrors.spec.ts",
+   "lang": "ts",
+   "loc": 60,
+   "imports": [
+    "./JitsiTrackErrors"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiTrackErrors.ts",
+   "lang": "ts",
+   "loc": 92,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiTrackEvents.spec.ts",
+   "lang": "ts",
+   "loc": 29,
+   "imports": [
+    "./JitsiTrackEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiTrackEvents.ts",
+   "lang": "ts",
+   "loc": 67,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiTranscriptionStatus.spec.ts",
+   "lang": "ts",
+   "loc": 27,
+   "imports": [
+    "./JitsiTranscriptionStatus"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "JitsiTranscriptionStatus.ts",
+   "lang": "ts",
+   "loc": 16,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "globals.d.ts",
+   "lang": "ts",
+   "loc": 22,
+   "imports": [],
+   "declares": [
+    "MediaStream",
+    "RTCRtpReceiver",
+    "Window"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "index.js",
+   "lang": "js",
+   "loc": 31,
+   "imports": [
+    "./JitsiMeetJS"
+   ],
+   "declares": [
+    "_mergeNamespaceAndModule"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "karma-polyfill.conf.js",
+   "lang": "js",
+   "loc": 48,
+   "imports": [
+    "./karma.conf.js"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "karma.conf.js",
+   "lang": "js",
+   "loc": 81,
+   "imports": [
+    "./webpack-shared-config"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/BridgeChannel.ts",
+   "lang": "ts",
+   "loc": 509,
+   "imports": [
+    "../../JitsiConference",
+    "../../service/RTC/BridgeVideoType",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/ReceiverAudioSubscription",
+    "../../service/RTC/SignalingLayer",
+    "../../service/statistics/AnalyticsEvents",
+    "../qualitycontrol/ReceiveVideoController",
+    "../statistics/statistics",
+    "@jitsi/js-utils/json",
+    "@jitsi/logger",
+    "events"
+   ],
+   "declares": [
+    "BridgeChannel",
+    "itself",
+    "that",
+    "via",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/JitsiLocalTrack.ts",
+   "lang": "ts",
+   "loc": 1169,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiTrackError",
+    "../../JitsiTrackErrors",
+    "../../JitsiTrackEvents",
+    "../../service/RTC/CameraFacingMode",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/VideoType",
+    "../../service/statistics/AnalyticsEvents",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "../browser",
+    "../detection/VADAudioAnalyser",
+    "../statistics/statistics",
+    "../util/MathUtil",
+    "./JitsiTrack",
+    "./RTCUtils",
+    "./TraceablePeerConnection",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IAudioConstraints",
+    "IStreamEffect",
+    "IStreamInfo",
+    "ITrackConstraints",
+    "ITrackInfo",
+    "ITrackMetadata",
+    "JitsiLocalTrack",
+    "associated",
+    "between",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/JitsiRemoteTrack.ts",
+   "lang": "ts",
+   "loc": 548,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiTrackEvents",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/VideoType",
+    "../../service/statistics/AnalyticsEvents",
+    "../connectivity/TrackStreamingStatus",
+    "../statistics/statistics",
+    "../util/MathUtil",
+    "./JitsiTrack",
+    "./RTC",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "JitsiRemoteTrack"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/JitsiTrack.ts",
+   "lang": "ts",
+   "loc": 576,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiTrackEvents",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/VideoType",
+    "../browser",
+    "../util/Listenable",
+    "./RTCUtils",
+    "./TraceablePeerConnection",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IExtendedMediaStream",
+    "IExtendedMediaStreamTrack",
+    "JitsiTrack",
+    "and",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/MockClasses.ts",
+   "lang": "ts",
+   "loc": 468,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/RTC/VideoType",
+    "../util/Listenable",
+    "sdp-transform"
+   ],
+   "declares": [
+    "MockJitsiLocalTrack",
+    "MockPeerConnection",
+    "MockRTC",
+    "MockRTCPeerConnection",
+    "MockSignalingLayerImpl",
+    "MockTrack"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/RTC.js",
+   "lang": "js",
+   "loc": 792,
+   "imports": [
+    "../../JitsiConferenceEvents",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/VideoType",
+    "../browser",
+    "../util/Listenable",
+    "../util/MathUtil",
+    "./BridgeChannel",
+    "./JitsiLocalTrack",
+    "./RTCUtils",
+    "./TraceablePeerConnection",
+    "@jitsi/logger",
+    "lodash-es"
+   ],
+   "declares": [
+    "RTC",
+    "_createLocalTracks",
+    "that",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/RTCUtils.js",
+   "lang": "js",
+   "loc": 949,
+   "imports": [
+    "../../JitsiTrackError",
+    "../../JitsiTrackErrors",
+    "../../service/RTC/CameraFacingMode",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/Resolutions",
+    "../../service/RTC/VideoType",
+    "../../service/statistics/AnalyticsEvents",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "../browser",
+    "../statistics/statistics",
+    "../util/Listenable",
+    "../util/MathUtil",
+    "./ScreenObtainer",
+    "@jitsi/logger",
+    "lodash-es"
+   ],
+   "declares": [
+    "RTCUtils",
+    "about",
+    "as",
+    "because",
+    "compareAvailableMediaDevices",
+    "emptyFuncton",
+    "getConstraints",
+    "intentionally",
+    "mediaDeviceInfoToJSON",
+    "needs",
+    "sendDeviceListToAnalytics",
+    "to",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/RTCUtils.spec.ts",
+   "lang": "ts",
+   "loc": 131,
+   "imports": [
+    "../../JitsiTrackErrors",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "./RTCUtils"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/RemoteAudioWedgeDetector.spec.ts",
+   "lang": "ts",
+   "loc": 428,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/RTC/RTCEvents",
+    "../util/EventEmitter",
+    "./RemoteAudioWedgeDetector"
+   ],
+   "declares": [
+    "mockTrack",
+    "poll",
+    "tick",
+    "toMap"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/RemoteAudioWedgeDetector.ts",
+   "lang": "ts",
+   "loc": 326,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/RTC/RTCEvents",
+    "./JitsiRemoteTrack",
+    "./TraceablePeerConnection",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IEligibleZeroState",
+    "IRecoveryState",
+    "IRemoteAudioWedgeDetectorOptions",
+    "RemoteAudioWedgeDetector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/ScreenObtainer.ts",
+   "lang": "ts",
+   "loc": 453,
+   "imports": [
+    "../../JitsiTrackError",
+    "../../JitsiTrackErrors",
+    "../browser",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IAudioQuality",
+    "IConstraintOptions",
+    "IDisplayMediaConstraints",
+    "IFrameRateConfig",
+    "IObtainScreenOptions",
+    "IResolutionConfig",
+    "IScreenCaptureResult",
+    "IScreenObtainerOptions",
+    "IScreenShareSettings",
+    "IVideoConstraints",
+    "ScreenObtainer",
+    "used"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/TPCUtils.spec.ts",
+   "lang": "ts",
+   "loc": 3087,
+   "imports": [
+    "../../service/RTC/CodecMimeType",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/RTC/VideoEncoderScalabilityMode",
+    "../../service/RTC/VideoType",
+    "./MockClasses",
+    "./TPCUtils"
+   ],
+   "declares": [
+    "getExpectedSdp",
+    "getSourceSdp"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/TPCUtils.ts",
+   "lang": "ts",
+   "loc": 995,
+   "imports": [
+    "../../service/RTC/CodecMimeType",
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/RTC/VideoEncoderScalabilityMode",
+    "../../service/RTC/VideoType",
+    "../browser",
+    "../sdp/SDPUtil",
+    "./JitsiLocalTrack",
+    "./TraceablePeerConnection",
+    "@jitsi/logger",
+    "lodash-es",
+    "sdp-transform"
+   ],
+   "declares": [
+    "ICodecConfig",
+    "ICodecEncodingSettings",
+    "ITPCUtilsOptions",
+    "TPCUtils",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/TraceablePeerConnection.spec.ts",
+   "lang": "ts",
+   "loc": 184,
+   "imports": [
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/RTCEvents",
+    "../browser",
+    "../flags/FeatureFlags",
+    "./TraceablePeerConnection"
+   ],
+   "declares": [
+    "context",
+    "mockRemoteTrack",
+    "stubBrowser"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTC/TraceablePeerConnection.ts",
+   "lang": "ts",
+   "loc": 3043,
+   "imports": [
+    "../../service/RTC/CodecMimeType",
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/SignalingEvents",
+    "../../service/RTC/SignalingLayer",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/RTC/TransportCost",
+    "../../service/RTC/VideoEncoderScalabilityMode",
+    "../../service/RTC/VideoType",
+    "../../service/statistics/AnalyticsEvents",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "../browser",
+    "../flags/FeatureFlags",
+    "../sdp/LocalSdpMunger",
+    "../sdp/RtxModifier",
+    "../sdp/SDP",
+    "../sdp/SDPUtil",
+    "../sdp/SdpSimulcast",
+    "../sdp/SdpTransformUtil",
+    "../sdp/constants",
+    "../statistics/statistics",
+    "../util/EventEmitter",
+    "../util/MathUtil",
+    "./JitsiLocalTrack",
+    "./JitsiRemoteTrack",
+    "./RTC",
+    "./RTCUtils",
+    "./ScreenObtainer",
+    "./TPCUtils",
+    "@jitsi/logger",
+    "lodash-es",
+    "sdp-transform"
+   ],
+   "declares": [
+    "IAppliedAudioQuality",
+    "IAudioQuality",
+    "ICodecSettings",
+    "ILegacyStatsReport",
+    "ILegacyStatsResponse",
+    "IRTCRtpEncodingParameters",
+    "IStatsEntry",
+    "ITPCOptions",
+    "ITPCSourceInfo",
+    "ITouchToneRequest",
+    "ITraceFunction",
+    "IUpdateLogEntry",
+    "IVideoQuality",
+    "TraceablePeerConnection",
+    "and",
+    "for",
+    "from",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTCStats/DefaulLogStorage.ts",
+   "lang": "ts",
+   "loc": 40,
+   "imports": [
+    "./RTCStats",
+    "./RTCStatsEvents"
+   ],
+   "declares": [
+    "DefaultLogStorage"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTCStats/RTCStats.ts",
+   "lang": "ts",
+   "loc": 331,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../JitsiConnection",
+    "../../version",
+    "../settings/Settings",
+    "../util/EventEmitter",
+    "./DefaulLogStorage",
+    "./RTCStatsEvents",
+    "./interfaces",
+    "@jitsi/logger",
+    "@jitsi/rtcstats/rtcstats",
+    "@jitsi/rtcstats/trace-ws"
+   ],
+   "declares": [
+    "IPendingStatsEntry",
+    "RTCStats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTCStats/RTCStatsEvents.ts",
+   "lang": "ts",
+   "loc": 138,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/RTCStats/interfaces.ts",
+   "lang": "ts",
+   "loc": 5,
+   "imports": [],
+   "declares": [
+    "ITraceOptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/browser/BrowserCapabilities.ts",
+   "lang": "ts",
+   "loc": 412,
+   "imports": [
+    "@jitsi/js-utils/browser-detection"
+   ],
+   "declares": [
+    "BrowserCapabilities",
+    "but"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/browser/index.js",
+   "lang": "js",
+   "loc": 3,
+   "imports": [
+    "./BrowserCapabilities"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/connectivity/ConnectionQuality.ts",
+   "lang": "ts",
+   "loc": 509,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../JitsiParticipant",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/Resolutions",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/RTC/VideoType",
+    "../../service/connectivity/ConnectionQualityEvents",
+    "../../service/xmpp/XMPPEvents",
+    "../RTC/TraceablePeerConnection",
+    "../util/EventEmitter",
+    "../xmpp/JingleSessionPC",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "ConnectionQuality",
+    "ILocalStats",
+    "getTarget",
+    "holding",
+    "rampUp",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/connectivity/IceFailedHandling.spec.ts",
+   "lang": "ts",
+   "loc": 95,
+   "imports": [
+    "../qualitycontrol/ReceiveVideoController.spec",
+    "../util/Listenable",
+    "../util/TestUtils",
+    "./IceFailedHandling"
+   ],
+   "declares": [
+    "MockConference",
+    "emit",
+    "terminate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/connectivity/IceFailedHandling.ts",
+   "lang": "ts",
+   "loc": 95,
+   "imports": [
+    "../../JitsiConference",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IceFailedHandling",
+    "deals"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/connectivity/NetworkInfo.ts",
+   "lang": "ts",
+   "loc": 62,
+   "imports": [
+    "../util/Listenable",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "ICurrentNetworkInfo",
+    "NetworkInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/connectivity/TrackStreamingStatus.spec.ts",
+   "lang": "ts",
+   "loc": 886,
+   "imports": [
+    "../../JitsiConferenceEvents",
+    "../../JitsiTrackEvents",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/VideoType",
+    "../RTCStats/RTCStats",
+    "../browser",
+    "../statistics/statistics",
+    "../util/Listenable",
+    "./TrackStreamingStatus"
+   ],
+   "declares": [
+    "MockConference",
+    "MockRTC",
+    "MockStatistics",
+    "MockTrack",
+    "buildInstance"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/connectivity/TrackStreamingStatus.ts",
+   "lang": "ts",
+   "loc": 744,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../JitsiTrackEvents",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/VideoType",
+    "../../service/statistics/AnalyticsEvents",
+    "../RTC/JitsiRemoteTrack",
+    "../RTC/RTC",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "../browser",
+    "../statistics/statistics",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "TrackStreamingStatusImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/ActiveDeviceDetector.ts",
+   "lang": "ts",
+   "loc": 105,
+   "imports": [
+    "../../JitsiTrackEvents",
+    "../RTC/JitsiLocalTrack",
+    "../RTC/RTC",
+    "../statistics/statistics",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IActiveDeviceInfo",
+    "getActiveAudioDevice",
+    "stopActiveDevices"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/DetectionEvents.spec.ts",
+   "lang": "ts",
+   "loc": 27,
+   "imports": [
+    "./DetectionEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/DetectionEvents.ts",
+   "lang": "ts",
+   "loc": 63,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/NoAudioSignalDetection.ts",
+   "lang": "ts",
+   "loc": 157,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../JitsiTrackEvents",
+    "../RTC/JitsiLocalTrack",
+    "../RTC/TraceablePeerConnection",
+    "../util/EventEmitter",
+    "./DetectionEvents"
+   ],
+   "declares": [
+    "NoAudioSignalDetection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/P2PDominantSpeakerDetection.ts",
+   "lang": "ts",
+   "loc": 60,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../service/RTC/RTCEvents"
+   ],
+   "declares": [
+    "P2PDominantSpeakerDetection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/TrackVADEmitter.ts",
+   "lang": "ts",
+   "loc": 242,
+   "imports": [
+    "../RTC/JitsiLocalTrack",
+    "../RTC/RTC",
+    "../util/EventEmitter",
+    "../webaudio/WebAudioUtils",
+    "./DetectionEvents"
+   ],
+   "declares": [
+    "IVadProcessor",
+    "TrackVADEmitter",
+    "calls",
+    "is",
+    "that",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/VADAudioAnalyser.ts",
+   "lang": "ts",
+   "loc": 253,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../RTC/JitsiLocalTrack",
+    "../util/EventEmitter",
+    "./DetectionEvents",
+    "./TrackVADEmitter",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IVADDetectionService",
+    "IVADProcessor",
+    "IVADScore",
+    "VADAudioAnalyser",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/VADNoiseDetection.ts",
+   "lang": "ts",
+   "loc": 223,
+   "imports": [
+    "../util/EventEmitter",
+    "../util/MathUtil",
+    "./DetectionEvents",
+    "./VADAudioAnalyser"
+   ],
+   "declares": [
+    "VADNoiseDetection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/VADReportingService.ts",
+   "lang": "ts",
+   "loc": 269,
+   "imports": [
+    "../util/EventEmitter",
+    "./DetectionEvents",
+    "./TrackVADEmitter",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IVADDeviceContext",
+    "IVADScore",
+    "VADReportingService",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/detection/VADTalkMutedDetection.ts",
+   "lang": "ts",
+   "loc": 164,
+   "imports": [
+    "../util/EventEmitter",
+    "../util/MathUtil",
+    "./DetectionEvents"
+   ],
+   "declares": [
+    "IVADScore",
+    "VADTalkMutedDetection",
+    "called"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/Context.spec.ts",
+   "lang": "ts",
+   "loc": 243,
+   "imports": [
+    "./Context",
+    "./crypto-utils"
+   ],
+   "declares": [
+    "hexdump",
+    "makeAudioFrame",
+    "makeEmptyAudioFrame",
+    "makeVideoFrame"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/Context.ts",
+   "lang": "ts",
+   "loc": 398,
+   "imports": [
+    "./crypto-utils"
+   ],
+   "declares": [
+    "Context",
+    "IContextOptions",
+    "ICryptoKeyData",
+    "IEncodedFrame",
+    "ISharedKeyData",
+    "ITransformStreamDefaultController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/E2EEContext.js",
+   "lang": "js",
+   "loc": 180,
+   "imports": [
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "E2EEcontext",
+    "injected"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/E2EEErrors.ts",
+   "lang": "ts",
+   "loc": 13,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/E2EEncryption.js",
+   "lang": "js",
+   "loc": 98,
+   "imports": [
+    "../browser",
+    "./ExternallyManagedKeyHandler",
+    "./ManagedKeyHandler",
+    "./OlmAdapter"
+   ],
+   "declares": [
+    "E2EEncryption"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/ExternallyManagedKeyHandler.js",
+   "lang": "js",
+   "loc": 25,
+   "imports": [
+    "./KeyHandler"
+   ],
+   "declares": [
+    "ExternallyManagedKeyHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/KeyHandler.js",
+   "lang": "js",
+   "loc": 172,
+   "imports": [
+    "../../JitsiConferenceEvents",
+    "../../service/RTC/RTCEvents",
+    "../browser",
+    "../util/Deferred",
+    "../util/Listenable",
+    "./E2EEContext",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "KeyHandler",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/ManagedKeyHandler.js",
+   "lang": "js",
+   "loc": 232,
+   "imports": [
+    "../../JitsiConferenceEvents",
+    "./KeyHandler",
+    "./OlmAdapter",
+    "./crypto-utils",
+    "@jitsi/logger",
+    "lodash-es"
+   ],
+   "declares": [
+    "ManagedKeyHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/OlmAdapter.js",
+   "lang": "js",
+   "loc": 1362,
+   "imports": [
+    "../../JitsiConferenceEvents",
+    "../util/Deferred",
+    "../util/Listenable",
+    "../xmpp/xmpp",
+    "./E2EEErrors",
+    "./SAS",
+    "@jitsi/js-utils/json",
+    "@jitsi/logger",
+    "base64-js",
+    "lodash-es",
+    "uuid"
+   ],
+   "declares": [
+    "OlmAdapter",
+    "implements",
+    "in",
+    "merely",
+    "safeJsonParse",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/OlmAdapter.spec.js",
+   "lang": "js",
+   "loc": 338,
+   "imports": [
+    "./OlmAdapter",
+    "@matrix-org/olm/olm_legacy.js"
+   ],
+   "declares": [
+    "buildSessionInit",
+    "clone",
+    "connect",
+    "establishSessions",
+    "makeConference",
+    "makeParticipant",
+    "representing",
+    "runSasVerification",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/SAS.ts",
+   "lang": "ts",
+   "loc": 139,
+   "imports": [],
+   "declares": [
+    "ISas",
+    "generateDecimalSas",
+    "generateEmojiSas",
+    "generateSas"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/Worker.spec.ts",
+   "lang": "ts",
+   "loc": 150,
+   "imports": [
+    "./Context",
+    "./Worker"
+   ],
+   "declares": [
+    "makeVideoFrame",
+    "postToWorker",
+    "transform"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/Worker.ts",
+   "lang": "ts",
+   "loc": 153,
+   "imports": [
+    "./Context"
+   ],
+   "declares": [
+    "IRTCTransformerEvent",
+    "IWorkerMessageEvent",
+    "getParticipantContext",
+    "handleTransform"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/crypto-utils.ts",
+   "lang": "ts",
+   "loc": 57,
+   "imports": [],
+   "declares": [
+    "deriveKeys",
+    "importKey",
+    "ratchet",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2ee/utils.ts",
+   "lang": "ts",
+   "loc": 16,
+   "imports": [],
+   "declares": [
+    "isArrayEqual"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/e2eping/e2eping.ts",
+   "lang": "ts",
+   "loc": 406,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../JitsiParticipant",
+    "../../service/e2eping/E2ePingEvents",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "E2ePing",
+    "IE2ePingOptions",
+    "IPingMessage",
+    "IRequest",
+    "ParticipantWrapper",
+    "to",
+    "wraps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/flags/FeatureFlags.ts",
+   "lang": "ts",
+   "loc": 74,
+   "imports": [
+    "../browser"
+   ],
+   "declares": [
+    "FeatureFlags"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/litemode/LiteModeContext.ts",
+   "lang": "ts",
+   "loc": 69,
+   "imports": [
+    "../../JitsiConference",
+    "../../service/RTC/RTCEvents",
+    "../RTC/JitsiRemoteTrack",
+    "../RTC/TraceablePeerConnection",
+    "../flags/FeatureFlags",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "LiteModeContext"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/proxyconnection/CustomSignalingLayer.ts",
+   "lang": "ts",
+   "loc": 130,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/RTC/SignalingLayer",
+    "../xmpp/ChatRoom",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "CustomSignalingLayer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/proxyconnection/ProxyConnectionPC.js",
+   "lang": "js",
+   "loc": 411,
+   "imports": [
+    "../../modules/util/XMLUtils",
+    "../../service/RTC/RTCEvents",
+    "../../service/xmpp/XMPPEvents",
+    "../RTC/RTC",
+    "../xmpp/JingleSessionPC",
+    "../xmpp/xmpp",
+    "./CustomSignalingLayer",
+    "./constants",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "ProxyConnectionPC",
+    "addCancellableListener",
+    "addEventListener",
+    "is",
+    "provides"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/proxyconnection/ProxyConnectionService.js",
+   "lang": "js",
+   "loc": 331,
+   "imports": [
+    "../../modules/util/XMLUtils",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/SignalingLayer",
+    "../../service/RTC/VideoType",
+    "../RTC/RTC",
+    "./ProxyConnectionPC",
+    "./constants",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "ProxyConnectionService",
+    "containing",
+    "regarding"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/proxyconnection/constants.spec.ts",
+   "lang": "ts",
+   "loc": 29,
+   "imports": [
+    "./constants"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/proxyconnection/constants.ts",
+   "lang": "ts",
+   "loc": 12,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/CodecSelection.spec.ts",
+   "lang": "ts",
+   "loc": 503,
+   "imports": [
+    "../../service/RTC/CodecMimeType",
+    "../../service/RTC/VideoType",
+    "../RTC/MockClasses",
+    "../browser",
+    "../util/TestUtils",
+    "../xmpp/JingleSessionPC",
+    "../xmpp/MockClasses",
+    "./MockClasses",
+    "./QualityController"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/CodecSelection.ts",
+   "lang": "ts",
+   "loc": 304,
+   "imports": [
+    "../../JitsiConference",
+    "../../service/RTC/CodecMimeType",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/RTC/VideoType",
+    "../RTC/JitsiLocalTrack",
+    "../browser",
+    "../xmpp/JingleSessionPC",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "CodecSelection",
+    "ICodecSelectionOptions",
+    "handles"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/MockClasses.ts",
+   "lang": "ts",
+   "loc": 150,
+   "imports": [
+    "../../JitsiConferenceEvents",
+    "../../service/RTC/VideoType",
+    "../RTC/MockClasses",
+    "../util/Listenable",
+    "../xmpp/JingleSessionPC"
+   ],
+   "declares": [
+    "MockConference",
+    "MockLocalTrack",
+    "MockParticipant"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/QualityController.spec.ts",
+   "lang": "ts",
+   "loc": 502,
+   "imports": [
+    "../../JitsiConferenceEvents",
+    "../../service/RTC/VideoType",
+    "../../service/statistics/AnalyticsEvents",
+    "../RTC/MockClasses",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "../statistics/statistics",
+    "../util/TestUtils",
+    "./MockClasses",
+    "./QualityController"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/QualityController.ts",
+   "lang": "ts",
+   "loc": 638,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../service/RTC/CodecMimeType",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/statistics/AnalyticsEvents",
+    "../RTC/JitsiLocalTrack",
+    "../RTC/TraceablePeerConnection",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "../statistics/statistics",
+    "../util/MathUtil",
+    "../xmpp/JingleSessionPC",
+    "./CodecSelection",
+    "./ReceiveAudioController",
+    "./ReceiveVideoController",
+    "./SendVideoController",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "FixedSizeArray",
+    "IInboundVideoStats",
+    "INotDecodingTracker",
+    "IOutboundRtpStats",
+    "IResolution",
+    "ISourceStats",
+    "ITrackStats",
+    "QualityController",
+    "is",
+    "that",
+    "to",
+    "until"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/ReceiveAudioController.ts",
+   "lang": "ts",
+   "loc": 138,
+   "imports": [
+    "../../JitsiConference",
+    "../../service/RTC/ReceiverAudioSubscription",
+    "../RTC/RTC",
+    "@jitsi/logger",
+    "lodash-es"
+   ],
+   "declares": [
+    "ReceiverAudioController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/ReceiveVideoController.spec.ts",
+   "lang": "ts",
+   "loc": 91,
+   "imports": [
+    "../flags/FeatureFlags",
+    "../util/Listenable",
+    "../xmpp/JingleSessionPC",
+    "./ReceiveVideoController"
+   ],
+   "declares": [
+    "IMockConferenceOptions",
+    "MockConference",
+    "MockRTC",
+    "for",
+    "setReceiverVideoConstraints"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/ReceiveVideoController.ts",
+   "lang": "ts",
+   "loc": 281,
+   "imports": [
+    "../../JitsiConference",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../RTC/RTC",
+    "../xmpp/JingleSessionPC",
+    "@jitsi/logger",
+    "lodash-es"
+   ],
+   "declares": [
+    "IReceiverVideoConstraint",
+    "IReceiverVideoConstraints",
+    "ReceiveVideoController",
+    "is",
+    "manages"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/SendVideoController.spec.ts",
+   "lang": "ts",
+   "loc": 359,
+   "imports": [
+    "../util/Listenable",
+    "../util/TestUtils",
+    "../xmpp/MediaSessionEvents",
+    "./SendVideoController"
+   ],
+   "declares": [
+    "MockConference",
+    "MockLocalVideoTrack",
+    "MockSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/qualitycontrol/SendVideoController.ts",
+   "lang": "ts",
+   "loc": 212,
+   "imports": [
+    "../../JitsiConference",
+    "../xmpp/JingleSessionPC",
+    "../xmpp/MediaSessionEvents",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IVideoConstraint",
+    "SendVideoController",
+    "description",
+    "manages"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/recording/JibriSession.spec.ts",
+   "lang": "ts",
+   "loc": 652,
+   "imports": [
+    "../RTCStats/RTCStats",
+    "./JibriSession"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/recording/JibriSession.ts",
+   "lang": "ts",
+   "loc": 366,
+   "imports": [
+    "../../JitsiParticipant",
+    "../xmpp/StropheErrorHandler",
+    "../xmpp/XmppConnection",
+    "./recordingXMLUtils",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "IJibriSessionOptions",
+    "IQOptions",
+    "IStartOptions",
+    "IStopOptions",
+    "JibriSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/recording/RecordingManager.ts",
+   "lang": "ts",
+   "loc": 326,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "../xmpp/ChatRoom",
+    "./JibriSession",
+    "./recordingXMLUtils",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IRecordingOptions",
+    "RecordingManager",
+    "responsible"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/recording/recordingConstants.ts",
+   "lang": "ts",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "IRecordingConstants"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/recording/recordingXMLUtils.ts",
+   "lang": "ts",
+   "loc": 70,
+   "imports": [],
+   "declares": [
+    "IFocusRecordingUpdate",
+    "IHiddenDomainUpdate",
+    "getFocusRecordingUpdate",
+    "getHiddenDomainUpdate",
+    "getSessionIdFromIq",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/red/red.spec.ts",
+   "lang": "ts",
+   "loc": 205,
+   "imports": [
+    "./red.ts"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/red/red.ts",
+   "lang": "ts",
+   "loc": 132,
+   "imports": [],
+   "declares": [
+    "RFC2198Encoder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/LocalSdpMunger.spec.ts",
+   "lang": "ts",
+   "loc": 166,
+   "imports": [
+    "../RTC/MockClasses",
+    "./LocalSdpMunger",
+    "./SampleSdpStrings",
+    "sdp-transform"
+   ],
+   "declares": [
+    "getSsrcLines"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/LocalSdpMunger.ts",
+   "lang": "ts",
+   "loc": 163,
+   "imports": [
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/MediaType",
+    "../RTC/TraceablePeerConnection",
+    "../browser",
+    "./SdpTransformUtil",
+    "./constants",
+    "lodash-es"
+   ],
+   "declares": [
+    "LocalSdpMunger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/RtxModifier.js",
+   "lang": "js",
+   "loc": 208,
+   "imports": [
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "./SDPUtil",
+    "./SdpTransformUtil",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "RtxModifier",
+    "updateAssociatedRtxStream"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/RtxModifier.spec.ts",
+   "lang": "ts",
+   "loc": 363,
+   "imports": [
+    "./RtxModifier.js",
+    "./SDPUtil",
+    "./SampleSdpStrings",
+    "sdp-transform"
+   ],
+   "declares": [
+    "getPrimaryVideoSsrc",
+    "getPrimaryVideoSsrcs",
+    "getVideoGroups",
+    "it",
+    "numVideoSsrcs"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SDP.spec.ts",
+   "lang": "ts",
+   "loc": 1783,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../flags/FeatureFlags",
+    "../util/XMLUtils",
+    "../xmpp/JingleHelperFunctions",
+    "./SDP",
+    "strophe.js"
+   ],
+   "declares": [
+    "createStanzaElement"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SDP.ts",
+   "lang": "ts",
+   "loc": 1093,
+   "imports": [
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/SignalingLayer",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/xmpp/XMPPExtensioProtocols",
+    "../RTC/TraceablePeerConnection",
+    "../browser",
+    "../util/XMLUtils",
+    "./SDPUtil",
+    "./constants",
+    "lodash-es",
+    "sdp-transform",
+    "strophe.js"
+   ],
+   "declares": [
+    "SDP",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SDPDiffer.spec.ts",
+   "lang": "ts",
+   "loc": 329,
+   "imports": [
+    "../flags/FeatureFlags",
+    "./SDP",
+    "./SDPDiffer",
+    "./SampleSdpStrings",
+    "strophe.js"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SDPDiffer.ts",
+   "lang": "ts",
+   "loc": 126,
+   "imports": [
+    "../../service/xmpp/XMPPExtensioProtocols",
+    "./SDP",
+    "./SDPUtil",
+    "./constants",
+    "lodash-es",
+    "strophe"
+   ],
+   "declares": [
+    "SDPDiffer",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SDPSimulcast.spec.ts",
+   "lang": "ts",
+   "loc": 124,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "./SampleSdpStrings",
+    "./SdpSimulcast",
+    "sdp-transform"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SDPUtil.spec.ts",
+   "lang": "ts",
+   "loc": 205,
+   "imports": [
+    "./SDPUtil",
+    "./SampleSdpStrings"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SDPUtil.ts",
+   "lang": "ts",
+   "loc": 981,
+   "imports": [
+    "../../service/RTC/CodecMimeType",
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../browser",
+    "../util/RandomUtil",
+    "./constants",
+    "@jitsi/logger",
+    "sdp-transform"
+   ],
+   "declares": [
+    "as",
+    "from",
+    "or"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SampleSdpStrings.ts",
+   "lang": "ts",
+   "loc": 686,
+   "imports": [
+    "sdp-transform"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SdpSimulcast.ts",
+   "lang": "ts",
+   "loc": 228,
+   "imports": [
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "sdp-transform"
+   ],
+   "declares": [
+    "SdpSimulcast",
+    "also",
+    "handles"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/SdpTransformUtil.ts",
+   "lang": "ts",
+   "loc": 404,
+   "imports": [
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "sdp-transform"
+   ],
+   "declares": [
+    "MLineWrap",
+    "SdpTransformWrap",
+    "_getSSRCCount",
+    "as",
+    "for",
+    "of",
+    "or",
+    "parsePrimarySSRC",
+    "parseSecondarySSRC",
+    "returned",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/sdp/constants.ts",
+   "lang": "ts",
+   "loc": 121,
+   "imports": [
+    "../../service/RTC/MediaType"
+   ],
+   "declares": [
+    "ICryptoData",
+    "IDiffSourceInfo",
+    "IExtmapData",
+    "IFMTPInfo",
+    "IFingerprintData",
+    "IFmtpParameter",
+    "IICECandidate",
+    "IICEParams",
+    "IMediaInfo",
+    "IMediaLine",
+    "IMediaSource",
+    "IMediaSsrc",
+    "IRTCPFBData",
+    "IRTPInfo",
+    "IRTPMapData",
+    "ISsrcGroup",
+    "ISsrcGroupInfo",
+    "ISsrcInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/settings/Settings.ts",
+   "lang": "ts",
+   "loc": 124,
+   "imports": [
+    "../util/UsernameGenerator",
+    "@jitsi/js-utils",
+    "@jitsi/logger",
+    "uuid"
+   ],
+   "declares": [
+    "ISettings",
+    "_generateStatsId",
+    "generateJitsiMeetId",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/AnalyticsAdapter.ts",
+   "lang": "ts",
+   "loc": 385,
+   "imports": [
+    "../../service/statistics/AnalyticsEvents",
+    "../browser",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "AnalyticsAdapter",
+    "IAnalyticsEvent",
+    "IAnalyticsHandler",
+    "is",
+    "of",
+    "provides",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/AvgRTPStatsReporter.ts",
+   "lang": "ts",
+   "loc": 1061,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../JitsiParticipant",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/VideoType",
+    "../../service/connectivity/ConnectionQualityEvents",
+    "../../service/statistics/AnalyticsEvents",
+    "../RTC/JitsiLocalTrack",
+    "../RTC/JitsiRemoteTrack",
+    "../RTC/TraceablePeerConnection",
+    "../browser",
+    "../util/MathUtil",
+    "../xmpp/JingleSession",
+    "./statistics",
+    "@jitsi/logger",
+    "lodash-es"
+   ],
+   "declares": [
+    "AverageStatReport",
+    "AvgRTPStatsReporter",
+    "ConnectionAvgStats",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/LocalStatsCollector.ts",
+   "lang": "ts",
+   "loc": 187,
+   "imports": [
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "LocalStatsCollector",
+    "animateLevel",
+    "that",
+    "timeDomainDataToAudioLevel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/PreCallTest.ts",
+   "lang": "ts",
+   "loc": 40,
+   "imports": [
+    "@jitsi/precall-test"
+   ],
+   "declares": [
+    "IIceServer",
+    "IPreCallResult",
+    "as",
+    "runPreCallTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/RTPStatsCollector.js",
+   "lang": "js",
+   "loc": 800,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/RTC/RTCEvents",
+    "../../service/RTC/TransportCost",
+    "../../service/statistics/Events",
+    "../browser",
+    "../flags/FeatureFlags",
+    "../util/MathUtil",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "ConferenceStats",
+    "SsrcStats",
+    "StatsCollector",
+    "calculatePacketLoss",
+    "holding"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/SpeakerStats.spec.ts",
+   "lang": "ts",
+   "loc": 60,
+   "imports": [
+    "./SpeakerStats"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/SpeakerStats.ts",
+   "lang": "ts",
+   "loc": 195,
+   "imports": [],
+   "declares": [
+    "IFaceLandmarks",
+    "SpeakerStats",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/SpeakerStatsCollector.spec.ts",
+   "lang": "ts",
+   "loc": 127,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../JitsiParticipant",
+    "../util/EventEmitter",
+    "./SpeakerStats",
+    "./SpeakerStatsCollector"
+   ],
+   "declares": [
+    "MockConference",
+    "MockJitsiParticipant",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/SpeakerStatsCollector.ts",
+   "lang": "ts",
+   "loc": 215,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiConferenceEvents",
+    "../../JitsiParticipant",
+    "../../service/xmpp/XMPPEvents",
+    "./SpeakerStats"
+   ],
+   "declares": [
+    "IFaceLandmarkMessage",
+    "ISpeakerStatsState",
+    "SpeakerStatsCollector",
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/constants.ts",
+   "lang": "ts",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/statistics/statistics.ts",
+   "lang": "ts",
+   "loc": 477,
+   "imports": [
+    "../../JitsiConference",
+    "../../JitsiTrackEvents",
+    "../../service/statistics/AnalyticsEvents",
+    "../../service/statistics/Events",
+    "../../service/statistics/constants",
+    "../RTC/JitsiTrack",
+    "../RTC/TraceablePeerConnection",
+    "../RTCStats/RTCStats",
+    "../browser",
+    "../util/EventEmitter",
+    "../watchRTC/WatchRTC",
+    "../xmpp/xmpp",
+    "./AnalyticsAdapter",
+    "./LocalStatsCollector",
+    "./RTPStatsCollector",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "Statistics",
+    "as",
+    "provides",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/AsyncQueue.ts",
+   "lang": "ts",
+   "loc": 115,
+   "imports": [
+    "@jitsi/logger",
+    "async-es"
+   ],
+   "declares": [
+    "AsyncQueue",
+    "ClearedQueueError",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/Deferred.ts",
+   "lang": "ts",
+   "loc": 49,
+   "imports": [],
+   "declares": [
+    "Deferred",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/EventEmitter.ts",
+   "lang": "ts",
+   "loc": 23,
+   "imports": [
+    "events"
+   ],
+   "declares": [
+    "EventEmitter",
+    "creates"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/EventEmitterForwarder.ts",
+   "lang": "ts",
+   "loc": 61,
+   "imports": [],
+   "declares": [
+    "EventEmitterForwarder",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/Listenable.ts",
+   "lang": "ts",
+   "loc": 123,
+   "imports": [
+    "./EventEmitter"
+   ],
+   "declares": [
+    "Listenable",
+    "for",
+    "implements",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/MathUtil.spec.ts",
+   "lang": "ts",
+   "loc": 27,
+   "imports": [
+    "./MathUtil"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/MathUtil.ts",
+   "lang": "ts",
+   "loc": 119,
+   "imports": [],
+   "declares": [
+    "RunningAverage",
+    "calculateAverage",
+    "calculates",
+    "filterPositiveValues",
+    "hashString",
+    "isValidNumber",
+    "safeCounterIncrement",
+    "safeSubtract"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/OTel.ts",
+   "lang": "ts",
+   "loc": 61,
+   "imports": [
+    "./XMLUtils"
+   ],
+   "declares": [
+    "TraceParentExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/RandomUtil.ts",
+   "lang": "ts",
+   "loc": 77,
+   "imports": [],
+   "declares": [
+    "randomAlphanumStr",
+    "randomElement",
+    "randomInt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/Retry.ts",
+   "lang": "ts",
+   "loc": 14,
+   "imports": [],
+   "declares": [
+    "getJitterDelay"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/ScriptUtil.ts",
+   "lang": "ts",
+   "loc": 84,
+   "imports": [
+    "current-executing-script"
+   ],
+   "declares": [
+    "ILoadScriptOptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/StringUtils.ts",
+   "lang": "ts",
+   "loc": 24,
+   "imports": [],
+   "declares": [
+    "integerHash"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/TestUtils.ts",
+   "lang": "ts",
+   "loc": 14,
+   "imports": [],
+   "declares": [
+    "nextTick"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/UsernameGenerator.ts",
+   "lang": "ts",
+   "loc": 439,
+   "imports": [
+    "./RandomUtil"
+   ],
+   "declares": [
+    "generateUsername"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/XMLUtils.spec.ts",
+   "lang": "ts",
+   "loc": 86,
+   "imports": [
+    "./XMLUtils"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/util/XMLUtils.ts",
+   "lang": "ts",
+   "loc": 239,
+   "imports": [
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "equivalent",
+    "exists",
+    "findAll",
+    "findFirst",
+    "getAttribute",
+    "getChildren",
+    "getFirstChildElement",
+    "getLastChildElement",
+    "getText",
+    "parseXML",
+    "setAttribute",
+    "setText",
+    "stripXMLInvalidChars"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/version/ComponentsVersions.ts",
+   "lang": "ts",
+   "loc": 66,
+   "imports": [
+    "../../JitsiConference",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "ComponentsVersions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/videosipgw/JitsiVideoSIPGWSession.ts",
+   "lang": "ts",
+   "loc": 167,
+   "imports": [
+    "../util/Listenable",
+    "../xmpp/ChatRoom",
+    "../xmpp/StropheErrorHandler",
+    "./VideoSIPGWConstants",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "JitsiVideoSIPGWSession",
+    "that",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/videosipgw/VideoSIPGW.ts",
+   "lang": "ts",
+   "loc": 154,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "../util/EventEmitter",
+    "../xmpp/ChatRoom",
+    "./JitsiVideoSIPGWSession",
+    "./VideoSIPGWConstants",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "INodeAttributes",
+    "ISessionStateChangeEvent",
+    "VideoSIPGW"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/videosipgw/VideoSIPGWConstants.spec.ts",
+   "lang": "ts",
+   "loc": 55,
+   "imports": [
+    "./VideoSIPGWConstants"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/videosipgw/VideoSIPGWConstants.ts",
+   "lang": "ts",
+   "loc": 76,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/watchRTC/WatchRTC.ts",
+   "lang": "ts",
+   "loc": 80,
+   "imports": [
+    "../browser",
+    "./functions",
+    "./interfaces",
+    "@jitsi/logger",
+    "@testrtc/watchrtc-sdk"
+   ],
+   "declares": [
+    "WatchRTCHandler",
+    "it"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/watchRTC/functions.ts",
+   "lang": "ts",
+   "loc": 35,
+   "imports": [],
+   "declares": [
+    "isAnalyticsEnabled",
+    "isRtcstatsEnabled",
+    "isWatchRTCEnabled"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/watchRTC/interfaces.ts",
+   "lang": "ts",
+   "loc": 18,
+   "imports": [],
+   "declares": [
+    "IWatchRTCConfiguration"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/webaudio/AudioMixer.ts",
+   "lang": "ts",
+   "loc": 98,
+   "imports": [
+    "./WebAudioUtils",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "AudioMixer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/webaudio/WebAudioUtils.ts",
+   "lang": "ts",
+   "loc": 14,
+   "imports": [],
+   "declares": [
+    "createAudioContext"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/AVModeration.ts",
+   "lang": "ts",
+   "loc": 209,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/xmpp/XMPPEvents",
+    "./ChatRoom",
+    "./xmpp",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "AVModeration",
+    "IMessageObject",
+    "IModerationEnabledByType"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/BreakoutRooms.js",
+   "lang": "js",
+   "loc": 276,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "BreakoutRooms",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/Caps.ts",
+   "lang": "ts",
+   "loc": 287,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "../util/Listenable",
+    "../util/XMLUtils",
+    "./ChatRoom",
+    "./sha1",
+    "strophe.js"
+   ],
+   "declares": [
+    "Caps",
+    "compareIdentities",
+    "generateSha",
+    "parseDiscoInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/ChatRoom.clientRequirements.spec.ts",
+   "lang": "ts",
+   "loc": 194,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "./ChatRoom",
+    "strophe.js"
+   ],
+   "declares": [
+    "createIq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/ChatRoom.spec.ts",
+   "lang": "ts",
+   "loc": 1472,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "./ChatRoom",
+    "./SignalingLayerImpl",
+    "./XmppConnection",
+    "./moderator",
+    "./xmpp",
+    "strophe.js"
+   ],
+   "declares": [
+    "IMockConnection",
+    "IMockXMPP",
+    "for",
+    "tryParseJSONAndVerify"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/ChatRoom.ts",
+   "lang": "ts",
+   "loc": 2844,
+   "imports": [
+    "../../JitsiConferenceErrors",
+    "../../JitsiTranscriptionStatus",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/VideoType",
+    "../../service/authentication/AuthenticationEvents",
+    "../../service/xmpp/XMPPEvents",
+    "../settings/Settings",
+    "../util/EventEmitterForwarder",
+    "../util/Listenable",
+    "../util/Retry",
+    "../util/XMLUtils",
+    "./AVModeration",
+    "./BreakoutRooms",
+    "./FileSharing",
+    "./Lobby",
+    "./Polls",
+    "./RoomMetadata",
+    "./StropheErrorHandler",
+    "./XmppConnection",
+    "./xmpp",
+    "@jitsi/logger",
+    "emoji-regex",
+    "lodash-es",
+    "strophe.js",
+    "uuid"
+   ],
+   "declares": [
+    "ChatRoom",
+    "IChatRoomOptions",
+    "IClientRequirements",
+    "IMissingFeature",
+    "IPeerMediaInfo",
+    "IPresenceMap",
+    "IPresenceNode",
+    "IRoomMember",
+    "call",
+    "calls",
+    "const",
+    "does",
+    "extractIdentityInformation",
+    "filterNodeFromPresenceJSON",
+    "for",
+    "interface",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/ConnectionPlugin.ts",
+   "lang": "ts",
+   "loc": 42,
+   "imports": [
+    "../util/Listenable",
+    "./XmppConnection"
+   ],
+   "declares": [
+    "extends",
+    "for",
+    "getConnectionPluginDefinition",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/FileSharing.ts",
+   "lang": "ts",
+   "loc": 168,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "./ChatRoom",
+    "./xmpp"
+   ],
+   "declares": [
+    "FileSharing"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/JingleHelperFunctions.ts",
+   "lang": "ts",
+   "loc": 208,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/RTC/VideoType",
+    "../../service/xmpp/XMPPExtensioProtocols",
+    "../util/XMLUtils",
+    "@jitsi/js-utils/json",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "ICompactSsrcGroup",
+    "IJsonMessage",
+    "ISourceCompactJson",
+    "_createSourceExtension",
+    "_createSsrcGroupExtension",
+    "_getOrCreateRtpDescription",
+    "_getSemantics",
+    "expandSourcesFromJson"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/JingleSession.ts",
+   "lang": "ts",
+   "loc": 292,
+   "imports": [
+    "../RTC/RTC",
+    "../util/Listenable",
+    "./ChatRoom",
+    "./JingleSessionState",
+    "./SignalingLayerImpl",
+    "./XmppConnection",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "JingleSession",
+    "finishes",
+    "passed",
+    "to",
+    "used",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/JingleSessionPC.spec.ts",
+   "lang": "ts",
+   "loc": 937,
+   "imports": [
+    "../../service/RTC/IceRestartReason",
+    "../../service/xmpp/XMPPEvents",
+    "../RTC/MockClasses",
+    "../sdp/SDP",
+    "../statistics/statistics",
+    "../util/XMLUtils",
+    "./JingleSessionPC",
+    "./JingleSessionState",
+    "./MediaSessionEvents",
+    "./MockClasses"
+   ],
+   "declares": [
+    "buildBridgeTransport",
+    "buildRecvOnlySdp",
+    "buildVideoSdp",
+    "createContentModifyForSourceNames",
+    "createJvbSession",
+    "createSession",
+    "drainQueue",
+    "mockTrack",
+    "runQueuedTask"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/JingleSessionPC.ts",
+   "lang": "ts",
+   "loc": 3160,
+   "imports": [
+    "../../JitsiConferenceEvents",
+    "../../JitsiTrackEvents",
+    "../../service/RTC/CodecMimeType",
+    "../../service/RTC/IceRestartReason",
+    "../../service/RTC/MediaDirection",
+    "../../service/RTC/MediaType",
+    "../../service/RTC/StandardVideoQualitySettings",
+    "../../service/RTC/VideoType",
+    "../../service/statistics/AnalyticsEvents",
+    "../../service/xmpp/XMPPEvents",
+    "../../service/xmpp/XMPPExtensioProtocols",
+    "../../version",
+    "../RTC/JitsiLocalTrack",
+    "../RTC/JitsiRemoteTrack",
+    "../RTC/RemoteAudioWedgeDetector",
+    "../RTC/ScreenObtainer",
+    "../RTC/TraceablePeerConnection",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "../browser",
+    "../flags/FeatureFlags",
+    "../sdp/SDP",
+    "../sdp/SDPDiffer",
+    "../sdp/SDPUtil",
+    "../statistics/statistics",
+    "../util/AsyncQueue",
+    "../util/OTel",
+    "../util/XMLUtils",
+    "./JingleSession",
+    "./JingleSessionState",
+    "./MediaSessionEvents",
+    "./StropheErrorHandler",
+    "./XmppConnection",
+    "@jitsi/logger",
+    "lodash-es",
+    "strophe.js"
+   ],
+   "declares": [
+    "IJingleError",
+    "IJingleSessionPCOptions",
+    "ISourceFrameHeight",
+    "ITerminateOptions",
+    "JingleSessionPC",
+    "_addSourceElement",
+    "as",
+    "for",
+    "getEndpointId",
+    "isValidSsrc",
+    "passed",
+    "unprotected"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/JingleSessionState.spec.ts",
+   "lang": "ts",
+   "loc": 30,
+   "imports": [
+    "./JingleSessionState"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/JingleSessionState.ts",
+   "lang": "ts",
+   "loc": 25,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/Lobby.js",
+   "lang": "js",
+   "loc": 521,
+   "imports": [
+    "../../JitsiConferenceErrors",
+    "../../service/xmpp/XMPPEvents",
+    "./StropheErrorHandler",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "Lobby",
+    "e",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/MediaSessionEvents.spec.ts",
+   "lang": "ts",
+   "loc": 22,
+   "imports": [
+    "./MediaSessionEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/MediaSessionEvents.ts",
+   "lang": "ts",
+   "loc": 12,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/MockClasses.ts",
+   "lang": "ts",
+   "loc": 96,
+   "imports": [
+    "../util/Listenable",
+    "strophe.js"
+   ],
+   "declares": [
+    "IProto",
+    "MockChatRoom",
+    "MockStropheConnection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/Polls.ts",
+   "lang": "ts",
+   "loc": 109,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "./ChatRoom",
+    "./xmpp"
+   ],
+   "declares": [
+    "Polls"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/ResumeTask.spec.ts",
+   "lang": "ts",
+   "loc": 144,
+   "imports": [
+    "../connectivity/NetworkInfo",
+    "../util/TestUtils",
+    "./ResumeTask"
+   ],
+   "declares": [
+    "MockStreamManagement",
+    "MockStropheConection",
+    "required"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/ResumeTask.ts",
+   "lang": "ts",
+   "loc": 189,
+   "imports": [
+    "../connectivity/NetworkInfo",
+    "../util/Retry",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "INetworkInfoEvent",
+    "ResumeTask",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/RoomMetadata.ts",
+   "lang": "ts",
+   "loc": 119,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "./xmpp",
+    "@jitsi/logger",
+    "lodash-es",
+    "strophe.js"
+   ],
+   "declares": [
+    "RoomMetadata",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/SignalingLayerImpl.spec.ts",
+   "lang": "ts",
+   "loc": 369,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/RTC/SignalingEvents",
+    "../../service/RTC/SignalingLayer",
+    "../../service/RTC/VideoType",
+    "../../service/xmpp/XMPPEvents",
+    "../flags/FeatureFlags",
+    "../util/Listenable",
+    "./SignalingLayerImpl"
+   ],
+   "declares": [
+    "createMockChatRoom"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/SignalingLayerImpl.ts",
+   "lang": "ts",
+   "loc": 455,
+   "imports": [
+    "../../service/RTC/MediaType",
+    "../../service/RTC/SignalingEvents",
+    "../../service/RTC/SignalingLayer",
+    "../../service/RTC/VideoType",
+    "../../service/xmpp/XMPPEvents",
+    "../flags/FeatureFlags",
+    "./ChatRoom",
+    "@jitsi/js-utils/json",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "IPresenceNode",
+    "SignalingLayerImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/StropheErrorHandler.spec.ts",
+   "lang": "ts",
+   "loc": 391,
+   "imports": [
+    "../RTCStats/RTCStats",
+    "./StropheErrorHandler",
+    "@jitsi/logger"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/StropheErrorHandler.ts",
+   "lang": "ts",
+   "loc": 70,
+   "imports": [
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "@jitsi/logger"
+   ],
+   "declares": [
+    "IStropheErrorContext",
+    "handleStropheError"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/StropheLastSuccess.ts",
+   "lang": "ts",
+   "loc": 66,
+   "imports": [
+    "./XmppConnection",
+    "strophe.js"
+   ],
+   "declares": [
+    "LastRequestTracker"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/XmppConnection.spec.ts",
+   "lang": "ts",
+   "loc": 343,
+   "imports": [
+    "../util/TestUtils",
+    "./MockClasses",
+    "./XmppConnection",
+    "strophe.js"
+   ],
+   "declares": [
+    "connection",
+    "testIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/XmppConnection.ts",
+   "lang": "ts",
+   "loc": 914,
+   "imports": [
+    "../../service/connectivity/Constants",
+    "../util/Listenable",
+    "./ResumeTask",
+    "./StropheLastSuccess",
+    "./strophe.emuc",
+    "./strophe.jingle",
+    "./strophe.ping",
+    "./strophe.rayo",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "IConnectionPlugin",
+    "IDeferredSendIQ",
+    "IInternalOptions",
+    "IXmppConnectionOptions",
+    "IXmppPingOptions",
+    "XmppConnection",
+    "for",
+    "is",
+    "redactToken",
+    "that",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/moderator.js",
+   "lang": "js",
+   "loc": 689,
+   "imports": [
+    "../../JitsiConnectionErrors",
+    "../../JitsiConnectionEvents",
+    "../../service/authentication/AuthenticationEvents",
+    "../../service/xmpp/XMPPEvents",
+    "../settings/Settings",
+    "../util/Listenable",
+    "../util/XMLUtils",
+    "./StropheErrorHandler",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "Moderator",
+    "createExpBackoffTimer",
+    "listener",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/moderator.spec.js",
+   "lang": "js",
+   "loc": 74,
+   "imports": [
+    "../../JitsiConnectionErrors",
+    "../../JitsiConnectionEvents",
+    "./moderator"
+   ],
+   "declares": [
+    "errorCallback",
+    "errorIq",
+    "moderator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/sha1.ts",
+   "lang": "ts",
+   "loc": 174,
+   "imports": [],
+   "declares": [
+    "binb2b64",
+    "binb2str",
+    "core_hmac_sha1",
+    "core_sha1",
+    "for",
+    "rol",
+    "safe_add",
+    "sha1_ft",
+    "sha1_kt",
+    "str2binb"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/strophe.disco.js",
+   "lang": "js",
+   "loc": 252,
+   "imports": [
+    "./StropheErrorHandler",
+    "strophe.js"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/strophe.emuc.ts",
+   "lang": "ts",
+   "loc": 303,
+   "imports": [
+    "../../JitsiConnectionEvents",
+    "../../service/xmpp/XMPPEvents",
+    "../util/XMLUtils",
+    "./ChatRoom",
+    "./ConnectionPlugin",
+    "./XmppConnection",
+    "./xmpp",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "MucConnectionPlugin"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/strophe.jingle.js",
+   "lang": "js",
+   "loc": 530,
+   "imports": [
+    "../../service/xmpp/XMPPEvents",
+    "../util/RandomUtil",
+    "../util/XMLUtils",
+    "./ConnectionPlugin",
+    "./JingleHelperFunctions",
+    "./JingleSessionPC",
+    "./StropheErrorHandler",
+    "@jitsi/logger",
+    "lodash-es",
+    "strophe.js"
+   ],
+   "declares": [
+    "JingleConnectionPlugin",
+    "_parseIceCandidates",
+    "_parseService",
+    "call",
+    "calls",
+    "containing",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/strophe.logger.ts",
+   "lang": "ts",
+   "loc": 55,
+   "imports": [
+    "./ConnectionPlugin",
+    "strophe.js"
+   ],
+   "declares": [
+    "StropheLogger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/strophe.ping.ts",
+   "lang": "ts",
+   "loc": 225,
+   "imports": [
+    "./ConnectionPlugin",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "IPingConnectionPluginOptions",
+    "IPingOptions",
+    "PingConnectionPlugin",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/strophe.rayo.ts",
+   "lang": "ts",
+   "loc": 156,
+   "imports": [
+    "../util/XMLUtils",
+    "./ConnectionPlugin",
+    "./StropheErrorHandler",
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [
+    "RayoConnectionPlugin"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/strophe.stream-management.ts",
+   "lang": "ts",
+   "loc": 526,
+   "imports": [
+    "../util/XMLUtils",
+    "strophe.js"
+   ],
+   "declares": [
+    "IStreamManagementPlugin",
+    "streamManagement",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/strophe.util.ts",
+   "lang": "ts",
+   "loc": 128,
+   "imports": [
+    "@jitsi/logger",
+    "strophe.js"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/xmpp.spec.ts",
+   "lang": "ts",
+   "loc": 93,
+   "imports": [
+    "./xmpp"
+   ],
+   "declares": [
+    "createXMPP",
+    "registeredEventTypes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "modules/xmpp/xmpp.ts",
+   "lang": "ts",
+   "loc": 1431,
+   "imports": [
+    "../../JitsiConnectionErrors",
+    "../../JitsiConnectionEvents",
+    "../../service/xmpp/XMPPEvents",
+    "../../service/xmpp/XMPPExtensioProtocols",
+    "../RTCStats/RTCStats",
+    "../RTCStats/RTCStatsEvents",
+    "../browser",
+    "../e2ee/E2EEncryption",
+    "../flags/FeatureFlags",
+    "../statistics/statistics",
+    "../util/Listenable",
+    "../util/RandomUtil",
+    "../util/XMLUtils",
+    "./Caps",
+    "./ChatRoom",
+    "./FileSharing",
+    "./XmppConnection",
+    "./moderator",
+    "./strophe.emuc",
+    "./strophe.jingle",
+    "./strophe.logger",
+    "./strophe.rayo",
+    "./strophe.util",
+    "@jitsi/js-utils/json",
+    "@jitsi/logger",
+    "jwt-decode",
+    "lodash-es",
+    "strophe.js"
+   ],
+   "declares": [
+    "IBreakoutRoomsFeatures",
+    "IConnectionCredentials",
+    "IConnectionFailedReasonDetails",
+    "ICreateConnectionOptions",
+    "IDeploymentInfo",
+    "IFaceLandmarksPayload",
+    "IHostsConfig",
+    "IIdentity",
+    "IJsonMessage",
+    "IP2PConfig",
+    "IRoomCreationOptions",
+    "ITestingConfig",
+    "IXMPPOptions",
+    "XMPP",
+    "as",
+    "createConnection",
+    "for",
+    "initStropheNativePlugins",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/BridgeVideoType.spec.ts",
+   "lang": "ts",
+   "loc": 24,
+   "imports": [
+    "./BridgeVideoType"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/BridgeVideoType.ts",
+   "lang": "ts",
+   "loc": 26,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/CameraFacingMode.spec.ts",
+   "lang": "ts",
+   "loc": 22,
+   "imports": [
+    "./CameraFacingMode"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/CameraFacingMode.ts",
+   "lang": "ts",
+   "loc": 21,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/CodecMimeType.spec.ts",
+   "lang": "ts",
+   "loc": 26,
+   "imports": [
+    "./CodecMimeType"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/CodecMimeType.ts",
+   "lang": "ts",
+   "loc": 41,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/IceRestartReason.ts",
+   "lang": "ts",
+   "loc": 23,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/MediaDirection.spec.ts",
+   "lang": "ts",
+   "loc": 24,
+   "imports": [
+    "./MediaDirection"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/MediaDirection.ts",
+   "lang": "ts",
+   "loc": 25,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/MediaType.spec.ts",
+   "lang": "ts",
+   "loc": 22,
+   "imports": [
+    "./MediaType"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/MediaType.ts",
+   "lang": "ts",
+   "loc": 22,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/RTCEvents.spec.ts",
+   "lang": "ts",
+   "loc": 43,
+   "imports": [
+    "./RTCEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/RTCEvents.ts",
+   "lang": "ts",
+   "loc": 147,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/ReceiverAudioSubscription.spec.ts",
+   "lang": "ts",
+   "loc": 52,
+   "imports": [
+    "./ReceiverAudioSubscription"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/ReceiverAudioSubscription.ts",
+   "lang": "ts",
+   "loc": 100,
+   "imports": [],
+   "declares": [
+    "ILegacyReceiverAudioSubscriptionMessage",
+    "IReceiverAudioSubscriptionMessage",
+    "normalizeReceiverAudioSubscription"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/Resolutions.spec.ts",
+   "lang": "ts",
+   "loc": 43,
+   "imports": [
+    "./Resolutions"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/Resolutions.ts",
+   "lang": "ts",
+   "loc": 57,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/SignalingEvents.spec.ts",
+   "lang": "ts",
+   "loc": 21,
+   "imports": [
+    "./SignalingEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/SignalingEvents.ts",
+   "lang": "ts",
+   "loc": 45,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/SignalingLayer.ts",
+   "lang": "ts",
+   "loc": 224,
+   "imports": [
+    "../../modules/util/Listenable",
+    "../../modules/util/MathUtil",
+    "./MediaType",
+    "./VideoType"
+   ],
+   "declares": [
+    "IPeerMediaInfo",
+    "ISourceInfo",
+    "SignalingLayer",
+    "getEndpointIdFromSourceName",
+    "getMediaTypeFromSourceName",
+    "getSourceIndexFromSourceName",
+    "getSourceNameForJitsiTrack",
+    "isTranslatedSourceName",
+    "that",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/StandardVideoQualitySettings.ts",
+   "lang": "ts",
+   "loc": 195,
+   "imports": [
+    "../../modules/browser",
+    "./CodecMimeType"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/TransportCost.spec.ts",
+   "lang": "ts",
+   "loc": 32,
+   "imports": [
+    "./TransportCost"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/TransportCost.ts",
+   "lang": "ts",
+   "loc": 42,
+   "imports": [],
+   "declares": [
+    "ITransportCandidateInfo",
+    "getTransportCost"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/VideoEncoderScalabilityMode.ts",
+   "lang": "ts",
+   "loc": 39,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/VideoType.spec.ts",
+   "lang": "ts",
+   "loc": 22,
+   "imports": [
+    "./VideoType"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/RTC/VideoType.ts",
+   "lang": "ts",
+   "loc": 20,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/authentication/AuthenticationEvents.spec.ts",
+   "lang": "ts",
+   "loc": 20,
+   "imports": [
+    "./AuthenticationEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/authentication/AuthenticationEvents.ts",
+   "lang": "ts",
+   "loc": 11,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/connectivity/ConnectionQualityEvents.spec.ts",
+   "lang": "ts",
+   "loc": 21,
+   "imports": [
+    "./ConnectionQualityEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/connectivity/ConnectionQualityEvents.ts",
+   "lang": "ts",
+   "loc": 13,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/connectivity/Constants.ts",
+   "lang": "ts",
+   "loc": 2,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/e2eping/E2ePingEvents.spec.ts",
+   "lang": "ts",
+   "loc": 20,
+   "imports": [
+    "./E2ePingEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/e2eping/E2ePingEvents.ts",
+   "lang": "ts",
+   "loc": 7,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/statistics/AnalyticsEvents.spec.ts",
+   "lang": "ts",
+   "loc": 85,
+   "imports": [
+    "./AnalyticsEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/statistics/AnalyticsEvents.ts",
+   "lang": "ts",
+   "loc": 610,
+   "imports": [],
+   "declares": [
+    "exports",
+    "is",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "service/statistics/Events.spec.ts",
+   "lang": "ts",
+   "loc": 25,
+   "imports": [
+    "./Events"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/statistics/Events.ts",
+   "lang": "ts",
+   "loc": 52,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/statistics/constants.spec.ts",
+   "lang": "ts",
+   "loc": 19,
+   "imports": [
+    "./constants"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/statistics/constants.ts",
+   "lang": "ts",
+   "loc": 1,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/xmpp/XMPPEvents.spec.ts",
+   "lang": "ts",
+   "loc": 119,
+   "imports": [
+    "./XMPPEvents"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/xmpp/XMPPEvents.ts",
+   "lang": "ts",
+   "loc": 499,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "service/xmpp/XMPPExtensioProtocols.ts",
+   "lang": "ts",
+   "loc": 75,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "test-setup-polyfill.ts",
+   "lang": "ts",
+   "loc": 68,
+   "imports": [
+    "@jitsi/js-utils/polyfills"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tools/gen-version.js",
+   "lang": "js",
+   "loc": 21,
+   "imports": [
+    "child_process",
+    "fs",
+    "path",
+    "process"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "types.d.ts",
+   "lang": "ts",
+   "loc": 2,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "webpack-shared-config.js",
+   "lang": "js",
+   "loc": 70,
+   "imports": [
+    "webpack",
+    "webpack-bundle-analyzer"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "webpack.config.js",
+   "lang": "js",
+   "loc": 37,
+   "imports": [
+    "./webpack-shared-config",
+    "path",
+    "process"
+   ],
+   "declares": [],
+   "test_of": null
+  }
+ ]
+}
