@@ -4,3 +4,6 @@ reference/
 # Local scratch
 *.swp
 .DS_Store
+
+# Session-local tooling state
+.zcode/
