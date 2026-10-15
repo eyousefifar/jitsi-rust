@@ -1,0 +1,3034 @@
+{
+ "repo": "str0m",
+ "commit": "634e76bb830e167e2208c6e743acfb4678e2675c",
+ "generated": "2026-10-15T16:38:21+00:00",
+ "file_count": 293,
+ "total_loc": 120087,
+ "files": [
+  {
+   "path": "crates/_str0m_test/src/lib.rs",
+   "lang": "rs",
+   "loc": 2,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/depack.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/depack_direct.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/receive.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/receive_register.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/red_decode.rs",
+   "lang": "rs",
+   "loc": 9,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/rtcp.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/rtp_header.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/rtp_packet.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/rtx_buffer.rs",
+   "lang": "rs",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/sdp_answer.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/sdp_offer.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/fuzz/fuzz_targets/stun.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/agent.rs",
+   "lang": "rs",
+   "loc": 3097,
+   "imports": [],
+   "declares": [
+    "IceAgent",
+    "IceAgentStats",
+    "IceCreds",
+    "LocalPreferenceHolder",
+    "StunRequest",
+    "after",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/candidate.rs",
+   "lang": "rs",
+   "loc": 1199,
+   "imports": [],
+   "declares": [
+    "Candidate",
+    "CandidateBuilder",
+    "CandidateInfo",
+    "HasProtocol",
+    "HasRoute",
+    "NoProtocol",
+    "NoRoute",
+    "Tcp",
+    "Udp",
+    "address",
+    "let",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/error.rs",
+   "lang": "rs",
+   "loc": 54,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/hmac_provider.rs",
+   "lang": "rs",
+   "loc": 19,
+   "imports": [],
+   "declares": [
+    "DefaultSha1HmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/lib.rs",
+   "lang": "rs",
+   "loc": 1733,
+   "imports": [],
+   "declares": [
+    "Nat",
+    "TestAgent",
+    "TestStunMessage",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/pair.rs",
+   "lang": "rs",
+   "loc": 652,
+   "imports": [],
+   "declares": [
+    "BindingAttempt",
+    "CandidatePair",
+    "PairId"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/parse.rs",
+   "lang": "rs",
+   "loc": 111,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/preference.rs",
+   "lang": "rs",
+   "loc": 355,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/is/src/stun.rs",
+   "lang": "rs",
+   "loc": 2029,
+   "imports": [],
+   "declares": [
+    "3",
+    "Attributes",
+    "Builder",
+    "DebugHex",
+    "HasClass",
+    "HasMethod",
+    "NoMethod",
+    "StunMessage",
+    "StunPacket",
+    "StunTiming",
+    "TransId",
+    "has",
+    "have",
+    "is",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/netem/src/config.rs",
+   "lang": "rs",
+   "loc": 595,
+   "imports": [],
+   "declares": [
+    "GilbertElliot",
+    "Link",
+    "NetemConfig",
+    "Probability",
+    "RandomLoss"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/netem/src/lib.rs",
+   "lang": "rs",
+   "loc": 733,
+   "imports": [],
+   "declares": [
+    "Netem",
+    "QueuedPacket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/netem/src/loss.rs",
+   "lang": "rs",
+   "loc": 169,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/bandwidth.rs",
+   "lang": "rs",
+   "loc": 452,
+   "imports": [],
+   "declares": [
+    "Bitrate",
+    "DataSize"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/crypto/error.rs",
+   "lang": "rs",
+   "loc": 105,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/crypto/mod.rs",
+   "lang": "rs",
+   "loc": 23,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/crypto/provider.rs",
+   "lang": "rs",
+   "loc": 498,
+   "imports": [],
+   "declares": [
+    "AeadAes128Gcm",
+    "AeadAes256Gcm",
+    "Aes128CmSha1_80",
+    "CryptoProvider",
+    "for",
+    "holds",
+    "provides",
+    "references"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/id.rs",
+   "lang": "rs",
+   "loc": 38,
+   "imports": [],
+   "declares": [
+    "Id"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/lib.rs",
+   "lang": "rs",
+   "loc": 34,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/net.rs",
+   "lang": "rs",
+   "loc": 171,
+   "imports": [],
+   "declares": [
+    "DatagramSend",
+    "ParseTcpTypeError",
+    "Transmit"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/pii.rs",
+   "lang": "rs",
+   "loc": 87,
+   "imports": [],
+   "declares": [
+    "Pii"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/rng.rs",
+   "lang": "rs",
+   "loc": 28,
+   "imports": [],
+   "declares": [
+    "NonCryptographicRng"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crates/proto/src/sha1.rs",
+   "lang": "rs",
+   "loc": 20,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/build.rs",
+   "lang": "rs",
+   "loc": 77,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/cert.rs",
+   "lang": "rs",
+   "loc": 207,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/common_crypto.rs",
+   "lang": "rs",
+   "loc": 79,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/dimpl_provider/cipher_suite.rs",
+   "lang": "rs",
+   "loc": 262,
+   "imports": [],
+   "declares": [
+    "Aes128GcmSha256",
+    "Aes256GcmSha384",
+    "AesGcm",
+    "Tls13Aes128GcmSha256",
+    "Tls13Aes256GcmSha384"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/dimpl_provider/hash.rs",
+   "lang": "rs",
+   "loc": 101,
+   "imports": [],
+   "declares": [
+    "AppleHashProvider",
+    "Sha256Context",
+    "Sha384Context",
+    "instance",
+    "wrapping"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/dimpl_provider/hmac.rs",
+   "lang": "rs",
+   "loc": 50,
+   "imports": [],
+   "declares": [
+    "AppleHmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/dimpl_provider/kx_group.rs",
+   "lang": "rs",
+   "loc": 223,
+   "imports": [],
+   "declares": [
+    "EcdhKeyExchange",
+    "P256",
+    "P384"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/dimpl_provider/mod.rs",
+   "lang": "rs",
+   "loc": 42,
+   "imports": [],
+   "declares": [
+    "AppleSecureRandom"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/dimpl_provider/sign.rs",
+   "lang": "rs",
+   "loc": 396,
+   "imports": [],
+   "declares": [
+    "AppleCryptoKeyProvider",
+    "AppleCryptoSignatureVerifier",
+    "EcdsaSigningKey"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/dtls.rs",
+   "lang": "rs",
+   "loc": 193,
+   "imports": [],
+   "declares": [
+    "AppleCryptoDtlsInstance",
+    "AppleCryptoDtlsProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/lib.rs",
+   "lang": "rs",
+   "loc": 48,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/sha1.rs",
+   "lang": "rs",
+   "loc": 120,
+   "imports": [],
+   "declares": [
+    "AppleCryptoSha1HmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/sha256.rs",
+   "lang": "rs",
+   "loc": 58,
+   "imports": [],
+   "declares": [
+    "AppleCryptoSha256Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/apple-crypto/src/srtp.rs",
+   "lang": "rs",
+   "loc": 670,
+   "imports": [],
+   "declares": [
+    "AppleCryptoAeadAes128GcmCipher",
+    "AppleCryptoAeadAes256GcmCipher",
+    "AppleCryptoAes128CmSha1_80Cipher",
+    "AppleCryptoSrtpProvider",
+    "AppleCryptoSupportedAeadAes128Gcm",
+    "AppleCryptoSupportedAeadAes256Gcm",
+    "AppleCryptoSupportedAes128CmSha1_80"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/aws-lc-rs/src/dtls.rs",
+   "lang": "rs",
+   "loc": 126,
+   "imports": [],
+   "declares": [
+    "AwsLcRsDtlsInstance",
+    "AwsLcRsDtlsProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/aws-lc-rs/src/lib.rs",
+   "lang": "rs",
+   "loc": 40,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/aws-lc-rs/src/sha1.rs",
+   "lang": "rs",
+   "loc": 33,
+   "imports": [],
+   "declares": [
+    "AwsLcRsSha1HmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/aws-lc-rs/src/sha256.rs",
+   "lang": "rs",
+   "loc": 18,
+   "imports": [],
+   "declares": [
+    "AwsLcRsSha256Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/aws-lc-rs/src/srtp.rs",
+   "lang": "rs",
+   "loc": 327,
+   "imports": [],
+   "declares": [
+    "AwsLcRsAeadAes128GcmCipher",
+    "AwsLcRsAeadAes256GcmCipher",
+    "AwsLcRsAes128CmSha1_80Cipher",
+    "AwsLcRsSrtpProvider",
+    "AwsLcRsSupportedAeadAes128Gcm",
+    "AwsLcRsSupportedAeadAes256Gcm",
+    "AwsLcRsSupportedAes128CmSha1_80"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/cert.rs",
+   "lang": "rs",
+   "loc": 73,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dimpl_provider/chacha20.rs",
+   "lang": "rs",
+   "loc": 465,
+   "imports": [],
+   "declares": [
+    "ChaCha20Poly1305",
+    "Tls13ChaCha20Poly1305Sha256",
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dimpl_provider/cipher_suite.rs",
+   "lang": "rs",
+   "loc": 732,
+   "imports": [],
+   "declares": [
+    "Aes128GcmSha256",
+    "Aes256GcmSha384",
+    "AesGcm",
+    "Tls13Aes128GcmSha256",
+    "Tls13Aes256GcmSha384"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dimpl_provider/hash.rs",
+   "lang": "rs",
+   "loc": 131,
+   "imports": [],
+   "declares": [
+    "OsslHashContext",
+    "OsslHashProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dimpl_provider/hmac.rs",
+   "lang": "rs",
+   "loc": 86,
+   "imports": [],
+   "declares": [
+    "OsslHmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dimpl_provider/kx_group.rs",
+   "lang": "rs",
+   "loc": 297,
+   "imports": [],
+   "declares": [
+    "EcdhKeyExchange",
+    "P256",
+    "P384"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dimpl_provider/mod.rs",
+   "lang": "rs",
+   "loc": 57,
+   "imports": [],
+   "declares": [
+    "OsslSecureRandom"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dimpl_provider/sign.rs",
+   "lang": "rs",
+   "loc": 210,
+   "imports": [],
+   "declares": [
+    "EcdsaSigningKey",
+    "OsslKeyProvider",
+    "OsslSignatureVerifier"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dimpl_provider/x25519.rs",
+   "lang": "rs",
+   "loc": 177,
+   "imports": [],
+   "declares": [
+    "X25519",
+    "X25519KeyExchange"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dtls_dimpl.rs",
+   "lang": "rs",
+   "loc": 127,
+   "imports": [],
+   "declares": [
+    "DimplDtlsInstance",
+    "OsslDtlsProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/dtls_ossl.rs",
+   "lang": "rs",
+   "loc": 713,
+   "imports": [],
+   "declares": [
+    "IoBuffer",
+    "OsslDtlsImpl",
+    "OsslDtlsInstance",
+    "OsslDtlsProvider",
+    "TlsStream"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/lib.rs",
+   "lang": "rs",
+   "loc": 49,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/sha1.rs",
+   "lang": "rs",
+   "loc": 34,
+   "imports": [],
+   "declares": [
+    "OsslSha1HmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/sha256.rs",
+   "lang": "rs",
+   "loc": 17,
+   "imports": [],
+   "declares": [
+    "OsslSha256Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/openssl/src/srtp.rs",
+   "lang": "rs",
+   "loc": 320,
+   "imports": [],
+   "declares": [
+    "OsslAeadAes128GcmCipher",
+    "OsslAeadAes256GcmCipher",
+    "OsslAes128CmSha1_80Cipher",
+    "OsslSrtpProvider",
+    "OsslSupportedAeadAes128Gcm",
+    "OsslSupportedAeadAes256Gcm",
+    "OsslSupportedAes128CmSha1_80"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/rust-crypto/src/dtls.rs",
+   "lang": "rs",
+   "loc": 126,
+   "imports": [],
+   "declares": [
+    "RustCryptoDtlsInstance",
+    "RustCryptoDtlsProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/rust-crypto/src/lib.rs",
+   "lang": "rs",
+   "loc": 40,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/rust-crypto/src/sha1.rs",
+   "lang": "rs",
+   "loc": 36,
+   "imports": [],
+   "declares": [
+    "RustCryptoSha1HmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/rust-crypto/src/sha256.rs",
+   "lang": "rs",
+   "loc": 17,
+   "imports": [],
+   "declares": [
+    "RustCryptoSha256Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/rust-crypto/src/srtp.rs",
+   "lang": "rs",
+   "loc": 328,
+   "imports": [],
+   "declares": [
+    "RustCryptoAeadAes128GcmCipher",
+    "RustCryptoAeadAes256GcmCipher",
+    "RustCryptoAes128CmSha1_80Cipher",
+    "RustCryptoSrtpProvider",
+    "RustCryptoSupportedAeadAes128Gcm",
+    "RustCryptoSupportedAeadAes256Gcm",
+    "RustCryptoSupportedAes128CmSha1_80"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/dimpl_provider/cipher_suite.rs",
+   "lang": "rs",
+   "loc": 443,
+   "imports": [],
+   "declares": [
+    "Aes128GcmSha256",
+    "Aes256GcmSha384",
+    "AesGcm",
+    "Tls13Aes128GcmSha256",
+    "Tls13Aes256GcmSha384",
+    "ZeroizingKey",
+    "stored"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/dimpl_provider/hash.rs",
+   "lang": "rs",
+   "loc": 118,
+   "imports": [],
+   "declares": [
+    "WinCngHashContext",
+    "WinCngHashProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/dimpl_provider/hmac.rs",
+   "lang": "rs",
+   "loc": 105,
+   "imports": [],
+   "declares": [
+    "WinCngHmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/dimpl_provider/kx_group.rs",
+   "lang": "rs",
+   "loc": 319,
+   "imports": [],
+   "declares": [
+    "EcdhKeyExchange",
+    "P256",
+    "P384"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/dimpl_provider/mod.rs",
+   "lang": "rs",
+   "loc": 58,
+   "imports": [],
+   "declares": [
+    "WinCngSecureRandom"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/dimpl_provider/sign.rs",
+   "lang": "rs",
+   "loc": 765,
+   "imports": [],
+   "declares": [
+    "EcdsaSigningKey",
+    "WinCngKeyProvider",
+    "WinCngSignatureVerifier"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/dimpl_provider/x25519.rs",
+   "lang": "rs",
+   "loc": 343,
+   "imports": [],
+   "declares": [
+    "X25519Alg",
+    "X25519KeyExchange",
+    "X25519Kx"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/dtls.rs",
+   "lang": "rs",
+   "loc": 149,
+   "imports": [],
+   "declares": [
+    "WinCryptoDtlsInstance",
+    "WinCryptoDtlsProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/lib.rs",
+   "lang": "rs",
+   "loc": 71,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/sha1.rs",
+   "lang": "rs",
+   "loc": 12,
+   "imports": [],
+   "declares": [
+    "WinCryptoSha1HmacProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/sha256.rs",
+   "lang": "rs",
+   "loc": 12,
+   "imports": [],
+   "declares": [
+    "WinCryptoSha256Provider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/srtp.rs",
+   "lang": "rs",
+   "loc": 202,
+   "imports": [],
+   "declares": [
+    "WinCryptoAeadAes128Gcm",
+    "WinCryptoAeadAes128GcmFactory",
+    "WinCryptoAeadAes256Gcm",
+    "WinCryptoAeadAes256GcmFactory",
+    "WinCryptoAes128CmSha1_80",
+    "WinCryptoAes128CmSha1_80Factory",
+    "WinCryptoSrtpProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/sys/cert.rs",
+   "lang": "rs",
+   "loc": 411,
+   "imports": [],
+   "declares": [
+    "Certificate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/sys/mod.rs",
+   "lang": "rs",
+   "loc": 113,
+   "imports": [],
+   "declares": [
+    "from"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/sys/sha1.rs",
+   "lang": "rs",
+   "loc": 122,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/sys/sha256.rs",
+   "lang": "rs",
+   "loc": 34,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "crypto/wincrypto/src/sys/srtp.rs",
+   "lang": "rs",
+   "loc": 399,
+   "imports": [],
+   "declares": [
+    "SrtpKey"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/chat.rs",
+   "lang": "rs",
+   "loc": 717,
+   "imports": [],
+   "declares": [
+    "Client",
+    "ClientId",
+    "TrackIn",
+    "TrackInEntry",
+    "TrackOut"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/http-post.rs",
+   "lang": "rs",
+   "loc": 152,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/util/mod.rs",
+   "lang": "rs",
+   "loc": 19,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/_internal_test_exports/fuzz.rs",
+   "lang": "rs",
+   "loc": 249,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/_internal_test_exports/mod.rs",
+   "lang": "rs",
+   "loc": 48,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/_internal_test_exports/rng.rs",
+   "lang": "rs",
+   "loc": 55,
+   "imports": [],
+   "declares": [
+    "Rng"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/_internal_test_exports/setup.rs",
+   "lang": "rs",
+   "loc": 67,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/acked_bitrate_estimator.rs",
+   "lang": "rs",
+   "loc": 253,
+   "imports": [],
+   "declares": [
+    "AckedBitrateEstimator",
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/alr_detector/budget.rs",
+   "lang": "rs",
+   "loc": 281,
+   "imports": [],
+   "declares": [
+    "IntervalBudget",
+    "from"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/alr_detector/detector.rs",
+   "lang": "rs",
+   "loc": 391,
+   "imports": [],
+   "declares": [
+    "AlrDetector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/alr_detector/mod.rs",
+   "lang": "rs",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/api.rs",
+   "lang": "rs",
+   "loc": 74,
+   "imports": [],
+   "declares": [
+    "Bwe"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/delay/arrival_group.rs",
+   "lang": "rs",
+   "loc": 437,
+   "imports": [],
+   "declares": [
+    "ArrivalGroup",
+    "ArrivalGroupAccumulator",
+    "InterGroupDelayDelta"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/delay/control.rs",
+   "lang": "rs",
+   "loc": 226,
+   "imports": [],
+   "declares": [
+    "DelayController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/delay/mod.rs",
+   "lang": "rs",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/delay/rate_control.rs",
+   "lang": "rs",
+   "loc": 524,
+   "imports": [],
+   "declares": [
+    "RateControl",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/delay/trendline.rs",
+   "lang": "rs",
+   "loc": 454,
+   "imports": [],
+   "declares": [
+    "Overuse",
+    "Timing",
+    "TrendlineEstimator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/link_capacity_estimator.rs",
+   "lang": "rs",
+   "loc": 181,
+   "imports": [],
+   "declares": [
+    "LinkCapacityEstimator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/loss_controller.rs",
+   "lang": "rs",
+   "loc": 1551,
+   "imports": [],
+   "declares": [
+    "ChannelParameters",
+    "Config",
+    "HoldInfo",
+    "LogNormalDistribution",
+    "LossBasedBweResult",
+    "LossController",
+    "Observation",
+    "PacketBuilder",
+    "PacketResult",
+    "PacketResultsSummary",
+    "PartialObservation"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/macros.rs",
+   "lang": "rs",
+   "loc": 98,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/mod.rs",
+   "lang": "rs",
+   "loc": 494,
+   "imports": [],
+   "declares": [
+    "AckedPacket",
+    "Bwe",
+    "SendSideBandwidthEstimator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/probe/cluster.rs",
+   "lang": "rs",
+   "loc": 452,
+   "imports": [],
+   "declares": [
+    "ProbeClusterConfig",
+    "ProbeClusterState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/probe/control.rs",
+   "lang": "rs",
+   "loc": 1000,
+   "imports": [],
+   "declares": [
+    "Config",
+    "LargeDrop",
+    "LastProbe",
+    "ProbeControl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/probe/estimator.rs",
+   "lang": "rs",
+   "loc": 696,
+   "imports": [],
+   "declares": [
+    "ProbeEstimator",
+    "ProbeEstimatorState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/probe/mod.rs",
+   "lang": "rs",
+   "loc": 7,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/smoother.rs",
+   "lang": "rs",
+   "loc": 96,
+   "imports": [],
+   "declares": [
+    "EstimateSmoother"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/bwe/time.rs",
+   "lang": "rs",
+   "loc": 760,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/change/direct.rs",
+   "lang": "rs",
+   "loc": 434,
+   "imports": [],
+   "declares": [
+    "DirectApi",
+    "provides",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/change/mod.rs",
+   "lang": "rs",
+   "loc": 20,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/change/sdp.rs",
+   "lang": "rs",
+   "loc": 2787,
+   "imports": [],
+   "declares": [
+    "AddMedia",
+    "AsSdpParams",
+    "Changes",
+    "SdpApi",
+    "SdpPendingOffer",
+    "and",
+    "filters",
+    "merges",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/channel.rs",
+   "lang": "rs",
+   "loc": 719,
+   "imports": [],
+   "declares": [
+    "Channel",
+    "ChannelAllocation",
+    "ChannelData",
+    "ChannelHandler",
+    "ChannelId"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/config.rs",
+   "lang": "rs",
+   "loc": 971,
+   "imports": [],
+   "declares": [
+    "BweConfig",
+    "RtcConfig",
+    "RtcpReportIntervals"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/crypto/finger.rs",
+   "lang": "rs",
+   "loc": 89,
+   "imports": [],
+   "declares": [
+    "Fingerprint",
+    "used"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/crypto/mod.rs",
+   "lang": "rs",
+   "loc": 63,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/crypto/srtp.rs",
+   "lang": "rs",
+   "loc": 529,
+   "imports": [],
+   "declares": [
+    "DummySrtpCryptoImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/dtls.rs",
+   "lang": "rs",
+   "loc": 206,
+   "imports": [],
+   "declares": [
+    "Dtls"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/error.rs",
+   "lang": "rs",
+   "loc": 182,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/format/codec.rs",
+   "lang": "rs",
+   "loc": 255,
+   "imports": [],
+   "declares": [
+    "CodecSpec"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/format/codec_config.rs",
+   "lang": "rs",
+   "loc": 1941,
+   "imports": [],
+   "declares": [
+    "CodecConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/format/format_params.rs",
+   "lang": "rs",
+   "loc": 383,
+   "imports": [],
+   "declares": [
+    "FormatParams"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/format/mod.rs",
+   "lang": "rs",
+   "loc": 29,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/format/payload_params.rs",
+   "lang": "rs",
+   "loc": 2015,
+   "imports": [],
+   "declares": [
+    "Case",
+    "PayloadParams"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/io/error.rs",
+   "lang": "rs",
+   "loc": 45,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/io/mod.rs",
+   "lang": "rs",
+   "loc": 182,
+   "imports": [],
+   "declares": [
+    "DatagramRecv",
+    "Receive"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/lib.rs",
+   "lang": "rs",
+   "loc": 2274,
+   "imports": [],
+   "declares": [
+    "Rtc",
+    "SendAddr",
+    "and",
+    "enum",
+    "of",
+    "returns",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media/event.rs",
+   "lang": "rs",
+   "loc": 372,
+   "imports": [],
+   "declares": [
+    "AppSpecificFeedback",
+    "KeyframeRequest",
+    "MediaAdded",
+    "MediaChanged",
+    "MediaData",
+    "SenderFeedback",
+    "Simulcast",
+    "SimulcastLayer",
+    "SimulcastLayerBuilder",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media/mod.rs",
+   "lang": "rs",
+   "loc": 870,
+   "imports": [],
+   "declares": [
+    "Media",
+    "PayloaderEntry",
+    "ToPayload"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media/tele.rs",
+   "lang": "rs",
+   "loc": 194,
+   "imports": [],
+   "declares": [
+    "TelephonePackets"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media/writer.rs",
+   "lang": "rs",
+   "loc": 387,
+   "imports": [],
+   "declares": [
+    "Writer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/pacer/control.rs",
+   "lang": "rs",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "PacerControl",
+    "PacingResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/pacer/leaky.rs",
+   "lang": "rs",
+   "loc": 1477,
+   "imports": [],
+   "declares": [
+    "Inner",
+    "LeakyBucketPacer",
+    "Queue",
+    "QueuedPacket",
+    "RealisticTestConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/pacer/mod.rs",
+   "lang": "rs",
+   "loc": 161,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/pacer/null.rs",
+   "lang": "rs",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "NullPacer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/pacer/queue.rs",
+   "lang": "rs",
+   "loc": 108,
+   "imports": [],
+   "declares": [
+    "PaddingRequest",
+    "QueueSnapshot",
+    "QueueState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/av1.rs",
+   "lang": "rs",
+   "loc": 1278,
+   "imports": [],
+   "declares": [
+    "Av1CodecExtra",
+    "Av1Depacketizer",
+    "Av1Packetizer",
+    "Obu",
+    "Packet",
+    "computes",
+    "holds",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/buffer_rx.rs",
+   "lang": "rs",
+   "loc": 2073,
+   "imports": [],
+   "declares": [
+    "Depacketized",
+    "DepacketizingBuffer",
+    "Entry",
+    "LayerDepack",
+    "RtpMeta",
+    "Start",
+    "TestDepack"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/comfort_noise.rs",
+   "lang": "rs",
+   "loc": 96,
+   "imports": [],
+   "declares": [
+    "ComfortNoiseDepacketizer",
+    "ComfortNoisePacketizer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/contiguity.rs",
+   "lang": "rs",
+   "loc": 113,
+   "imports": [],
+   "declares": [
+    "FrameContiguityState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/contiguity_vp8.rs",
+   "lang": "rs",
+   "loc": 186,
+   "imports": [],
+   "declares": [
+    "Vp8Contiguity"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/contiguity_vp9.rs",
+   "lang": "rs",
+   "loc": 177,
+   "imports": [],
+   "declares": [
+    "Vp9Contiguity"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/error.rs",
+   "lang": "rs",
+   "loc": 58,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/g7xx.rs",
+   "lang": "rs",
+   "loc": 172,
+   "imports": [],
+   "declares": [
+    "G711Depacketizer",
+    "G7xxPacketizer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/h264.rs",
+   "lang": "rs",
+   "loc": 927,
+   "imports": [],
+   "declares": [
+    "H264CodecExtra",
+    "H264Depacketizer",
+    "H264Packetizer",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/h264_profile.rs",
+   "lang": "rs",
+   "loc": 374,
+   "imports": [],
+   "declares": [
+    "Case",
+    "H264ProfileLevel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/h265.rs",
+   "lang": "rs",
+   "loc": 5203,
+   "imports": [],
+   "declares": [
+    "H265AggregationPacket",
+    "H265AggregationUnit",
+    "H265AggregationUnitFirst",
+    "H265CodecExtra",
+    "H265Depacketizer",
+    "H265FragmentationUnitHeader",
+    "H265FragmentationUnitPacket",
+    "H265NALUHeader",
+    "H265PACIPacket",
+    "H265Packetizer",
+    "H265SingleNALUnitPacket",
+    "H265TSCI",
+    "TestType",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/h265_profile.rs",
+   "lang": "rs",
+   "loc": 374,
+   "imports": [],
+   "declares": [
+    "H265ProfileTierLevel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/h266.rs",
+   "lang": "rs",
+   "loc": 2580,
+   "imports": [],
+   "declares": [
+    "H266CodecExtra",
+    "H266Depacketizer",
+    "H266FragmentationUnitHeader",
+    "H266NALUHeader",
+    "H266Packetizer",
+    "TestType"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/h266_profile.rs",
+   "lang": "rs",
+   "loc": 405,
+   "imports": [],
+   "declares": [
+    "H266ProfileTierLevel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/mod.rs",
+   "lang": "rs",
+   "loc": 631,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/null.rs",
+   "lang": "rs",
+   "loc": 43,
+   "imports": [],
+   "declares": [
+    "NullDepacketizer",
+    "NullPacketizer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/opus.rs",
+   "lang": "rs",
+   "loc": 157,
+   "imports": [],
+   "declares": [
+    "OpusDepacketizer",
+    "OpusPacketizer",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/payload.rs",
+   "lang": "rs",
+   "loc": 199,
+   "imports": [],
+   "declares": [
+    "OutgoingPacket",
+    "Payloader",
+    "RedSink"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/red.rs",
+   "lang": "rs",
+   "loc": 599,
+   "imports": [],
+   "declares": [
+    "Hdr",
+    "RedBlock",
+    "RedDecoder",
+    "RedEncoder",
+    "RedSender",
+    "RedundantBlock"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/tele.rs",
+   "lang": "rs",
+   "loc": 386,
+   "imports": [],
+   "declares": [
+    "TelephoneEvent",
+    "TelephoneEventDepacketizer",
+    "TelephoneEventPacketizer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/vp8.rs",
+   "lang": "rs",
+   "loc": 1264,
+   "imports": [],
+   "declares": [
+    "Vp8CodecExtra",
+    "Vp8Depacketizer",
+    "Vp8Descriptor",
+    "Vp8Field",
+    "Vp8Packetizer",
+    "Vp8Patch",
+    "Vp8PatchBuilder",
+    "Vp8PictureId",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/packet/vp9.rs",
+   "lang": "rs",
+   "loc": 1583,
+   "imports": [],
+   "declares": [
+    "Vp9CodecExtra",
+    "Vp9Depacketizer",
+    "Vp9Packetizer",
+    "works"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/dir.rs",
+   "lang": "rs",
+   "loc": 85,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/error.rs",
+   "lang": "rs",
+   "loc": 49,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/ext.rs",
+   "lang": "rs",
+   "loc": 1614,
+   "imports": [],
+   "declares": [
+    "AbsCaptureTime",
+    "ExtensionMap",
+    "ExtensionValues",
+    "IdHasher",
+    "MapEntry",
+    "MySpecialType",
+    "SdpUnknownUri",
+    "UserExtensionValues",
+    "VideoTiming"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/header.rs",
+   "lang": "rs",
+   "loc": 932,
+   "imports": [],
+   "declares": [
+    "RtpHeader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/id.rs",
+   "lang": "rs",
+   "loc": 374,
+   "imports": [],
+   "declares": [
+    "Mid",
+    "MidRid",
+    "Pt",
+    "Rid",
+    "SeqNo",
+    "SessionId",
+    "Ssrc",
+    "TwccClusterId",
+    "TwccSeq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/mod.rs",
+   "lang": "rs",
+   "loc": 34,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/mtime.rs",
+   "lang": "rs",
+   "loc": 450,
+   "imports": [],
+   "declares": [
+    "Frequency",
+    "MediaTime"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/bb.rs",
+   "lang": "rs",
+   "loc": 62,
+   "imports": [],
+   "declares": [
+    "Goodbye"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/fir.rs",
+   "lang": "rs",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "Fir",
+    "FirEntry"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/fmt.rs",
+   "lang": "rs",
+   "loc": 132,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/header.rs",
+   "lang": "rs",
+   "loc": 198,
+   "imports": [],
+   "declares": [
+    "RtcpHeader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/list.rs",
+   "lang": "rs",
+   "loc": 252,
+   "imports": [],
+   "declares": [
+    "Iter",
+    "IterOwned",
+    "ReportList"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/mod.rs",
+   "lang": "rs",
+   "loc": 726,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/nack.rs",
+   "lang": "rs",
+   "loc": 156,
+   "imports": [],
+   "declares": [
+    "Nack",
+    "NackEntry",
+    "NackEntryIterator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/pli.rs",
+   "lang": "rs",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "Pli"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/psfbapp.rs",
+   "lang": "rs",
+   "loc": 167,
+   "imports": [],
+   "declares": [
+    "AppSpecificFeedback"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/remb.rs",
+   "lang": "rs",
+   "loc": 310,
+   "imports": [],
+   "declares": [
+    "Remb"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/rr.rs",
+   "lang": "rs",
+   "loc": 133,
+   "imports": [],
+   "declares": [
+    "ReceiverReport",
+    "ReceptionReport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/rtcpfb.rs",
+   "lang": "rs",
+   "loc": 175,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/sdes.rs",
+   "lang": "rs",
+   "loc": 325,
+   "imports": [],
+   "declares": [
+    "Descriptions",
+    "Sdes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/sr.rs",
+   "lang": "rs",
+   "loc": 150,
+   "imports": [],
+   "declares": [
+    "SenderInfo",
+    "SenderReport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/twcc.rs",
+   "lang": "rs",
+   "loc": 2443,
+   "imports": [],
+   "declares": [
+    "Receipt",
+    "ReceiveWindow",
+    "Twcc",
+    "TwccIter",
+    "TwccPacketId",
+    "TwccRecvRegister",
+    "TwccRecvReport",
+    "TwccSendRecord",
+    "TwccSendRecordsIter",
+    "TwccSendRegister"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/rtcp/xr.rs",
+   "lang": "rs",
+   "loc": 285,
+   "imports": [],
+   "declares": [
+    "Dlrr",
+    "DlrrItem",
+    "ExtendedReport",
+    "Rrtr"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/srtp.rs",
+   "lang": "rs",
+   "loc": 1543,
+   "imports": [],
+   "declares": [
+    "SrtpContext",
+    "SrtpKey"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp/vla.rs",
+   "lang": "rs",
+   "loc": 1165,
+   "imports": [],
+   "declares": [
+    "ResolutionAndFramerate",
+    "Serializer",
+    "SimulcastStreamAllocation",
+    "SpatialLayerAllocation",
+    "TemporalLayerAllocation",
+    "VideoLayersAllocation"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/sctp/dcep.rs",
+   "lang": "rs",
+   "loc": 122,
+   "imports": [],
+   "declares": [
+    "DcepAck",
+    "DcepOpen"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/sctp/error.rs",
+   "lang": "rs",
+   "loc": 55,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/sctp/mod.rs",
+   "lang": "rs",
+   "loc": 1762,
+   "imports": [],
+   "declares": [
+    "ChannelConfig",
+    "RtcSctp",
+    "StreamEntry"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/sctp/snap.rs",
+   "lang": "rs",
+   "loc": 170,
+   "imports": [],
+   "declares": [
+    "SctpInitData"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/sdp/data.rs",
+   "lang": "rs",
+   "loc": 4074,
+   "imports": [],
+   "declares": [
+    "Bandwidth",
+    "FingerprintFmt",
+    "MediaLine",
+    "Msid",
+    "RestrictionId",
+    "RtpMap",
+    "Sdp",
+    "Session",
+    "Simulcast",
+    "SimulcastGroups",
+    "SimulcastLayer",
+    "SsrcInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/sdp/error.rs",
+   "lang": "rs",
+   "loc": 21,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/sdp/mod.rs",
+   "lang": "rs",
+   "loc": 202,
+   "imports": [],
+   "declares": [
+    "Data",
+    "SdpAnswer",
+    "SdpOffer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/sdp/parser.rs",
+   "lang": "rs",
+   "loc": 1859,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/session.rs",
+   "lang": "rs",
+   "loc": 1562,
+   "imports": [],
+   "declares": [
+    "LastRrtr",
+    "PacketReceipt",
+    "Session",
+    "UnRed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/stats.rs",
+   "lang": "rs",
+   "loc": 337,
+   "imports": [],
+   "declares": [
+    "CandidatePairStats",
+    "CandidateStats",
+    "MediaEgressStats",
+    "MediaIngressStats",
+    "PeerStats",
+    "RemoteEgressStats",
+    "RemoteIngressStats",
+    "Stats",
+    "StatsSnapshot"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/mod.rs",
+   "lang": "rs",
+   "loc": 780,
+   "imports": [],
+   "declares": [
+    "RtpPacket",
+    "RxLookup",
+    "StreamPaused",
+    "StreamTimeoutConfig",
+    "Streams"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/receive.rs",
+   "lang": "rs",
+   "loc": 1291,
+   "imports": [],
+   "declares": [
+    "LastSenderInfo",
+    "RegisterUpdateReceipt",
+    "StreamRx",
+    "StreamRxStats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/register.rs",
+   "lang": "rs",
+   "loc": 471,
+   "imports": [],
+   "declares": [
+    "ReceiverRegister",
+    "TimePoint",
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/register_nack.rs",
+   "lang": "rs",
+   "loc": 929,
+   "imports": [],
+   "declares": [
+    "NackIterator",
+    "NackRegister",
+    "PacketStatus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/rtx_cache.rs",
+   "lang": "rs",
+   "loc": 192,
+   "imports": [],
+   "declares": [
+    "RtxCache"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/rtx_cache_buf.rs",
+   "lang": "rs",
+   "loc": 386,
+   "imports": [],
+   "declares": [
+    "Entry",
+    "EvictingBuffer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/send.rs",
+   "lang": "rs",
+   "loc": 1518,
+   "imports": [],
+   "declares": [
+    "NextPacket",
+    "Resend",
+    "RtpWrite",
+    "StreamTx"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/send_queue.rs",
+   "lang": "rs",
+   "loc": 346,
+   "imports": [],
+   "declares": [
+    "SendQueue",
+    "TotalQueue"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/streams/send_stats.rs",
+   "lang": "rs",
+   "loc": 190,
+   "imports": [],
+   "declares": [
+    "StreamTxStats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/util/average.rs",
+   "lang": "rs",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "MovingAverage"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/util/bit_pattern.rs",
+   "lang": "rs",
+   "loc": 107,
+   "imports": [],
+   "declares": [
+    "BitPattern"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/util/mod.rs",
+   "lang": "rs",
+   "loc": 87,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/util/time_tricks.rs",
+   "lang": "rs",
+   "loc": 210,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/util/value_history.rs",
+   "lang": "rs",
+   "loc": 109,
+   "imports": [],
+   "declares": [
+    "ValueHistory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/abs-capture-time.rs",
+   "lang": "rs",
+   "loc": 142,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/api-errors.rs",
+   "lang": "rs",
+   "loc": 263,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/app-specific-feedback.rs",
+   "lang": "rs",
+   "loc": 213,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/audio-inactive-probe.rs",
+   "lang": "rs",
+   "loc": 88,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bidirectional.rs",
+   "lang": "rs",
+   "loc": 98,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/alr.rs",
+   "lang": "rs",
+   "loc": 236,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/changing.rs",
+   "lang": "rs",
+   "loc": 106,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/common.rs",
+   "lang": "rs",
+   "loc": 330,
+   "imports": [],
+   "declares": [
+    "BweTestContext"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/delay.rs",
+   "lang": "rs",
+   "loc": 103,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/estimate.rs",
+   "lang": "rs",
+   "loc": 167,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/loss.rs",
+   "lang": "rs",
+   "loc": 119,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/main.rs",
+   "lang": "rs",
+   "loc": 14,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/probes.rs",
+   "lang": "rs",
+   "loc": 141,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/recovery.rs",
+   "lang": "rs",
+   "loc": 190,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/bwe/simple.rs",
+   "lang": "rs",
+   "loc": 142,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/change-ssrc-reset-receive.rs",
+   "lang": "rs",
+   "loc": 430,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/comfort-noise.rs",
+   "lang": "rs",
+   "loc": 354,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/common.rs",
+   "lang": "rs",
+   "loc": 680,
+   "imports": [],
+   "declares": [
+    "PendingPacket",
+    "StrictMtuGuard",
+    "TestRtc"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/config-validation.rs",
+   "lang": "rs",
+   "loc": 579,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/contiguous.rs",
+   "lang": "rs",
+   "loc": 246,
+   "imports": [],
+   "declares": [
+    "Server"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/crypto-compliance.rs",
+   "lang": "rs",
+   "loc": 523,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/data-channel-direct.rs",
+   "lang": "rs",
+   "loc": 128,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/data-channel.rs",
+   "lang": "rs",
+   "loc": 803,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/dlrr.rs",
+   "lang": "rs",
+   "loc": 151,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/drv_input.rs",
+   "lang": "rs",
+   "loc": 82,
+   "imports": [],
+   "declares": [
+    "MidMapInput",
+    "TimeFacts",
+    "TrackFacts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/dtls-close.rs",
+   "lang": "rs",
+   "loc": 186,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/dtls-retransmit.rs",
+   "lang": "rs",
+   "loc": 333,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/dtls-security.rs",
+   "lang": "rs",
+   "loc": 197,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/flappy-ice-state.rs",
+   "lang": "rs",
+   "loc": 59,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/g722.rs",
+   "lang": "rs",
+   "loc": 419,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/handshake-direct.rs",
+   "lang": "rs",
+   "loc": 899,
+   "imports": [],
+   "declares": [
+    "PcapPacket",
+    "RtcLoopIo",
+    "TimingReport",
+    "adds"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/ice-candidates.rs",
+   "lang": "rs",
+   "loc": 576,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/ice-lite-connectivity.rs",
+   "lang": "rs",
+   "loc": 56,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/ice-remote-binding-keepalive.rs",
+   "lang": "rs",
+   "loc": 82,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/ice-restart.rs",
+   "lang": "rs",
+   "loc": 88,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/idle-rtc.rs",
+   "lang": "rs",
+   "loc": 56,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/keyframe-requests.rs",
+   "lang": "rs",
+   "loc": 208,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/keyframes.rs",
+   "lang": "rs",
+   "loc": 584,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/loss.rs",
+   "lang": "rs",
+   "loc": 179,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/malformed-packet-injection.rs",
+   "lang": "rs",
+   "loc": 242,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/mediatime-backwards.rs",
+   "lang": "rs",
+   "loc": 205,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/mtu-compliance.rs",
+   "lang": "rs",
+   "loc": 110,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/nack.rs",
+   "lang": "rs",
+   "loc": 586,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/network-conditions.rs",
+   "lang": "rs",
+   "loc": 395,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/no-local-media-added.rs",
+   "lang": "rs",
+   "loc": 93,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/no-pre-ice-feedback.rs",
+   "lang": "rs",
+   "loc": 65,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/partial-init.rs",
+   "lang": "rs",
+   "loc": 19,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/pii.rs",
+   "lang": "rs",
+   "loc": 174,
+   "imports": [],
+   "declares": [
+    "AssertNoIpLayer",
+    "StringVisitor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/pli-feedback.rs",
+   "lang": "rs",
+   "loc": 65,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/red.rs",
+   "lang": "rs",
+   "loc": 761,
+   "imports": [],
+   "declares": [
+    "RawRed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/remb.rs",
+   "lang": "rs",
+   "loc": 79,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/remove-media-while-pacer-queued.rs",
+   "lang": "rs",
+   "loc": 86,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/repeated.rs",
+   "lang": "rs",
+   "loc": 106,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtp-direct-csrc.rs",
+   "lang": "rs",
+   "loc": 273,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtp-direct-mid-rid.rs",
+   "lang": "rs",
+   "loc": 115,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtp-direct-mid.rs",
+   "lang": "rs",
+   "loc": 111,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtp-direct-reset-ssrc.rs",
+   "lang": "rs",
+   "loc": 313,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtp-direct-ssrc.rs",
+   "lang": "rs",
+   "loc": 353,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtp-direct-with-roc.rs",
+   "lang": "rs",
+   "loc": 124,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtp-sequence.rs",
+   "lang": "rs",
+   "loc": 546,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtp_to_frame.rs",
+   "lang": "rs",
+   "loc": 1049,
+   "imports": [],
+   "declares": [
+    "VideoTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtx-cache-0.rs",
+   "lang": "rs",
+   "loc": 118,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/sdp-m-recycle.rs",
+   "lang": "rs",
+   "loc": 534,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/sdp-negotiation.rs",
+   "lang": "rs",
+   "loc": 1605,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/simulcast-rid-mapping.rs",
+   "lang": "rs",
+   "loc": 503,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/srtp-replay-attack.rs",
+   "lang": "rs",
+   "loc": 234,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/ssrc-zero-probe.rs",
+   "lang": "rs",
+   "loc": 465,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/ssrc_zero_feedback.rs",
+   "lang": "rs",
+   "loc": 65,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/stale-network-time-after-pause.rs",
+   "lang": "rs",
+   "loc": 524,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/stats.rs",
+   "lang": "rs",
+   "loc": 226,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/stream-lifecycle.rs",
+   "lang": "rs",
+   "loc": 527,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/tele.rs",
+   "lang": "rs",
+   "loc": 1489,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/twcc.rs",
+   "lang": "rs",
+   "loc": 120,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/unidirectional-r-create-media.rs",
+   "lang": "rs",
+   "loc": 79,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/unidirectional.rs",
+   "lang": "rs",
+   "loc": 87,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/user-rtp-header-extension.rs",
+   "lang": "rs",
+   "loc": 305,
+   "imports": [],
+   "declares": [
+    "MyValue",
+    "MyValueSerializer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/vla.rs",
+   "lang": "rs",
+   "loc": 204,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  }
+ ]
+}

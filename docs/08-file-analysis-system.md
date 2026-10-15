@@ -7,6 +7,8 @@
 | Date | 2026-10-15 |
 | Applies to | `tools/`, `analysis/`, and any automated traversal work |
 
+> **Superseded in part.** The record schema, linking rules, and consumption workflow are now specified in `docs/11-agent-knowledge-base.md`, which wins on any conflict. The executable loop procedure lives in `analysis/GOAL.md`, and the mission anchor lives in `analysis/ANCHOR.md`. This document remains the authority for the overall system design, manifests, and fixtures.
+
 ## 1. Purpose
 
 This document designs the system that traverses the upstream codebase and "thinks on each file". The system produces a complete, machine-checkable analysis corpus. The corpus drives the port: every port decision traces back to a file record. The project owner builds and runs this system; this document fixes its design.

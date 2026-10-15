@@ -1,0 +1,6098 @@
+{
+ "repo": "react-native-nitro-modules",
+ "commit": "156238c64b51ef06893a5617e925c19dd0e24b7b",
+ "generated": "2026-10-15T16:38:19+00:00",
+ "file_count": 360,
+ "total_loc": 41422,
+ "files": [
+  {
+   "path": "apps/benchmark/android/app/src/main/java/com/margelo/nitrobenchmark/MainActivity.kt",
+   "lang": "kt",
+   "loc": 22,
+   "imports": [
+    "com.facebook.react.ReactActivity",
+    "com.facebook.react.ReactActivityDelegate",
+    "com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.fabricEnabled",
+    "com.facebook.react.defaults.DefaultReactActivityDelegate"
+   ],
+   "declares": [
+    "MainActivity"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/android/app/src/main/java/com/margelo/nitrobenchmark/MainApplication.kt",
+   "lang": "kt",
+   "loc": 27,
+   "imports": [
+    "android.app.Application",
+    "com.facebook.react.PackageList",
+    "com.facebook.react.ReactApplication",
+    "com.facebook.react.ReactHost",
+    "com.facebook.react.ReactNativeApplicationEntryPoint.loadReactNative",
+    "com.facebook.react.defaults.DefaultReactHost.getDefaultReactHost",
+    "com.nitroexample.exampleturbomodule.ExampleTurboModulePackage"
+   ],
+   "declares": [
+    "MainApplication"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/android/app/src/main/java/com/nitroexample/exampleturbomodule/ExampleTurboModule.kt",
+   "lang": "kt",
+   "loc": 24,
+   "imports": [
+    "com.facebook.react.bridge.ReactApplicationContext"
+   ],
+   "declares": [
+    "ExampleTurboModuleModule"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/android/app/src/main/java/com/nitroexample/exampleturbomodule/ExampleTurboModulePackage.kt",
+   "lang": "kt",
+   "loc": 29,
+   "imports": [
+    "com.facebook.react.BaseReactPackage",
+    "com.facebook.react.bridge.NativeModule",
+    "com.facebook.react.bridge.ReactApplicationContext",
+    "com.facebook.react.module.model.ReactModuleInfo",
+    "com.facebook.react.module.model.ReactModuleInfoProvider"
+   ],
+   "declares": [
+    "ExampleTurboModulePackage"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/babel.config.js",
+   "lang": "js",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/index.js",
+   "lang": "js",
+   "loc": 9,
+   "imports": [
+    "./app.json",
+    "./src/benchmarks/BenchmarkApp",
+    "react-native"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/ios/Example Turbo Module/MGLExampleTurboModule.h",
+   "lang": "h",
+   "loc": 17,
+   "imports": [],
+   "declares": [
+    "ExampleTurboModule"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/metro.config.js",
+   "lang": "js",
+   "loc": 27,
+   "imports": [
+    "@react-native/metro-config",
+    "node:path"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/BenchmarkApp.tsx",
+   "lang": "tsx",
+   "loc": 161,
+   "imports": [
+    "./index",
+    "react",
+    "react-native"
+   ],
+   "declares": [
+    "BenchmarkApp",
+    "isRunConfiguration",
+    "postJson",
+    "readConfiguration",
+    "run",
+    "waitForInitialFrames"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/batch.ts",
+   "lang": "ts",
+   "loc": 77,
+   "imports": [
+    "./types"
+   ],
+   "declares": [
+    "BenchmarkRuntime",
+    "executeBatch"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/environment.ts",
+   "lang": "ts",
+   "loc": 35,
+   "imports": [
+    "./types",
+    "react-native",
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "assertReleaseBenchmarkEnvironment",
+    "getBenchmarkEnvironment",
+    "reactNativeVersion"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/index.ts",
+   "lang": "ts",
+   "loc": 12,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/iterations.ts",
+   "lang": "ts",
+   "loc": 81,
+   "imports": [],
+   "declares": [
+    "getBenchmarkIterations"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/runner.ts",
+   "lang": "ts",
+   "loc": 61,
+   "imports": [
+    "./batch",
+    "./iterations",
+    "./statistics",
+    "./types"
+   ],
+   "declares": [
+    "runBenchmarkDefinitions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/statistics.ts",
+   "lang": "ts",
+   "loc": 13,
+   "imports": [],
+   "declares": [
+    "median",
+    "medianAbsoluteDeviation"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/suite.ts",
+   "lang": "ts",
+   "loc": 504,
+   "imports": [
+    "../turbo-module/ExampleTurboModule",
+    "./types",
+    "react-native",
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "addNumbersChecksum",
+    "assertNumber",
+    "collectJavaGarbage",
+    "createArrayBenchmark",
+    "createBenchmarkSuite",
+    "createBufferBenchmark",
+    "createObjectBenchmarks",
+    "repeatedSequenceSum",
+    "sumFromOne",
+    "sumFromZero",
+    "variantChecksum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/benchmarks/types.ts",
+   "lang": "ts",
+   "loc": 101,
+   "imports": [],
+   "declares": [
+    "AsyncBenchmarkDefinition",
+    "BenchmarkDefinitionBase",
+    "BenchmarkMetric",
+    "BenchmarkRunConfiguration",
+    "BenchmarkRunEnvironment",
+    "BenchmarkRunResult",
+    "BenchmarkRunnerOptions",
+    "SyncBenchmarkDefinition"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/globals.d.ts",
+   "lang": "ts",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/turbo-module/ExampleTurboModule.ts",
+   "lang": "ts",
+   "loc": 3,
+   "imports": [
+    "./NativeExampleTurboModule"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/benchmark/src/turbo-module/NativeExampleTurboModule.ts",
+   "lang": "ts",
+   "loc": 9,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [
+    "Spec"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/array-buffers.harness.ts",
+   "lang": "ts",
+   "loc": 362,
+   "imports": [
+    "./utils/fixtures",
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "Object",
+    "bytesAt",
+    "createCountingBuffer",
+    "fillTestPattern",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/arrays.harness.ts",
+   "lang": "ts",
+   "loc": 425,
+   "imports": [
+    "./utils/fixtures",
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "element",
+    "expect",
+    "instead",
+    "sampleBytes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/callbacks.harness.ts",
+   "lang": "ts",
+   "loc": 460,
+   "imports": [
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness"
+   ],
+   "declares": [
+    "escapeRegExp",
+    "exactly",
+    "name",
+    "throws",
+    "with",
+    "withTimeout"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/cpp-only.harness.ts",
+   "lang": "ts",
+   "loc": 410,
+   "imports": [
+    "./utils/fixtures",
+    "./utils/helpers",
+    "react-native-harness",
+    "react-native-nitro-modules",
+    "react-native-nitro-test",
+    "react-native-nitro-test-external"
+   ],
+   "declares": [
+    "Object",
+    "WithRawJsiFunc"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/errors.harness.ts",
+   "lang": "ts",
+   "loc": 150,
+   "imports": [
+    "./utils/testObjects",
+    "react-native-harness"
+   ],
+   "declares": [
+    "escapeRegExp",
+    "exactly",
+    "firstLine",
+    "name",
+    "nativeErrorMessage",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/external.harness.ts",
+   "lang": "ts",
+   "loc": 248,
+   "imports": [
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-modules",
+    "react-native-nitro-test-external"
+   ],
+   "declares": [
+    "every",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/hybrid-objects.harness.ts",
+   "lang": "ts",
+   "loc": 380,
+   "imports": [
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "dropped",
+    "every",
+    "findPropertyDescriptor",
+    "findRootPrototype",
+    "getEnumerableKeys",
+    "in",
+    "is",
+    "object",
+    "while"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/inheritance.harness.ts",
+   "lang": "ts",
+   "loc": 225,
+   "imports": [
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-modules",
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "getPrototypeTypes",
+    "is",
+    "isSamePrototype"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/maps.harness.ts",
+   "lang": "ts",
+   "loc": 418,
+   "imports": [
+    "./utils/fixtures",
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "ArrayBuffer",
+    "contains",
+    "createKeys",
+    "seedPrimitives",
+    "value",
+    "values"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/memory.harness.ts",
+   "lang": "ts",
+   "loc": 175,
+   "imports": [
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "getHermesExternalMemorySize",
+    "getHermesInternal",
+    "is",
+    "yieldToEventLoop"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/nitro-modules.harness.ts",
+   "lang": "ts",
+   "loc": 399,
+   "imports": [
+    "./utils/helpers",
+    "./utils/testObjects",
+    "nitro-core",
+    "react-native",
+    "react-native-harness",
+    "react-native-nitro-modules",
+    "react-native-nitro-modules/package.json",
+    "react-native-nitro-test",
+    "react-native-nitro-test-external"
+   ],
+   "declares": [
+    "getReactNativeOSVersion",
+    "is",
+    "named"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/nitro.views.harness.tsx",
+   "lang": "tsx",
+   "loc": 923,
+   "imports": [
+    "@react-native-harness/ui",
+    "react",
+    "react-native",
+    "react-native-harness",
+    "react-native-nitro-modules",
+    "react-native-nitro-test",
+    "upng-js"
+   ],
+   "declares": [
+    "Deferred",
+    "ImageSize",
+    "PixelCoverage",
+    "ViewCapture",
+    "captureView",
+    "deferred",
+    "expectBlue",
+    "expectRed",
+    "expectRenderedSize",
+    "getPixelCoverage",
+    "getPngSize",
+    "waitForRecyclableViewRemoval"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/optionals.harness.ts",
+   "lang": "ts",
+   "loc": 406,
+   "imports": [
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "and",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/primitives.harness.ts",
+   "lang": "ts",
+   "loc": 525,
+   "imports": [
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/promises.harness.ts",
+   "lang": "ts",
+   "loc": 349,
+   "imports": [
+    "./utils/fixtures",
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "delay",
+    "escapeRegExp",
+    "exactNativeMessage",
+    "fibonacci",
+    "name",
+    "nativeErrorMessage",
+    "rejectionMessage",
+    "settledWithin",
+    "withTimeout"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/setup/setupAfterEnv.ts",
+   "lang": "ts",
+   "loc": 7,
+   "imports": [
+    "react-native-harness"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/stress.harness.ts",
+   "lang": "ts",
+   "loc": 24,
+   "imports": [
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/structs.harness.ts",
+   "lang": "ts",
+   "loc": 480,
+   "imports": [
+    "./utils/fixtures",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "with",
+    "withoutKey"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/utils/fixtures.ts",
+   "lang": "ts",
+   "loc": 131,
+   "imports": [
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "sumUpAllPassengers"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/utils/helpers.ts",
+   "lang": "ts",
+   "loc": 38,
+   "imports": [
+    "react-native-harness",
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "Deferred",
+    "debugOnly",
+    "deferred",
+    "itIf"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/utils/testObjects.ts",
+   "lang": "ts",
+   "loc": 67,
+   "imports": [
+    "react-native",
+    "react-native-harness",
+    "react-native-nitro-modules",
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "describeEachTestObject",
+    "isKotlin",
+    "isSwift"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/__tests__/variants.harness.ts",
+   "lang": "ts",
+   "loc": 626,
+   "imports": [
+    "./utils/fixtures",
+    "./utils/helpers",
+    "./utils/testObjects",
+    "react-native-harness",
+    "react-native-nitro-modules",
+    "react-native-nitro-test"
+   ],
+   "declares": [
+    "Object",
+    "matching",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/android/app/src/main/java/com/nitroexample/MainActivity.kt",
+   "lang": "kt",
+   "loc": 27,
+   "imports": [
+    "android.os.Bundle",
+    "com.facebook.react.ReactActivity",
+    "com.facebook.react.ReactActivityDelegate",
+    "com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.fabricEnabled",
+    "com.facebook.react.defaults.DefaultReactActivityDelegate"
+   ],
+   "declares": [
+    "MainActivity"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/android/app/src/main/java/com/nitroexample/MainApplication.kt",
+   "lang": "kt",
+   "loc": 53,
+   "imports": [
+    "android.app.Application",
+    "com.facebook.react.PackageList",
+    "com.facebook.react.ReactApplication",
+    "com.facebook.react.ReactHost",
+    "com.facebook.react.ReactNativeApplicationEntryPoint.loadReactNative",
+    "com.facebook.react.ReactPackage",
+    "com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.load",
+    "com.facebook.react.defaults.DefaultReactHost.getDefaultReactHost",
+    "com.facebook.react.internal.featureflags.ReactNativeFeatureFlags",
+    "com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsOverrides_RNOSS_Stable_Android",
+    "com.facebook.react.internal.featureflags.ReactNativeFeatureFlagsProvider"
+   ],
+   "declares": [
+    "MainApplication"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/babel.config.js",
+   "lang": "js",
+   "loc": 17,
+   "imports": [
+    "../package.json",
+    "path"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/index.js",
+   "lang": "js",
+   "loc": 5,
+   "imports": [
+    "./app.json",
+    "./src/App",
+    "react-native"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/metro.config.js",
+   "lang": "js",
+   "loc": 62,
+   "imports": [
+    "../../package.json",
+    "@react-native/metro-config",
+    "path"
+   ],
+   "declares": [
+    "escapeRegExp"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/react-native.config.js",
+   "lang": "js",
+   "loc": 18,
+   "imports": [
+    "../package.json",
+    "path"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/App.tsx",
+   "lang": "tsx",
+   "loc": 73,
+   "imports": [
+    "./img/dna.png",
+    "./img/map.png",
+    "./img/terminal.webp",
+    "./screens/EvalScreen",
+    "./screens/TestsScreen",
+    "./screens/ViewScreen",
+    "./useColors",
+    "@react-navigation/bottom-tabs",
+    "@react-navigation/native",
+    "react",
+    "react-native"
+   ],
+   "declares": [
+    "App"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/components/KeyboardDismissBackground.tsx",
+   "lang": "tsx",
+   "loc": 5,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [
+    "KeyboardDismissBackground"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/components/TestCase.tsx",
+   "lang": "tsx",
+   "loc": 103,
+   "imports": [
+    "../harness/inAppHarness",
+    "../useColors",
+    "react-native"
+   ],
+   "declares": [
+    "TestCase",
+    "TestCaseProps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/globals.d.ts",
+   "lang": "ts",
+   "loc": 19,
+   "imports": [],
+   "declares": [
+    "MetroRequireContext",
+    "NodeRequire"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/harness/inAppHarness.ts",
+   "lang": "ts",
+   "loc": 186,
+   "imports": [
+    "react-native-harness"
+   ],
+   "declares": [
+    "InAppTest",
+    "InAppTestFile",
+    "InAppTestResult",
+    "collectTests",
+    "errorToString",
+    "flattenTests",
+    "hasHooks",
+    "runTest",
+    "withTimeout"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/harness/polyfills.ts",
+   "lang": "ts",
+   "loc": 18,
+   "imports": [
+    "event-target-shim"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/screens/EvalScreen.tsx",
+   "lang": "tsx",
+   "loc": 233,
+   "imports": [
+    "../components/KeyboardDismissBackground",
+    "../useColors",
+    "../utils",
+    "react",
+    "react-native",
+    "react-native-nitro-modules",
+    "react-native-safe-area-context"
+   ],
+   "declares": [
+    "EvalScreen"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/screens/TestsScreen.tsx",
+   "lang": "tsx",
+   "loc": 294,
+   "imports": [
+    "../components/KeyboardDismissBackground",
+    "../components/TestCase",
+    "../harness/inAppHarness",
+    "../useColors",
+    "@react-native-segmented-control/segmented-control",
+    "react",
+    "react-native",
+    "react-native-nitro-modules",
+    "react-native-safe-area-context"
+   ],
+   "declares": [
+    "TestsScreen",
+    "getState",
+    "matchesFilter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/screens/ViewScreen.tsx",
+   "lang": "tsx",
+   "loc": 237,
+   "imports": [
+    "../useColors",
+    "@react-navigation/native",
+    "react",
+    "react-native",
+    "react-native-nitro-modules",
+    "react-native-nitro-test",
+    "react-native-safe-area-context"
+   ],
+   "declares": [
+    "ViewScreen",
+    "ViewScreenImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/useColors.ts",
+   "lang": "ts",
+   "loc": 51,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [
+    "useColors"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "apps/example/src/utils.ts",
+   "lang": "ts",
+   "loc": 105,
+   "imports": [
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "HybridObject",
+    "Object",
+    "findPrototypeWhere",
+    "is",
+    "isHybridObjectSubclass",
+    "isNativeFunction",
+    "stringify"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/docusaurus.config.ts",
+   "lang": "ts",
+   "loc": 421,
+   "imports": [
+    "./src/plugins/enforce-single-react-instance",
+    "./src/plugins/generate-og-images",
+    "@docusaurus/plugin-sitemap",
+    "@docusaurus/preset-classic",
+    "@docusaurus/types",
+    "node:child_process",
+    "node:fs",
+    "node:path",
+    "prism-react-renderer"
+   ],
+   "declares": [
+    "getGitLastmodDate",
+    "getSitemapSourcePath"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/sidebars.ts",
+   "lang": "ts",
+   "loc": 89,
+   "imports": [
+    "@docusaurus/plugin-content-docs"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/clientModules/pageSwitchFadeAnimation.ts",
+   "lang": "ts",
+   "loc": 59,
+   "imports": [
+    "@docusaurus/types"
+   ],
+   "declares": [
+    "attr",
+    "getDocsMain",
+    "runFadeInAnimation",
+    "scrollIntoView"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/components/AppsUsingNitroShowcase/index.tsx",
+   "lang": "tsx",
+   "loc": 290,
+   "imports": [
+    "./styles.module.css",
+    "react"
+   ],
+   "declares": [
+    "AppCard",
+    "AppIcon",
+    "AppsUsingNitroShowcase",
+    "FeaturedAppCard"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/components/HomepageFeatures/index.tsx",
+   "lang": "tsx",
+   "loc": 76,
+   "imports": [
+    "./styles.module.css",
+    "@site/static/img/dna.png",
+    "@site/static/img/lightning-bolt.png",
+    "@site/static/img/spring.png",
+    "@theme/Heading",
+    "clsx",
+    "react"
+   ],
+   "declares": [
+    "Feature",
+    "HomepageFeatures"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/pages/index.tsx",
+   "lang": "tsx",
+   "loc": 54,
+   "imports": [
+    "./index.module.css",
+    "@docusaurus/Link",
+    "@docusaurus/useBaseUrl",
+    "@docusaurus/useDocusaurusContext",
+    "@site/src/components/HomepageFeatures",
+    "@site/static/img/nos.png",
+    "@theme/Layout",
+    "@theme/ThemedImage",
+    "clsx",
+    "react"
+   ],
+   "declares": [
+    "Home",
+    "HomepageHeader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/plugins/enforce-single-react-instance.ts",
+   "lang": "ts",
+   "loc": 227,
+   "imports": [
+    "@docusaurus/types",
+    "node:fs",
+    "node:module",
+    "node:path"
+   ],
+   "declares": [
+    "ExpectedReactVersions",
+    "PackageJson",
+    "ReactInstall",
+    "ResolvedPackage",
+    "createReactAliases",
+    "dependencyVersion",
+    "enforceSingleReactInstance",
+    "inspectInstallRoot",
+    "installedPackage",
+    "packageExportSubpaths",
+    "readPackageJson",
+    "resolvePackageExport",
+    "resolveReactInstall"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/plugins/generate-og-images/NitroOgCard.tsx",
+   "lang": "tsx",
+   "loc": 154,
+   "imports": [
+    "react"
+   ],
+   "declares": [
+    "Header",
+    "HeaderProps",
+    "NitroOgCard",
+    "NitroOgCardProps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/plugins/generate-og-images/index.ts",
+   "lang": "ts",
+   "loc": 66,
+   "imports": [
+    "@docusaurus/plugin-content-docs",
+    "@docusaurus/types",
+    "esbuild-register/dist/node",
+    "url"
+   ],
+   "declares": [
+    "Options",
+    "getAllDocsRoutes",
+    "getDocsPlugin",
+    "plugin"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/plugins/generate-og-images/plugin.tsx",
+   "lang": "tsx",
+   "loc": 149,
+   "imports": [
+    "./NitroOgCard",
+    "@docusaurus/plugin-content-docs",
+    "cheerio",
+    "fs/promises",
+    "path",
+    "react",
+    "satori",
+    "sharp"
+   ],
+   "declares": [
+    "CardConfig",
+    "MetaTag",
+    "Options",
+    "RenderProps",
+    "fileExists",
+    "loadFont",
+    "renderCard",
+    "replaceMetaTags",
+    "runPlugin",
+    "svgToPng"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "docs/src/theme/DocItem/TOC/Desktop/index.tsx",
+   "lang": "tsx",
+   "loc": 36,
+   "imports": [
+    "./styles.module.css",
+    "@docusaurus/plugin-content-docs/client",
+    "@docusaurus/theme-common",
+    "@theme/TOC",
+    "clsx",
+    "react"
+   ],
+   "declares": [
+    "DocItemTOCDesktop",
+    "React"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/babel.config.js",
+   "lang": "js",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/react-native.config.js",
+   "lang": "js",
+   "loc": 16,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/ModuleNotFoundError.ts",
+   "lang": "ts",
+   "loc": 74,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [
+    "ModuleNotFoundError",
+    "getFrameworkType",
+    "messageWithSuggestions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/__tests__/index.test.tsx",
+   "lang": "tsx",
+   "loc": 1,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/index.ts",
+   "lang": "ts",
+   "loc": 12,
+   "imports": [
+    "./turbomodule/NativeNitroModules",
+    "./worklets/installWorkletsSupport"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/turbomodule/NativeNitroModules.ts",
+   "lang": "ts",
+   "loc": 59,
+   "imports": [
+    "../ModuleNotFoundError",
+    "nitro-core",
+    "react-native"
+   ],
+   "declares": [
+    "Spec",
+    "failed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/turbomodule/NativeNitroModules.web.ts",
+   "lang": "ts",
+   "loc": 16,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [
+    "isRuntimeAlive"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/views/HybridView.ts",
+   "lang": "ts",
+   "loc": 118,
+   "imports": [
+    "nitro-core"
+   ],
+   "declares": [
+    "App",
+    "HybridViewMethods",
+    "HybridViewProps",
+    "HybridViewTag",
+    "ScrollViewMethods",
+    "ScrollViewProps",
+    "ViewPlatformSpec",
+    "acts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/views/callback.ts",
+   "lang": "ts",
+   "loc": 18,
+   "imports": [
+    "./getHostComponent"
+   ],
+   "declares": [
+    "as",
+    "callback"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/views/getHostComponent.ts",
+   "lang": "ts",
+   "loc": 145,
+   "imports": [
+    "./HybridView",
+    "react-native",
+    "react-native/Libraries/NativeComponent/NativeComponentRegistry"
+   ],
+   "declares": [
+    "App",
+    "DefaultHybridViewProps",
+    "ViewConfig",
+    "format",
+    "getHostComponent",
+    "in",
+    "is",
+    "received",
+    "typesafe",
+    "using",
+    "wrapValidAttributes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-modules/src/worklets/installWorkletsSupport.ts",
+   "lang": "ts",
+   "loc": 30,
+   "imports": [
+    "../turbomodule/NativeNitroModules",
+    "nitro-core",
+    "react-native-worklets"
+   ],
+   "declares": [
+    "installWorkletsSupport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/cpp/cpp-adapter.cpp",
+   "lang": "cpp",
+   "loc": 8,
+   "imports": [
+    "NitroTestOnLoad.hpp",
+    "fbjni/fbjni.h",
+    "jni.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/java/com/margelo/nitro/test/HybridBase.kt",
+   "lang": "kt",
+   "loc": 11,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "HybridBase"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/java/com/margelo/nitro/test/HybridChild.kt",
+   "lang": "kt",
+   "loc": 21,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "HybridChild"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/java/com/margelo/nitro/test/HybridPlatformObject.kt",
+   "lang": "kt",
+   "loc": 13,
+   "imports": [
+    "android.os.Build",
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "HybridPlatformObject"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/java/com/margelo/nitro/test/HybridRecyclableTestView.kt",
+   "lang": "kt",
+   "loc": 71,
+   "imports": [
+    "android.graphics.Color",
+    "android.util.Log",
+    "android.view.View",
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.facebook.react.uimanager.ThemedReactContext",
+    "com.margelo.nitro.views.RecyclableView",
+    "java.util.concurrent.atomic.AtomicInteger"
+   ],
+   "declares": [
+    "HybridRecyclableTestView"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/java/com/margelo/nitro/test/HybridSomeInternalObject.kt",
+   "lang": "kt",
+   "loc": 21,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.test.external.HybridSomeExternalObjectSpec",
+    "com.margelo.nitro.test.external.OptionalPrimitivesHolder"
+   ],
+   "declares": [
+    "HybridSomeInternalObject"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/java/com/margelo/nitro/test/HybridTestObjectKotlin.kt",
+   "lang": "kt",
+   "loc": 749,
+   "imports": [
+    "android.hardware.HardwareBuffer",
+    "android.util.Log",
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.AnyMap",
+    "com.margelo.nitro.core.AnyValue",
+    "com.margelo.nitro.core.ArrayBuffer",
+    "com.margelo.nitro.core.NullType",
+    "com.margelo.nitro.core.Promise",
+    "com.margelo.nitro.core.resolved",
+    "com.margelo.nitro.test.external.HybridSomeExternalObjectSpec",
+    "java.math.BigDecimal",
+    "java.time.Instant",
+    "kotlinx.coroutines.CoroutineScope",
+    "kotlinx.coroutines.Dispatchers",
+    "kotlinx.coroutines.delay",
+    "kotlinx.coroutines.launch"
+   ],
+   "declares": [
+    "HybridTestObjectKotlin",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/java/com/margelo/nitro/test/HybridTestView.kt",
+   "lang": "kt",
+   "loc": 54,
+   "imports": [
+    "android.graphics.Color",
+    "android.view.View",
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.facebook.react.uimanager.ThemedReactContext",
+    "java.util.concurrent.atomic.AtomicInteger"
+   ],
+   "declares": [
+    "HybridTestView"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/android/src/main/java/com/margelo/nitro/test/NitroTestPackage.kt",
+   "lang": "kt",
+   "loc": 31,
+   "imports": [
+    "com.facebook.react.BaseReactPackage",
+    "com.facebook.react.bridge.NativeModule",
+    "com.facebook.react.bridge.ReactApplicationContext",
+    "com.facebook.react.module.model.ReactModuleInfoProvider",
+    "com.facebook.react.uimanager.ViewManager",
+    "com.margelo.nitro.test.views.HybridRecyclableTestViewManager",
+    "com.margelo.nitro.test.views.HybridTestViewManager"
+   ],
+   "declares": [
+    "NitroTestPackage"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/babel.config.js",
+   "lang": "js",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/cpp/CustomString.hpp",
+   "lang": "hpp",
+   "loc": 37,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "string"
+   ],
+   "declares": [
+    "CustomString",
+    "JSIConverter",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/cpp/HybridBase.hpp",
+   "lang": "hpp",
+   "loc": 26,
+   "imports": [
+    "HybridBaseSpec.hpp"
+   ],
+   "declares": [
+    "HybridBase"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/cpp/HybridChild.hpp",
+   "lang": "hpp",
+   "loc": 38,
+   "imports": [
+    "HybridBase.hpp",
+    "HybridChildSpec.hpp"
+   ],
+   "declares": [
+    "HybridChild"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/cpp/HybridSomeInternalObject.hpp",
+   "lang": "hpp",
+   "loc": 33,
+   "imports": [
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp"
+   ],
+   "declares": [
+    "HybridSomeInternalObject"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/cpp/HybridTestObjectCpp.cpp",
+   "lang": "cpp",
+   "loc": 903,
+   "imports": [
+    "HybridBase.hpp",
+    "HybridChild.hpp",
+    "HybridSomeInternalObject.hpp",
+    "HybridTestObjectCpp.hpp",
+    "NitroModules/AnyMap.hpp",
+    "NitroModules/NitroLogger.hpp",
+    "NitroModules/ThreadPool.hpp",
+    "chrono",
+    "sstream",
+    "thread"
+   ],
+   "declares": [
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/cpp/HybridTestObjectCpp.hpp",
+   "lang": "hpp",
+   "loc": 276,
+   "imports": [
+    "HybridTestObjectCppSpec.hpp",
+    "jsi/jsi.h"
+   ],
+   "declares": [
+    "HybridTestObjectCpp"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/NitroTestOnLoad.cpp",
+   "lang": "cpp",
+   "loc": 176,
+   "imports": [
+    "HybridTestObjectCpp.hpp",
+    "JFunc_double.hpp",
+    "JFunc_int64_t_int64_t.hpp",
+    "JFunc_std__shared_ptr_Promise_double__.hpp",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_double____.hpp",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer_____.hpp",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_void____.hpp",
+    "JFunc_std__shared_ptr_Promise_std__string__.hpp",
+    "JFunc_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec_.hpp",
+    "JFunc_void.hpp",
+    "JFunc_void_double.hpp",
+    "JFunc_void_std__exception_ptr.hpp",
+    "JFunc_void_std__optional_double_.hpp",
+    "JFunc_void_std__string.hpp",
+    "JFunc_void_std__vector_Powertrain_.hpp",
+    "JHybridBaseSpec.hpp",
+    "JHybridChildSpec.hpp",
+    "JHybridPlatformObjectSpec.hpp",
+    "JHybridRecyclableTestViewSpec.hpp",
+    "JHybridTestObjectSwiftKotlinSpec.hpp",
+    "JHybridTestViewSpec.hpp",
+    "NitroModules/DefaultConstructableObject.hpp",
+    "NitroModules/HybridObjectRegistry.hpp",
+    "NitroTestOnLoad.hpp",
+    "fbjni/fbjni.h",
+    "jni.h",
+    "views/JHybridRecyclableTestViewStateUpdater.hpp",
+    "views/JHybridTestViewStateUpdater.hpp"
+   ],
+   "declares": [
+    "JHybridBaseSpecImpl",
+    "JHybridChildSpecImpl",
+    "JHybridPlatformObjectSpecImpl",
+    "JHybridRecyclableTestViewSpecImpl",
+    "JHybridTestObjectSwiftKotlinSpecImpl",
+    "JHybridTestViewSpecImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/NitroTestOnLoad.hpp",
+   "lang": "hpp",
+   "loc": 34,
+   "imports": [
+    "NitroModules/NitroDefines.hpp",
+    "functional",
+    "jni.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JCar.hpp",
+   "lang": "hpp",
+   "loc": 133,
+   "imports": [
+    "Car.hpp",
+    "JPerson.hpp",
+    "JPowertrain.hpp",
+    "JVariant_Double_String.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "fbjni/fbjni.h",
+    "optional",
+    "string",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Car",
+    "JCar",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JColorScheme.hpp",
+   "lang": "hpp",
+   "loc": 58,
+   "imports": [
+    "ColorScheme.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "JColorScheme"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JCoreTypesVariant.cpp",
+   "lang": "cpp",
+   "loc": 61,
+   "imports": [
+    "JCoreTypesVariant.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JCoreTypesVariant.hpp",
+   "lang": "hpp",
+   "loc": 154,
+   "imports": [
+    "JFunc_void_double.hpp",
+    "JJsStyleStruct.hpp",
+    "JWrappedJsStruct.hpp",
+    "JsStyleStruct.hpp",
+    "NitroModules/AnyMap.hpp",
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/JAnyMap.hpp",
+    "NitroModules/JArrayBuffer.hpp",
+    "NitroModules/JInstant.hpp",
+    "NitroModules/JNICallable.hpp",
+    "NitroModules/JPromise.hpp",
+    "NitroModules/Promise.hpp",
+    "WrappedJsStruct.hpp",
+    "chrono",
+    "fbjni/fbjni.h",
+    "functional",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Fifth",
+    "First",
+    "Fourth",
+    "JCoreTypesVariant",
+    "Second",
+    "Sixth",
+    "Third"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JExternalObjectStruct.hpp",
+   "lang": "hpp",
+   "loc": 59,
+   "imports": [
+    "ExternalObjectStruct.hpp",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "NitroTestExternal/JHybridSomeExternalObjectSpec.hpp",
+    "fbjni/fbjni.h",
+    "memory"
+   ],
+   "declares": [
+    "ExternalObjectStruct",
+    "JExternalObjectStruct",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_double.hpp",
+   "lang": "hpp",
+   "loc": 77,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_double",
+    "JFunc_double_cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_int64_t_int64_t.hpp",
+   "lang": "hpp",
+   "loc": 77,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_int64_t_int64_t",
+    "JFunc_int64_t_int64_t_cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_std__shared_ptr_Promise_double__.hpp",
+   "lang": "hpp",
+   "loc": 101,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "NitroModules/JPromise.hpp",
+    "NitroModules/Promise.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_std__shared_ptr_Promise_double__",
+    "JFunc_std__shared_ptr_Promise_double___cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_double____.hpp",
+   "lang": "hpp",
+   "loc": 123,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "NitroModules/JPromise.hpp",
+    "NitroModules/Promise.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_double____",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_double_____cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer_____.hpp",
+   "lang": "hpp",
+   "loc": 125,
+   "imports": [
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/JArrayBuffer.hpp",
+    "NitroModules/JNICallable.hpp",
+    "NitroModules/JPromise.hpp",
+    "NitroModules/Promise.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer_____",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer______cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_void____.hpp",
+   "lang": "hpp",
+   "loc": 123,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "NitroModules/JPromise.hpp",
+    "NitroModules/JUnit.hpp",
+    "NitroModules/Promise.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_void____",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_void_____cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_std__shared_ptr_Promise_std__string__.hpp",
+   "lang": "hpp",
+   "loc": 102,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "NitroModules/JPromise.hpp",
+    "NitroModules/Promise.hpp",
+    "fbjni/fbjni.h",
+    "functional",
+    "string"
+   ],
+   "declares": [
+    "JFunc_std__shared_ptr_Promise_std__string__",
+    "JFunc_std__shared_ptr_Promise_std__string___cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec_.hpp",
+   "lang": "hpp",
+   "loc": 80,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "NitroTestExternal/JHybridSomeExternalObjectSpec.hpp",
+    "fbjni/fbjni.h",
+    "functional",
+    "memory"
+   ],
+   "declares": [
+    "JFunc_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec_",
+    "JFunc_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec__cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_void.hpp",
+   "lang": "hpp",
+   "loc": 75,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_void",
+    "JFunc_void_cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_void_double.hpp",
+   "lang": "hpp",
+   "loc": 75,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_void_double",
+    "JFunc_void_double_cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_void_std__exception_ptr.hpp",
+   "lang": "hpp",
+   "loc": 76,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "exception",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JFunc_void_std__exception_ptr",
+    "JFunc_void_std__exception_ptr_cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_void_std__optional_double_.hpp",
+   "lang": "hpp",
+   "loc": 76,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "fbjni/fbjni.h",
+    "functional",
+    "optional"
+   ],
+   "declares": [
+    "JFunc_void_std__optional_double_",
+    "JFunc_void_std__optional_double__cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_void_std__string.hpp",
+   "lang": "hpp",
+   "loc": 76,
+   "imports": [
+    "NitroModules/JNICallable.hpp",
+    "fbjni/fbjni.h",
+    "functional",
+    "string"
+   ],
+   "declares": [
+    "JFunc_void_std__string",
+    "JFunc_void_std__string_cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JFunc_void_std__vector_Powertrain_.hpp",
+   "lang": "hpp",
+   "loc": 96,
+   "imports": [
+    "JPowertrain.hpp",
+    "NitroModules/JNICallable.hpp",
+    "Powertrain.hpp",
+    "fbjni/fbjni.h",
+    "functional",
+    "vector"
+   ],
+   "declares": [
+    "JFunc_void_std__vector_Powertrain_",
+    "JFunc_void_std__vector_Powertrain__cxx",
+    "this"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHardwareBufferFormat.hpp",
+   "lang": "hpp",
+   "loc": 64,
+   "imports": [
+    "HardwareBufferFormat.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "JHardwareBufferFormat"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridBaseSpec.cpp",
+   "lang": "cpp",
+   "loc": 53,
+   "imports": [
+    "JHybridBaseSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridBaseSpec.hpp",
+   "lang": "hpp",
+   "loc": 63,
+   "imports": [
+    "HybridBaseSpec.hpp",
+    "NitroModules/JHybridObject.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "CxxPart",
+    "JHybridBaseSpec",
+    "JavaPart"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridChildSpec.cpp",
+   "lang": "cpp",
+   "loc": 78,
+   "imports": [
+    "Car.hpp",
+    "JCar.hpp",
+    "JHybridChildSpec.hpp",
+    "JNamedVariant.hpp",
+    "JPerson.hpp",
+    "JPowertrain.hpp",
+    "JVariant_Double_String.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "optional",
+    "string",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Car",
+    "Person",
+    "Powertrain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridChildSpec.hpp",
+   "lang": "hpp",
+   "loc": 66,
+   "imports": [
+    "HybridChildSpec.hpp",
+    "JHybridBaseSpec.hpp",
+    "NitroModules/JHybridObject.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "CxxPart",
+    "JHybridBaseSpec",
+    "JHybridChildSpec",
+    "JavaPart"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridPlatformObjectSpec.cpp",
+   "lang": "cpp",
+   "loc": 53,
+   "imports": [
+    "JHybridPlatformObjectSpec.hpp",
+    "string"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridPlatformObjectSpec.hpp",
+   "lang": "hpp",
+   "loc": 63,
+   "imports": [
+    "HybridPlatformObjectSpec.hpp",
+    "NitroModules/JHybridObject.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "CxxPart",
+    "JHybridPlatformObjectSpec",
+    "JavaPart"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridRecyclableTestViewSpec.cpp",
+   "lang": "cpp",
+   "loc": 85,
+   "imports": [
+    "JHybridRecyclableTestViewSpec.hpp",
+    "optional"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridRecyclableTestViewSpec.hpp",
+   "lang": "hpp",
+   "loc": 69,
+   "imports": [
+    "HybridRecyclableTestViewSpec.hpp",
+    "NitroModules/JHybridObject.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "CxxPart",
+    "JHybridRecyclableTestViewSpec",
+    "JavaPart"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridTestObjectSwiftKotlinSpec.cpp",
+   "lang": "cpp",
+   "loc": 1622,
+   "imports": [
+    "Car.hpp",
+    "ExternalObjectStruct.hpp",
+    "HardwareBufferFormat.hpp",
+    "HybridBaseSpec.hpp",
+    "HybridChildSpec.hpp",
+    "HybridTestObjectSwiftKotlinSpec.hpp",
+    "HybridTestViewSpec.hpp",
+    "JCar.hpp",
+    "JCoreTypesVariant.hpp",
+    "JExternalObjectStruct.hpp",
+    "JFunc_double.hpp",
+    "JFunc_int64_t_int64_t.hpp",
+    "JFunc_std__shared_ptr_Promise_double__.hpp",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_double____.hpp",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer_____.hpp",
+    "JFunc_std__shared_ptr_Promise_std__shared_ptr_Promise_void____.hpp",
+    "JFunc_std__shared_ptr_Promise_std__string__.hpp",
+    "JFunc_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec_.hpp",
+    "JFunc_void.hpp",
+    "JFunc_void_double.hpp",
+    "JFunc_void_std__exception_ptr.hpp",
+    "JFunc_void_std__optional_double_.hpp",
+    "JFunc_void_std__string.hpp",
+    "JFunc_void_std__vector_Powertrain_.hpp",
+    "JHardwareBufferFormat.hpp",
+    "JHybridBaseSpec.hpp",
+    "JHybridChildSpec.hpp",
+    "JHybridTestObjectSwiftKotlinSpec.hpp",
+    "JHybridTestViewSpec.hpp",
+    "JJsStyleStruct.hpp",
+    "JMapWrapper.hpp",
+    "JNamedVariant.hpp",
+    "JOldEnum.hpp",
+    "JOptionalCallback.hpp",
+    "JOptionalEnumWrapper.hpp",
+    "JOptionalWrapper.hpp",
+    "JPartialPerson.hpp",
+    "JPerson.hpp",
+    "JPowertrain.hpp",
+    "JSecondMapWrapper.hpp",
+    "JStringOrExternal.hpp",
+    "JTruckPowertrain.hpp",
+    "JVariant_Boolean_Double.hpp",
+    "JVariant_Boolean_DoubleArray_Array_String__Double_String.hpp",
+    "JVariant_Double_String.hpp",
+    "JVariant_HybridBaseSpec_OptionalWrapper.hpp",
+    "JVariant_HybridTestObjectSwiftKotlinSpec_Person.hpp",
+    "JVariant_NullType_String.hpp",
+    "JVariant_OldEnum_Boolean.hpp",
+    "JVariant_Person_Car.hpp",
+    "JVariant_Powertrain_Car.hpp",
+    "JVariant_WeirdNumbersEnum_Boolean.hpp",
+    "JVariant_______Unit_Double.hpp",
+    "JWeirdNumbersEnum.hpp",
+    "JWrappedJsStruct.hpp",
+    "JsStyleStruct.hpp",
+    "MapWrapper.hpp",
+    "NitroModules/AnyMap.hpp",
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/JAnyMap.hpp",
+    "NitroModules/JArrayBuffer.hpp",
+    "NitroModules/JInstant.hpp",
+    "NitroModules/JNICallable.hpp",
+    "NitroModules/JNull.hpp",
+    "NitroModules/JPromise.hpp",
+    "NitroModules/JUnit.hpp",
+    "NitroModules/Null.hpp",
+    "NitroModules/Promise.hpp",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "NitroTestExternal/JHybridSomeExternalObjectSpec.hpp",
+    "OldEnum.hpp",
+    "OptionalCallback.hpp",
+    "OptionalEnumWrapper.hpp",
+    "OptionalWrapper.hpp",
+    "PartialPerson.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "SecondMapWrapper.hpp",
+    "TruckPowertrain.hpp",
+    "WeirdNumbersEnum.hpp",
+    "WrappedJsStruct.hpp",
+    "chrono",
+    "exception",
+    "functional",
+    "memory",
+    "optional",
+    "string",
+    "unordered_map",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Car",
+    "ExternalObjectStruct",
+    "HardwareBufferFormat",
+    "HybridBaseSpec",
+    "HybridChildSpec",
+    "HybridSomeExternalObjectSpec",
+    "HybridTestObjectSwiftKotlinSpec",
+    "HybridTestViewSpec",
+    "JsStyleStruct",
+    "MapWrapper",
+    "OldEnum",
+    "OptionalCallback",
+    "OptionalEnumWrapper",
+    "OptionalWrapper",
+    "PartialPerson",
+    "Person",
+    "Powertrain",
+    "SecondMapWrapper",
+    "TruckPowertrain",
+    "WeirdNumbersEnum",
+    "WrappedJsStruct"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridTestObjectSwiftKotlinSpec.hpp",
+   "lang": "hpp",
+   "loc": 217,
+   "imports": [
+    "HybridTestObjectSwiftKotlinSpec.hpp",
+    "NitroModules/JHybridObject.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "CxxPart",
+    "JHybridTestObjectSwiftKotlinSpec",
+    "JavaPart"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridTestViewSpec.cpp",
+   "lang": "cpp",
+   "loc": 134,
+   "imports": [
+    "ColorScheme.hpp",
+    "JColorScheme.hpp",
+    "JFunc_void.hpp",
+    "JHybridTestViewSpec.hpp",
+    "NitroModules/JNICallable.hpp",
+    "functional",
+    "optional"
+   ],
+   "declares": [
+    "ColorScheme"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JHybridTestViewSpec.hpp",
+   "lang": "hpp",
+   "loc": 77,
+   "imports": [
+    "HybridTestViewSpec.hpp",
+    "NitroModules/JHybridObject.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "CxxPart",
+    "JHybridTestViewSpec",
+    "JavaPart"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JJsStyleStruct.hpp",
+   "lang": "hpp",
+   "loc": 71,
+   "imports": [
+    "JFunc_void_double.hpp",
+    "JsStyleStruct.hpp",
+    "NitroModules/JNICallable.hpp",
+    "fbjni/fbjni.h",
+    "functional"
+   ],
+   "declares": [
+    "JJsStyleStruct",
+    "JsStyleStruct",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JMapWrapper.hpp",
+   "lang": "hpp",
+   "loc": 77,
+   "imports": [
+    "JSecondMapWrapper.hpp",
+    "MapWrapper.hpp",
+    "SecondMapWrapper.hpp",
+    "fbjni/fbjni.h",
+    "string",
+    "unordered_map"
+   ],
+   "declares": [
+    "JMapWrapper",
+    "MapWrapper",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JNamedVariant.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JNamedVariant.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JNamedVariant.hpp",
+   "lang": "hpp",
+   "loc": 77,
+   "imports": [
+    "Car.hpp",
+    "JCar.hpp",
+    "JPerson.hpp",
+    "JPowertrain.hpp",
+    "JVariant_Double_String.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "fbjni/fbjni.h",
+    "optional",
+    "string",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "First",
+    "JNamedVariant",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JOldEnum.hpp",
+   "lang": "hpp",
+   "loc": 61,
+   "imports": [
+    "OldEnum.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "JOldEnum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JOptionalCallback.hpp",
+   "lang": "hpp",
+   "loc": 62,
+   "imports": [
+    "JFunc_void.hpp",
+    "JVariant_______Unit_Double.hpp",
+    "NitroModules/JNICallable.hpp",
+    "OptionalCallback.hpp",
+    "fbjni/fbjni.h",
+    "functional",
+    "optional",
+    "variant"
+   ],
+   "declares": [
+    "JOptionalCallback",
+    "OptionalCallback",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JOptionalEnumWrapper.hpp",
+   "lang": "hpp",
+   "loc": 127,
+   "imports": [
+    "JPowertrain.hpp",
+    "OptionalEnumWrapper.hpp",
+    "Powertrain.hpp",
+    "fbjni/fbjni.h",
+    "optional"
+   ],
+   "declares": [
+    "JOptionalEnumWrapper",
+    "OptionalEnumWrapper",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JOptionalWrapper.hpp",
+   "lang": "hpp",
+   "loc": 64,
+   "imports": [
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/JArrayBuffer.hpp",
+    "OptionalWrapper.hpp",
+    "fbjni/fbjni.h",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "JOptionalWrapper",
+    "OptionalWrapper",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JPartialPerson.hpp",
+   "lang": "hpp",
+   "loc": 62,
+   "imports": [
+    "PartialPerson.hpp",
+    "fbjni/fbjni.h",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "JPartialPerson",
+    "PartialPerson",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JPerson.hpp",
+   "lang": "hpp",
+   "loc": 61,
+   "imports": [
+    "Person.hpp",
+    "fbjni/fbjni.h",
+    "string"
+   ],
+   "declares": [
+    "JPerson",
+    "Person",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JPowertrain.hpp",
+   "lang": "hpp",
+   "loc": 61,
+   "imports": [
+    "Powertrain.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "JPowertrain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JSecondMapWrapper.hpp",
+   "lang": "hpp",
+   "loc": 71,
+   "imports": [
+    "SecondMapWrapper.hpp",
+    "fbjni/fbjni.h",
+    "string",
+    "unordered_map"
+   ],
+   "declares": [
+    "JSecondMapWrapper",
+    "SecondMapWrapper",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JStringOrExternal.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JStringOrExternal.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JStringOrExternal.hpp",
+   "lang": "hpp",
+   "loc": 71,
+   "imports": [
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "NitroTestExternal/JHybridSomeExternalObjectSpec.hpp",
+    "fbjni/fbjni.h",
+    "memory",
+    "string",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JStringOrExternal",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JTruckPowertrain.hpp",
+   "lang": "hpp",
+   "loc": 64,
+   "imports": [
+    "TruckPowertrain.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "JTruckPowertrain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Boolean_Double.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_Boolean_Double.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Boolean_Double.hpp",
+   "lang": "hpp",
+   "loc": 67,
+   "imports": [
+    "fbjni/fbjni.h",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JVariant_Boolean_Double",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Boolean_DoubleArray_Array_String__Double_String.cpp",
+   "lang": "cpp",
+   "loc": 52,
+   "imports": [
+    "JVariant_Boolean_DoubleArray_Array_String__Double_String.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Boolean_DoubleArray_Array_String__Double_String.hpp",
+   "lang": "hpp",
+   "loc": 128,
+   "imports": [
+    "fbjni/fbjni.h",
+    "string",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Fifth",
+    "First",
+    "Fourth",
+    "JVariant_Boolean_DoubleArray_Array_String__Double_String",
+    "Second",
+    "Third"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Double_String.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_Double_String.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Double_String.hpp",
+   "lang": "hpp",
+   "loc": 68,
+   "imports": [
+    "fbjni/fbjni.h",
+    "string",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JVariant_Double_String",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_HybridBaseSpec_OptionalWrapper.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_HybridBaseSpec_OptionalWrapper.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_HybridBaseSpec_OptionalWrapper.hpp",
+   "lang": "hpp",
+   "loc": 76,
+   "imports": [
+    "HybridBaseSpec.hpp",
+    "JHybridBaseSpec.hpp",
+    "JOptionalWrapper.hpp",
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/JArrayBuffer.hpp",
+    "OptionalWrapper.hpp",
+    "fbjni/fbjni.h",
+    "memory",
+    "optional",
+    "string",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JVariant_HybridBaseSpec_OptionalWrapper",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_HybridTestObjectSwiftKotlinSpec_Person.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_HybridTestObjectSwiftKotlinSpec_Person.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_HybridTestObjectSwiftKotlinSpec_Person.hpp",
+   "lang": "hpp",
+   "loc": 73,
+   "imports": [
+    "HybridTestObjectSwiftKotlinSpec.hpp",
+    "JHybridTestObjectSwiftKotlinSpec.hpp",
+    "JPerson.hpp",
+    "Person.hpp",
+    "fbjni/fbjni.h",
+    "memory",
+    "string",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JVariant_HybridTestObjectSwiftKotlinSpec_Person",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_NullType_String.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_NullType_String.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_NullType_String.hpp",
+   "lang": "hpp",
+   "loc": 70,
+   "imports": [
+    "NitroModules/JNull.hpp",
+    "NitroModules/Null.hpp",
+    "fbjni/fbjni.h",
+    "string",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JVariant_NullType_String",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_OldEnum_Boolean.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_OldEnum_Boolean.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_OldEnum_Boolean.hpp",
+   "lang": "hpp",
+   "loc": 69,
+   "imports": [
+    "JOldEnum.hpp",
+    "OldEnum.hpp",
+    "fbjni/fbjni.h",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JVariant_OldEnum_Boolean",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Person_Car.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_Person_Car.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Person_Car.hpp",
+   "lang": "hpp",
+   "loc": 77,
+   "imports": [
+    "Car.hpp",
+    "JCar.hpp",
+    "JPerson.hpp",
+    "JPowertrain.hpp",
+    "JVariant_Double_String.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "fbjni/fbjni.h",
+    "optional",
+    "string",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "First",
+    "JVariant_Person_Car",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Powertrain_Car.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_Powertrain_Car.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_Powertrain_Car.hpp",
+   "lang": "hpp",
+   "loc": 77,
+   "imports": [
+    "Car.hpp",
+    "JCar.hpp",
+    "JPerson.hpp",
+    "JPowertrain.hpp",
+    "JVariant_Double_String.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "fbjni/fbjni.h",
+    "optional",
+    "string",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "First",
+    "JVariant_Powertrain_Car",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_WeirdNumbersEnum_Boolean.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "JVariant_WeirdNumbersEnum_Boolean.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_WeirdNumbersEnum_Boolean.hpp",
+   "lang": "hpp",
+   "loc": 69,
+   "imports": [
+    "JWeirdNumbersEnum.hpp",
+    "WeirdNumbersEnum.hpp",
+    "fbjni/fbjni.h",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JVariant_WeirdNumbersEnum_Boolean",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_______Unit_Double.cpp",
+   "lang": "cpp",
+   "loc": 34,
+   "imports": [
+    "JVariant_______Unit_Double.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JVariant_______Unit_Double.hpp",
+   "lang": "hpp",
+   "loc": 70,
+   "imports": [
+    "JFunc_void.hpp",
+    "NitroModules/JNICallable.hpp",
+    "fbjni/fbjni.h",
+    "functional",
+    "variant"
+   ],
+   "declares": [
+    "First",
+    "JVariant_______Unit_Double",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JWeirdNumbersEnum.hpp",
+   "lang": "hpp",
+   "loc": 61,
+   "imports": [
+    "WeirdNumbersEnum.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "JWeirdNumbersEnum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/JWrappedJsStruct.hpp",
+   "lang": "hpp",
+   "loc": 84,
+   "imports": [
+    "JFunc_void_double.hpp",
+    "JJsStyleStruct.hpp",
+    "JsStyleStruct.hpp",
+    "NitroModules/JNICallable.hpp",
+    "WrappedJsStruct.hpp",
+    "fbjni/fbjni.h",
+    "functional",
+    "vector"
+   ],
+   "declares": [
+    "JWrappedJsStruct",
+    "WrappedJsStruct",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/views/JHybridRecyclableTestViewStateUpdater.cpp",
+   "lang": "cpp",
+   "loc": 79,
+   "imports": [
+    "JHybridRecyclableTestViewStateUpdater.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "react/fabric/StateWrapperImpl.h",
+    "views/HybridRecyclableTestViewComponent.hpp"
+   ],
+   "declares": [
+    "object"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/views/JHybridRecyclableTestViewStateUpdater.hpp",
+   "lang": "hpp",
+   "loc": 54,
+   "imports": [
+    "JHybridRecyclableTestViewSpec.hpp",
+    "NitroModules/JStateWrapper.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "fbjni/fbjni.h",
+    "react/fabric/CoreComponentsRegistry.h",
+    "react/fabric/StateWrapperImpl.h",
+    "react/renderer/core/ConcreteComponentDescriptor.h",
+    "views/HybridRecyclableTestViewComponent.hpp"
+   ],
+   "declares": [
+    "JHybridRecyclableTestViewStateUpdater"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/views/JHybridTestViewStateUpdater.cpp",
+   "lang": "cpp",
+   "loc": 99,
+   "imports": [
+    "JHybridTestViewStateUpdater.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "react/fabric/StateWrapperImpl.h",
+    "views/HybridTestViewComponent.hpp"
+   ],
+   "declares": [
+    "object"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/c++/views/JHybridTestViewStateUpdater.hpp",
+   "lang": "hpp",
+   "loc": 54,
+   "imports": [
+    "JHybridTestViewSpec.hpp",
+    "NitroModules/JStateWrapper.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "fbjni/fbjni.h",
+    "react/fabric/CoreComponentsRegistry.h",
+    "react/fabric/StateWrapperImpl.h",
+    "react/renderer/core/ConcreteComponentDescriptor.h",
+    "views/HybridTestViewComponent.hpp"
+   ],
+   "declares": [
+    "JHybridTestViewStateUpdater"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Car.kt",
+   "lang": "kt",
+   "loc": 101,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "Car"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/ColorScheme.kt",
+   "lang": "kt",
+   "loc": 23,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "ColorScheme"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/CoreTypesVariant.kt",
+   "lang": "kt",
+   "loc": 116,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.AnyMap",
+    "com.margelo.nitro.core.ArrayBuffer",
+    "com.margelo.nitro.core.Promise"
+   ],
+   "declares": [
+    "CoreTypesVariant",
+    "Fifth",
+    "First",
+    "Fourth",
+    "Second",
+    "Sixth",
+    "Third"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/ExternalObjectStruct.kt",
+   "lang": "kt",
+   "loc": 51,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.test.external.HybridSomeExternalObjectSpec",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "ExternalObjectStruct"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_double.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Func_double",
+    "Func_double_cxx",
+    "Func_double_java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_int64_t_int64_t.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Func_int64_t_int64_t",
+    "Func_int64_t_int64_t_cxx",
+    "Func_int64_t_int64_t_java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_std__shared_ptr_Promise_double__.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.Promise"
+   ],
+   "declares": [
+    "Func_std__shared_ptr_Promise_double__",
+    "Func_std__shared_ptr_Promise_double___cxx",
+    "Func_std__shared_ptr_Promise_double___java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_std__shared_ptr_Promise_std__shared_ptr_Promise_double____.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.Promise"
+   ],
+   "declares": [
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_double____",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_double_____cxx",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_double_____java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer_____.kt",
+   "lang": "kt",
+   "loc": 79,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.ArrayBuffer",
+    "com.margelo.nitro.core.Promise"
+   ],
+   "declares": [
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer_____",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer______cxx",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer______java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_std__shared_ptr_Promise_std__shared_ptr_Promise_void____.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.Promise"
+   ],
+   "declares": [
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_void____",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_void_____cxx",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_void_____java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_std__shared_ptr_Promise_std__string__.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.Promise"
+   ],
+   "declares": [
+    "Func_std__shared_ptr_Promise_std__string__",
+    "Func_std__shared_ptr_Promise_std__string___cxx",
+    "Func_std__shared_ptr_Promise_std__string___java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec_.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.test.external.HybridSomeExternalObjectSpec"
+   ],
+   "declares": [
+    "Func_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec_",
+    "Func_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec__cxx",
+    "Func_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec__java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_void.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Func_void",
+    "Func_void_cxx",
+    "Func_void_java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_void_double.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Func_void_double",
+    "Func_void_double_cxx",
+    "Func_void_double_java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_void_std__exception_ptr.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Func_void_std__exception_ptr",
+    "Func_void_std__exception_ptr_cxx",
+    "Func_void_std__exception_ptr_java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_void_std__optional_double_.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Func_void_std__optional_double_",
+    "Func_void_std__optional_double__cxx",
+    "Func_void_std__optional_double__java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_void_std__string.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Func_void_std__string",
+    "Func_void_std__string_cxx",
+    "Func_void_std__string_java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Func_void_std__vector_Powertrain_.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Func_void_std__vector_Powertrain_",
+    "Func_void_std__vector_Powertrain__cxx",
+    "Func_void_std__vector_Powertrain__java",
+    "itself"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/HardwareBufferFormat.kt",
+   "lang": "kt",
+   "loc": 25,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "HardwareBufferFormat"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/HybridBaseSpec.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.HybridObject",
+    "dalvik.annotation.optimization.FastNative"
+   ],
+   "declares": [
+    "CxxPart",
+    "HybridBaseSpec",
+    "representing",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/HybridChildSpec.kt",
+   "lang": "kt",
+   "loc": 58,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.HybridObject",
+    "dalvik.annotation.optimization.FastNative"
+   ],
+   "declares": [
+    "CxxPart",
+    "HybridChildSpec",
+    "representing",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/HybridPlatformObjectSpec.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.HybridObject",
+    "dalvik.annotation.optimization.FastNative"
+   ],
+   "declares": [
+    "CxxPart",
+    "HybridPlatformObjectSpec",
+    "representing",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/HybridRecyclableTestViewSpec.kt",
+   "lang": "kt",
+   "loc": 79,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.HybridObject",
+    "com.margelo.nitro.views.HybridView",
+    "dalvik.annotation.optimization.FastNative"
+   ],
+   "declares": [
+    "CxxPart",
+    "HybridRecyclableTestViewSpec",
+    "representing",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/HybridTestObjectSwiftKotlinSpec.kt",
+   "lang": "kt",
+   "loc": 750,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.AnyMap",
+    "com.margelo.nitro.core.ArrayBuffer",
+    "com.margelo.nitro.core.HybridObject",
+    "com.margelo.nitro.core.NullType",
+    "com.margelo.nitro.core.Promise",
+    "com.margelo.nitro.test.external.HybridSomeExternalObjectSpec",
+    "dalvik.annotation.optimization.FastNative"
+   ],
+   "declares": [
+    "CxxPart",
+    "HybridTestObjectSwiftKotlinSpec",
+    "representing",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/HybridTestViewSpec.kt",
+   "lang": "kt",
+   "loc": 111,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.HybridObject",
+    "com.margelo.nitro.views.HybridView",
+    "dalvik.annotation.optimization.FastNative"
+   ],
+   "declares": [
+    "CxxPart",
+    "HybridTestViewSpec",
+    "representing",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/JsStyleStruct.kt",
+   "lang": "kt",
+   "loc": 60,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "JsStyleStruct"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/MapWrapper.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "MapWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/NamedVariant.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "NamedVariant",
+    "Second"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/NitroTestOnLoad.kt",
+   "lang": "kt",
+   "loc": 35,
+   "imports": [
+    "android.util.Log"
+   ],
+   "declares": [
+    "NitroTestOnLoad"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/OldEnum.kt",
+   "lang": "kt",
+   "loc": 24,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "OldEnum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/OptionalCallback.kt",
+   "lang": "kt",
+   "loc": 51,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "OptionalCallback"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/OptionalEnumWrapper.kt",
+   "lang": "kt",
+   "loc": 136,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "OptionalEnumWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/OptionalWrapper.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.ArrayBuffer",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "OptionalWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/PartialPerson.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "PartialPerson"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Person.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "Person"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Powertrain.kt",
+   "lang": "kt",
+   "loc": 24,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Powertrain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/SecondMapWrapper.kt",
+   "lang": "kt",
+   "loc": 51,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "SecondMapWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/StringOrExternal.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.test.external.HybridSomeExternalObjectSpec"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "StringOrExternal"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/TruckPowertrain.kt",
+   "lang": "kt",
+   "loc": 25,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "TruckPowertrain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_Boolean_Double.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_Boolean_Double"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_Boolean_DoubleArray_Array_String__Double_String.kt",
+   "lang": "kt",
+   "loc": 101,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "Fifth",
+    "First",
+    "Fourth",
+    "Second",
+    "Third",
+    "Variant_Boolean_DoubleArray_Array_String__Double_String"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_Double_String.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_Double_String"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_HybridBaseSpec_OptionalWrapper.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_HybridBaseSpec_OptionalWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_HybridTestObjectSwiftKotlinSpec_Person.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_HybridTestObjectSwiftKotlinSpec_Person"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_NullType_String.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.NullType"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_NullType_String"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_OldEnum_Boolean.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_OldEnum_Boolean"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_Person_Car.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_Person_Car"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_Powertrain_Car.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_Powertrain_Car"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_WeirdNumbersEnum_Boolean.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_WeirdNumbersEnum_Boolean"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/Variant_______Unit_Double.kt",
+   "lang": "kt",
+   "loc": 62,
+   "imports": [
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "First",
+    "Second",
+    "Variant_______Unit_Double"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/WeirdNumbersEnum.kt",
+   "lang": "kt",
+   "loc": 24,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "WeirdNumbersEnum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/WrappedJsStruct.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "WrappedJsStruct"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/views/HybridRecyclableTestViewManager.kt",
+   "lang": "kt",
+   "loc": 96,
+   "imports": [
+    "android.view.View",
+    "com.facebook.react.uimanager.ReactStylesDiffMap",
+    "com.facebook.react.uimanager.SimpleViewManager",
+    "com.facebook.react.uimanager.StateWrapper",
+    "com.facebook.react.uimanager.ThemedReactContext",
+    "com.margelo.nitro.R.id.associated_hybrid_view_tag",
+    "com.margelo.nitro.views.RecyclableView"
+   ],
+   "declares": [
+    "HybridRecyclableTestViewManager",
+    "HybridViewHolder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/views/HybridRecyclableTestViewStateUpdater.kt",
+   "lang": "kt",
+   "loc": 23,
+   "imports": [
+    "com.facebook.react.uimanager.StateWrapper"
+   ],
+   "declares": [
+    "HybridRecyclableTestViewStateUpdater"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/views/HybridTestViewManager.kt",
+   "lang": "kt",
+   "loc": 96,
+   "imports": [
+    "android.view.View",
+    "com.facebook.react.uimanager.ReactStylesDiffMap",
+    "com.facebook.react.uimanager.SimpleViewManager",
+    "com.facebook.react.uimanager.StateWrapper",
+    "com.facebook.react.uimanager.ThemedReactContext",
+    "com.margelo.nitro.R.id.associated_hybrid_view_tag",
+    "com.margelo.nitro.views.RecyclableView"
+   ],
+   "declares": [
+    "HybridTestViewManager",
+    "HybridViewHolder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/android/kotlin/com/margelo/nitro/test/views/HybridTestViewStateUpdater.kt",
+   "lang": "kt",
+   "loc": 23,
+   "imports": [
+    "com.facebook.react.uimanager.StateWrapper"
+   ],
+   "declares": [
+    "HybridTestViewStateUpdater"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/NitroTest-Swift-Cxx-Bridge.cpp",
+   "lang": "cpp",
+   "loc": 305,
+   "imports": [
+    "HybridBaseSpecSwift.hpp",
+    "HybridChildSpecSwift.hpp",
+    "HybridPlatformObjectSpecSwift.hpp",
+    "HybridRecyclableTestViewSpecSwift.hpp",
+    "HybridTestObjectSwiftKotlinSpecSwift.hpp",
+    "HybridTestViewSpecSwift.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroTest-Swift-Cxx-Bridge.hpp",
+    "NitroTest-Swift-Cxx-Umbrella.hpp",
+    "NitroTestExternal/NitroTestExternal-Swift-Cxx-Bridge.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/NitroTest-Swift-Cxx-Bridge.hpp",
+   "lang": "hpp",
+   "loc": 2375,
+   "imports": [
+    "Car.hpp",
+    "ExternalObjectStruct.hpp",
+    "HybridBaseSpec.hpp",
+    "HybridChildSpec.hpp",
+    "HybridPlatformObjectSpec.hpp",
+    "HybridRecyclableTestViewSpec.hpp",
+    "HybridTestObjectSwiftKotlinSpec.hpp",
+    "HybridTestViewSpec.hpp",
+    "JsStyleStruct.hpp",
+    "NitroModules/AnyMap.hpp",
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/ArrayBufferHolder.hpp",
+    "NitroModules/Null.hpp",
+    "NitroModules/Promise.hpp",
+    "NitroModules/PromiseHolder.hpp",
+    "NitroModules/Result.hpp",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "OldEnum.hpp",
+    "OptionalCallback.hpp",
+    "OptionalEnumWrapper.hpp",
+    "OptionalWrapper.hpp",
+    "PartialPerson.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "TruckPowertrain.hpp",
+    "WeirdNumbersEnum.hpp",
+    "WrappedJsStruct.hpp",
+    "chrono",
+    "exception",
+    "functional",
+    "memory",
+    "optional",
+    "string",
+    "unordered_map",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "ArrayBufferHolder",
+    "Car",
+    "ExternalObjectStruct",
+    "Func_double_Wrapper",
+    "Func_int64_t_int64_t_Wrapper",
+    "Func_std__shared_ptr_Promise_double___Wrapper",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_double_____Wrapper",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer______Wrapper",
+    "Func_std__shared_ptr_Promise_std__shared_ptr_Promise_void_____Wrapper",
+    "Func_std__shared_ptr_Promise_std__string___Wrapper",
+    "Func_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec__Wrapper",
+    "Func_void_Car_Wrapper",
+    "Func_void_Wrapper",
+    "Func_void_double_Wrapper",
+    "Func_void_int64_t_Wrapper",
+    "Func_void_std__exception_ptr_Wrapper",
+    "Func_void_std__optional_double__Wrapper",
+    "Func_void_std__shared_ptr_ArrayBuffer__Wrapper",
+    "Func_void_std__shared_ptr_HybridTestObjectSwiftKotlinSpec__Wrapper",
+    "Func_void_std__shared_ptr_Promise_double___Wrapper",
+    "Func_void_std__shared_ptr_Promise_std__shared_ptr_ArrayBuffer____Wrapper",
+    "Func_void_std__shared_ptr_Promise_void___Wrapper",
+    "Func_void_std__string_Wrapper",
+    "Func_void_std__vector_Powertrain__Wrapper",
+    "HybridBaseSpec",
+    "HybridBaseSpec_cxx",
+    "HybridChildSpec",
+    "HybridChildSpec_cxx",
+    "HybridPlatformObjectSpec",
+    "HybridPlatformObjectSpec_cxx",
+    "HybridRecyclableTestViewSpec",
+    "HybridRecyclableTestViewSpec_cxx",
+    "HybridSomeExternalObjectSpec",
+    "HybridSomeExternalObjectSpec_cxx",
+    "HybridTestObjectSwiftKotlinSpec",
+    "HybridTestObjectSwiftKotlinSpec_cxx",
+    "HybridTestViewSpec",
+    "HybridTestViewSpec_cxx",
+    "JsStyleStruct",
+    "OldEnum",
+    "OptionalCallback",
+    "OptionalEnumWrapper",
+    "OptionalWrapper",
+    "PartialPerson",
+    "Person",
+    "Powertrain",
+    "TruckPowertrain",
+    "WeirdNumbersEnum",
+    "WrappedJsStruct",
+    "for",
+    "std__variant_OldEnum__bool_",
+    "std__variant_Person__Car_",
+    "std__variant_Powertrain__Car_",
+    "std__variant_WeirdNumbersEnum__bool_",
+    "std__variant_bool__double_",
+    "std__variant_bool__std__vector_double___std__vector_std__string___double__std__string_",
+    "std__variant_double__std__string_",
+    "std__variant_nitro__NullType__std__string_",
+    "std__variant_std__function_void_____double_",
+    "std__variant_std__shared_ptr_ArrayBuffer___std__function_void_double____value_______WrappedJsStruct__std__shared_ptr_Promise_double____std__chrono__system_clock__time_point__std__shared_ptr_AnyMap__",
+    "std__variant_std__shared_ptr_HybridBaseSpec___OptionalWrapper_",
+    "std__variant_std__shared_ptr_HybridTestObjectSwiftKotlinSpec___Person_",
+    "std__variant_std__shared_ptr_margelo__nitro__test__external__HybridSomeExternalObjectSpec___std__string_",
+    "std__variant_std__string__Car_"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/NitroTest-Swift-Cxx-Umbrella.hpp",
+   "lang": "hpp",
+   "loc": 135,
+   "imports": [
+    "Car.hpp",
+    "ColorScheme.hpp",
+    "ExternalObjectStruct.hpp",
+    "HardwareBufferFormat.hpp",
+    "HybridBaseSpec.hpp",
+    "HybridChildSpec.hpp",
+    "HybridPlatformObjectSpec.hpp",
+    "HybridRecyclableTestViewSpec.hpp",
+    "HybridTestObjectSwiftKotlinSpec.hpp",
+    "HybridTestViewSpec.hpp",
+    "JsStyleStruct.hpp",
+    "MapWrapper.hpp",
+    "NitroModules/AnyMap.hpp",
+    "NitroModules/AnyMapUtils.hpp",
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/ArrayBufferHolder.hpp",
+    "NitroModules/DateToChronoDate.hpp",
+    "NitroModules/Null.hpp",
+    "NitroModules/Promise.hpp",
+    "NitroModules/Result.hpp",
+    "NitroModules/RuntimeError.hpp",
+    "NitroTest-Swift-Cxx-Bridge.hpp",
+    "NitroTest-Swift.h",
+    "NitroTest/NitroTest-Swift.h",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "OldEnum.hpp",
+    "OptionalCallback.hpp",
+    "OptionalEnumWrapper.hpp",
+    "OptionalWrapper.hpp",
+    "PartialPerson.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "SecondMapWrapper.hpp",
+    "TruckPowertrain.hpp",
+    "WeirdNumbersEnum.hpp",
+    "WrappedJsStruct.hpp",
+    "chrono",
+    "exception",
+    "functional",
+    "memory",
+    "optional",
+    "string",
+    "unordered_map",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Car",
+    "ColorScheme",
+    "ExternalObjectStruct",
+    "HardwareBufferFormat",
+    "HybridBaseSpec",
+    "HybridBaseSpec_cxx",
+    "HybridChildSpec",
+    "HybridChildSpec_cxx",
+    "HybridPlatformObjectSpec",
+    "HybridPlatformObjectSpec_cxx",
+    "HybridRecyclableTestViewSpec",
+    "HybridRecyclableTestViewSpec_cxx",
+    "HybridSomeExternalObjectSpec",
+    "HybridSomeExternalObjectSpec_cxx",
+    "HybridTestObjectSwiftKotlinSpec",
+    "HybridTestObjectSwiftKotlinSpec_cxx",
+    "HybridTestViewSpec",
+    "HybridTestViewSpec_cxx",
+    "JsStyleStruct",
+    "MapWrapper",
+    "OldEnum",
+    "OptionalCallback",
+    "OptionalEnumWrapper",
+    "OptionalWrapper",
+    "PartialPerson",
+    "Person",
+    "Powertrain",
+    "SecondMapWrapper",
+    "TruckPowertrain",
+    "WeirdNumbersEnum",
+    "WrappedJsStruct"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridBaseSpecSwift.cpp",
+   "lang": "cpp",
+   "loc": 11,
+   "imports": [
+    "HybridBaseSpecSwift.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridBaseSpecSwift.hpp",
+   "lang": "hpp",
+   "loc": 77,
+   "imports": [
+    "HybridBaseSpec.hpp",
+    "NitroTest-Swift-Cxx-Umbrella.hpp"
+   ],
+   "declares": [
+    "HybridBaseSpec",
+    "HybridBaseSpecSwift",
+    "HybridBaseSpec_cxx"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridChildSpecSwift.cpp",
+   "lang": "cpp",
+   "loc": 11,
+   "imports": [
+    "HybridChildSpecSwift.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridChildSpecSwift.hpp",
+   "lang": "hpp",
+   "loc": 99,
+   "imports": [
+    "Car.hpp",
+    "HybridBaseSpecSwift.hpp",
+    "HybridChildSpec.hpp",
+    "NitroTest-Swift-Cxx-Umbrella.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "optional",
+    "string",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Car",
+    "HybridBaseSpecSwift",
+    "HybridChildSpec",
+    "HybridChildSpecSwift",
+    "HybridChildSpec_cxx",
+    "Person",
+    "Powertrain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridPlatformObjectSpecSwift.cpp",
+   "lang": "cpp",
+   "loc": 11,
+   "imports": [
+    "HybridPlatformObjectSpecSwift.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridPlatformObjectSpecSwift.hpp",
+   "lang": "hpp",
+   "loc": 82,
+   "imports": [
+    "HybridPlatformObjectSpec.hpp",
+    "NitroTest-Swift-Cxx-Umbrella.hpp",
+    "string"
+   ],
+   "declares": [
+    "HybridPlatformObjectSpec",
+    "HybridPlatformObjectSpecSwift",
+    "HybridPlatformObjectSpec_cxx"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridRecyclableTestViewSpecSwift.cpp",
+   "lang": "cpp",
+   "loc": 11,
+   "imports": [
+    "HybridRecyclableTestViewSpecSwift.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridRecyclableTestViewSpecSwift.hpp",
+   "lang": "hpp",
+   "loc": 118,
+   "imports": [
+    "HybridRecyclableTestViewSpec.hpp",
+    "NitroTest-Swift-Cxx-Umbrella.hpp",
+    "optional"
+   ],
+   "declares": [
+    "HybridRecyclableTestViewSpec",
+    "HybridRecyclableTestViewSpecSwift",
+    "HybridRecyclableTestViewSpec_cxx"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridTestObjectSwiftKotlinSpecSwift.cpp",
+   "lang": "cpp",
+   "loc": 11,
+   "imports": [
+    "HybridTestObjectSwiftKotlinSpecSwift.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridTestObjectSwiftKotlinSpecSwift.hpp",
+   "lang": "hpp",
+   "loc": 1173,
+   "imports": [
+    "Car.hpp",
+    "ExternalObjectStruct.hpp",
+    "HardwareBufferFormat.hpp",
+    "HybridBaseSpec.hpp",
+    "HybridChildSpec.hpp",
+    "HybridTestObjectSwiftKotlinSpec.hpp",
+    "HybridTestViewSpec.hpp",
+    "JsStyleStruct.hpp",
+    "MapWrapper.hpp",
+    "NitroModules/AnyMap.hpp",
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/ArrayBufferHolder.hpp",
+    "NitroModules/Null.hpp",
+    "NitroModules/Promise.hpp",
+    "NitroTest-Swift-Cxx-Umbrella.hpp",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "OldEnum.hpp",
+    "OptionalCallback.hpp",
+    "OptionalEnumWrapper.hpp",
+    "OptionalWrapper.hpp",
+    "PartialPerson.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "SecondMapWrapper.hpp",
+    "TruckPowertrain.hpp",
+    "WeirdNumbersEnum.hpp",
+    "WrappedJsStruct.hpp",
+    "chrono",
+    "exception",
+    "functional",
+    "memory",
+    "optional",
+    "string",
+    "unordered_map",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "ArrayBufferHolder",
+    "Car",
+    "ExternalObjectStruct",
+    "HardwareBufferFormat",
+    "HybridBaseSpec",
+    "HybridChildSpec",
+    "HybridSomeExternalObjectSpec",
+    "HybridTestObjectSwiftKotlinSpec",
+    "HybridTestObjectSwiftKotlinSpecSwift",
+    "HybridTestObjectSwiftKotlinSpec_cxx",
+    "HybridTestViewSpec",
+    "JsStyleStruct",
+    "MapWrapper",
+    "OldEnum",
+    "OptionalCallback",
+    "OptionalEnumWrapper",
+    "OptionalWrapper",
+    "PartialPerson",
+    "Person",
+    "Powertrain",
+    "SecondMapWrapper",
+    "TruckPowertrain",
+    "WeirdNumbersEnum",
+    "WrappedJsStruct"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridTestViewSpecSwift.cpp",
+   "lang": "cpp",
+   "loc": 11,
+   "imports": [
+    "HybridTestViewSpecSwift.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/ios/c++/HybridTestViewSpecSwift.hpp",
+   "lang": "hpp",
+   "loc": 145,
+   "imports": [
+    "ColorScheme.hpp",
+    "HybridTestViewSpec.hpp",
+    "NitroTest-Swift-Cxx-Umbrella.hpp",
+    "functional",
+    "optional"
+   ],
+   "declares": [
+    "ColorScheme",
+    "HybridTestViewSpec",
+    "HybridTestViewSpecSwift",
+    "HybridTestViewSpec_cxx"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/Car.hpp",
+   "lang": "hpp",
+   "loc": 131,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "optional",
+    "string",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Car",
+    "JSIConverter",
+    "Person",
+    "Powertrain",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/ColorScheme.hpp",
+   "lang": "hpp",
+   "loc": 76,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/NitroHash.hpp"
+   ],
+   "declares": [
+    "ColorScheme",
+    "JSIConverter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/ExternalObjectStruct.hpp",
+   "lang": "hpp",
+   "loc": 85,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "memory"
+   ],
+   "declares": [
+    "ExternalObjectStruct",
+    "HybridSomeExternalObjectSpec",
+    "JSIConverter",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HardwareBufferFormat.hpp",
+   "lang": "hpp",
+   "loc": 84,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/NitroHash.hpp"
+   ],
+   "declares": [
+    "HardwareBufferFormat",
+    "JSIConverter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridBaseSpec.cpp",
+   "lang": "cpp",
+   "loc": 21,
+   "imports": [
+    "HybridBaseSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridBaseSpec.hpp",
+   "lang": "hpp",
+   "loc": 62,
+   "imports": [
+    "NitroModules/HybridObject.hpp"
+   ],
+   "declares": [
+    "HybridBase",
+    "HybridBaseSpec",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridChildSpec.cpp",
+   "lang": "cpp",
+   "loc": 23,
+   "imports": [
+    "HybridChildSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridChildSpec.hpp",
+   "lang": "hpp",
+   "loc": 69,
+   "imports": [
+    "Car.hpp",
+    "HybridBaseSpec.hpp",
+    "NitroModules/HybridObject.hpp",
+    "memory",
+    "string",
+    "variant"
+   ],
+   "declares": [
+    "Car",
+    "HybridBaseSpec",
+    "HybridChild",
+    "HybridChildSpec",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridPlatformObjectSpec.cpp",
+   "lang": "cpp",
+   "loc": 21,
+   "imports": [
+    "HybridPlatformObjectSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridPlatformObjectSpec.hpp",
+   "lang": "hpp",
+   "loc": 62,
+   "imports": [
+    "NitroModules/HybridObject.hpp",
+    "string"
+   ],
+   "declares": [
+    "HybridPlatformObject",
+    "HybridPlatformObjectSpec",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridRecyclableTestViewSpec.cpp",
+   "lang": "cpp",
+   "loc": 28,
+   "imports": [
+    "HybridRecyclableTestViewSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridRecyclableTestViewSpec.hpp",
+   "lang": "hpp",
+   "loc": 68,
+   "imports": [
+    "NitroModules/HybridObject.hpp",
+    "optional"
+   ],
+   "declares": [
+    "HybridRecyclableTestView",
+    "HybridRecyclableTestViewSpec",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridTestObjectCppSpec.cpp",
+   "lang": "cpp",
+   "loc": 184,
+   "imports": [
+    "HybridTestObjectCppSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridTestObjectCppSpec.hpp",
+   "lang": "hpp",
+   "loc": 300,
+   "imports": [
+    "Car.hpp",
+    "CustomString.hpp",
+    "ExternalObjectStruct.hpp",
+    "HardwareBufferFormat.hpp",
+    "HybridBaseSpec.hpp",
+    "HybridChildSpec.hpp",
+    "HybridTestObjectCppSpec.hpp",
+    "HybridTestViewSpec.hpp",
+    "JsStyleStruct.hpp",
+    "MapWrapper.hpp",
+    "NitroModules/AnyMap.hpp",
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/HybridObject.hpp",
+    "NitroModules/Null.hpp",
+    "NitroModules/Promise.hpp",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "OldEnum.hpp",
+    "OptionalCallback.hpp",
+    "OptionalEnumWrapper.hpp",
+    "OptionalWrapper.hpp",
+    "PartialPerson.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "TruckPowertrain.hpp",
+    "WeirdNumbersEnum.hpp",
+    "WrappedJsStruct.hpp",
+    "chrono",
+    "exception",
+    "functional",
+    "memory",
+    "optional",
+    "string",
+    "tuple",
+    "unordered_map",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Car",
+    "ExternalObjectStruct",
+    "HardwareBufferFormat",
+    "HybridBaseSpec",
+    "HybridChildSpec",
+    "HybridObject",
+    "HybridSomeExternalObjectSpec",
+    "HybridTestObjectCpp",
+    "HybridTestObjectCppSpec",
+    "HybridTestViewSpec",
+    "JsStyleStruct",
+    "MapWrapper",
+    "OldEnum",
+    "OptionalCallback",
+    "OptionalEnumWrapper",
+    "OptionalWrapper",
+    "PartialPerson",
+    "Person",
+    "Powertrain",
+    "TruckPowertrain",
+    "WeirdNumbersEnum",
+    "WrappedJsStruct",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridTestObjectSwiftKotlinSpec.cpp",
+   "lang": "cpp",
+   "loc": 176,
+   "imports": [
+    "HybridTestObjectSwiftKotlinSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridTestObjectSwiftKotlinSpec.hpp",
+   "lang": "hpp",
+   "loc": 287,
+   "imports": [
+    "Car.hpp",
+    "ExternalObjectStruct.hpp",
+    "HardwareBufferFormat.hpp",
+    "HybridBaseSpec.hpp",
+    "HybridChildSpec.hpp",
+    "HybridTestObjectSwiftKotlinSpec.hpp",
+    "HybridTestViewSpec.hpp",
+    "JsStyleStruct.hpp",
+    "MapWrapper.hpp",
+    "NitroModules/AnyMap.hpp",
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/HybridObject.hpp",
+    "NitroModules/Null.hpp",
+    "NitroModules/Promise.hpp",
+    "NitroTestExternal/HybridSomeExternalObjectSpec.hpp",
+    "OldEnum.hpp",
+    "OptionalCallback.hpp",
+    "OptionalEnumWrapper.hpp",
+    "OptionalWrapper.hpp",
+    "PartialPerson.hpp",
+    "Person.hpp",
+    "Powertrain.hpp",
+    "TruckPowertrain.hpp",
+    "WeirdNumbersEnum.hpp",
+    "WrappedJsStruct.hpp",
+    "chrono",
+    "exception",
+    "functional",
+    "memory",
+    "optional",
+    "string",
+    "unordered_map",
+    "variant",
+    "vector"
+   ],
+   "declares": [
+    "Car",
+    "ExternalObjectStruct",
+    "HardwareBufferFormat",
+    "HybridBaseSpec",
+    "HybridChildSpec",
+    "HybridSomeExternalObjectSpec",
+    "HybridTestObjectSwiftKotlin",
+    "HybridTestObjectSwiftKotlinSpec",
+    "HybridTestViewSpec",
+    "JsStyleStruct",
+    "MapWrapper",
+    "OldEnum",
+    "OptionalCallback",
+    "OptionalEnumWrapper",
+    "OptionalWrapper",
+    "PartialPerson",
+    "Person",
+    "Powertrain",
+    "TruckPowertrain",
+    "WeirdNumbersEnum",
+    "WrappedJsStruct",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridTestViewSpec.cpp",
+   "lang": "cpp",
+   "loc": 36,
+   "imports": [
+    "HybridTestViewSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/HybridTestViewSpec.hpp",
+   "lang": "hpp",
+   "loc": 79,
+   "imports": [
+    "ColorScheme.hpp",
+    "NitroModules/HybridObject.hpp",
+    "functional",
+    "optional"
+   ],
+   "declares": [
+    "ColorScheme",
+    "HybridTestView",
+    "HybridTestViewSpec",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/JsStyleStruct.hpp",
+   "lang": "hpp",
+   "loc": 87,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "functional"
+   ],
+   "declares": [
+    "JSIConverter",
+    "JsStyleStruct",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/MapWrapper.hpp",
+   "lang": "hpp",
+   "loc": 90,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "SecondMapWrapper.hpp",
+    "string",
+    "unordered_map"
+   ],
+   "declares": [
+    "JSIConverter",
+    "MapWrapper",
+    "SecondMapWrapper",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/OldEnum.hpp",
+   "lang": "hpp",
+   "loc": 63,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/NitroDefines.hpp"
+   ],
+   "declares": [
+    "JSIConverter",
+    "OldEnum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/OptionalCallback.hpp",
+   "lang": "hpp",
+   "loc": 85,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "functional",
+    "optional",
+    "variant"
+   ],
+   "declares": [
+    "JSIConverter",
+    "OptionalCallback",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/OptionalEnumWrapper.hpp",
+   "lang": "hpp",
+   "loc": 153,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "Powertrain.hpp",
+    "optional"
+   ],
+   "declares": [
+    "JSIConverter",
+    "OptionalEnumWrapper",
+    "Powertrain",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/OptionalWrapper.hpp",
+   "lang": "hpp",
+   "loc": 89,
+   "imports": [
+    "NitroModules/ArrayBuffer.hpp",
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "JSIConverter",
+    "OptionalWrapper",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/PartialPerson.hpp",
+   "lang": "hpp",
+   "loc": 88,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "JSIConverter",
+    "PartialPerson",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/Person.hpp",
+   "lang": "hpp",
+   "loc": 87,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "string"
+   ],
+   "declares": [
+    "JSIConverter",
+    "Person",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/Powertrain.hpp",
+   "lang": "hpp",
+   "loc": 80,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/NitroHash.hpp"
+   ],
+   "declares": [
+    "JSIConverter",
+    "Powertrain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/SecondMapWrapper.hpp",
+   "lang": "hpp",
+   "loc": 84,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "string",
+    "unordered_map"
+   ],
+   "declares": [
+    "JSIConverter",
+    "SecondMapWrapper",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/TruckPowertrain.hpp",
+   "lang": "hpp",
+   "loc": 84,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/NitroHash.hpp"
+   ],
+   "declares": [
+    "JSIConverter",
+    "TruckPowertrain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/WeirdNumbersEnum.hpp",
+   "lang": "hpp",
+   "loc": 67,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/NitroDefines.hpp"
+   ],
+   "declares": [
+    "JSIConverter",
+    "WeirdNumbersEnum"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/WrappedJsStruct.hpp",
+   "lang": "hpp",
+   "loc": 89,
+   "imports": [
+    "JsStyleStruct.hpp",
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "vector"
+   ],
+   "declares": [
+    "JSIConverter",
+    "JsStyleStruct",
+    "WrappedJsStruct",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/views/HybridRecyclableTestViewComponent.cpp",
+   "lang": "cpp",
+   "loc": 36,
+   "imports": [
+    "HybridRecyclableTestViewComponent.hpp",
+    "NitroModules/NitroHash.hpp",
+    "NitroModules/ReactProp.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/views/HybridRecyclableTestViewComponent.hpp",
+   "lang": "hpp",
+   "loc": 87,
+   "imports": [
+    "HybridRecyclableTestViewSpec.hpp",
+    "NitroModules/ReactProp.hpp",
+    "NitroModules/ViewComponentDescriptor.hpp",
+    "NitroModules/ViewPropsHolderState.hpp",
+    "functional",
+    "memory",
+    "optional",
+    "react/renderer/components/view/ConcreteViewShadowNode.h",
+    "react/renderer/components/view/ViewProps.h",
+    "react/renderer/core/PropsParserContext.h",
+    "react/renderer/core/RawProps.h",
+    "string"
+   ],
+   "declares": [
+    "HybridRecyclableTestViewProps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/views/HybridTestViewComponent.cpp",
+   "lang": "cpp",
+   "loc": 44,
+   "imports": [
+    "HybridTestViewComponent.hpp",
+    "NitroModules/NitroHash.hpp",
+    "NitroModules/ReactProp.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/nitrogen/generated/shared/c++/views/HybridTestViewComponent.hpp",
+   "lang": "hpp",
+   "loc": 100,
+   "imports": [
+    "ColorScheme.hpp",
+    "HybridTestViewSpec.hpp",
+    "NitroModules/ReactProp.hpp",
+    "NitroModules/ViewComponentDescriptor.hpp",
+    "NitroModules/ViewPropsHolderState.hpp",
+    "functional",
+    "memory",
+    "optional",
+    "react/renderer/components/view/ConcreteViewShadowNode.h",
+    "react/renderer/components/view/ViewProps.h",
+    "react/renderer/core/PropsParserContext.h",
+    "react/renderer/core/RawProps.h",
+    "string"
+   ],
+   "declares": [
+    "HybridTestViewProps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/react-native.config.js",
+   "lang": "js",
+   "loc": 16,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/__tests__/index.test.tsx",
+   "lang": "tsx",
+   "loc": 1,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/index.ts",
+   "lang": "ts",
+   "loc": 34,
+   "imports": [
+    "./specs/Base.nitro",
+    "./specs/Child.nitro",
+    "./specs/PlatformObject.nitro",
+    "./specs/TestObject.nitro",
+    "react-native-nitro-modules"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/specs/Base.nitro.ts",
+   "lang": "ts",
+   "loc": 9,
+   "imports": [
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "Base"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/specs/Child.nitro.ts",
+   "lang": "ts",
+   "loc": 11,
+   "imports": [
+    "./Base.nitro",
+    "./TestObject.nitro"
+   ],
+   "declares": [
+    "Child",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/specs/PlatformObject.nitro.ts",
+   "lang": "ts",
+   "loc": 9,
+   "imports": [
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "PlatformObject",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/specs/RecyclableTestView.nitro.ts",
+   "lang": "ts",
+   "loc": 21,
+   "imports": [
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "RecyclableTestViewMethods",
+    "RecyclableTestViewProps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/specs/TestObject.nitro.ts",
+   "lang": "ts",
+   "loc": 424,
+   "imports": [
+    "./Base.nitro",
+    "./Child.nitro",
+    "./TestView.nitro",
+    "react-native-nitro-modules",
+    "react-native-nitro-test-external"
+   ],
+   "declares": [
+    "Car",
+    "ExternalObjectStruct",
+    "JsStyleStruct",
+    "MapWrapper",
+    "OptionalCallback",
+    "OptionalEnumWrapper",
+    "OptionalWrapper",
+    "PartialPerson",
+    "SecondMapWrapper",
+    "SharedTestObjectProps",
+    "T",
+    "TestObjectCpp",
+    "TestObjectSwiftKotlin",
+    "WrappedJsStruct",
+    "mixing",
+    "tests",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/specs/TestView.nitro.ts",
+   "lang": "ts",
+   "loc": 25,
+   "imports": [
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "TestViewMethods",
+    "TestViewProps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/views/RecyclableTestView.ts",
+   "lang": "ts",
+   "loc": 19,
+   "imports": [
+    "../../nitrogen/generated/shared/json/RecyclableTestViewConfig.json",
+    "../specs/RecyclableTestView.nitro",
+    "react-native-nitro-modules"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test/src/views/TestView.ts",
+   "lang": "ts",
+   "loc": 16,
+   "imports": [
+    "../../nitrogen/generated/shared/json/TestViewConfig.json",
+    "../specs/TestView.nitro",
+    "react-native-nitro-modules"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/android/src/main/cpp/cpp-adapter.cpp",
+   "lang": "cpp",
+   "loc": 7,
+   "imports": [
+    "NitroTestExternalOnLoad.hpp",
+    "fbjni/fbjni.h",
+    "jni.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/android/src/main/java/com/margelo/nitro/test/external/HybridSomeExternalObject.kt",
+   "lang": "kt",
+   "loc": 21,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip"
+   ],
+   "declares": [
+    "HybridSomeExternalObject"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/android/src/main/java/com/margelo/nitro/test/external/NitroTestExternalPackage.kt",
+   "lang": "kt",
+   "loc": 21,
+   "imports": [
+    "com.facebook.react.BaseReactPackage",
+    "com.facebook.react.bridge.NativeModule",
+    "com.facebook.react.bridge.ReactApplicationContext",
+    "com.facebook.react.module.model.ReactModuleInfoProvider"
+   ],
+   "declares": [
+    "NitroTestExternalPackage"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/babel.config.js",
+   "lang": "js",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/android/NitroTestExternalOnLoad.cpp",
+   "lang": "cpp",
+   "loc": 54,
+   "imports": [
+    "JHybridSomeExternalObjectSpec.hpp",
+    "NitroModules/DefaultConstructableObject.hpp",
+    "NitroModules/HybridObjectRegistry.hpp",
+    "NitroTestExternalOnLoad.hpp",
+    "fbjni/fbjni.h",
+    "jni.h"
+   ],
+   "declares": [
+    "JHybridSomeExternalObjectSpecImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/android/NitroTestExternalOnLoad.hpp",
+   "lang": "hpp",
+   "loc": 34,
+   "imports": [
+    "NitroModules/NitroDefines.hpp",
+    "functional",
+    "jni.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/android/c++/JHybridSomeExternalObjectSpec.cpp",
+   "lang": "cpp",
+   "loc": 62,
+   "imports": [
+    "JHybridSomeExternalObjectSpec.hpp",
+    "JOptionalPrimitivesHolder.hpp",
+    "OptionalPrimitivesHolder.hpp",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "OptionalPrimitivesHolder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/android/c++/JHybridSomeExternalObjectSpec.hpp",
+   "lang": "hpp",
+   "loc": 64,
+   "imports": [
+    "HybridSomeExternalObjectSpec.hpp",
+    "NitroModules/JHybridObject.hpp",
+    "fbjni/fbjni.h"
+   ],
+   "declares": [
+    "CxxPart",
+    "JHybridSomeExternalObjectSpec",
+    "JavaPart"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/android/c++/JOptionalPrimitivesHolder.hpp",
+   "lang": "hpp",
+   "loc": 69,
+   "imports": [
+    "OptionalPrimitivesHolder.hpp",
+    "fbjni/fbjni.h",
+    "optional"
+   ],
+   "declares": [
+    "JOptionalPrimitivesHolder",
+    "OptionalPrimitivesHolder",
+    "by",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/android/kotlin/com/margelo/nitro/test/external/HybridSomeExternalObjectSpec.kt",
+   "lang": "kt",
+   "loc": 65,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.jni.HybridData",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "com.margelo.nitro.core.HybridObject",
+    "dalvik.annotation.optimization.FastNative"
+   ],
+   "declares": [
+    "CxxPart",
+    "HybridSomeExternalObjectSpec",
+    "representing",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/android/kotlin/com/margelo/nitro/test/external/NitroTestExternalOnLoad.kt",
+   "lang": "kt",
+   "loc": 35,
+   "imports": [
+    "android.util.Log"
+   ],
+   "declares": [
+    "NitroTestExternalOnLoad"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/android/kotlin/com/margelo/nitro/test/external/OptionalPrimitivesHolder.kt",
+   "lang": "kt",
+   "loc": 70,
+   "imports": [
+    "androidx.annotation.Keep",
+    "com.facebook.proguard.annotations.DoNotStrip",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "OptionalPrimitivesHolder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/ios/NitroTestExternal-Swift-Cxx-Bridge.cpp",
+   "lang": "cpp",
+   "loc": 33,
+   "imports": [
+    "HybridSomeExternalObjectSpecSwift.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroTestExternal-Swift-Cxx-Bridge.hpp",
+    "NitroTestExternal-Swift-Cxx-Umbrella.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/ios/NitroTestExternal-Swift-Cxx-Bridge.hpp",
+   "lang": "hpp",
+   "loc": 125,
+   "imports": [
+    "HybridSomeExternalObjectSpec.hpp",
+    "NitroModules/Result.hpp",
+    "OptionalPrimitivesHolder.hpp",
+    "exception",
+    "memory",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "HybridSomeExternalObjectSpec",
+    "HybridSomeExternalObjectSpec_cxx",
+    "OptionalPrimitivesHolder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/ios/NitroTestExternal-Swift-Cxx-Umbrella.hpp",
+   "lang": "hpp",
+   "loc": 48,
+   "imports": [
+    "HybridSomeExternalObjectSpec.hpp",
+    "NitroModules/AnyMapUtils.hpp",
+    "NitroModules/ArrayBufferHolder.hpp",
+    "NitroModules/DateToChronoDate.hpp",
+    "NitroModules/Result.hpp",
+    "NitroModules/RuntimeError.hpp",
+    "NitroTestExternal-Swift-Cxx-Bridge.hpp",
+    "NitroTestExternal-Swift.h",
+    "NitroTestExternal/NitroTestExternal-Swift.h",
+    "OptionalPrimitivesHolder.hpp",
+    "exception",
+    "memory",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "HybridSomeExternalObjectSpec",
+    "HybridSomeExternalObjectSpec_cxx",
+    "OptionalPrimitivesHolder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/ios/c++/HybridSomeExternalObjectSpecSwift.cpp",
+   "lang": "cpp",
+   "loc": 11,
+   "imports": [
+    "HybridSomeExternalObjectSpecSwift.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/ios/c++/HybridSomeExternalObjectSpecSwift.hpp",
+   "lang": "hpp",
+   "loc": 93,
+   "imports": [
+    "HybridSomeExternalObjectSpec.hpp",
+    "NitroTestExternal-Swift-Cxx-Umbrella.hpp",
+    "OptionalPrimitivesHolder.hpp",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "HybridSomeExternalObjectSpec",
+    "HybridSomeExternalObjectSpecSwift",
+    "HybridSomeExternalObjectSpec_cxx",
+    "OptionalPrimitivesHolder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/shared/c++/HybridSomeExternalObjectSpec.cpp",
+   "lang": "cpp",
+   "loc": 22,
+   "imports": [
+    "HybridSomeExternalObjectSpec.hpp"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/shared/c++/HybridSomeExternalObjectSpec.hpp",
+   "lang": "hpp",
+   "loc": 66,
+   "imports": [
+    "NitroModules/HybridObject.hpp",
+    "OptionalPrimitivesHolder.hpp",
+    "optional",
+    "string"
+   ],
+   "declares": [
+    "HybridSomeExternalObject",
+    "HybridSomeExternalObjectSpec",
+    "OptionalPrimitivesHolder",
+    "for",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/nitrogen/generated/shared/c++/OptionalPrimitivesHolder.hpp",
+   "lang": "hpp",
+   "loc": 95,
+   "imports": [
+    "NitroModules/JSIConverter.hpp",
+    "NitroModules/JSIHelpers.hpp",
+    "NitroModules/NitroDefines.hpp",
+    "NitroModules/PropNameIDCache.hpp",
+    "optional"
+   ],
+   "declares": [
+    "JSIConverter",
+    "OptionalPrimitivesHolder",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/react-native.config.js",
+   "lang": "js",
+   "loc": 16,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/src/index.ts",
+   "lang": "ts",
+   "loc": 7,
+   "imports": [
+    "./specs/SomeExternalObject.nitro",
+    "react-native-nitro-modules"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/react-native-nitro-test-external/src/specs/SomeExternalObject.nitro.ts",
+   "lang": "ts",
+   "loc": 32,
+   "imports": [
+    "react-native-nitro-modules"
+   ],
+   "declares": [
+    "OptionalPrimitivesHolder",
+    "SomeExternalObject",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "packages/template/android/src/main/cpp/cpp-adapter.cpp",
+   "lang": "cpp",
+   "loc": 9,
+   "imports": [
+    "$$androidCxxLibName$$OnLoad.hpp",
+    "fbjni/fbjni.h",
+    "jni.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/template/android/src/main/java/com/margelo/nitro/$$androidNamespace$$/$$androidCxxLibName$$Package.kt",
+   "lang": "kt",
+   "loc": 18,
+   "imports": [
+    "com.facebook.react.BaseReactPackage",
+    "com.facebook.react.bridge.NativeModule",
+    "com.facebook.react.bridge.ReactApplicationContext",
+    "com.facebook.react.module.model.ReactModuleInfoProvider"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/template/babel.config.js",
+   "lang": "js",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/template/ios/Bridge.h",
+   "lang": "h",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/template/react-native.config.js",
+   "lang": "js",
+   "loc": 16,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/template/src/index.ts",
+   "lang": "ts",
+   "loc": 1,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "packages/template/src/specs/Example.nitro.ts",
+   "lang": "ts",
+   "loc": 1,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/app-isolation.test.ts",
+   "lang": "ts",
+   "loc": 64,
+   "imports": [
+    "bun:test",
+    "node:fs/promises"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/args.ts",
+   "lang": "ts",
+   "loc": 35,
+   "imports": [],
+   "declares": [
+    "parseArguments",
+    "repeatedArgument",
+    "requiredArgument"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/build-artifacts.test.ts",
+   "lang": "ts",
+   "loc": 136,
+   "imports": [
+    "bun:test",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/build-metadata.ts",
+   "lang": "ts",
+   "loc": 50,
+   "imports": [
+    "./args",
+    "./suite-hash"
+   ],
+   "declares": [
+    "BuildMetadata",
+    "revision"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/collect-android-diagnostics.ts",
+   "lang": "ts",
+   "loc": 116,
+   "imports": [
+    "./args",
+    "./diagnostics",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [
+    "collectHostDiagnostics",
+    "saveEmulatorCrashReports"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/compare.ts",
+   "lang": "ts",
+   "loc": 36,
+   "imports": [
+    "./args",
+    "./comparison",
+    "./report-markdown",
+    "./schema",
+    "node:fs/promises"
+   ],
+   "declares": [
+    "readRun"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/comparison.test.ts",
+   "lang": "ts",
+   "loc": 139,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types",
+    "./comparison",
+    "./schema",
+    "bun:test"
+   ],
+   "declares": [
+    "run"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/comparison.ts",
+   "lang": "ts",
+   "loc": 162,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/statistics",
+    "../../apps/benchmark/src/benchmarks/types"
+   ],
+   "declares": [
+    "MetricComparison",
+    "PlatformComparison",
+    "compareRuns",
+    "indexMetrics",
+    "toBencherMetricFormat"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/diagnostics.test.ts",
+   "lang": "ts",
+   "loc": 156,
+   "imports": [
+    "./diagnostics",
+    "bun:test",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [
+    "fail"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/diagnostics.ts",
+   "lang": "ts",
+   "loc": 108,
+   "imports": [
+    "node:fs/promises"
+   ],
+   "declares": [
+    "commandOutput",
+    "readOutput",
+    "saveAndroidFailure"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/generate-report.test.ts",
+   "lang": "ts",
+   "loc": 395,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types",
+    "bun:test",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [
+    "createFixture",
+    "generate",
+    "run",
+    "writeJson"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/generate-report.ts",
+   "lang": "ts",
+   "loc": 170,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types",
+    "./args",
+    "./build-metadata",
+    "./comparison",
+    "./report",
+    "./report-markdown",
+    "./schema",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "loadRawRuns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/github-report.test.ts",
+   "lang": "ts",
+   "loc": 417,
+   "imports": [
+    "./github-report",
+    "bun:test"
+   ],
+   "declares": [
+    "fixture"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/github-report.ts",
+   "lang": "ts",
+   "loc": 185,
+   "imports": [
+    "./args",
+    "./report",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "Comment",
+    "PerformanceComment",
+    "PullRequestReport",
+    "createGitHubRequest",
+    "markPreviousOutdated",
+    "postPerformanceComment",
+    "upsertPerformanceComment",
+    "validateComment"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/isolated-cases.test.ts",
+   "lang": "ts",
+   "loc": 104,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types",
+    "./isolated-cases",
+    "bun:test"
+   ],
+   "declares": [
+    "result"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/isolated-cases.ts",
+   "lang": "ts",
+   "loc": 43,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types",
+    "./schema"
+   ],
+   "declares": [
+    "combineIsolatedCases"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/notify-failure.test.ts",
+   "lang": "ts",
+   "loc": 60,
+   "imports": [
+    "./notify-failure",
+    "bun:test"
+   ],
+   "declares": [
+    "fixture"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/notify-failure.ts",
+   "lang": "ts",
+   "loc": 102,
+   "imports": [
+    "./args",
+    "./github-report",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "WorkflowEvent",
+    "failureComment"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/publish.test.ts",
+   "lang": "ts",
+   "loc": 164,
+   "imports": [
+    "./publish",
+    "./report",
+    "bun:test",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [
+    "option"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/publish.ts",
+   "lang": "ts",
+   "loc": 122,
+   "imports": [
+    "./args",
+    "./report",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "bencherArguments",
+    "bencherPublications"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/receive.ts",
+   "lang": "ts",
+   "loc": 95,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types",
+    "./args",
+    "./schema"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/receiver.test.ts",
+   "lang": "ts",
+   "loc": 113,
+   "imports": [
+    "bun:test",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [
+    "waitForReceiver",
+    "withReceiver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/report-markdown.test.ts",
+   "lang": "ts",
+   "loc": 282,
+   "imports": [
+    "./comparison",
+    "./report-markdown",
+    "bun:test"
+   ],
+   "declares": [
+    "metric",
+    "report"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/report-markdown.ts",
+   "lang": "ts",
+   "loc": 230,
+   "imports": [
+    "./comparison",
+    "./report"
+   ],
+   "declares": [
+    "benchmarkName",
+    "difference",
+    "directionalChange",
+    "escapeHtml",
+    "fallbackOperationName",
+    "formatNumber",
+    "formatPercent",
+    "implementationName",
+    "measurement",
+    "platformName",
+    "renderMetricTable",
+    "renderPerformanceReportMarkdown"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/report-validation.test.ts",
+   "lang": "ts",
+   "loc": 235,
+   "imports": [
+    "bun:test",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [
+    "fixture",
+    "validate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/report.ts",
+   "lang": "ts",
+   "loc": 98,
+   "imports": [
+    "./args",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "PerformanceReport",
+    "PlatformArtifacts",
+    "ReportMetadata",
+    "artifacts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/run-device.ts",
+   "lang": "ts",
+   "loc": 194,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types",
+    "./diagnostics",
+    "./schema",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "command",
+    "installApp",
+    "monitorAndroidProcess",
+    "runDeviceCase"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/run-sequence.test.ts",
+   "lang": "ts",
+   "loc": 362,
+   "imports": [
+    "./comparison",
+    "./suite-hash",
+    "bun:test",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/run-sequence.ts",
+   "lang": "ts",
+   "loc": 145,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types",
+    "./args",
+    "./build-metadata",
+    "./isolated-cases",
+    "./run-device",
+    "./suite-hash",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "runCase"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/runner.test.ts",
+   "lang": "ts",
+   "loc": 295,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/batch",
+    "../../apps/benchmark/src/benchmarks/iterations",
+    "../../apps/benchmark/src/benchmarks/runner",
+    "../../apps/benchmark/src/benchmarks/types",
+    "bun:test"
+   ],
+   "declares": [
+    "definition"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/schema.ts",
+   "lang": "ts",
+   "loc": 266,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/types"
+   ],
+   "declares": [
+    "finiteNumber",
+    "isObject",
+    "isSafeSha",
+    "positiveInteger",
+    "stringValue",
+    "validateBenchmarkRun",
+    "validateConfiguration",
+    "validateEnvironment",
+    "validateExpectedRun",
+    "validateMetric"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/select-report.test.ts",
+   "lang": "ts",
+   "loc": 66,
+   "imports": [
+    "./select-report",
+    "bun:test"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/select-report.ts",
+   "lang": "ts",
+   "loc": 116,
+   "imports": [
+    "node:fs/promises"
+   ],
+   "declares": [
+    "Artifact",
+    "Job",
+    "get",
+    "selectReportArtifact",
+    "selectRequestArtifact"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/statistics.test.ts",
+   "lang": "ts",
+   "loc": 14,
+   "imports": [
+    "../../apps/benchmark/src/benchmarks/statistics",
+    "bun:test"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/suite-hash.ts",
+   "lang": "ts",
+   "loc": 34,
+   "imports": [
+    "node:crypto",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "calculateSuiteHash",
+    "filesRecursively"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/validate-report.ts",
+   "lang": "ts",
+   "loc": 107,
+   "imports": [
+    "./args",
+    "./report",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "readBoundedFile"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/workflow-status.test.ts",
+   "lang": "ts",
+   "loc": 200,
+   "imports": [
+    "./github-report",
+    "./workflow-status",
+    "bun:test"
+   ],
+   "declares": [
+    "fixture"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/workflow-status.ts",
+   "lang": "ts",
+   "loc": 178,
+   "imports": [
+    "./args",
+    "./github-report",
+    "node:fs/promises",
+    "node:path"
+   ],
+   "declares": [
+    "PerformanceRequest",
+    "WorkflowEvent",
+    "updatePerformanceStatus",
+    "validatePerformanceRequest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "scripts/performance/workflow.test.ts",
+   "lang": "ts",
+   "loc": 305,
+   "imports": [
+    "bun:test",
+    "node:fs/promises",
+    "node:os",
+    "node:path"
+   ],
+   "declares": [
+    "resolve"
+   ],
+   "test_of": null
+  }
+ ]
+}

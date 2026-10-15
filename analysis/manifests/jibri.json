@@ -1,0 +1,2540 @@
+{
+ "repo": "jibri",
+ "commit": "9f821d1449f0663271ca88ee807aecfb435d66ba",
+ "generated": "2026-10-15T16:38:14+00:00",
+ "file_count": 124,
+ "total_loc": 13007,
+ "files": [
+  {
+   "path": "src/main/java/org/jitsi/jibri/RecordingSinkType.java",
+   "lang": "java",
+   "loc": 47,
+   "imports": [
+    "com.fasterxml.jackson.annotation.JsonCreator",
+    "com.fasterxml.jackson.annotation.JsonProperty"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt",
+   "lang": "kt",
+   "loc": 63,
+   "imports": [
+    "com.fasterxml.jackson.annotation.JsonIgnore",
+    "java.util.Objects"
+   ],
+   "declares": [
+    "CallUrlInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/JibriManager.kt",
+   "lang": "kt",
+   "loc": 369,
+   "imports": [
+    "java.util.concurrent.ScheduledFuture",
+    "java.util.concurrent.TimeUnit",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.health.EnvironmentContext",
+    "org.jitsi.jibri.metrics.JibriMetrics",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.service.JibriService",
+    "org.jitsi.jibri.service.JibriServiceStatusHandler",
+    "org.jitsi.jibri.service.RecordingProfiles",
+    "org.jitsi.jibri.service.RequestedRecordingParams",
+    "org.jitsi.jibri.service.Screen",
+    "org.jitsi.jibri.service.ServiceParams",
+    "org.jitsi.jibri.service.StartRequestValidator",
+    "org.jitsi.jibri.service.impl.FileRecordingJibriService",
+    "org.jitsi.jibri.service.impl.FileRecordingParams",
+    "org.jitsi.jibri.service.impl.SipGatewayJibriService",
+    "org.jitsi.jibri.service.impl.SipGatewayServiceParams",
+    "org.jitsi.jibri.service.impl.StreamingJibriService",
+    "org.jitsi.jibri.service.impl.StreamingParams",
+    "org.jitsi.jibri.status.ComponentBusyStatus",
+    "org.jitsi.jibri.status.ComponentHealthStatus",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.status.ErrorScope",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.jibri.util.StatusPublisher",
+    "org.jitsi.jibri.util.TaskPools",
+    "org.jitsi.jibri.util.XrandrException",
+    "org.jitsi.jibri.util.extensions.schedule",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "FileRecordingRequestParams",
+    "JibriBusyException",
+    "JibriManager",
+    "the",
+    "we",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/Main.kt",
+   "lang": "kt",
+   "loc": 245,
+   "imports": [
+    "io.ktor.server.engine.embeddedServer",
+    "io.ktor.server.jetty.jakarta.Jetty",
+    "java.io.File",
+    "java.util.concurrent.TimeUnit",
+    "kotlin.system.exitProcess",
+    "kotlinx.coroutines.CancellationException",
+    "net.sourceforge.argparse4j.ArgumentParsers",
+    "org.jitsi.jibri.api.http.HttpApi",
+    "org.jitsi.jibri.api.http.internal.InternalHttpApi",
+    "org.jitsi.jibri.api.xmpp.XmppApi",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.config.XmppEnvironmentConfig",
+    "org.jitsi.jibri.config.loadConfigFromFile",
+    "org.jitsi.jibri.config.toXmppEnvironment",
+    "org.jitsi.jibri.status.ComponentBusyStatus",
+    "org.jitsi.jibri.status.ComponentHealthStatus",
+    "org.jitsi.jibri.status.JibriStatusManager",
+    "org.jitsi.jibri.util.TaskPools",
+    "org.jitsi.jibri.util.extensions.scheduleAtFixedRate",
+    "org.jitsi.jibri.webhooks.v1.WebhookClient",
+    "org.jitsi.metaconfig.ConfigException",
+    "org.jitsi.metaconfig.MapConfigSource",
+    "org.jitsi.metaconfig.MetaconfigLogger",
+    "org.jitsi.metaconfig.MetaconfigSettings",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.configSupplier",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl"
+   ],
+   "declares": [
+    "MainConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt",
+   "lang": "kt",
+   "loc": 273,
+   "imports": [
+    "io.ktor.http.ContentType",
+    "io.ktor.http.HttpStatusCode",
+    "io.ktor.http.parseHeaderValue",
+    "io.ktor.serialization.jackson.jackson",
+    "io.ktor.server.application.Application",
+    "io.ktor.server.application.install",
+    "io.ktor.server.plugins.contentnegotiation.ContentNegotiation",
+    "io.ktor.server.request.receive",
+    "io.ktor.server.response.respond",
+    "io.ktor.server.response.respondText",
+    "io.ktor.server.routing.get",
+    "io.ktor.server.routing.post",
+    "io.ktor.server.routing.route",
+    "io.ktor.server.routing.routing",
+    "org.jitsi.jibri.FileRecordingRequestParams",
+    "org.jitsi.jibri.JibriBusyException",
+    "org.jitsi.jibri.JibriManager",
+    "org.jitsi.jibri.RecordingSinkType",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.health.JibriHealth",
+    "org.jitsi.jibri.metrics.JibriMetricsContainer",
+    "org.jitsi.jibri.metrics.StatsConfig",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.service.JibriServiceStatusHandler",
+    "org.jitsi.jibri.service.ServiceParams",
+    "org.jitsi.jibri.service.impl.SipGatewayServiceParams",
+    "org.jitsi.jibri.service.impl.StreamingParams",
+    "org.jitsi.jibri.service.impl.YOUTUBE_URL",
+    "org.jitsi.jibri.service.impl.isRtmpUrl",
+    "org.jitsi.jibri.sipgateway.SipClientParams",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.status.JibriFailure",
+    "org.jitsi.jibri.status.JibriSessionStatus",
+    "org.jitsi.jibri.status.JibriStatusManager",
+    "org.jitsi.jibri.webhooks.v1.WebhookClient",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq"
+   ],
+   "declares": [
+    "HttpApi",
+    "StartServiceParams",
+    "at"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApi.kt",
+   "lang": "kt",
+   "loc": 106,
+   "imports": [
+    "io.ktor.http.HttpStatusCode",
+    "io.ktor.serialization.jackson.jackson",
+    "io.ktor.server.application.Application",
+    "io.ktor.server.application.install",
+    "io.ktor.server.plugins.contentnegotiation.ContentNegotiation",
+    "io.ktor.server.response.respond",
+    "io.ktor.server.routing.RoutingContext",
+    "io.ktor.server.routing.post",
+    "io.ktor.server.routing.route",
+    "io.ktor.server.routing.routing",
+    "kotlinx.coroutines.CompletableDeferred",
+    "kotlinx.coroutines.coroutineScope",
+    "kotlinx.coroutines.launch",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "InternalHttpApi"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriIqHelper.kt",
+   "lang": "kt",
+   "loc": 71,
+   "imports": [
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jxmpp.jid.Jid"
+   ],
+   "declares": [
+    "JibriIqHelper",
+    "JibriMode"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt",
+   "lang": "kt",
+   "loc": 71,
+   "imports": [
+    "java.lang.RuntimeException",
+    "org.jitsi.jibri.status.ComponentBusyStatus",
+    "org.jitsi.jibri.status.ComponentHealthStatus",
+    "org.jitsi.jibri.status.JibriStatus",
+    "org.jitsi.xmpp.extensions.health.HealthStatusPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.JibriBusyStatusPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt"
+   ],
+   "declares": [
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt",
+   "lang": "kt",
+   "loc": 528,
+   "imports": [
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "com.fasterxml.jackson.module.kotlin.readValue",
+    "java.time.Duration",
+    "java.util.concurrent.TimeUnit",
+    "org.jitsi.jibri.FileRecordingRequestParams",
+    "org.jitsi.jibri.JibriBusyException",
+    "org.jitsi.jibri.JibriManager",
+    "org.jitsi.jibri.config.XmppEnvironmentConfig",
+    "org.jitsi.jibri.error.BadRequest",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.health.EnvironmentContext",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.service.AppData",
+    "org.jitsi.jibri.service.JibriServiceStatusHandler",
+    "org.jitsi.jibri.service.RequestedRecordingParams",
+    "org.jitsi.jibri.service.ServiceParams",
+    "org.jitsi.jibri.service.impl.SipGatewayServiceParams",
+    "org.jitsi.jibri.service.impl.StreamingParams",
+    "org.jitsi.jibri.service.impl.YOUTUBE_URL",
+    "org.jitsi.jibri.service.impl.isRtmpUrl",
+    "org.jitsi.jibri.sipgateway.SipClientParams",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.status.JibriStatus",
+    "org.jitsi.jibri.status.JibriStatusManager",
+    "org.jitsi.jibri.util.TaskPools",
+    "org.jitsi.jibri.util.getCallUrlInfoFromJid",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.jitsi.xmpp.extensions.jibri.BadRequestPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jitsi.xmpp.extensions.jibri.JibriIqProvider",
+    "org.jitsi.xmpp.extensions.jibri.JibriStatusPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.RecordingParamsPacketExt",
+    "org.jitsi.xmpp.mucclient.ConnectionStateListener",
+    "org.jitsi.xmpp.mucclient.IQListener",
+    "org.jitsi.xmpp.mucclient.MucClient",
+    "org.jitsi.xmpp.mucclient.MucClientConfiguration",
+    "org.jitsi.xmpp.mucclient.MucClientManager",
+    "org.jivesoftware.smack.ConnectionConfiguration",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jivesoftware.smackx.ping.PingManager",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "UnsupportedIqMode",
+    "XmppApi",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/capture/Capturer.kt",
+   "lang": "kt",
+   "loc": 38,
+   "imports": [
+    "org.jitsi.jibri.sink.Sink"
+   ],
+   "declares": [
+    "Capturer",
+    "UnsupportedOsException",
+    "UnsupportedSinkTypeException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/Errors.kt",
+   "lang": "kt",
+   "loc": 29,
+   "imports": [
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.status.ErrorScope"
+   ],
+   "declares": [
+    "BadRtmpUrl",
+    "BrokenPipe",
+    "FfmpegError",
+    "FfmpegFailedToStart",
+    "FfmpegUnexpectedSignal",
+    "QuitUnexpectedly"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt",
+   "lang": "kt",
+   "loc": 167,
+   "imports": [
+    "org.jitsi.jibri.capture.Capturer",
+    "org.jitsi.jibri.capture.UnsupportedOsException",
+    "org.jitsi.jibri.capture.UnsupportedSinkTypeException",
+    "org.jitsi.jibri.capture.ffmpeg.util.FfmpegFileHandler",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.sink.Sink",
+    "org.jitsi.jibri.sink.impl.FileSink",
+    "org.jitsi.jibri.sink.impl.StreamSink",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.JibriSubprocess",
+    "org.jitsi.jibri.util.OsDetector",
+    "org.jitsi.jibri.util.OsType",
+    "org.jitsi.jibri.util.ProcessExited",
+    "org.jitsi.jibri.util.ProcessFailedToStart",
+    "org.jitsi.jibri.util.ProcessRunning",
+    "org.jitsi.jibri.util.ProcessState",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.jibri.util.StatusPublisher",
+    "org.jitsi.jibri.util.getLoggerWithHandler",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "FfmpegCapturer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegStatusStateMachine.kt",
+   "lang": "kt",
+   "loc": 138,
+   "imports": [
+    "com.tinder.StateMachine",
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.NotifyingStateMachine"
+   ],
+   "declares": [
+    "EncodingLine",
+    "ErrorLine",
+    "FfmpegEvent",
+    "FfmpegExited",
+    "FfmpegStatusStateMachine",
+    "FinishLine",
+    "OtherLine",
+    "SideEffect"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/OutputParser.kt",
+   "lang": "kt",
+   "loc": 126,
+   "imports": [
+    "java.util.regex.Pattern",
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.util.ONE_OR_MORE_DIGITS",
+    "org.jitsi.jibri.util.ONE_OR_MORE_NON_SPACES",
+    "org.jitsi.jibri.util.ZERO_OR_MORE_SPACES"
+   ],
+   "declares": [
+    "BadRtmpUrlStatus",
+    "BrokenPipeStatus",
+    "FfmpegErrorStatus",
+    "FfmpegOutputStatus",
+    "FfmpegUnexpectedSignalStatus",
+    "OutputLineClassification",
+    "OutputParser",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/util/FfmpegFileHandler.kt",
+   "lang": "kt",
+   "loc": 26,
+   "imports": [
+    "java.util.logging.FileHandler"
+   ],
+   "declares": [
+    "FfmpegFileHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/config/Config.kt",
+   "lang": "kt",
+   "loc": 46,
+   "imports": [
+    "com.typesafe.config.ConfigFactory",
+    "org.jitsi.config.TypesafeConfigSource",
+    "org.jitsi.metaconfig.ConfigSource",
+    "org.jitsi.metaconfig.MapConfigSource"
+   ],
+   "declares": [
+    "Config"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/config/JibriConfig.kt",
+   "lang": "kt",
+   "loc": 203,
+   "imports": [
+    "com.fasterxml.jackson.annotation.JsonInclude",
+    "com.fasterxml.jackson.annotation.JsonProperty",
+    "com.fasterxml.jackson.core.JsonParser",
+    "com.fasterxml.jackson.databind.exc.InvalidFormatException",
+    "com.fasterxml.jackson.databind.exc.MismatchedInputException",
+    "com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "com.fasterxml.jackson.module.kotlin.readValue",
+    "java.io.File",
+    "org.jitsi.jibri.logger",
+    "org.jivesoftware.smack.ConnectionConfiguration"
+   ],
+   "declares": [
+    "JibriConfig",
+    "XmppCredentials",
+    "XmppEnvironmentConfig",
+    "XmppMuc"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/error/BadRequest.kt",
+   "lang": "kt",
+   "loc": 37,
+   "imports": [
+    "org.jitsi.jibri.status.ErrorScope"
+   ],
+   "declares": [
+    "BadRequest",
+    "BadRequestException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/error/JibriError.kt",
+   "lang": "kt",
+   "loc": 27,
+   "imports": [
+    "org.jitsi.jibri.status.ErrorScope"
+   ],
+   "declares": [
+    "JibriError"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/health/JibriHealth.kt",
+   "lang": "kt",
+   "loc": 41,
+   "imports": [
+    "com.fasterxml.jackson.annotation.JsonAutoDetect",
+    "com.fasterxml.jackson.annotation.JsonInclude",
+    "org.jitsi.jibri.status.JibriStatus"
+   ],
+   "declares": [
+    "EnvironmentContext",
+    "JibriHealth"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt",
+   "lang": "kt",
+   "loc": 188,
+   "imports": [
+    "com.timgroup.statsd.NonBlockingStatsDClient",
+    "org.jitsi.jibri.RecordingSinkType",
+    "org.jitsi.jibri.status.ComponentBusyStatus",
+    "org.jitsi.jibri.status.ComponentHealthStatus",
+    "org.jitsi.jibri.status.JibriStatus",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "JibriMetrics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/metrics/JibriMetricsContainer.kt",
+   "lang": "kt",
+   "loc": 21,
+   "imports": [
+    "org.jitsi.metrics.MetricsContainer"
+   ],
+   "declares": [
+    "JibriMetricsContainer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/metrics/StatsConfig.kt",
+   "lang": "kt",
+   "loc": 39,
+   "imports": [
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "StatsConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/metrics/StatsDEvents.kt",
+   "lang": "kt",
+   "loc": 38,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/Errors.kt",
+   "lang": "kt",
+   "loc": 25,
+   "imports": [
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.status.ErrorScope"
+   ],
+   "declares": [
+    "ChromeHung",
+    "FailedToJoinCall",
+    "IceFailed",
+    "NoMediaReceived"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt",
+   "lang": "kt",
+   "loc": 458,
+   "imports": [
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "java.io.File",
+    "java.net.URLEncoder",
+    "java.nio.charset.StandardCharsets",
+    "java.time.Duration",
+    "java.util.concurrent.ScheduledFuture",
+    "java.util.concurrent.TimeUnit",
+    "java.util.concurrent.atomic.AtomicBoolean",
+    "java.util.logging.Level",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.jibri.MainConfig",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.jibri.selenium.status_checks.CallStatusCheck",
+    "org.jitsi.jibri.selenium.status_checks.EmptyCallStatusCheck",
+    "org.jitsi.jibri.selenium.status_checks.IceConnectionStatusCheck",
+    "org.jitsi.jibri.selenium.status_checks.LocalParticipantKickedStatusCheck",
+    "org.jitsi.jibri.selenium.status_checks.MediaReceivedStatusCheck",
+    "org.jitsi.jibri.selenium.util.BrowserFileHandler",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.StatusPublisher",
+    "org.jitsi.jibri.util.TaskPools",
+    "org.jitsi.jibri.util.extensions.scheduleAtFixedRate",
+    "org.jitsi.jibri.util.getLoggerWithHandler",
+    "org.jitsi.jibri.util.randomAlphaNum",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.from",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger",
+    "org.openqa.selenium.TimeoutException",
+    "org.openqa.selenium.WebDriverException",
+    "org.openqa.selenium.chrome.ChromeDriver",
+    "org.openqa.selenium.chrome.ChromeDriverService",
+    "org.openqa.selenium.chrome.ChromeOptions",
+    "org.openqa.selenium.logging.LogType",
+    "org.openqa.selenium.logging.LoggingPreferences"
+   ],
+   "declares": [
+    "CallParams",
+    "JibriSelenium",
+    "JibriSeleniumOptions",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt",
+   "lang": "kt",
+   "loc": 92,
+   "imports": [
+    "com.tinder.StateMachine",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.NotifyingStateMachine"
+   ],
+   "declares": [
+    "CallEmpty",
+    "CallJoined",
+    "ChromeHung",
+    "FailedToJoinCall",
+    "IceFailedEvent",
+    "LocalParticipantKicked",
+    "NoMediaReceived",
+    "SeleniumEvent",
+    "SeleniumStateMachine",
+    "SideEffect"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AbstractPageObject.kt",
+   "lang": "kt",
+   "loc": 42,
+   "imports": [
+    "kotlin.time.measureTime",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.openqa.selenium.remote.RemoteWebDriver"
+   ],
+   "declares": [
+    "AbstractPageObject",
+    "class",
+    "containing",
+    "instances"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt",
+   "lang": "kt",
+   "loc": 680,
+   "imports": [
+    "java.time.Duration",
+    "kotlin.time.measureTimedValue",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.openqa.selenium.TimeoutException",
+    "org.openqa.selenium.remote.RemoteWebDriver",
+    "org.openqa.selenium.support.PageFactory",
+    "org.openqa.selenium.support.ui.WebDriverWait"
+   ],
+   "declares": [
+    "AppCallPage",
+    "representing"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/CallPage.kt",
+   "lang": "kt",
+   "loc": 83,
+   "imports": [
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.metaconfig.config",
+    "org.openqa.selenium.remote.RemoteWebDriver"
+   ],
+   "declares": [
+    "CallPage",
+    "TileLayout"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt",
+   "lang": "kt",
+   "loc": 451,
+   "imports": [
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "java.io.File",
+    "java.net.URI",
+    "java.net.URLEncoder",
+    "java.nio.charset.StandardCharsets",
+    "java.time.Duration",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.utils.logging2.createLogger",
+    "org.openqa.selenium.TimeoutException",
+    "org.openqa.selenium.remote.RemoteWebDriver",
+    "org.openqa.selenium.support.PageFactory",
+    "org.openqa.selenium.support.ui.WebDriverWait"
+   ],
+   "declares": [
+    "ExternalAPIPage"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/HomePage.kt",
+   "lang": "kt",
+   "loc": 26,
+   "imports": [
+    "org.openqa.selenium.remote.RemoteWebDriver"
+   ],
+   "declares": [
+    "HomePage",
+    "for",
+    "represents"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/CallStatusCheck.kt",
+   "lang": "kt",
+   "loc": 16,
+   "imports": [
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage"
+   ],
+   "declares": [
+    "CallStatusCheck"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "java.time.Clock",
+    "java.time.Duration",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "EmptyCallStatusCheck",
+    "doesn"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheck.kt",
+   "lang": "kt",
+   "loc": 46,
+   "imports": [
+    "java.time.Clock",
+    "java.time.Duration",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "IceConnectionStatusCheck"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheck.kt",
+   "lang": "kt",
+   "loc": 23,
+   "imports": [
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "LocalParticipantKickedStatusCheck"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt",
+   "lang": "kt",
+   "loc": 90,
+   "imports": [
+    "java.time.Clock",
+    "java.time.Duration",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "MediaReceivedStatusCheck"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/StateTransitionTimeTracker.kt",
+   "lang": "kt",
+   "loc": 44,
+   "imports": [
+    "java.time.Clock",
+    "java.time.Duration",
+    "java.time.Instant"
+   ],
+   "declares": [
+    "StateTransitionTimeTracker"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt",
+   "lang": "kt",
+   "loc": 75,
+   "imports": [
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "TileSizeStatusCheck"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/selenium/util/BrowserFileHandler.kt",
+   "lang": "kt",
+   "loc": 21,
+   "imports": [
+    "java.util.logging.FileHandler"
+   ],
+   "declares": [
+    "BrowserFileHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/Errors.kt",
+   "lang": "kt",
+   "loc": 26,
+   "imports": [
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.status.ErrorScope"
+   ],
+   "declares": [
+    "ErrorSettingPresenceFields"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/JibriService.kt",
+   "lang": "kt",
+   "loc": 70,
+   "imports": [
+    "com.fasterxml.jackson.annotation.JsonIgnoreProperties",
+    "com.fasterxml.jackson.annotation.JsonProperty",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.StatusPublisher"
+   ],
+   "declares": [
+    "AppData",
+    "JibriService",
+    "JibriServiceStatus",
+    "ServiceParams"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/JibriServiceFinalizer.kt",
+   "lang": "kt",
+   "loc": 22,
+   "imports": [],
+   "declares": [
+    "JibriServiceFinalizer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/JibriServiceStateMachine.kt",
+   "lang": "kt",
+   "loc": 111,
+   "imports": [
+    "com.tinder.StateMachine",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.NotifyingStateMachine"
+   ],
+   "declares": [
+    "JibriServiceEvent",
+    "JibriServiceSideEffect",
+    "JibriServiceStateMachine",
+    "SubComponentError",
+    "SubComponentFinished",
+    "SubComponentRunning",
+    "SubComponentStartingUp",
+    "of"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt",
+   "lang": "kt",
+   "loc": 153,
+   "imports": [
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.selenium.status_checks.TileSizeStatusCheck",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "RecordingProfile",
+    "RecordingProfiles",
+    "RequestedRecordingParams",
+    "TileCanvas"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/Screen.kt",
+   "lang": "kt",
+   "loc": 109,
+   "imports": [
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.jibri.util.Xrandr",
+    "org.jitsi.jibri.util.XrandrException",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.from",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "Screen",
+    "ScreenConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt",
+   "lang": "kt",
+   "loc": 50,
+   "imports": [
+    "org.jitsi.jibri.FileRecordingRequestParams",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.service.impl.RtmpUrlValidator",
+    "org.jitsi.jibri.service.impl.SipGatewayServiceParams",
+    "org.jitsi.jibri.service.impl.StreamingParams"
+   ],
+   "declares": [
+    "StartRequestValidator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt",
+   "lang": "kt",
+   "loc": 277,
+   "imports": [
+    "com.fasterxml.jackson.annotation.JsonAnyGetter",
+    "com.fasterxml.jackson.annotation.JsonIgnore",
+    "com.fasterxml.jackson.annotation.JsonProperty",
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "java.nio.file.FileSystem",
+    "java.nio.file.FileSystems",
+    "java.nio.file.Files",
+    "java.nio.file.StandardOpenOption",
+    "org.jitsi.jibri.capture.ffmpeg.FfmpegCapturer",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.metrics.JibriMetrics",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.selenium.JibriSelenium",
+    "org.jitsi.jibri.selenium.JibriSeleniumOptions",
+    "org.jitsi.jibri.selenium.RECORDING_URL_OPTIONS",
+    "org.jitsi.jibri.service.ErrorSettingPresenceFields",
+    "org.jitsi.jibri.service.JibriService",
+    "org.jitsi.jibri.service.JibriServiceFinalizer",
+    "org.jitsi.jibri.service.RecordingProfile",
+    "org.jitsi.jibri.sink.Sink",
+    "org.jitsi.jibri.sink.impl.FileSink",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.status.ErrorScope",
+    "org.jitsi.jibri.util.ProcessFactory",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.jibri.util.createIfDoesNotExist",
+    "org.jitsi.jibri.util.whenever",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq"
+   ],
+   "declares": [
+    "CouldntWriteMeetingMetadata",
+    "ErrorCreatingRecordingsDirectory",
+    "FileRecordingJibriService",
+    "FileRecordingParams",
+    "RecordingMetadata",
+    "RecordingsDirectoryNotWritable",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/impl/JibriServiceFinalizeCommandRunner.kt",
+   "lang": "kt",
+   "loc": 66,
+   "imports": [
+    "java.util.concurrent.TimeUnit",
+    "java.util.concurrent.TimeoutException",
+    "org.jitsi.jibri.service.JibriServiceFinalizer",
+    "org.jitsi.jibri.util.LoggingUtils",
+    "org.jitsi.jibri.util.ProcessFactory",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "JibriServiceFinalizeCommandRunner"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt",
+   "lang": "kt",
+   "loc": 88,
+   "imports": [
+    "java.net.URI",
+    "java.net.URISyntaxException",
+    "java.util.regex.Pattern",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.metaconfig.config"
+   ],
+   "declares": [
+    "RtmpUrlValidator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt",
+   "lang": "kt",
+   "loc": 182,
+   "imports": [
+    "java.time.Duration",
+    "java.util.concurrent.ScheduledFuture",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.selenium.JibriSelenium",
+    "org.jitsi.jibri.selenium.JibriSeleniumOptions",
+    "org.jitsi.jibri.selenium.SIP_GW_URL_OPTIONS",
+    "org.jitsi.jibri.service.ErrorSettingPresenceFields",
+    "org.jitsi.jibri.service.JibriService",
+    "org.jitsi.jibri.service.JibriServiceFinalizer",
+    "org.jitsi.jibri.sipgateway.SipClientParams",
+    "org.jitsi.jibri.sipgateway.getSipAddress",
+    "org.jitsi.jibri.sipgateway.getSipScheme",
+    "org.jitsi.jibri.sipgateway.pjsua.PjsuaClient",
+    "org.jitsi.jibri.sipgateway.pjsua.PjsuaClientParams",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.ProcessFactory",
+    "org.jitsi.jibri.util.whenever"
+   ],
+   "declares": [
+    "SipGatewayJibriService",
+    "SipGatewayServiceParams"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/impl/StatefulJibriService.kt",
+   "lang": "kt",
+   "loc": 49,
+   "imports": [
+    "org.jitsi.jibri.service.JibriService",
+    "org.jitsi.jibri.service.JibriServiceStateMachine",
+    "org.jitsi.jibri.service.toJibriServiceEvent",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.StatusPublisher",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "StatefulJibriService"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt",
+   "lang": "kt",
+   "loc": 159,
+   "imports": [
+    "org.jitsi.jibri.capture.ffmpeg.FfmpegCapturer",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.metrics.JibriMetrics",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.selenium.JibriSelenium",
+    "org.jitsi.jibri.selenium.JibriSeleniumOptions",
+    "org.jitsi.jibri.selenium.RECORDING_URL_OPTIONS",
+    "org.jitsi.jibri.service.ErrorSettingPresenceFields",
+    "org.jitsi.jibri.service.JibriService",
+    "org.jitsi.jibri.service.RecordingProfile",
+    "org.jitsi.jibri.service.RequestedRecordingParams",
+    "org.jitsi.jibri.sink.Sink",
+    "org.jitsi.jibri.sink.impl.StreamSink",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.jibri.util.whenever",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq"
+   ],
+   "declares": [
+    "StreamingJibriService",
+    "StreamingParams"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/sink/Sink.kt",
+   "lang": "kt",
+   "loc": 32,
+   "imports": [],
+   "declares": [
+    "Sink",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt",
+   "lang": "kt",
+   "loc": 49,
+   "imports": [
+    "java.nio.file.Path",
+    "java.time.LocalDateTime",
+    "java.time.format.DateTimeFormatter",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.sink.Sink",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.from"
+   ],
+   "declares": [
+    "FileSink"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/sink/impl/StreamSink.kt",
+   "lang": "kt",
+   "loc": 27,
+   "imports": [
+    "org.jitsi.jibri.sink.Sink"
+   ],
+   "declares": [
+    "StreamSink"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/sipgateway/SipClient.kt",
+   "lang": "kt",
+   "loc": 109,
+   "imports": [
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.StatusPublisher"
+   ],
+   "declares": [
+    "SipClient",
+    "SipClientParams"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt",
+   "lang": "kt",
+   "loc": 219,
+   "imports": [
+    "java.io.BufferedReader",
+    "java.io.File",
+    "java.io.FileInputStream",
+    "java.io.FileOutputStream",
+    "java.io.InputStreamReader",
+    "java.nio.file.Files",
+    "java.nio.file.Paths",
+    "java.util.concurrent.Future",
+    "java.util.concurrent.TimeUnit",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.sipgateway.SipClient",
+    "org.jitsi.jibri.sipgateway.SipClientParams",
+    "org.jitsi.jibri.sipgateway.getSipAddress",
+    "org.jitsi.jibri.sipgateway.getSipScheme",
+    "org.jitsi.jibri.sipgateway.pjsua.util.PjsuaExitedPrematurely",
+    "org.jitsi.jibri.sipgateway.pjsua.util.RemoteSipClientBusy",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.JibriSubprocess",
+    "org.jitsi.jibri.util.ProcessExited",
+    "org.jitsi.jibri.util.TaskPools",
+    "org.jitsi.metaconfig.config",
+    "org.jitsi.metaconfig.from",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "PjsuaClient",
+    "PjsuaClientParams"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/Error.kt",
+   "lang": "kt",
+   "loc": 25,
+   "imports": [
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.status.ErrorScope"
+   ],
+   "declares": [
+    "PjsuaExitedPrematurely",
+    "RemoteSipClientBusy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/OutputParser.kt",
+   "lang": "kt",
+   "loc": 30,
+   "imports": [
+    "org.jitsi.jibri.util.ProcessWrapper"
+   ],
+   "declares": [
+    "PjsuaStatus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/PjsuaFileHandler.kt",
+   "lang": "kt",
+   "loc": 21,
+   "imports": [
+    "java.util.logging.FileHandler"
+   ],
+   "declares": [
+    "PjsuaFileHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/status/ComponentBusyStatus.kt",
+   "lang": "kt",
+   "loc": 28,
+   "imports": [],
+   "declares": [
+    "ComponentBusyStatus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/status/ComponentHealthStatus.kt",
+   "lang": "kt",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "ComponentHealthStatus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt",
+   "lang": "kt",
+   "loc": 47,
+   "imports": [
+    "org.jitsi.jibri.error.JibriError"
+   ],
+   "declares": [
+    "ComponentState",
+    "Error",
+    "ErrorScope",
+    "Finished",
+    "Running",
+    "StartingUp"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt",
+   "lang": "kt",
+   "loc": 129,
+   "imports": [
+    "java.util.concurrent.ConcurrentHashMap",
+    "kotlin.properties.Delegates",
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.util.StatusPublisher",
+    "org.jitsi.utils.logging.Logger",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq"
+   ],
+   "declares": [
+    "ComponentHealthDetails",
+    "JibriFailure",
+    "JibriSessionStatus",
+    "JibriStatus",
+    "JibriStatusManager",
+    "OverallHealth"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/FileUtils.kt",
+   "lang": "kt",
+   "loc": 33,
+   "imports": [
+    "java.nio.file.Files",
+    "java.nio.file.Path",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt",
+   "lang": "kt",
+   "loc": 110,
+   "imports": [
+    "java.io.BufferedReader",
+    "java.io.InputStreamReader",
+    "java.time.Duration",
+    "java.util.concurrent.Callable",
+    "java.util.concurrent.Future",
+    "java.util.concurrent.TimeUnit",
+    "java.util.concurrent.TimeoutException",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "JibriSubprocess"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/LoggingUtils.kt",
+   "lang": "kt",
+   "loc": 72,
+   "imports": [
+    "java.io.BufferedReader",
+    "java.io.InputStream",
+    "java.io.InputStreamReader",
+    "java.util.concurrent.Callable",
+    "java.util.concurrent.Future",
+    "java.util.logging.FileHandler",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.LoggerImpl"
+   ],
+   "declares": [
+    "LoggingUtils",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/NameableThreadFactory.kt",
+   "lang": "kt",
+   "loc": 29,
+   "imports": [
+    "java.util.concurrent.ThreadFactory"
+   ],
+   "declares": [
+    "NameableThreadFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/NotifyingStateMachine.kt",
+   "lang": "kt",
+   "loc": 33,
+   "imports": [
+    "org.jitsi.jibri.status.ComponentState"
+   ],
+   "declares": [
+    "NotifyingStateMachine"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/OsDetector.kt",
+   "lang": "kt",
+   "loc": 31,
+   "imports": [],
+   "declares": [
+    "OsDetector",
+    "OsType"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/ProcessFactory.kt",
+   "lang": "kt",
+   "loc": 27,
+   "imports": [
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "ProcessFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/ProcessState.kt",
+   "lang": "kt",
+   "loc": 65,
+   "imports": [],
+   "declares": [
+    "AliveState",
+    "ProcessExited",
+    "ProcessFailedToStart",
+    "ProcessRunning",
+    "ProcessState",
+    "RunningStatus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/ProcessStatePublisher.kt",
+   "lang": "kt",
+   "loc": 113,
+   "imports": [
+    "java.time.Duration",
+    "java.util.concurrent.ScheduledFuture",
+    "java.util.concurrent.TimeUnit",
+    "java.util.concurrent.atomic.AtomicLong",
+    "org.jitsi.jibri.util.extensions.scheduleAtFixedRate",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "ProcessStatePublisher"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt",
+   "lang": "kt",
+   "loc": 147,
+   "imports": [
+    "java.io.InputStream",
+    "java.time.Duration",
+    "java.util.concurrent.TimeUnit",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "ProcessWrapper",
+    "throw"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/RandomUtils.kt",
+   "lang": "kt",
+   "loc": 21,
+   "imports": [
+    "kotlin.random.Random"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/RegexUtils.kt",
+   "lang": "kt",
+   "loc": 34,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/Resolution.kt",
+   "lang": "kt",
+   "loc": 33,
+   "imports": [],
+   "declares": [
+    "Resolution"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/StateUtils.kt",
+   "lang": "kt",
+   "loc": 61,
+   "imports": [
+    "org.jitsi.jibri.status.ComponentState"
+   ],
+   "declares": [
+    "ComponentStateTransitioner"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/StatusPublisher.kt",
+   "lang": "kt",
+   "loc": 56,
+   "imports": [
+    "java.util.concurrent.CopyOnWriteArrayList"
+   ],
+   "declares": [
+    "StatusPublisher",
+    "a"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/Tail.kt",
+   "lang": "kt",
+   "loc": 95,
+   "imports": [
+    "java.io.BufferedReader",
+    "java.io.InputStream",
+    "java.io.InputStreamReader",
+    "java.util.concurrent.Future"
+   ],
+   "declares": [
+    "PublishingTail",
+    "Tail",
+    "TailLogic"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/TaskPools.kt",
+   "lang": "kt",
+   "loc": 39,
+   "imports": [
+    "java.util.concurrent.ExecutorService",
+    "java.util.concurrent.Executors",
+    "java.util.concurrent.ScheduledExecutorService"
+   ],
+   "declares": [
+    "TaskPools"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/Tee.kt",
+   "lang": "kt",
+   "loc": 111,
+   "imports": [
+    "java.io.BufferedReader",
+    "java.io.InputStream",
+    "java.io.InputStreamReader",
+    "java.io.OutputStream",
+    "java.io.PipedInputStream",
+    "java.io.PipedOutputStream",
+    "java.util.concurrent.CopyOnWriteArrayList",
+    "java.util.concurrent.Future"
+   ],
+   "declares": [
+    "EndOfStreamException",
+    "Tee",
+    "TeeLogic",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/XmppUtils.kt",
+   "lang": "kt",
+   "loc": 65,
+   "imports": [
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jxmpp.jid.EntityBareJid"
+   ],
+   "declares": [
+    "CallUrlInfoFromJidException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt",
+   "lang": "kt",
+   "loc": 104,
+   "imports": [
+    "java.util.concurrent.TimeUnit",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.logging2.createChildLogger"
+   ],
+   "declares": [
+    "Xrandr",
+    "XrandrException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/util/extensions/SchedulerExecutorServiceExts.kt",
+   "lang": "kt",
+   "loc": 44,
+   "imports": [
+    "java.util.concurrent.ScheduledExecutorService",
+    "java.util.concurrent.ScheduledFuture",
+    "java.util.concurrent.TimeUnit"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/webhooks/v1/Events.kt",
+   "lang": "kt",
+   "loc": 29,
+   "imports": [
+    "org.jitsi.jibri.status.JibriSessionStatus",
+    "org.jitsi.jibri.status.JibriStatus"
+   ],
+   "declares": [
+    "HealthEvent",
+    "JibriEvent",
+    "SessionEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt",
+   "lang": "kt",
+   "loc": 141,
+   "imports": [
+    "io.ktor.client.HttpClient",
+    "io.ktor.client.engine.apache5.Apache5",
+    "io.ktor.client.plugins.HttpRequestTimeoutException",
+    "io.ktor.client.plugins.HttpTimeout",
+    "io.ktor.client.plugins.contentnegotiation.ContentNegotiation",
+    "io.ktor.client.plugins.defaultRequest",
+    "io.ktor.client.request.HttpRequestBuilder",
+    "io.ktor.client.request.bearerAuth",
+    "io.ktor.client.request.post",
+    "io.ktor.client.request.setBody",
+    "io.ktor.client.statement.HttpResponse",
+    "io.ktor.http.ContentType",
+    "io.ktor.http.HttpStatusCode",
+    "io.ktor.http.contentType",
+    "io.ktor.serialization.jackson.jackson",
+    "java.util.concurrent.CopyOnWriteArraySet",
+    "javax.net.ssl.SSLContext",
+    "kotlinx.coroutines.asCoroutineDispatcher",
+    "kotlinx.coroutines.launch",
+    "kotlinx.coroutines.runBlocking",
+    "org.jitsi.jibri.config.Config",
+    "org.jitsi.jibri.status.JibriSessionStatus",
+    "org.jitsi.jibri.status.JibriStatus",
+    "org.jitsi.jibri.util.TaskPools",
+    "org.jitsi.jwt.JwtInfo",
+    "org.jitsi.jwt.RefreshingJwt",
+    "org.jitsi.metaconfig.optionalconfig",
+    "org.jitsi.utils.logging2.createLogger"
+   ],
+   "declares": [
+    "WebhookClient"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/CallUrlInfoTest.kt",
+   "lang": "kt",
+   "loc": 97,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.data.forAll",
+    "io.kotest.data.headers",
+    "io.kotest.data.row",
+    "io.kotest.data.table",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe"
+   ],
+   "declares": [
+    "CallUrlInfoTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/JibriManagerTest.kt",
+   "lang": "kt",
+   "loc": 140,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.collections.shouldContainExactly",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.service.RequestedRecordingParams",
+    "org.jitsi.jibri.service.Screen",
+    "org.jitsi.jibri.service.ServiceParams",
+    "org.jitsi.jibri.service.impl.StreamingParams",
+    "org.jitsi.jibri.status.ComponentHealthStatus",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.jibri.util.Xrandr",
+    "org.jitsi.jibri.util.XrandrException"
+   ],
+   "declares": [
+    "JibriManagerTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/JibriManager.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/KotestProjectConfig.kt",
+   "lang": "kt",
+   "loc": 37,
+   "imports": [
+    "io.kotest.core.config.AbstractProjectConfig",
+    "io.kotest.core.extensions.Extension",
+    "io.kotest.extensions.junitxml.JunitXmlReporter"
+   ],
+   "declares": [
+    "KotestProjectConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/api/http/HttpApiTest.kt",
+   "lang": "kt",
+   "loc": 232,
+   "imports": [
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.string.shouldContain",
+    "io.kotest.matchers.string.shouldNotContain",
+    "io.ktor.client.request.get",
+    "io.ktor.client.request.post",
+    "io.ktor.client.request.setBody",
+    "io.ktor.client.statement.bodyAsText",
+    "io.ktor.http.ContentType",
+    "io.ktor.http.HttpHeaders",
+    "io.ktor.http.HttpStatusCode",
+    "io.ktor.server.testing.ApplicationTestBuilder",
+    "io.ktor.server.testing.runTestApplication",
+    "io.mockk.Runs",
+    "io.mockk.every",
+    "io.mockk.just",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.jibri.JibriManager",
+    "org.jitsi.jibri.RecordingSinkType",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.health.EnvironmentContext",
+    "org.jitsi.jibri.health.JibriHealth",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.service.ServiceParams",
+    "org.jitsi.jibri.service.impl.StreamingParams",
+    "org.jitsi.jibri.service.impl.YOUTUBE_URL",
+    "org.jitsi.jibri.status.ComponentBusyStatus",
+    "org.jitsi.jibri.status.ComponentHealthStatus",
+    "org.jitsi.jibri.status.JibriStatus",
+    "org.jitsi.jibri.status.JibriStatusManager",
+    "org.jitsi.jibri.status.OverallHealth",
+    "org.jitsi.jibri.webhooks.v1.WebhookClient"
+   ],
+   "declares": [
+    "HttpApiTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApiTest.kt",
+   "lang": "kt",
+   "loc": 83,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.FunSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.ktor.client.request.post",
+    "io.ktor.http.HttpStatusCode",
+    "io.ktor.server.testing.ApplicationTestBuilder",
+    "io.ktor.server.testing.testApplication"
+   ],
+   "declares": [
+    "InternalHttpApiTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApi.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt",
+   "lang": "kt",
+   "loc": 290,
+   "imports": [
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.collections.shouldHaveSize",
+    "io.kotest.matchers.should",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.types.beInstanceOf",
+    "io.mockk.Runs",
+    "io.mockk.every",
+    "io.mockk.just",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "java.util.concurrent.CopyOnWriteArrayList",
+    "org.jitsi.jibri.JibriBusyException",
+    "org.jitsi.jibri.JibriManager",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.config.XmppEnvironmentConfig",
+    "org.jitsi.jibri.config.XmppMuc",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.helpers.inPlaceExecutor",
+    "org.jitsi.jibri.helpers.resetIoPool",
+    "org.jitsi.jibri.helpers.seconds",
+    "org.jitsi.jibri.helpers.setIoPool",
+    "org.jitsi.jibri.helpers.within",
+    "org.jitsi.jibri.service.AppData",
+    "org.jitsi.jibri.service.JibriServiceStatusHandler",
+    "org.jitsi.jibri.service.ServiceParams",
+    "org.jitsi.jibri.status.ComponentBusyStatus",
+    "org.jitsi.jibri.status.ComponentHealthStatus",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.status.JibriStatus",
+    "org.jitsi.jibri.status.JibriStatusManager",
+    "org.jitsi.jibri.status.OverallHealth",
+    "org.jitsi.jibri.util.TaskPools",
+    "org.jitsi.xmpp.extensions.jibri.BadRequestPacketExt",
+    "org.jitsi.xmpp.extensions.jibri.JibriIq",
+    "org.jitsi.xmpp.mucclient.MucClient",
+    "org.jitsi.xmpp.mucclient.MucClientManager",
+    "org.jivesoftware.smack.packet.IQ",
+    "org.jivesoftware.smack.packet.Stanza",
+    "org.jivesoftware.smack.packet.StanzaError",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "XmppApiTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturerTest.kt",
+   "lang": "kt",
+   "loc": 203,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.contain",
+    "io.kotest.matchers.collections.shouldNotBeEmpty",
+    "io.kotest.matchers.should",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.beInstanceOf",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.Runs",
+    "io.mockk.every",
+    "io.mockk.just",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "org.jitsi.jibri.capture.UnsupportedOsException",
+    "org.jitsi.jibri.sink.Sink",
+    "org.jitsi.jibri.sink.impl.FileSink",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.status.ErrorScope",
+    "org.jitsi.jibri.util.JibriSubprocess",
+    "org.jitsi.jibri.util.OsDetector",
+    "org.jitsi.jibri.util.OsType",
+    "org.jitsi.jibri.util.ProcessExited",
+    "org.jitsi.jibri.util.ProcessFailedToStart",
+    "org.jitsi.jibri.util.ProcessRunning",
+    "org.jitsi.jibri.util.ProcessState",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "FfmpegCapturerTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt",
+   "lang": "kt",
+   "loc": 110,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.should",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.beInstanceOf",
+    "org.jitsi.jibri.capture.ffmpeg.FfmpegErrorStatus",
+    "org.jitsi.jibri.capture.ffmpeg.OutputLineClassification",
+    "org.jitsi.jibri.capture.ffmpeg.OutputParser",
+    "org.jitsi.jibri.status.ErrorScope"
+   ],
+   "declares": [
+    "OutputParserTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/helpers/FinalizeMockHelper.kt",
+   "lang": "kt",
+   "loc": 51,
+   "imports": [
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.io.PipedInputStream",
+    "java.io.PipedOutputStream",
+    "org.jitsi.jibri.util.ProcessWrapper"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/helpers/Helpers.kt",
+   "lang": "kt",
+   "loc": 93,
+   "imports": [
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "java.time.Duration",
+    "java.util.concurrent.CompletableFuture",
+    "java.util.concurrent.ExecutorService",
+    "java.util.concurrent.Future",
+    "java.util.concurrent.ScheduledExecutorService",
+    "org.jitsi.jibri.util.LoggingUtils",
+    "org.jitsi.jibri.util.ProcessWrapper",
+    "org.jitsi.jibri.util.TaskPools",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/helpers/SeleniumMockHelper.kt",
+   "lang": "kt",
+   "loc": 33,
+   "imports": [
+    "io.mockk.Runs",
+    "io.mockk.every",
+    "io.mockk.just",
+    "io.mockk.mockk",
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.selenium.JibriSelenium",
+    "org.jitsi.jibri.status.ComponentState"
+   ],
+   "declares": [
+    "SeleniumMockHelper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachineTest.kt",
+   "lang": "kt",
+   "loc": 71,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.haveSize",
+    "io.kotest.matchers.should",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.beInstanceOf",
+    "org.jitsi.jibri.status.ComponentState"
+   ],
+   "declares": [
+    "SeleniumStateMachineTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPageTest.kt",
+   "lang": "kt",
+   "loc": 126,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.data.forAll",
+    "io.kotest.data.headers",
+    "io.kotest.data.row",
+    "io.kotest.data.table",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.string.shouldContain",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.openqa.selenium.remote.RemoteWebDriver"
+   ],
+   "declares": [
+    "ExternalAPIPageTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheckTest.kt",
+   "lang": "kt",
+   "loc": 107,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.spyk",
+    "java.time.Duration",
+    "org.jitsi.jibri.helpers.minutes",
+    "org.jitsi.jibri.helpers.seconds",
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.time.FakeClock"
+   ],
+   "declares": [
+    "EmptyCallStatusCheckTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheckTest.kt",
+   "lang": "kt",
+   "loc": 65,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.spyk",
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.secs",
+    "org.jitsi.utils.time.FakeClock"
+   ],
+   "declares": [
+    "IceConnectionStatusCheckTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheck.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheckTest.kt",
+   "lang": "kt",
+   "loc": 38,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "LocalParticipantKickedStatusCheckTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheck.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheckTest.kt",
+   "lang": "kt",
+   "loc": 112,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.spyk",
+    "java.time.Duration",
+    "org.jitsi.jibri.helpers.seconds",
+    "org.jitsi.jibri.selenium.SeleniumEvent",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.utils.logging2.Logger",
+    "org.jitsi.utils.time.FakeClock"
+   ],
+   "declares": [
+    "MediaReceivedStatusCheckTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheckTest.kt",
+   "lang": "kt",
+   "loc": 103,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "org.jitsi.jibri.selenium.pageobjects.CallPage",
+    "org.jitsi.jibri.selenium.pageobjects.TileLayout",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "TileSizeStatusCheckTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/service/AppDataTest.kt",
+   "lang": "kt",
+   "loc": 90,
+   "imports": [
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "com.fasterxml.jackson.module.kotlin.readValue",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.maps.shouldContainExactly",
+    "io.kotest.matchers.maps.shouldContainKey",
+    "io.kotest.matchers.shouldNotBe"
+   ],
+   "declares": [
+    "AppDataTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/service/RecordingProfilesTest.kt",
+   "lang": "kt",
+   "loc": 127,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContain",
+    "io.kotest.matchers.collections.shouldNotContain",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.util.Resolution"
+   ],
+   "declares": [
+    "RecordingProfilesTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/service/ScreenTest.kt",
+   "lang": "kt",
+   "loc": 93,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldNotThrowAny",
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "org.jitsi.jibri.util.Resolution",
+    "org.jitsi.jibri.util.Xrandr",
+    "org.jitsi.jibri.util.XrandrException",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "ScreenTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/service/Screen.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/service/StartRequestValidatorTest.kt",
+   "lang": "kt",
+   "loc": 108,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldNotThrowAny",
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.jibri.FileRecordingRequestParams",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.error.BadRequestException",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.service.impl.SipGatewayServiceParams",
+    "org.jitsi.jibri.service.impl.StreamingParams",
+    "org.jitsi.jibri.sipgateway.SipClientParams",
+    "org.jitsi.jibri.util.Resolution"
+   ],
+   "declares": [
+    "StartRequestValidatorTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriServiceTest.kt",
+   "lang": "kt",
+   "loc": 300,
+   "imports": [
+    "com.github.marschall.memoryfilesystem.MemoryFileSystemBuilder",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldHaveSize",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.string.shouldContain",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.Runs",
+    "io.mockk.every",
+    "io.mockk.just",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "java.nio.file.Files",
+    "java.nio.file.Path",
+    "java.nio.file.attribute.PosixFilePermissions",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.jibri.capture.ffmpeg.FfmpegCapturer",
+    "org.jitsi.jibri.capture.ffmpeg.FfmpegFailedToStart",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.helpers.SeleniumMockHelper",
+    "org.jitsi.jibri.helpers.createFinalizeProcessMock",
+    "org.jitsi.jibri.metrics.JibriMetrics",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.selenium.FailedToJoinCall",
+    "org.jitsi.jibri.service.RecordingProfile",
+    "org.jitsi.jibri.sink.Sink",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.ProcessFactory",
+    "org.jitsi.jibri.util.Resolution"
+   ],
+   "declares": [
+    "CapturerMockHelper",
+    "FileRecordingJibriServiceTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidatorTest.kt",
+   "lang": "kt",
+   "loc": 131,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldNotThrowAny",
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.string.shouldNotContain",
+    "java.util.regex.Pattern",
+    "org.jitsi.jibri.error.BadRequestException"
+   ],
+   "declares": [
+    "RtmpUrlValidatorTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriServiceTest.kt",
+   "lang": "kt",
+   "loc": 207,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldHaveSize",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.Runs",
+    "io.mockk.every",
+    "io.mockk.just",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.error.JibriError",
+    "org.jitsi.jibri.helpers.SeleniumMockHelper",
+    "org.jitsi.jibri.helpers.createFinalizeProcessMock",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.selenium.FailedToJoinCall",
+    "org.jitsi.jibri.sipgateway.SipClientParams",
+    "org.jitsi.jibri.sipgateway.pjsua.PjsuaClient",
+    "org.jitsi.jibri.sipgateway.pjsua.util.RemoteSipClientBusy",
+    "org.jitsi.jibri.status.ComponentState",
+    "org.jitsi.jibri.util.ProcessFactory"
+   ],
+   "declares": [
+    "PjsuaClientMockHelper",
+    "SipGatewayJibriServiceTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/service/impl/StreamingJibriServiceTest.kt",
+   "lang": "kt",
+   "loc": 101,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContain",
+    "io.kotest.matchers.collections.shouldNotContain",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jitsi.jibri.capture.ffmpeg.FfmpegCapturer",
+    "org.jitsi.jibri.config.XmppCredentials",
+    "org.jitsi.jibri.helpers.SeleniumMockHelper",
+    "org.jitsi.jibri.metrics.JibriMetrics",
+    "org.jitsi.jibri.selenium.CallParams",
+    "org.jitsi.jibri.service.RecordingProfile",
+    "org.jitsi.jibri.util.Resolution"
+   ],
+   "declares": [
+    "StreamingJibriServiceTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/sink/impl/FileSinkTest.kt",
+   "lang": "kt",
+   "loc": 58,
+   "imports": [
+    "com.github.marschall.memoryfilesystem.MemoryFileSystemBuilder",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.string.shouldContain",
+    "io.kotest.matchers.string.shouldStartWith",
+    "kotlin.random.Random"
+   ],
+   "declares": [
+    "FileSinkTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/util/FileUtilsKtTest.kt",
+   "lang": "kt",
+   "loc": 86,
+   "imports": [
+    "com.github.marschall.memoryfilesystem.MemoryFileSystemBuilder",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.nio.file.Files",
+    "java.nio.file.Path",
+    "java.nio.file.attribute.PosixFilePermissions"
+   ],
+   "declares": [
+    "FileUtilsKtTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/util/JibriSubprocessTest.kt",
+   "lang": "kt",
+   "loc": 118,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldBeEmpty",
+    "io.kotest.matchers.collections.shouldNotBeEmpty",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.types.shouldBeInstanceOf",
+    "io.mockk.Runs",
+    "io.mockk.every",
+    "io.mockk.just",
+    "io.mockk.mockk",
+    "io.mockk.slot",
+    "io.mockk.verify",
+    "org.jitsi.jibri.helpers.resetOutputLogger",
+    "org.jitsi.jibri.helpers.setTestOutputLogger",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "JibriSubprocessTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/util/LoggingUtilsKtTest.kt",
+   "lang": "kt",
+   "loc": 88,
+   "imports": [
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.FunSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.clearMocks",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "java.io.PipedInputStream",
+    "java.io.PipedOutputStream",
+    "kotlin.concurrent.thread",
+    "org.jitsi.jibri.helpers.seconds",
+    "org.jitsi.jibri.helpers.within",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "LoggingUtilsKtTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/util/ProcessWrapperTest.kt",
+   "lang": "kt",
+   "loc": 205,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "io.mockk.every",
+    "io.mockk.mockk",
+    "io.mockk.verify",
+    "java.io.BufferedReader",
+    "java.io.InputStreamReader",
+    "java.io.PipedInputStream",
+    "java.io.PipedOutputStream",
+    "java.time.Duration",
+    "java.util.concurrent.TimeUnit",
+    "org.jitsi.jibri.helpers.seconds",
+    "org.jitsi.jibri.helpers.within",
+    "org.jitsi.utils.logging2.Logger"
+   ],
+   "declares": [
+    "ProcessWrapperTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/util/TailLogicTest.kt",
+   "lang": "kt",
+   "loc": 67,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.io.PipedInputStream",
+    "java.io.PipedOutputStream"
+   ],
+   "declares": [
+    "TailLogicTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/util/TeeLogicTest.kt",
+   "lang": "kt",
+   "loc": 114,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "java.io.BufferedReader",
+    "java.io.InputStreamReader",
+    "java.io.PipedInputStream",
+    "java.io.PipedOutputStream",
+    "kotlin.time.Duration.Companion.seconds",
+    "kotlin.time.ExperimentalTime"
+   ],
+   "declares": [
+    "TeeLogicTest",
+    "TeeTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/util/XmppUtilsTest.kt",
+   "lang": "kt",
+   "loc": 76,
+   "imports": [
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.jibri.CallUrlInfo",
+    "org.jxmpp.jid.impl.JidCreate"
+   ],
+   "declares": [
+    "XmppUtilsTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/util/XmppUtils.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/util/XrandrTest.kt",
+   "lang": "kt",
+   "loc": 106,
+   "imports": [
+    "io.kotest.assertions.throwables.shouldNotThrowAny",
+    "io.kotest.assertions.throwables.shouldThrow",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldContainAll",
+    "io.kotest.matchers.collections.shouldHaveSize",
+    "io.kotest.matchers.shouldBe",
+    "org.jitsi.utils.logging2.LoggerImpl"
+   ],
+   "declares": [
+    "XrandrTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt"
+  },
+  {
+   "path": "src/test/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClientTest.kt",
+   "lang": "kt",
+   "loc": 164,
+   "imports": [
+    "com.fasterxml.jackson.module.kotlin.jacksonObjectMapper",
+    "io.kotest.core.spec.IsolationMode",
+    "io.kotest.core.spec.style.ShouldSpec",
+    "io.kotest.matchers.collections.shouldHaveSize",
+    "io.kotest.matchers.shouldBe",
+    "io.kotest.matchers.shouldNotBe",
+    "io.kotest.matchers.string.shouldContain",
+    "io.ktor.client.HttpClient",
+    "io.ktor.client.engine.mock.MockEngine",
+    "io.ktor.client.engine.mock.respondError",
+    "io.ktor.client.engine.mock.respondOk",
+    "io.ktor.client.engine.mock.toByteReadPacket",
+    "io.ktor.client.request.HttpRequestData",
+    "io.ktor.http.ContentType",
+    "io.ktor.http.HttpMethod",
+    "io.ktor.http.HttpStatusCode",
+    "io.ktor.utils.io.readText",
+    "kotlinx.coroutines.delay",
+    "org.jitsi.jibri.helpers.inPlaceExecutor",
+    "org.jitsi.jibri.helpers.resetIoPool",
+    "org.jitsi.jibri.status.ComponentBusyStatus",
+    "org.jitsi.jibri.status.ComponentHealthStatus",
+    "org.jitsi.jibri.status.JibriStatus",
+    "org.jitsi.jibri.status.OverallHealth",
+    "org.jitsi.jibri.util.TaskPools"
+   ],
+   "declares": [
+    "WebhookClientTest"
+   ],
+   "test_of": "src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt"
+  }
+ ]
+}

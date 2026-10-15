@@ -1,0 +1,2579 @@
+{
+ "repo": "xmpp-rs",
+ "commit": "1710a6f99edd18cd926a2dc5d14ec532a2a6ad72",
+ "generated": "2026-10-15T16:38:22+00:00",
+ "file_count": 229,
+ "total_loc": 57694,
+ "files": [
+  {
+   "path": "jid/src/error.rs",
+   "lang": "rs",
+   "loc": 68,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "jid/src/lib.rs",
+   "lang": "rs",
+   "loc": 1466,
+   "imports": [],
+   "declares": [
+    "BareJid",
+    "FullJid",
+    "Jid",
+    "representing"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "jid/src/parts.rs",
+   "lang": "rs",
+   "loc": 574,
+   "imports": [],
+   "declares": [
+    "DomainDeserializer",
+    "DomainPart",
+    "NodeDeserializer",
+    "NodePart",
+    "ResourceDeserializer",
+    "ResourcePart",
+    "either",
+    "ref"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "minidom/examples/articles.rs",
+   "lang": "rs",
+   "loc": 51,
+   "imports": [],
+   "declares": [
+    "Article"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/convert.rs",
+   "lang": "rs",
+   "loc": 96,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/element.rs",
+   "lang": "rs",
+   "loc": 1118,
+   "imports": [],
+   "declares": [
+    "Children",
+    "ChildrenMut",
+    "ContentsAsChildren",
+    "CustomItemWriter",
+    "Element",
+    "ElementBuilder",
+    "Texts",
+    "TextsMut",
+    "representing",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/error.rs",
+   "lang": "rs",
+   "loc": 68,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/lib.rs",
+   "lang": "rs",
+   "loc": 98,
+   "imports": [],
+   "declares": [
+    "Article",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/namespaces.rs",
+   "lang": "rs",
+   "loc": 38,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/node.rs",
+   "lang": "rs",
+   "loc": 215,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/prefixes.rs",
+   "lang": "rs",
+   "loc": 90,
+   "imports": [],
+   "declares": [
+    "Prefixes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/tests.rs",
+   "lang": "rs",
+   "loc": 466,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "minidom/src/tree_builder.rs",
+   "lang": "rs",
+   "loc": 197,
+   "imports": [],
+   "declares": [
+    "TreeBuilder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/examples/generate-caps.rs",
+   "lang": "rs",
+   "loc": 67,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/attention.rs",
+   "lang": "rs",
+   "loc": 71,
+   "imports": [],
+   "declares": [
+    "Attention"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/avatar.rs",
+   "lang": "rs",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "Data",
+    "Info",
+    "Metadata"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/bind.rs",
+   "lang": "rs",
+   "loc": 150,
+   "imports": [],
+   "declares": [
+    "BindFeature",
+    "BindQuery",
+    "BindResponse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/bind2.rs",
+   "lang": "rs",
+   "loc": 117,
+   "imports": [],
+   "declares": [
+    "BindFeature",
+    "BindQuery",
+    "Bound"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/blocking.rs",
+   "lang": "rs",
+   "loc": 183,
+   "imports": [],
+   "declares": [
+    "Block",
+    "Blocked",
+    "BlocklistRequest",
+    "BlocklistResult",
+    "Unblock"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/bob.rs",
+   "lang": "rs",
+   "loc": 202,
+   "imports": [],
+   "declares": [
+    "ContentId",
+    "Data"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/bookmarks.rs",
+   "lang": "rs",
+   "loc": 165,
+   "imports": [],
+   "declares": [
+    "Conference",
+    "Storage",
+    "Url",
+    "used"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/bookmarks2.rs",
+   "lang": "rs",
+   "loc": 157,
+   "imports": [],
+   "declares": [
+    "Conference",
+    "Extensions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/cam.rs",
+   "lang": "rs",
+   "loc": 287,
+   "imports": [],
+   "declares": [
+    "Auth",
+    "Client",
+    "Clients",
+    "List",
+    "PasswordResetRequiredError",
+    "Permission",
+    "Revoke",
+    "UserAgent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/caps.rs",
+   "lang": "rs",
+   "loc": 324,
+   "imports": [],
+   "declares": [
+    "Caps",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/carbons.rs",
+   "lang": "rs",
+   "loc": 178,
+   "imports": [],
+   "declares": [
+    "Disable",
+    "Enable",
+    "Private",
+    "Received",
+    "Sent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/cert_management.rs",
+   "lang": "rs",
+   "loc": 300,
+   "imports": [],
+   "declares": [
+    "Append",
+    "Cert",
+    "Disable",
+    "Item",
+    "ListCertsQuery",
+    "ListCertsResponse",
+    "Revoke",
+    "Users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/chatstates.rs",
+   "lang": "rs",
+   "loc": 107,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/component.rs",
+   "lang": "rs",
+   "loc": 90,
+   "imports": [],
+   "declares": [
+    "Handshake"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/confirm.rs",
+   "lang": "rs",
+   "loc": 84,
+   "imports": [],
+   "declares": [
+    "Confirm"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/csi.rs",
+   "lang": "rs",
+   "loc": 62,
+   "imports": [],
+   "declares": [
+    "Active",
+    "Feature",
+    "Inactive"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/data_forms.rs",
+   "lang": "rs",
+   "loc": 620,
+   "imports": [],
+   "declares": [
+    "DataForm",
+    "Field",
+    "Option_",
+    "creates",
+    "requires"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/data_forms_validate.rs",
+   "lang": "rs",
+   "loc": 468,
+   "imports": [],
+   "declares": [
+    "ListRange",
+    "Validate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/date.rs",
+   "lang": "rs",
+   "loc": 182,
+   "imports": [],
+   "declares": [
+    "DateTime",
+    "Xep0082"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/delay.rs",
+   "lang": "rs",
+   "loc": 123,
+   "imports": [],
+   "declares": [
+    "Delay"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/disco.rs",
+   "lang": "rs",
+   "loc": 407,
+   "imports": [],
+   "declares": [
+    "DiscoInfoQuery",
+    "DiscoInfoResult",
+    "DiscoItemsQuery",
+    "DiscoItemsResult",
+    "Identity",
+    "Item"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/displayed_markers.rs",
+   "lang": "rs",
+   "loc": 96,
+   "imports": [],
+   "declares": [
+    "Displayed",
+    "Markable"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/ecaps2.rs",
+   "lang": "rs",
+   "loc": 508,
+   "imports": [],
+   "declares": [
+    "ECaps2",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/eme.rs",
+   "lang": "rs",
+   "loc": 104,
+   "imports": [],
+   "declares": [
+    "ExplicitMessageEncryption"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/extdisco.rs",
+   "lang": "rs",
+   "loc": 207,
+   "imports": [],
+   "declares": [
+    "Credentials",
+    "Service",
+    "ServicesQuery",
+    "ServicesResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/fast.rs",
+   "lang": "rs",
+   "loc": 110,
+   "imports": [],
+   "declares": [
+    "FastQuery",
+    "FastResponse",
+    "RequestToken",
+    "Token"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/forwarding.rs",
+   "lang": "rs",
+   "loc": 145,
+   "imports": [],
+   "declares": [
+    "Forwarded"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/hashes.rs",
+   "lang": "rs",
+   "loc": 321,
+   "imports": [],
+   "declares": [
+    "Hash",
+    "Sha1HexAttribute"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/http_upload.rs",
+   "lang": "rs",
+   "loc": 225,
+   "imports": [],
+   "declares": [
+    "Get",
+    "Header",
+    "Put",
+    "SlotRequest",
+    "SlotResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/ibb.rs",
+   "lang": "rs",
+   "loc": 187,
+   "imports": [],
+   "declares": [
+    "Close",
+    "Data",
+    "Open"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/ibr.rs",
+   "lang": "rs",
+   "loc": 235,
+   "imports": [],
+   "declares": [
+    "FieldsQuery",
+    "FormQuery",
+    "LegacyQuery",
+    "RemoveQuery"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/idle.rs",
+   "lang": "rs",
+   "loc": 177,
+   "imports": [],
+   "declares": [
+    "Idle"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/iq.rs",
+   "lang": "rs",
+   "loc": 632,
+   "imports": [],
+   "declares": [
+    "IqHeader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jid_prep.rs",
+   "lang": "rs",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "JidPrepQuery",
+    "JidPrepResponse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle.rs",
+   "lang": "rs",
+   "loc": 841,
+   "imports": [],
+   "declares": [
+    "Content",
+    "Jingle",
+    "ReasonElement",
+    "Security"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_content.rs",
+   "lang": "rs",
+   "loc": 86,
+   "imports": [],
+   "declares": [
+    "Category"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_dtls_srtp.rs",
+   "lang": "rs",
+   "loc": 110,
+   "imports": [],
+   "declares": [
+    "Fingerprint"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_ft.rs",
+   "lang": "rs",
+   "loc": 497,
+   "imports": [],
+   "declares": [
+    "Checksum",
+    "Description",
+    "File",
+    "Range",
+    "Received"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_grouping.rs",
+   "lang": "rs",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "Content",
+    "Group"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_ibb.rs",
+   "lang": "rs",
+   "loc": 132,
+   "imports": [],
+   "declares": [
+    "Transport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_ice_udp.rs",
+   "lang": "rs",
+   "loc": 227,
+   "imports": [],
+   "declares": [
+    "Candidate",
+    "Transport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_message.rs",
+   "lang": "rs",
+   "loc": 88,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_raw_udp.rs",
+   "lang": "rs",
+   "loc": 107,
+   "imports": [],
+   "declares": [
+    "Candidate",
+    "Transport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_rtcp_fb.rs",
+   "lang": "rs",
+   "loc": 51,
+   "imports": [],
+   "declares": [
+    "RtcpFb"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_rtp.rs",
+   "lang": "rs",
+   "loc": 262,
+   "imports": [],
+   "declares": [
+    "Bandwidth",
+    "Description",
+    "Parameter",
+    "PayloadType"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_rtp_hdrext.rs",
+   "lang": "rs",
+   "loc": 92,
+   "imports": [],
+   "declares": [
+    "RtpHdrext"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_s5b.rs",
+   "lang": "rs",
+   "loc": 387,
+   "imports": [],
+   "declares": [
+    "Candidate",
+    "Transport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_ssma.rs",
+   "lang": "rs",
+   "loc": 144,
+   "imports": [],
+   "declares": [
+    "Group",
+    "Parameter",
+    "Source"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/jingle_thumbnails.rs",
+   "lang": "rs",
+   "loc": 74,
+   "imports": [],
+   "declares": [
+    "Thumbnail"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/json_containers.rs",
+   "lang": "rs",
+   "loc": 62,
+   "imports": [],
+   "declares": [
+    "JsonContainer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/legacy_omemo.rs",
+   "lang": "rs",
+   "loc": 352,
+   "imports": [],
+   "declares": [
+    "Bundle",
+    "Device",
+    "DeviceList",
+    "Encrypted",
+    "Header",
+    "IV",
+    "IdentityKey",
+    "Key",
+    "Payload",
+    "PreKeyPublic",
+    "Prekeys",
+    "SignedPreKeyPublic",
+    "SignedPreKeySignature"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/lib.rs",
+   "lang": "rs",
+   "loc": 345,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/mam.rs",
+   "lang": "rs",
+   "loc": 394,
+   "imports": [],
+   "declares": [
+    "End",
+    "Fin",
+    "MetadataQuery",
+    "MetadataResponse",
+    "Query",
+    "Result_",
+    "Start"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/mam_prefs.rs",
+   "lang": "rs",
+   "loc": 118,
+   "imports": [],
+   "declares": [
+    "Prefs"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/media_element.rs",
+   "lang": "rs",
+   "loc": 257,
+   "imports": [],
+   "declares": [
+    "MediaElement",
+    "Uri"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/message.rs",
+   "lang": "rs",
+   "loc": 575,
+   "imports": [],
+   "declares": [
+    "Lang",
+    "Message",
+    "Thread",
+    "or"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/message_correct.rs",
+   "lang": "rs",
+   "loc": 106,
+   "imports": [],
+   "declares": [
+    "Replace"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/message_displayed.rs",
+   "lang": "rs",
+   "loc": 19,
+   "imports": [],
+   "declares": [
+    "Displayed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/mood.rs",
+   "lang": "rs",
+   "loc": 399,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/muc/mav.rs",
+   "lang": "rs",
+   "loc": 69,
+   "imports": [],
+   "declares": [
+    "AffiliationsVersioning"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/muc/mod.rs",
+   "lang": "rs",
+   "loc": 18,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/muc/muc.rs",
+   "lang": "rs",
+   "loc": 212,
+   "imports": [],
+   "declares": [
+    "History",
+    "Muc"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/muc/user.rs",
+   "lang": "rs",
+   "loc": 810,
+   "imports": [],
+   "declares": [
+    "Actor",
+    "Continue",
+    "Decline",
+    "Invite",
+    "Item",
+    "MucUser"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/nick.rs",
+   "lang": "rs",
+   "loc": 78,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/ns.rs",
+   "lang": "rs",
+   "loc": 333,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/occupant_id.rs",
+   "lang": "rs",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "OccupantId"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/oob.rs",
+   "lang": "rs",
+   "loc": 72,
+   "imports": [],
+   "declares": [
+    "Oob"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/openpgp.rs",
+   "lang": "rs",
+   "loc": 123,
+   "imports": [],
+   "declares": [
+    "PubKey",
+    "PubKeyData",
+    "PubKeyMeta",
+    "PubKeysMeta"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/ping.rs",
+   "lang": "rs",
+   "loc": 71,
+   "imports": [],
+   "declares": [
+    "Ping"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/presence.rs",
+   "lang": "rs",
+   "loc": 650,
+   "imports": [],
+   "declares": [
+    "Presence",
+    "Priority"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/private.rs",
+   "lang": "rs",
+   "loc": 64,
+   "imports": [],
+   "declares": [
+    "Query",
+    "as"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/pubsub/event.rs",
+   "lang": "rs",
+   "loc": 326,
+   "imports": [],
+   "declares": [
+    "Event",
+    "Item"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/pubsub/mod.rs",
+   "lang": "rs",
+   "loc": 80,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/pubsub/owner.rs",
+   "lang": "rs",
+   "loc": 297,
+   "imports": [],
+   "declares": [
+    "Affiliation",
+    "Owner",
+    "SubscriptionElem"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/pubsub/pubsub.rs",
+   "lang": "rs",
+   "loc": 763,
+   "imports": [],
+   "declares": [
+    "Affiliation",
+    "Affiliations",
+    "Configure",
+    "Create",
+    "Default",
+    "Item",
+    "Items",
+    "Options",
+    "Publish",
+    "PublishOptions",
+    "Retract",
+    "Subscribe",
+    "SubscribeOptions",
+    "SubscriptionElem",
+    "Subscriptions",
+    "Unsubscribe"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/push.rs",
+   "lang": "rs",
+   "loc": 169,
+   "imports": [],
+   "declares": [
+    "Disable",
+    "Enable",
+    "Notification"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/reactions.rs",
+   "lang": "rs",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "Reaction",
+    "Reactions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/receipts.rs",
+   "lang": "rs",
+   "loc": 93,
+   "imports": [],
+   "declares": [
+    "Received",
+    "Request"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/roster.rs",
+   "lang": "rs",
+   "loc": 340,
+   "imports": [],
+   "declares": [
+    "Item",
+    "Roster"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/rsm.rs",
+   "lang": "rs",
+   "loc": 223,
+   "imports": [],
+   "declares": [
+    "First",
+    "SetQuery",
+    "SetResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/rtt.rs",
+   "lang": "rs",
+   "loc": 171,
+   "imports": [],
+   "declares": [
+    "Rtt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/sasl.rs",
+   "lang": "rs",
+   "loc": 282,
+   "imports": [],
+   "declares": [
+    "Abort",
+    "Auth",
+    "Challenge",
+    "Failure",
+    "Response",
+    "Success"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/sasl2.rs",
+   "lang": "rs",
+   "loc": 823,
+   "imports": [],
+   "declares": [
+    "Abort",
+    "Authenticate",
+    "Authentication",
+    "Challenge",
+    "Continue",
+    "Failure",
+    "InlineFeatures",
+    "Next",
+    "Response",
+    "Success",
+    "TaskData",
+    "UserAgent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/sasl_cb.rs",
+   "lang": "rs",
+   "loc": 88,
+   "imports": [],
+   "declares": [
+    "SaslChannelBinding"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/server_info.rs",
+   "lang": "rs",
+   "loc": 162,
+   "imports": [],
+   "declares": [
+    "ServerInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/sm.rs",
+   "lang": "rs",
+   "loc": 319,
+   "imports": [],
+   "declares": [
+    "A",
+    "Enable",
+    "Enabled",
+    "Failed",
+    "HandledCountTooHigh",
+    "R",
+    "Resume",
+    "Resumed",
+    "StreamManagement"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/spam_reporting.rs",
+   "lang": "rs",
+   "loc": 102,
+   "imports": [],
+   "declares": [
+    "Report"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/stanza.rs",
+   "lang": "rs",
+   "loc": 81,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/stanza_error.rs",
+   "lang": "rs",
+   "loc": 493,
+   "imports": [],
+   "declares": [
+    "StanzaError"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/stanza_id.rs",
+   "lang": "rs",
+   "loc": 135,
+   "imports": [],
+   "declares": [
+    "OriginId",
+    "StanzaId"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/starttls.rs",
+   "lang": "rs",
+   "loc": 117,
+   "imports": [],
+   "declares": [
+    "Failure",
+    "Proceed",
+    "Request",
+    "StartTls"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/stream.rs",
+   "lang": "rs",
+   "loc": 111,
+   "imports": [],
+   "declares": [
+    "Stream"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/stream_error.rs",
+   "lang": "rs",
+   "loc": 516,
+   "imports": [],
+   "declares": [
+    "ReceivedStreamError",
+    "SentStreamError",
+    "StreamError"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/stream_features.rs",
+   "lang": "rs",
+   "loc": 179,
+   "imports": [],
+   "declares": [
+    "StreamFeatures"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/stream_limits.rs",
+   "lang": "rs",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "Limits"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/time.rs",
+   "lang": "rs",
+   "loc": 123,
+   "imports": [],
+   "declares": [
+    "ColonSeparatedOffset",
+    "TimeQuery",
+    "TimeResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/tune.rs",
+   "lang": "rs",
+   "loc": 194,
+   "imports": [],
+   "declares": [
+    "Tune"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/util/macro_tests.rs",
+   "lang": "rs",
+   "loc": 2645,
+   "imports": [],
+   "declares": [
+    "AttributeExtract",
+    "AttributeExtractVec",
+    "AttributeWithBase64Codec",
+    "AttributeWithCodec",
+    "BoxedChild",
+    "ChildExtract",
+    "Children",
+    "DefaultAttribute",
+    "DeserializeCallback",
+    "DiscardAttribute",
+    "DiscardText",
+    "ElementCatchChildAndMaybeOne",
+    "ElementCatchChildAndOne",
+    "ElementCatchMaybeOne",
+    "ElementCatchOne",
+    "ElementCatchOneAndMany",
+    "ElementCatchall",
+    "Empty",
+    "ExtractIgnoreUnknownStuff",
+    "ExtractOmitName",
+    "ExtractOmitNameAndNamespace",
+    "ExtractOmitNamespace",
+    "ExtractOptionalTuple",
+    "ExtractTuple",
+    "ExtractTupleToCollection",
+    "ExtractTupleToMap",
+    "FailsTextWithoutTextConsumer",
+    "FallibleParse",
+    "Flag",
+    "IgnoreUnknownAttributes",
+    "IgnoreUnknownChildren",
+    "IgnoresWhitespaceWithoutTextConsumer",
+    "Language",
+    "LintTest_",
+    "NamePath",
+    "NamespaceLit",
+    "NamespacedAttribute",
+    "NestedExtract",
+    "OptionalAttributeExtract",
+    "OptionalAttributeOptionalExtract",
+    "OptionalAttributeOptionalExtractDoubleOption",
+    "OptionalChild",
+    "Parent",
+    "PrefixedAttribute",
+    "RenamedAttribute",
+    "RenamedTypes",
+    "RequiredAttribute",
+    "RequiredNonStringAttribute",
+    "TextExtract",
+    "TextExtractVec",
+    "TextNonString",
+    "TextOptionalExtract",
+    "TextString",
+    "TextVsAttributeOrderingCompileBug",
+    "TextWithCodec",
+    "TransparentStruct",
+    "TransparentStructNamed",
+    "failed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/util/macros.rs",
+   "lang": "rs",
+   "loc": 411,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/util/mod.rs",
+   "lang": "rs",
+   "loc": 12,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/vcard.rs",
+   "lang": "rs",
+   "loc": 167,
+   "imports": [],
+   "declares": [
+    "Binval",
+    "Photo",
+    "Type",
+    "VCard",
+    "VCardQuery"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/vcard_update.rs",
+   "lang": "rs",
+   "loc": 77,
+   "imports": [],
+   "declares": [
+    "Photo",
+    "VCardUpdate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/version.rs",
+   "lang": "rs",
+   "loc": 90,
+   "imports": [],
+   "declares": [
+    "VersionQuery",
+    "VersionResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/websocket.rs",
+   "lang": "rs",
+   "loc": 109,
+   "imports": [],
+   "declares": [
+    "Open"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "parsers/src/xhtml.rs",
+   "lang": "rs",
+   "loc": 652,
+   "imports": [],
+   "declares": [
+    "Body",
+    "Property",
+    "XhtmlIm"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/client/mechanisms/anonymous.rs",
+   "lang": "rs",
+   "loc": 32,
+   "imports": [],
+   "declares": [
+    "Anonymous",
+    "and",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/client/mechanisms/mod.rs",
+   "lang": "rs",
+   "loc": 13,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/client/mechanisms/plain.rs",
+   "lang": "rs",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "Plain",
+    "and",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/client/mechanisms/scram.rs",
+   "lang": "rs",
+   "loc": 335,
+   "imports": [],
+   "declares": [
+    "Scram",
+    "and",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/client/mod.rs",
+   "lang": "rs",
+   "loc": 116,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/common/mod.rs",
+   "lang": "rs",
+   "loc": 205,
+   "imports": [],
+   "declares": [
+    "Credentials",
+    "containing"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/common/scram.rs",
+   "lang": "rs",
+   "loc": 180,
+   "imports": [],
+   "declares": [
+    "Sha1",
+    "Sha256",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/error.rs",
+   "lang": "rs",
+   "loc": 20,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/lib.rs",
+   "lang": "rs",
+   "loc": 201,
+   "imports": [],
+   "declares": [
+    "MyValidator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/secret.rs",
+   "lang": "rs",
+   "loc": 92,
+   "imports": [],
+   "declares": [
+    "Pbkdf2Sha1",
+    "Pbkdf2Sha256",
+    "Plain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/server/mechanisms/anonymous.rs",
+   "lang": "rs",
+   "loc": 30,
+   "imports": [],
+   "declares": [
+    "Anonymous"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/server/mechanisms/mod.rs",
+   "lang": "rs",
+   "loc": 11,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/server/mechanisms/plain.rs",
+   "lang": "rs",
+   "loc": 35,
+   "imports": [],
+   "declares": [
+    "Plain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/server/mechanisms/scram.rs",
+   "lang": "rs",
+   "loc": 190,
+   "imports": [],
+   "declares": [
+    "Scram"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "sasl/src/server/mod.rs",
+   "lang": "rs",
+   "loc": 199,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/examples/contact_addr.rs",
+   "lang": "rs",
+   "loc": 116,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/examples/download_avatars.rs",
+   "lang": "rs",
+   "loc": 254,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/examples/echo_bot.rs",
+   "lang": "rs",
+   "loc": 81,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/examples/echo_component.rs",
+   "lang": "rs",
+   "loc": 87,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/examples/echo_server.rs",
+   "lang": "rs",
+   "loc": 52,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/examples/keep_connection.rs",
+   "lang": "rs",
+   "loc": 104,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/client/iq.rs",
+   "lang": "rs",
+   "loc": 353,
+   "imports": [],
+   "declares": [
+    "IqMapEntryHandle",
+    "IqResponseSink",
+    "IqResponseToken",
+    "IqResponseTracker",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/client/login.rs",
+   "lang": "rs",
+   "loc": 138,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/client/mod.rs",
+   "lang": "rs",
+   "loc": 287,
+   "imports": [],
+   "declares": [
+    "Client"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/client/receiver.rs",
+   "lang": "rs",
+   "loc": 48,
+   "imports": [],
+   "declares": [
+    "ClientReceiver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/client/sender.rs",
+   "lang": "rs",
+   "loc": 35,
+   "imports": [],
+   "declares": [
+    "ClientSender"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/client/stream.rs",
+   "lang": "rs",
+   "loc": 48,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/client/worker.rs",
+   "lang": "rs",
+   "loc": 108,
+   "imports": [],
+   "declares": [
+    "ClientWorker"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/component/login.rs",
+   "lang": "rs",
+   "loc": 65,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/component/mod.rs",
+   "lang": "rs",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "Component"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/component/stream.rs",
+   "lang": "rs",
+   "loc": 71,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/connect/direct_tls.rs",
+   "lang": "rs",
+   "loc": 69,
+   "imports": [],
+   "declares": [
+    "DirectTlsServerConnector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/connect/dns.rs",
+   "lang": "rs",
+   "loc": 234,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/connect/mod.rs",
+   "lang": "rs",
+   "loc": 51,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/connect/starttls.rs",
+   "lang": "rs",
+   "loc": 129,
+   "imports": [],
+   "declares": [
+    "StartTlsServerConnector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/connect/tcp.rs",
+   "lang": "rs",
+   "loc": 57,
+   "imports": [],
+   "declares": [
+    "TcpServerConnector"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/connect/tls_common.rs",
+   "lang": "rs",
+   "loc": 179,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/error.rs",
+   "lang": "rs",
+   "loc": 132,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/event.rs",
+   "lang": "rs",
+   "loc": 91,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/lib.rs",
+   "lang": "rs",
+   "loc": 154,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/stanzastream/connected.rs",
+   "lang": "rs",
+   "loc": 844,
+   "imports": [],
+   "declares": [
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/stanzastream/error.rs",
+   "lang": "rs",
+   "loc": 16,
+   "imports": [],
+   "declares": [
+    "ParseError"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/stanzastream/mod.rs",
+   "lang": "rs",
+   "loc": 328,
+   "imports": [],
+   "declares": [
+    "StanzaReceiver",
+    "StanzaSender",
+    "StanzaStream",
+    "may",
+    "merely",
+    "panics",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/stanzastream/negotiation.rs",
+   "lang": "rs",
+   "loc": 538,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/stanzastream/queue.rs",
+   "lang": "rs",
+   "loc": 360,
+   "imports": [],
+   "declares": [
+    "OpaqueIoError",
+    "QueueEntry",
+    "StanzaToken",
+    "TransmitQueue",
+    "TransmitQueueRef",
+    "preserves"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/stanzastream/stream_management.rs",
+   "lang": "rs",
+   "loc": 261,
+   "imports": [],
+   "declares": [
+    "SmState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/stanzastream/tests.rs",
+   "lang": "rs",
+   "loc": 298,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/stanzastream/worker.rs",
+   "lang": "rs",
+   "loc": 602,
+   "imports": [],
+   "declares": [
+    "Close",
+    "Connection",
+    "DriveDuplex",
+    "DriveWrites",
+    "StanzaStreamWorker"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/xmlstream/capture.rs",
+   "lang": "rs",
+   "loc": 275,
+   "imports": [],
+   "declares": [
+    "CaptureBufRead",
+    "implements",
+    "to",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/xmlstream/common.rs",
+   "lang": "rs",
+   "loc": 914,
+   "imports": [],
+   "declares": [
+    "RawXmlStream",
+    "ReadXso",
+    "StreamHeader",
+    "TimeoutState",
+    "Timeouts",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/xmlstream/initiator.rs",
+   "lang": "rs",
+   "loc": 176,
+   "imports": [],
+   "declares": [
+    "InitiatingStream",
+    "PendingFeaturesRecv"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/xmlstream/mod.rs",
+   "lang": "rs",
+   "loc": 507,
+   "imports": [],
+   "declares": [
+    "LogXsoBuf",
+    "Shutdown",
+    "XmlStream",
+    "and",
+    "contains",
+    "holds",
+    "is",
+    "represents",
+    "takes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/xmlstream/responder.rs",
+   "lang": "rs",
+   "loc": 104,
+   "imports": [],
+   "declares": [
+    "AcceptedStream",
+    "PendingFeaturesSend"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/xmlstream/tests.rs",
+   "lang": "rs",
+   "loc": 508,
+   "imports": [],
+   "declares": [
+    "Data"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tokio-xmpp/src/xmlstream/xmpp.rs",
+   "lang": "rs",
+   "loc": 283,
+   "imports": [],
+   "declares": [
+    "FallibleStreamElementBuilder",
+    "RawStanzaHeader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/examples/hello_bot.rs",
+   "lang": "rs",
+   "loc": 139,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/agent.rs",
+   "lang": "rs",
+   "loc": 117,
+   "imports": [],
+   "declares": [
+    "Agent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/builder.rs",
+   "lang": "rs",
+   "loc": 152,
+   "imports": [],
+   "declares": [
+    "ClientBuilder",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/config.rs",
+   "lang": "rs",
+   "loc": 73,
+   "imports": [],
+   "declares": [
+    "Config"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/delay.rs",
+   "lang": "rs",
+   "loc": 65,
+   "imports": [],
+   "declares": [
+    "StanzaTimeInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/disco/mod.rs",
+   "lang": "rs",
+   "loc": 50,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/event.rs",
+   "lang": "rs",
+   "loc": 129,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/event_loop.rs",
+   "lang": "rs",
+   "loc": 79,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/feature.rs",
+   "lang": "rs",
+   "loc": 13,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/iq/get.rs",
+   "lang": "rs",
+   "loc": 59,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/iq/mod.rs",
+   "lang": "rs",
+   "loc": 27,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/iq/result.rs",
+   "lang": "rs",
+   "loc": 65,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/iq/set.rs",
+   "lang": "rs",
+   "loc": 35,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/lib.rs",
+   "lang": "rs",
+   "loc": 198,
+   "imports": [],
+   "declares": [
+    "RoomNick"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/message/mod.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/message/receive/chat.rs",
+   "lang": "rs",
+   "loc": 93,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/message/receive/group_chat.rs",
+   "lang": "rs",
+   "loc": 83,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/message/receive/mod.rs",
+   "lang": "rs",
+   "loc": 55,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/message/send.rs",
+   "lang": "rs",
+   "loc": 109,
+   "imports": [],
+   "declares": [
+    "MessageSettings",
+    "RawMessageSettings"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/muc/mod.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/muc/private_message.rs",
+   "lang": "rs",
+   "loc": 58,
+   "imports": [],
+   "declares": [
+    "RoomPrivateMessageSettings"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/muc/room.rs",
+   "lang": "rs",
+   "loc": 208,
+   "imports": [],
+   "declares": [
+    "JoinRoomSettings",
+    "LeaveRoomSettings",
+    "RoomMessageSettings"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/presence/mod.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/presence/receive.rs",
+   "lang": "rs",
+   "loc": 71,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/presence/send.rs",
+   "lang": "rs",
+   "loc": 22,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/pubsub/avatar.rs",
+   "lang": "rs",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/pubsub/mod.rs",
+   "lang": "rs",
+   "loc": 183,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/upload/mod.rs",
+   "lang": "rs",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/upload/receive.rs",
+   "lang": "rs",
+   "loc": 58,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xmpp/src/upload/send.rs",
+   "lang": "rs",
+   "loc": 31,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/asxml.rs",
+   "lang": "rs",
+   "loc": 212,
+   "imports": [],
+   "declares": [
+    "BoxAsXml",
+    "OptionAsXml",
+    "PrintRawXml",
+    "or"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/dynxso.rs",
+   "lang": "rs",
+   "loc": 1735,
+   "imports": [],
+   "declares": [
+    "Bar",
+    "Baz",
+    "BuilderRegistry",
+    "BuilderRegistryEntry",
+    "DynBuilder",
+    "Foo",
+    "Registry",
+    "UnboxBuilder",
+    "Wrapper",
+    "Xso",
+    "XsoVec",
+    "XsoVecIntoIter",
+    "XsoVecIter",
+    "XsoVecIterMut",
+    "can",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/error.rs",
+   "lang": "rs",
+   "loc": 246,
+   "imports": [],
+   "declares": [
+    "OpaqueError",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/fromxml.rs",
+   "lang": "rs",
+   "loc": 724,
+   "imports": [],
+   "declares": [
+    "AlwaysMismatch",
+    "BoxBuilder",
+    "Context",
+    "Discard",
+    "Empty",
+    "EmptyBuilder",
+    "FailOnContent",
+    "FailOnContentBuilder",
+    "FallibleBuilder",
+    "InitialError",
+    "OptionBuilder",
+    "for",
+    "is",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/lib.rs",
+   "lang": "rs",
+   "loc": 874,
+   "imports": [],
+   "declares": [
+    "Dest",
+    "Foo",
+    "Source",
+    "allowing",
+    "from",
+    "must",
+    "or",
+    "parses",
+    "returns",
+    "takes",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/minidom_compat.rs",
+   "lang": "rs",
+   "loc": 438,
+   "imports": [],
+   "declares": [
+    "AsItemsViaElement",
+    "ElementAsXml",
+    "ElementFromEvents",
+    "FromEventsViaElement",
+    "IntoEvents",
+    "for",
+    "to",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/rxml_util.rs",
+   "lang": "rs",
+   "loc": 571,
+   "imports": [],
+   "declares": [
+    "EventToItem",
+    "ItemToEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/text.rs",
+   "lang": "rs",
+   "loc": 673,
+   "imports": [],
+   "declares": [
+    "Base64",
+    "ColonSeparatedHex",
+    "EmptyAsError",
+    "EmptyAsNone",
+    "Filtered",
+    "FixedHex",
+    "Foo",
+    "MyExitCode",
+    "NoFilter",
+    "Plain",
+    "ProcessResult",
+    "StripWhitespace",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso/src/xso_vec_test_prelude.rs",
+   "lang": "rs",
+   "loc": 7,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/common.rs",
+   "lang": "rs",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "AsXmlParts",
+    "FromXmlParts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/compound.rs",
+   "lang": "rs",
+   "loc": 922,
+   "imports": [],
+   "declares": [
+    "Compound",
+    "or",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/enums.rs",
+   "lang": "rs",
+   "loc": 1036,
+   "imports": [],
+   "declares": [
+    "AttributeSwitchedEnum",
+    "DynamicEnum",
+    "DynamicVariant",
+    "EnumDef",
+    "NameSwitchedEnum",
+    "NameVariant",
+    "ValueVariant",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/error_message.rs",
+   "lang": "rs",
+   "loc": 164,
+   "imports": [],
+   "declares": [
+    "FieldName",
+    "PrettyPath",
+    "to",
+    "type"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/field/attribute.rs",
+   "lang": "rs",
+   "loc": 204,
+   "imports": [],
+   "declares": [
+    "AttributeField"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/field/child.rs",
+   "lang": "rs",
+   "loc": 488,
+   "imports": [],
+   "declares": [
+    "ChildField",
+    "ExtractDef",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/field/element.rs",
+   "lang": "rs",
+   "loc": 189,
+   "imports": [],
+   "declares": [
+    "ElementField"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/field/flag.rs",
+   "lang": "rs",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "FlagField"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/field/mod.rs",
+   "lang": "rs",
+   "loc": 612,
+   "imports": [],
+   "declares": [
+    "FieldDef",
+    "FieldTempInit",
+    "is",
+    "or"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/field/text.rs",
+   "lang": "rs",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "TextField"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/lib.rs",
+   "lang": "rs",
+   "loc": 208,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/meta.rs",
+   "lang": "rs",
+   "loc": 1444,
+   "imports": [],
+   "declares": [
+    "QNameRef",
+    "SpannedQNameRef",
+    "XmlCompoundMeta",
+    "calls",
+    "or"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/scope.rs",
+   "lang": "rs",
+   "loc": 168,
+   "imports": [],
+   "declares": [
+    "AsItemsScope",
+    "FromEventsScope",
+    "for",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/state.rs",
+   "lang": "rs",
+   "loc": 922,
+   "imports": [],
+   "declares": [
+    "AsItemsEntryPoint",
+    "AsItemsStateMachine",
+    "AsItemsSubmachine",
+    "FromEventsEntryPoint",
+    "FromEventsStateMachine",
+    "FromEventsSubmachine",
+    "State",
+    "represents",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/structs.rs",
+   "lang": "rs",
+   "loc": 487,
+   "imports": [],
+   "declares": [
+    "StructDef",
+    "and",
+    "declared",
+    "delegate",
+    "from",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "xso-proc/src/types.rs",
+   "lang": "rs",
+   "loc": 1016,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  }
+ ]
+}

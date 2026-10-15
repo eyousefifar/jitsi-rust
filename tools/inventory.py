@@ -22,7 +22,7 @@ OUT = ROOT / "analysis" / "manifests"
 
 SOURCE_EXT = {
     ".kt", ".java", ".ts", ".tsx", ".js", ".jsx", ".lua",
-    ".c", ".h", ".cpp", ".cc", ".hpp",
+    ".c", ".h", ".cpp", ".cc", ".hpp", ".rs",
 }
 SKIP_DIRS = {".git", "node_modules", "build", "dist", "target", "vendor"}
 TEST_SUFFIXES = ("Test.kt", "Tests.kt", "Test.java", "Tests.java", ".spec.ts", ".spec.tsx", ".test.ts", "Test.ts")

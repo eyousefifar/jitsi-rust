@@ -1,0 +1,4340 @@
+{
+ "repo": "rustdesk",
+ "commit": "e400bb75546cebf4f72a5ef3cf6e4a3efa2c3aa7",
+ "generated": "2026-10-15T16:38:21+00:00",
+ "file_count": 368,
+ "total_loc": 196761,
+ "files": [
+  {
+   "path": "build.rs",
+   "lang": "rs",
+   "loc": 105,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/ipc.rs",
+   "lang": "rs",
+   "loc": 90,
+   "imports": [],
+   "declares": [
+    "Args"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/AudioRecordHandle.kt",
+   "lang": "kt",
+   "loc": 284,
+   "imports": [
+    "android.Manifest",
+    "android.content.Context",
+    "android.content.pm.PackageManager",
+    "android.media.projection.MediaProjection",
+    "android.os.Build",
+    "android.util.Log",
+    "androidx.annotation.RequiresApi",
+    "androidx.core.app.ActivityCompat",
+    "ffi.FFI",
+    "kotlin.concurrent.thread"
+   ],
+   "declares": [
+    "AudioRecordHandle"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/BootReceiver.kt",
+   "lang": "kt",
+   "loc": 47,
+   "imports": [
+    "android.Manifest.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "android.Manifest.permission.SYSTEM_ALERT_WINDOW",
+    "android.content.BroadcastReceiver",
+    "android.content.Context",
+    "android.content.Intent",
+    "android.os.Build",
+    "android.util.Log",
+    "android.widget.Toast",
+    "com.hjq.permissions.XXPermissions",
+    "io.flutter.embedding.android.FlutterActivity"
+   ],
+   "declares": [
+    "BootReceiver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/FloatingWindowService.kt",
+   "lang": "kt",
+   "loc": 394,
+   "imports": [
+    "android.annotation.SuppressLint",
+    "android.app.PendingIntent",
+    "android.app.Service",
+    "android.content.Intent",
+    "android.content.res.Configuration",
+    "android.graphics.Bitmap",
+    "android.graphics.Canvas",
+    "android.graphics.PixelFormat",
+    "android.graphics.drawable.BitmapDrawable",
+    "android.graphics.drawable.Drawable",
+    "android.os.Build",
+    "android.os.Handler",
+    "android.os.IBinder",
+    "android.os.Looper",
+    "android.util.Log",
+    "android.view.Gravity",
+    "android.view.MotionEvent",
+    "android.view.View",
+    "android.view.WindowManager",
+    "android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON",
+    "android.view.WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN",
+    "android.view.WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE",
+    "android.view.WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL",
+    "android.widget.ImageView",
+    "android.widget.PopupMenu",
+    "com.caverock.androidsvg.SVG",
+    "ffi.FFI",
+    "kotlin.math.abs"
+   ],
+   "declares": [
+    "FloatingWindowService",
+    "KeepScreenOn"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/InputService.kt",
+   "lang": "kt",
+   "loc": 761,
+   "imports": [
+    "android.accessibilityservice.AccessibilityService",
+    "android.accessibilityservice.AccessibilityServiceInfo",
+    "android.accessibilityservice.AccessibilityServiceInfo.FLAG_INPUT_METHOD_EDITOR",
+    "android.accessibilityservice.AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS",
+    "android.accessibilityservice.GestureDescription",
+    "android.content.Intent",
+    "android.graphics.Path",
+    "android.graphics.Rect",
+    "android.media.AudioManager",
+    "android.os.Build",
+    "android.os.Bundle",
+    "android.os.Handler",
+    "android.os.Looper",
+    "android.util.Log",
+    "android.view.ViewConfiguration",
+    "android.view.ViewGroup.LayoutParams",
+    "android.view.accessibility.AccessibilityEvent",
+    "android.view.accessibility.AccessibilityNodeInfo",
+    "android.view.inputmethod.EditorInfo",
+    "android.widget.EditText",
+    "androidx.annotation.RequiresApi",
+    "hbb.KeyEventConverter",
+    "hbb.MessageOuterClass.KeyEvent",
+    "hbb.MessageOuterClass.KeyboardMode",
+    "java.lang.Character",
+    "kotlin.math.abs",
+    "kotlin.math.max"
+   ],
+   "declares": [
+    "InputService",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/KeyboardKeyEventMapper.kt",
+   "lang": "kt",
+   "loc": 122,
+   "imports": [
+    "android.view.KeyCharacterMap",
+    "android.view.KeyEvent",
+    "hbb.MessageOuterClass.ControlKey",
+    "hbb.MessageOuterClass.KeyboardMode"
+   ],
+   "declares": [
+    "KeyEventConverter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/MainActivity.kt",
+   "lang": "kt",
+   "loc": 1021,
+   "imports": [
+    "android.app.Activity",
+    "android.content.ClipboardManager",
+    "android.content.ComponentName",
+    "android.content.Context",
+    "android.content.Intent",
+    "android.content.ServiceConnection",
+    "android.media.MediaCodecInfo",
+    "android.media.MediaCodecInfo.CodecCapabilities.COLOR_FormatSurface",
+    "android.media.MediaCodecInfo.CodecCapabilities.COLOR_FormatYUV420SemiPlanar",
+    "android.media.MediaCodecList",
+    "android.media.MediaFormat",
+    "android.net.Uri",
+    "android.os.Build",
+    "android.os.Bundle",
+    "android.os.IBinder",
+    "android.provider.DocumentsContract",
+    "android.provider.OpenableColumns",
+    "android.util.DisplayMetrics",
+    "android.util.Log",
+    "android.view.KeyEvent",
+    "android.view.WindowManager",
+    "android.webkit.MimeTypeMap",
+    "androidx.annotation.RequiresApi",
+    "com.hjq.permissions.XXPermissions",
+    "ffi.FFI",
+    "io.flutter.embedding.android.FlutterActivity",
+    "io.flutter.embedding.android.FlutterView",
+    "io.flutter.embedding.engine.FlutterEngine",
+    "io.flutter.plugin.common.MethodChannel",
+    "java.io.File",
+    "java.io.FileInputStream",
+    "java.io.FileOutputStream",
+    "kotlin.concurrent.thread",
+    "org.json.JSONArray",
+    "org.json.JSONObject"
+   ],
+   "declares": [
+    "ExportFile",
+    "ExportFiles",
+    "ExportSource",
+    "ImportDirectory",
+    "ImportFiles",
+    "MainActivity",
+    "PendingPicker"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/MainApplication.kt",
+   "lang": "kt",
+   "loc": 17,
+   "imports": [
+    "android.app.Application",
+    "android.util.Log",
+    "ffi.FFI"
+   ],
+   "declares": [
+    "MainApplication"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/MainService.kt",
+   "lang": "kt",
+   "loc": 1003,
+   "imports": [
+    "android.Manifest",
+    "android.annotation.SuppressLint",
+    "android.app.PendingIntent.FLAG_IMMUTABLE",
+    "android.app.PendingIntent.FLAG_UPDATE_CURRENT",
+    "android.content.Context",
+    "android.content.Intent",
+    "android.content.pm.PackageManager",
+    "android.content.pm.ServiceInfo",
+    "android.content.res.Configuration",
+    "android.content.res.Configuration.ORIENTATION_LANDSCAPE",
+    "android.graphics.Color",
+    "android.graphics.PixelFormat",
+    "android.hardware.display.DisplayManager.VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR",
+    "android.hardware.display.VirtualDisplay",
+    "android.media.projection.MediaProjection",
+    "android.media.projection.MediaProjectionManager",
+    "android.util.DisplayMetrics",
+    "android.util.Log",
+    "android.view.Surface",
+    "android.view.Surface.FRAME_RATE_COMPATIBILITY_DEFAULT",
+    "android.view.WindowManager",
+    "androidx.annotation.Keep",
+    "androidx.annotation.RequiresApi",
+    "androidx.core.app.ActivityCompat",
+    "androidx.core.app.NotificationCompat",
+    "androidx.core.content.ContextCompat",
+    "ffi.FFI",
+    "io.flutter.embedding.android.FlutterActivity",
+    "java.nio.ByteBuffer",
+    "java.util.concurrent.Executors",
+    "kotlin.concurrent.thread",
+    "kotlin.math.max",
+    "kotlin.math.min",
+    "org.json.JSONException",
+    "org.json.JSONObject"
+   ],
+   "declares": [
+    "LocalBinder",
+    "MainService"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/PermissionRequestTransparentActivity.kt",
+   "lang": "kt",
+   "loc": 68,
+   "imports": [
+    "android.app.Activity",
+    "android.content.Intent",
+    "android.media.projection.MediaProjectionConfig",
+    "android.media.projection.MediaProjectionManager",
+    "android.os.Build",
+    "android.os.Bundle",
+    "android.os.ResultReceiver",
+    "android.util.Log"
+   ],
+   "declares": [
+    "PermissionRequestTransparentActivity"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/RdClipboardManager.kt",
+   "lang": "kt",
+   "loc": 197,
+   "imports": [
+    "android.content.ClipData",
+    "android.content.ClipDescription",
+    "android.content.ClipboardManager",
+    "android.util.Log",
+    "androidx.annotation.Keep",
+    "ffi.FFI",
+    "hbb.MessageOuterClass.Clipboard",
+    "hbb.MessageOuterClass.ClipboardFormat",
+    "hbb.MessageOuterClass.MultiClipboards",
+    "java.nio.ByteBuffer",
+    "java.util.Timer",
+    "java.util.TimerTask"
+   ],
+   "declares": [
+    "RdClipboardManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/VolumeController.kt",
+   "lang": "kt",
+   "loc": 78,
+   "imports": [
+    "android.media.AudioManager",
+    "android.os.Build",
+    "android.util.Log"
+   ],
+   "declares": [
+    "VolumeController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/common.kt",
+   "lang": "kt",
+   "loc": 168,
+   "imports": [
+    "android.annotation.SuppressLint",
+    "android.content.Context",
+    "android.content.Intent",
+    "android.media.AudioRecord",
+    "android.media.AudioRecord.READ_BLOCKING",
+    "android.media.MediaCodecList",
+    "android.media.MediaFormat",
+    "android.net.Uri",
+    "android.os.Build",
+    "android.os.Handler",
+    "android.os.Looper",
+    "android.os.PowerManager",
+    "android.provider.Settings",
+    "android.util.DisplayMetrics",
+    "android.util.Log",
+    "android.view.WindowManager",
+    "androidx.annotation.RequiresApi",
+    "androidx.core.content.ContextCompat.getSystemService",
+    "com.hjq.permissions.Permission",
+    "com.hjq.permissions.XXPermissions",
+    "ffi.FFI",
+    "java.nio.ByteBuffer"
+   ],
+   "declares": [
+    "AudioReader",
+    "Info"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/android/app/src/main/kotlin/ffi.kt",
+   "lang": "kt",
+   "loc": 31,
+   "imports": [
+    "android.content.Context",
+    "com.carriez.flutter_hbb.RdClipboardManager",
+    "java.nio.ByteBuffer"
+   ],
+   "declares": [
+    "FFI"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/ios/Runner/Runner-Bridging-Header.h",
+   "lang": "h",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/bump_mouse.cc",
+   "lang": "cc",
+   "loc": 18,
+   "imports": [
+    "bump_mouse.h",
+    "bump_mouse_x11.h",
+    "gdk/gdkx.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/bump_mouse.h",
+   "lang": "h",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/bump_mouse_x11.cc",
+   "lang": "cc",
+   "loc": 30,
+   "imports": [
+    "bump_mouse.h",
+    "gdk/gdkx.h",
+    "gtk/gtk.h",
+    "iostream"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/bump_mouse_x11.h",
+   "lang": "h",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/main.cc",
+   "lang": "cc",
+   "loc": 156,
+   "imports": [
+    "dlfcn.h",
+    "limits.h",
+    "my_application.h",
+    "stdio.h",
+    "string.h",
+    "unistd.h"
+   ],
+   "declares": [
+    "file"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/my_application.cc",
+   "lang": "cc",
+   "loc": 341,
+   "imports": [
+    "bump_mouse.h",
+    "desktop_multi_window/desktop_multi_window_plugin.h",
+    "flutter/generated_plugin_registrant.h",
+    "flutter_linux/flutter_linux.h",
+    "gdk/gdkx.h",
+    "my_application.h",
+    "wayland_shortcuts_inhibit.h"
+   ],
+   "declares": [
+    "_MyApplication"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/my_application.h",
+   "lang": "h",
+   "loc": 18,
+   "imports": [
+    "gtk/gtk.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/wayland_shortcuts_inhibit.cc",
+   "lang": "cc",
+   "loc": 244,
+   "imports": [
+    "cstring",
+    "gdk/gdkwayland.h",
+    "keyboard-shortcuts-inhibit-unstable-v1-client-protocol.h",
+    "wayland-client.h",
+    "wayland_shortcuts_inhibit.h"
+   ],
+   "declares": [
+    "for",
+    "wl_display",
+    "wl_registry",
+    "wl_registry_listener",
+    "wl_seat",
+    "wl_surface",
+    "zwp_keyboard_shortcuts_inhibit_manager_v1",
+    "zwp_keyboard_shortcuts_inhibitor_v1",
+    "zwp_keyboard_shortcuts_inhibitor_v1_listener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/linux/wayland_shortcuts_inhibit.h",
+   "lang": "h",
+   "loc": 22,
+   "imports": [
+    "gtk/gtk.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/flutter_window.cpp",
+   "lang": "cpp",
+   "loc": 239,
+   "imports": [
+    "desktop_multi_window/desktop_multi_window_plugin.h",
+    "flutter/event_channel.h",
+    "flutter/event_sink.h",
+    "flutter/event_stream_handler_functions.h",
+    "flutter/generated_plugin_registrant.h",
+    "flutter/method_channel.h",
+    "flutter/standard_method_codec.h",
+    "flutter_gpu_texture_renderer/flutter_gpu_texture_renderer_plugin_c_api.h",
+    "flutter_window.h",
+    "memory",
+    "optional",
+    "texture_rgba_renderer/texture_rgba_renderer_plugin_c_api.h",
+    "win32_desktop.h",
+    "windows.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/flutter_window.h",
+   "lang": "h",
+   "loc": 41,
+   "imports": [
+    "flutter/dart_project.h",
+    "flutter/flutter_view_controller.h",
+    "memory",
+    "win32_window.h"
+   ],
+   "declares": [
+    "FlutterWindow"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/main.cpp",
+   "lang": "cpp",
+   "loc": 192,
+   "imports": [
+    "algorithm",
+    "flutter/dart_project.h",
+    "flutter/flutter_view_controller.h",
+    "flutter_window.h",
+    "iostream",
+    "tchar.h",
+    "uni_links_desktop/uni_links_desktop_plugin.h",
+    "utils.h",
+    "win32_desktop.h",
+    "windows.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/resource.h",
+   "lang": "h",
+   "loc": 16,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/utils.cpp",
+   "lang": "cpp",
+   "loc": 64,
+   "imports": [
+    "flutter_windows.h",
+    "io.h",
+    "iostream",
+    "stdio.h",
+    "utils.h",
+    "windows.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/utils.h",
+   "lang": "h",
+   "loc": 19,
+   "imports": [
+    "string",
+    "vector"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/win32_desktop.cpp",
+   "lang": "cpp",
+   "loc": 82,
+   "imports": [
+    "algorithm",
+    "win32_desktop.h",
+    "windows.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/win32_desktop.h",
+   "lang": "h",
+   "loc": 13,
+   "imports": [
+    "win32_window.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/win32_window.cpp",
+   "lang": "cpp",
+   "loc": 338,
+   "imports": [
+    "cstdlib",
+    "cstring",
+    "flutter_windows.h",
+    "resource.h",
+    "shobjidl_core.h",
+    "string",
+    "win32_window.h"
+   ],
+   "declares": [
+    "WindowClassRegistrar",
+    "if",
+    "registration"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "flutter/windows/runner/win32_window.h",
+   "lang": "h",
+   "loc": 99,
+   "imports": [
+    "functional",
+    "memory",
+    "string",
+    "windows.h"
+   ],
+   "declares": [
+    "Point",
+    "Size",
+    "Win32Window",
+    "WindowClassRegistrar",
+    "abstraction",
+    "instance"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/build.rs",
+   "lang": "rs",
+   "loc": 14,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/examples/system_message.rs",
+   "lang": "rs",
+   "loc": 20,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/config/keys.rs",
+   "lang": "rs",
+   "loc": 408,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/config/mod.rs",
+   "lang": "rs",
+   "loc": 1,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/fs.rs",
+   "lang": "rs",
+   "loc": 1751,
+   "imports": [],
+   "declares": [
+    "FileDigest",
+    "RemoveJobMeta",
+    "TestTempDir",
+    "TransferJob",
+    "TransferJobMeta",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/keyboard.rs",
+   "lang": "rs",
+   "loc": 39,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/lib.rs",
+   "lang": "rs",
+   "loc": 7,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/platform/linux/wayland_probe.rs",
+   "lang": "rs",
+   "loc": 349,
+   "imports": [],
+   "declares": [
+    "ProbeBusyGuard",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/platform/linux.rs",
+   "lang": "rs",
+   "loc": 562,
+   "imports": [],
+   "declares": [
+    "Distro",
+    "WaylandDisplayInfo",
+    "WaylandEnv",
+    "handles",
+    "is",
+    "uses"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/platform/macos.rs",
+   "lang": "rs",
+   "loc": 55,
+   "imports": [],
+   "declares": [
+    "AlertParams",
+    "AlertResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/platform/mod.rs",
+   "lang": "rs",
+   "loc": 82,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/platform/windows.rs",
+   "lang": "rs",
+   "loc": 198,
+   "imports": [],
+   "declares": [
+    "RAIIHandle",
+    "RAIIPDHQuery"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/base/src/protos/mod.rs",
+   "lang": "rs",
+   "loc": 1,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/build.rs",
+   "lang": "rs",
+   "loc": 35,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/cliprdr.h",
+   "lang": "h",
+   "loc": 247,
+   "imports": [],
+   "declares": [
+    "_CLIPRDR_CAPABILITIES",
+    "_CLIPRDR_CAPABILITY_SET",
+    "_CLIPRDR_FILE_CONTENTS_REQUEST",
+    "_CLIPRDR_FILE_CONTENTS_RESPONSE",
+    "_CLIPRDR_FORMAT",
+    "_CLIPRDR_FORMAT_DATA_REQUEST",
+    "_CLIPRDR_FORMAT_DATA_RESPONSE",
+    "_CLIPRDR_FORMAT_LIST",
+    "_CLIPRDR_FORMAT_LIST_RESPONSE",
+    "_CLIPRDR_GENERAL_CAPABILITY_SET",
+    "_CLIPRDR_HEADER",
+    "_CLIPRDR_LOCK_CLIPBOARD_DATA",
+    "_CLIPRDR_MONITOR_READY",
+    "_CLIPRDR_TEMP_DIRECTORY",
+    "_CLIPRDR_UNLOCK_CLIPBOARD_DATA",
+    "_NOTIFICATION_MESSAGE",
+    "_cliprdr_client_context"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/context_send.rs",
+   "lang": "rs",
+   "loc": 79,
+   "imports": [],
+   "declares": [
+    "ContextSend"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/lib.rs",
+   "lang": "rs",
+   "loc": 290,
+   "imports": [],
+   "declares": [
+    "MsgChannel",
+    "ProgressPercent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/mod.rs",
+   "lang": "rs",
+   "loc": 26,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/filetype.rs",
+   "lang": "rs",
+   "loc": 360,
+   "imports": [],
+   "declares": [
+    "FileDescription"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/fuse/cs.rs",
+   "lang": "rs",
+   "loc": 980,
+   "imports": [],
+   "declares": [
+    "FileHandles",
+    "FuseClient",
+    "FuseNode",
+    "FuseServer",
+    "InodeAttributes",
+    "last_accessed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/fuse/mod.rs",
+   "lang": "rs",
+   "loc": 556,
+   "imports": [],
+   "declares": [
+    "FuseContext",
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/local_file.rs",
+   "lang": "rs",
+   "loc": 496,
+   "imports": [],
+   "declares": [
+    "LocalFile"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/macos/item_data_provider.rs",
+   "lang": "rs",
+   "loc": 77,
+   "imports": [],
+   "declares": [
+    "Ivars",
+    "PasteboardFileUrlProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/macos/mod.rs",
+   "lang": "rs",
+   "loc": 14,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/macos/paste_observer.rs",
+   "lang": "rs",
+   "loc": 179,
+   "imports": [],
+   "declares": [
+    "FseventThreadInfo",
+    "PasteObserver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/macos/paste_task.rs",
+   "lang": "rs",
+   "loc": 857,
+   "imports": [],
+   "declares": [
+    "FileContentsResponse",
+    "PasteTask",
+    "PasteTaskHandle",
+    "PasteTaskProgress",
+    "TestDirectory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/macos/pasteboard_context.rs",
+   "lang": "rs",
+   "loc": 432,
+   "imports": [],
+   "declares": [
+    "ContextInfo",
+    "PasteObserverInfo",
+    "PasteboardContext"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/mod.rs",
+   "lang": "rs",
+   "loc": 63,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/unix/serv_files.rs",
+   "lang": "rs",
+   "loc": 759,
+   "imports": [],
+   "declares": [
+    "ClipFiles",
+    "FileSig",
+    "TmpDir"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/platform/windows.rs",
+   "lang": "rs",
+   "loc": 1403,
+   "imports": [],
+   "declares": [
+    "_CLIPRDR_CAPABILITIES",
+    "_CLIPRDR_CAPABILITY_SET",
+    "_CLIPRDR_FILE_CONTENTS_REQUEST",
+    "_CLIPRDR_FILE_CONTENTS_RESPONSE",
+    "_CLIPRDR_FORMAT",
+    "_CLIPRDR_FORMAT_DATA_REQUEST",
+    "_CLIPRDR_FORMAT_DATA_RESPONSE",
+    "_CLIPRDR_FORMAT_LIST",
+    "_CLIPRDR_FORMAT_LIST_RESPONSE",
+    "_CLIPRDR_GENERAL_CAPABILITY_SET",
+    "_CLIPRDR_HEADER",
+    "_CLIPRDR_LOCK_CLIPBOARD_DATA",
+    "_CLIPRDR_MONITOR_READY",
+    "_CLIPRDR_TEMP_DIRECTORY",
+    "_CLIPRDR_UNLOCK_CLIPBOARD_DATA",
+    "_NOTIFICATION_MESSAGE",
+    "_cliprdr_client_context"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/clipboard/src/windows/wf_cliprdr.c",
+   "lang": "c",
+   "loc": 4337,
+   "imports": [
+    "../cliprdr.h",
+    "ole2.h",
+    "shlobj.h",
+    "stdint.h",
+    "strsafe.h",
+    "tchar.h",
+    "wchar.h",
+    "windef.h",
+    "windows.h",
+    "winuser.h"
+   ],
+   "declares": [
+    "_CLIPRDR_MFPICT",
+    "_CliprdrDataObject",
+    "_CliprdrEnumFORMATETC",
+    "_CliprdrStream",
+    "_FORMAT_IDS",
+    "format_mapping",
+    "from",
+    "is",
+    "wf_clipboard",
+    "wf_served_file_list"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/build.rs",
+   "lang": "rs",
+   "loc": 61,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/examples/dsl.rs",
+   "lang": "rs",
+   "loc": 11,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/examples/key.rs",
+   "lang": "rs",
+   "loc": 17,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/examples/keyboard.rs",
+   "lang": "rs",
+   "loc": 16,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/examples/mouse.rs",
+   "lang": "rs",
+   "loc": 54,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/examples/timer.rs",
+   "lang": "rs",
+   "loc": 22,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/dsl.rs",
+   "lang": "rs",
+   "loc": 148,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/lib.rs",
+   "lang": "rs",
+   "loc": 527,
+   "imports": [],
+   "declares": [
+    "Enigo",
+    "and",
+    "they"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/linux/mod.rs",
+   "lang": "rs",
+   "loc": 4,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/linux/nix_impl.rs",
+   "lang": "rs",
+   "loc": 441,
+   "imports": [],
+   "declares": [
+    "CountingMouse",
+    "Enigo",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/linux/xdo.rs",
+   "lang": "rs",
+   "loc": 459,
+   "imports": [],
+   "declares": [
+    "EnigoXdo",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/macos/keycodes.rs",
+   "lang": "rs",
+   "loc": 120,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/macos/macos_impl.rs",
+   "lang": "rs",
+   "loc": 919,
+   "imports": [],
+   "declares": [
+    "Enigo",
+    "MyCGEvent",
+    "NSPoint",
+    "__CFString",
+    "exists",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/macos/mod.rs",
+   "lang": "rs",
+   "loc": 4,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/win/keycodes.rs",
+   "lang": "rs",
+   "loc": 83,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/win/mod.rs",
+   "lang": "rs",
+   "loc": 4,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/enigo/src/win/win_impl.rs",
+   "lang": "rs",
+   "loc": 504,
+   "imports": [],
+   "declares": [
+    "Enigo",
+    "for",
+    "without"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/libxdo-sys-stub/src/lib.rs",
+   "lang": "rs",
+   "loc": 505,
+   "imports": [],
+   "declares": [
+    "XdoLib",
+    "charcodemap_t",
+    "xdo_search_t",
+    "xdo_t"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/portable/build.rs",
+   "lang": "rs",
+   "loc": 20,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/portable/src/bin_reader.rs",
+   "lang": "rs",
+   "loc": 355,
+   "imports": [],
+   "declares": [
+    "BinaryData",
+    "BinaryReader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/portable/src/main.rs",
+   "lang": "rs",
+   "loc": 404,
+   "imports": [],
+   "declares": [
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/portable/src/ui.rs",
+   "lang": "rs",
+   "loc": 232,
+   "imports": [],
+   "declares": [
+    "BasicApp",
+    "BasicAppUi"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/remote_printer/src/lib.rs",
+   "lang": "rs",
+   "loc": 34,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/remote_printer/src/setup/driver.rs",
+   "lang": "rs",
+   "loc": 202,
+   "imports": [],
+   "declares": [
+    "and",
+    "could",
+    "from",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/remote_printer/src/setup/mod.rs",
+   "lang": "rs",
+   "loc": 101,
+   "imports": [],
+   "declares": [
+    "may"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/remote_printer/src/setup/port.rs",
+   "lang": "rs",
+   "loc": 128,
+   "imports": [],
+   "declares": [
+    "and",
+    "could",
+    "from",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/remote_printer/src/setup/printer.rs",
+   "lang": "rs",
+   "loc": 190,
+   "imports": [],
+   "declares": [
+    "and",
+    "could",
+    "from",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/remote_printer/src/setup/setup.rs",
+   "lang": "rs",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "could",
+    "from",
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/build.rs",
+   "lang": "rs",
+   "loc": 267,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/examples/benchmark.rs",
+   "lang": "rs",
+   "loc": 331,
+   "imports": [],
+   "declares": [
+    "Args"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/examples/capture_mag.rs",
+   "lang": "rs",
+   "loc": 124,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/examples/ffplay.rs",
+   "lang": "rs",
+   "loc": 58,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/examples/list.rs",
+   "lang": "rs",
+   "loc": 16,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/examples/record-screen.rs",
+   "lang": "rs",
+   "loc": 160,
+   "imports": [],
+   "declares": [
+    "Args",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/examples/screenshot.rs",
+   "lang": "rs",
+   "loc": 141,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/android/ffi.rs",
+   "lang": "rs",
+   "loc": 512,
+   "imports": [],
+   "declares": [
+    "FrameRaw",
+    "MediaCodecInfo",
+    "MediaCodecInfos"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/android/mod.rs",
+   "lang": "rs",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/bindings/aom_ffi.h",
+   "lang": "h",
+   "loc": 10,
+   "imports": [
+    "aom/aom.h",
+    "aom/aom_codec.h",
+    "aom/aom_decoder.h",
+    "aom/aom_encoder.h",
+    "aom/aom_external_partition.h",
+    "aom/aom_frame_buffer.h",
+    "aom/aom_image.h",
+    "aom/aom_integer.h",
+    "aom/aomcx.h",
+    "aom/aomdx.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/bindings/vpx_ffi.h",
+   "lang": "h",
+   "loc": 9,
+   "imports": [
+    "vpx/vp8.h",
+    "vpx/vp8cx.h",
+    "vpx/vp8dx.h",
+    "vpx/vpx_codec.h",
+    "vpx/vpx_decoder.h",
+    "vpx/vpx_encoder.h",
+    "vpx/vpx_frame_buffer.h",
+    "vpx/vpx_image.h",
+    "vpx/vpx_integer.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/bindings/yuv_ffi.h",
+   "lang": "h",
+   "loc": 6,
+   "imports": [
+    "libyuv/convert.h",
+    "libyuv/convert_argb.h",
+    "libyuv/convert_from.h",
+    "libyuv/convert_from_argb.h",
+    "libyuv/rotate.h",
+    "libyuv/rotate_argb.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/android.rs",
+   "lang": "rs",
+   "loc": 189,
+   "imports": [],
+   "declares": [
+    "Capturer",
+    "Display",
+    "PixelBuffer",
+    "Rect"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/aom.rs",
+   "lang": "rs",
+   "loc": 583,
+   "imports": [],
+   "declares": [
+    "AomDecoder",
+    "AomEncoder",
+    "AomEncoderConfig",
+    "DecodeFrames",
+    "EncodeFrames",
+    "Image"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/camera.rs",
+   "lang": "rs",
+   "loc": 286,
+   "imports": [],
+   "declares": [
+    "CameraCapturer",
+    "Cameras"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/codec.rs",
+   "lang": "rs",
+   "loc": 1157,
+   "imports": [],
+   "declares": [
+    "Decoder",
+    "Encoder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/convert.rs",
+   "lang": "rs",
+   "loc": 236,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/drm_reader.rs",
+   "lang": "rs",
+   "loc": 998,
+   "imports": [],
+   "declares": [
+    "CursorSnapshot",
+    "DisplaySnapshot",
+    "DrmDevice",
+    "DrmReader",
+    "because"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/drm_render.rs",
+   "lang": "rs",
+   "loc": 184,
+   "imports": [],
+   "declares": [
+    "RenderConverter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/drmtap_dl.rs",
+   "lang": "rs",
+   "loc": 496,
+   "imports": [],
+   "declares": [
+    "DrmtapLib",
+    "drmtap_config",
+    "drmtap_ctx",
+    "drmtap_cursor_info",
+    "drmtap_device",
+    "drmtap_display",
+    "drmtap_dmabuf_desc",
+    "drmtap_frame_info",
+    "layouts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/dxgi.rs",
+   "lang": "rs",
+   "loc": 272,
+   "imports": [],
+   "declares": [
+    "Capturer",
+    "CapturerMag",
+    "Display",
+    "PixelBuffer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/hwcodec/tests.rs",
+   "lang": "rs",
+   "loc": 130,
+   "imports": [],
+   "declares": [
+    "RestoreConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/hwcodec.rs",
+   "lang": "rs",
+   "loc": 766,
+   "imports": [],
+   "declares": [
+    "HwCodecConfig",
+    "HwCodecConfig2",
+    "HwRamDecoder",
+    "HwRamDecoderImage",
+    "HwRamEncoder",
+    "HwRamEncoderConfig",
+    "T",
+    "Vec"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/linux.rs",
+   "lang": "rs",
+   "loc": 139,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/mediacodec.rs",
+   "lang": "rs",
+   "loc": 171,
+   "imports": [],
+   "declares": [
+    "MediaCodecDecoder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/mod.rs",
+   "lang": "rs",
+   "loc": 552,
+   "imports": [],
+   "declares": [
+    "AdapterDevice",
+    "EncodeYuvFormat",
+    "ImageRgb",
+    "ImageTexture"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/quartz.rs",
+   "lang": "rs",
+   "loc": 151,
+   "imports": [],
+   "declares": [
+    "Capturer",
+    "Display",
+    "PixelBuffer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/record.rs",
+   "lang": "rs",
+   "loc": 457,
+   "imports": [],
+   "declares": [
+    "HwRecorder",
+    "Recorder",
+    "RecorderContext",
+    "RecorderContext2",
+    "WebmRecorder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/vpx.rs",
+   "lang": "rs",
+   "loc": 26,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/vpxcodec.rs",
+   "lang": "rs",
+   "loc": 608,
+   "imports": [],
+   "declares": [
+    "DecodeFrames",
+    "EncodeFrame",
+    "EncodeFrames",
+    "Image",
+    "VpxDecoder",
+    "VpxDecoderConfig",
+    "VpxEncoder",
+    "VpxEncoderConfig",
+    "VpxNoOutput",
+    "may",
+    "without"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/vram/repeat_tests.rs",
+   "lang": "rs",
+   "loc": 244,
+   "imports": [],
+   "declares": [
+    "Com"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/vram.rs",
+   "lang": "rs",
+   "loc": 408,
+   "imports": [],
+   "declares": [
+    "VRamDecoder",
+    "VRamDecoderImage",
+    "VRamEncoder",
+    "VRamEncoderConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/wayland.rs",
+   "lang": "rs",
+   "loc": 129,
+   "imports": [],
+   "declares": [
+    "Capturer",
+    "Display"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/common/x11.rs",
+   "lang": "rs",
+   "loc": 139,
+   "imports": [],
+   "declares": [
+    "Capturer",
+    "Display",
+    "PixelBuffer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/dxgi/gdi.rs",
+   "lang": "rs",
+   "loc": 178,
+   "imports": [],
+   "declares": [
+    "CapturerGDI"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/dxgi/hdr.rs",
+   "lang": "rs",
+   "loc": 629,
+   "imports": [],
+   "declares": [
+    "DISPLAYCONFIG_SDR_WHITE_LEVEL",
+    "HdrToSdr"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/dxgi/mag.rs",
+   "lang": "rs",
+   "loc": 694,
+   "imports": [],
+   "declares": [
+    "CapturerMag",
+    "MagInterface",
+    "is",
+    "tagMAGIMAGEHEADER"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/dxgi/mod.rs",
+   "lang": "rs",
+   "loc": 1039,
+   "imports": [],
+   "declares": [
+    "Capturer",
+    "ComPtr",
+    "Display",
+    "Displays",
+    "Rotate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/lib.rs",
+   "lang": "rs",
+   "loc": 26,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/quartz/capturer.rs",
+   "lang": "rs",
+   "loc": 111,
+   "imports": [],
+   "declares": [
+    "Capturer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/quartz/config.rs",
+   "lang": "rs",
+   "loc": 75,
+   "imports": [],
+   "declares": [
+    "Config"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/quartz/display.rs",
+   "lang": "rs",
+   "loc": 87,
+   "imports": [],
+   "declares": [
+    "Display"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/quartz/ffi.rs",
+   "lang": "rs",
+   "loc": 241,
+   "imports": [],
+   "declares": [
+    "CFDictionaryKeyCallBacks",
+    "CFDictionaryValueCallBacks",
+    "CGPoint",
+    "CGRect",
+    "CGSize"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/quartz/frame.rs",
+   "lang": "rs",
+   "loc": 71,
+   "imports": [],
+   "declares": [
+    "Frame"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/quartz/mod.rs",
+   "lang": "rs",
+   "loc": 17,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/wayland/capturable.rs",
+   "lang": "rs",
+   "loc": 60,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/wayland/display.rs",
+   "lang": "rs",
+   "loc": 622,
+   "imports": [],
+   "declares": [
+    "DisplayRect",
+    "Displays"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/wayland/pipewire.rs",
+   "lang": "rs",
+   "loc": 1872,
+   "imports": [],
+   "declares": [
+    "DBusError",
+    "GStreamerError",
+    "PipeWireCapturable",
+    "PipeWireRecorder",
+    "PipewireDisplayOffsetCache",
+    "PortalTrace",
+    "PwStreamInfo",
+    "RdpSessionInfo",
+    "path",
+    "paths"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/wayland/remote_desktop_portal.rs",
+   "lang": "rs",
+   "loc": 315,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/wayland/request_portal.rs",
+   "lang": "rs",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "OrgFreedesktopPortalRequestResponse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/wayland/screencast_portal.rs",
+   "lang": "rs",
+   "loc": 106,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/wayland.rs",
+   "lang": "rs",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/x11/capturer.rs",
+   "lang": "rs",
+   "loc": 115,
+   "imports": [],
+   "declares": [
+    "Capturer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/x11/display.rs",
+   "lang": "rs",
+   "loc": 70,
+   "imports": [],
+   "declares": [
+    "Display",
+    "Rect"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/x11/ffi.rs",
+   "lang": "rs",
+   "loc": 283,
+   "imports": [],
+   "declares": [
+    "xcb_generic_error_t",
+    "xcb_get_geometry_cookie_t",
+    "xcb_get_geometry_reply_t",
+    "xcb_randr_get_monitors_cookie_t",
+    "xcb_randr_get_monitors_reply_t",
+    "xcb_randr_monitor_info_iterator_t",
+    "xcb_randr_monitor_info_t",
+    "xcb_screen_iterator_t",
+    "xcb_screen_t",
+    "xcb_setup_t",
+    "xcb_shm_get_image_cookie_t",
+    "xcb_shm_get_image_reply_t",
+    "xcb_shm_query_version_cookie_t",
+    "xcb_shm_query_version_reply_t",
+    "xcb_void_cookie_t"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/x11/iter.rs",
+   "lang": "rs",
+   "loc": 138,
+   "imports": [],
+   "declares": [
+    "DisplayIter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/x11/mod.rs",
+   "lang": "rs",
+   "loc": 10,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/scrap/src/x11/server.rs",
+   "lang": "rs",
+   "loc": 146,
+   "imports": [],
+   "declares": [
+    "Server"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/dylib/build.rs",
+   "lang": "rs",
+   "loc": 35,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/dylib/examples/idd_controller.rs",
+   "lang": "rs",
+   "loc": 188,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/dylib/src/lib.rs",
+   "lang": "rs",
+   "loc": 191,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/dylib/src/win10/IddController.c",
+   "lang": "c",
+   "loc": 1006,
+   "imports": [
+    "./IddController.h",
+    "./Public.h",
+    "cfgmgr32.h",
+    "combaseapi.h",
+    "newdev.h",
+    "stdio.h",
+    "stdlib.h",
+    "strsafe.h",
+    "swdevice.h"
+   ],
+   "declares": [
+    "DeviceCreateCallbackContext",
+    "class",
+    "device",
+    "devices",
+    "instance",
+    "list"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/dylib/src/win10/IddController.h",
+   "lang": "h",
+   "loc": 161,
+   "imports": [
+    "Windows.h",
+    "swdevice.h",
+    "tchar.h"
+   ],
+   "declares": [
+    "_MonitorMode",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/dylib/src/win10/Public.h",
+   "lang": "h",
+   "loc": 54,
+   "imports": [
+    "guiddef.h",
+    "minwindef.h",
+    "winioctl.h"
+   ],
+   "declares": [
+    "_CtlMonitorModes",
+    "_CtlPlugIn",
+    "_CtlPlugOut"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/dylib/src/win10/idd.rs",
+   "lang": "rs",
+   "loc": 215,
+   "imports": [],
+   "declares": [
+    "HSWDEVICE__",
+    "_MonitorMode"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/dylib/src/win10/mod.rs",
+   "lang": "rs",
+   "loc": 9,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/examples/virtual_display_1.rs",
+   "lang": "rs",
+   "loc": 102,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "libs/virtual_display/src/lib.rs",
+   "lang": "rs",
+   "loc": 196,
+   "imports": [],
+   "declares": [
+    "LibWrapper",
+    "_MonitorMode"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/Common.h",
+   "lang": "h",
+   "loc": 26,
+   "imports": [
+    "Windows.h",
+    "string"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/CustomActions.cpp",
+   "lang": "cpp",
+   "loc": 1098,
+   "imports": [
+    "./Common.h",
+    "netfw.h",
+    "pch.h",
+    "shellapi.h",
+    "shlwapi.h",
+    "stdlib.h",
+    "strutil.h",
+    "tlhelp32.h",
+    "winternl.h"
+   ],
+   "declares": [
+    "relies",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/DeviceUtils.cpp",
+   "lang": "cpp",
+   "loc": 84,
+   "imports": [
+    "Windows.h",
+    "cfgmgr32.h",
+    "devguid.h",
+    "pch.h",
+    "setupapi.h"
+   ],
+   "declares": [
+    "install"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/FirewallRules.cpp",
+   "lang": "cpp",
+   "loc": 413,
+   "imports": [
+    "netfw.h",
+    "pch.h",
+    "stdio.h",
+    "strsafe.h",
+    "windows.h"
+   ],
+   "declares": [
+    "is",
+    "whose"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/ReadConfig.cpp",
+   "lang": "cpp",
+   "loc": 36,
+   "imports": [
+    "cwctype",
+    "fstream",
+    "iostream",
+    "pch.h",
+    "string"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/RemotePrinter.cpp",
+   "lang": "cpp",
+   "loc": 596,
+   "imports": [
+    "Common.h",
+    "Windows.h",
+    "functional",
+    "iostream",
+    "memory",
+    "pch.h",
+    "setupapi.h",
+    "string",
+    "strutil.h",
+    "vector",
+    "winspool.h"
+   ],
+   "declares": [
+    "R",
+    "T",
+    "and",
+    "could",
+    "from",
+    "is",
+    "may",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/ServiceUtils.cpp",
+   "lang": "cpp",
+   "loc": 175,
+   "imports": [
+    "Windows.h",
+    "iostream",
+    "pch.h",
+    "strsafe.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/dllmain.cpp",
+   "lang": "cpp",
+   "loc": 26,
+   "imports": [
+    "pch.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/framework.h",
+   "lang": "h",
+   "loc": 10,
+   "imports": [
+    "msiquery.h",
+    "strsafe.h",
+    "wcautil.h",
+    "windows.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/pch.cpp",
+   "lang": "cpp",
+   "loc": 5,
+   "imports": [
+    "pch.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "res/msi/CustomActions/pch.h",
+   "lang": "h",
+   "loc": 13,
+   "imports": [
+    "framework.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/audio_resampler/allocation_tests.rs",
+   "lang": "rs",
+   "loc": 142,
+   "imports": [],
+   "declares": [
+    "CountingAllocator",
+    "ResetCounter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/audio_resampler/sinc.rs",
+   "lang": "rs",
+   "loc": 112,
+   "imports": [],
+   "declares": [
+    "SincAudioResampler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/audio_resampler/tests.rs",
+   "lang": "rs",
+   "loc": 114,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/audio_resampler.rs",
+   "lang": "rs",
+   "loc": 239,
+   "imports": [],
+   "declares": [
+    "AudioResampler",
+    "AudioResamplerConfig",
+    "FixedFrameAudioResampler",
+    "StreamingLinearAudioResampler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/auth_2fa.rs",
+   "lang": "rs",
+   "loc": 204,
+   "imports": [],
+   "declares": [
+    "TOTPInfo",
+    "TelegramBot"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/client/audio_playback.rs",
+   "lang": "rs",
+   "loc": 233,
+   "imports": [],
+   "declares": [
+    "AudioPlaybackConfig",
+    "AudioPlaybackRecovery",
+    "AudioPlaybackStatus",
+    "AudioPlaybackWriter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/client/audio_playback_recovery.rs",
+   "lang": "rs",
+   "loc": 184,
+   "imports": [],
+   "declares": [
+    "PlaybackRecovery"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/client/audio_playback_startup.rs",
+   "lang": "rs",
+   "loc": 63,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/client/audio_playback_tests.rs",
+   "lang": "rs",
+   "loc": 161,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/client/file_trait.rs",
+   "lang": "rs",
+   "loc": 188,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/client/helper.rs",
+   "lang": "rs",
+   "loc": 35,
+   "imports": [],
+   "declares": [
+    "QualityStatus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/client/io_loop.rs",
+   "lang": "rs",
+   "loc": 3053,
+   "imports": [],
+   "declares": [
+    "CursorDedupe",
+    "FpsControl",
+    "ParsedPeerInfo",
+    "Remote",
+    "RemoveJob",
+    "VideoThread",
+    "multiple",
+    "only"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/client/screenshot.rs",
+   "lang": "rs",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "Screenshot"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/client/tests/audio_playback_recovery_tests.rs",
+   "lang": "rs",
+   "loc": 155,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/client/tests/audio_state_tests.rs",
+   "lang": "rs",
+   "loc": 128,
+   "imports": [],
+   "declares": [
+    "TrackedAudioStream"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/client.rs",
+   "lang": "rs",
+   "loc": 5877,
+   "imports": [],
+   "declares": [
+    "AudioBuffer",
+    "AudioHandler",
+    "Client",
+    "ClientClipboardContext",
+    "ClientClipboardHandler",
+    "ClipboardState",
+    "ConnToken",
+    "DecodedAudioConfig",
+    "LoginConfigHandler",
+    "LoginErrorMsgBox",
+    "OffererGuard",
+    "Seen",
+    "VideoHandler",
+    "address",
+    "exists",
+    "for",
+    "only",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/clipboard.rs",
+   "lang": "rs",
+   "loc": 1130,
+   "imports": [],
+   "declares": [
+    "ClipboardContext",
+    "ClipboardListener",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/clipboard_file.rs",
+   "lang": "rs",
+   "loc": 498,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/common.rs",
+   "lang": "rs",
+   "loc": 3576,
+   "imports": [],
+   "declares": [
+    "CheckTestNatType",
+    "SimpleCallOnReturn",
+    "ThrottledInterval",
+    "let",
+    "signature",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/core_main.rs",
+   "lang": "rs",
+   "loc": 910,
+   "imports": [],
+   "declares": [
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/custom_server.rs",
+   "lang": "rs",
+   "loc": 252,
+   "imports": [],
+   "declares": [
+    "CustomServer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/flutter.rs",
+   "lang": "rs",
+   "loc": 2415,
+   "imports": [],
+   "declares": [
+    "DisplaySessionInfo",
+    "FlutterHandler",
+    "ResolutionSerde",
+    "RgbaData",
+    "SessionHandler",
+    "VideoRenderer",
+    "into",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/flutter_ffi.rs",
+   "lang": "rs",
+   "loc": 3106,
+   "imports": [],
+   "declares": [
+    "CursorShape",
+    "because",
+    "for",
+    "is",
+    "validates"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/hbbs_http/account.rs",
+   "lang": "rs",
+   "loc": 400,
+   "imports": [],
+   "declares": [
+    "AuthBody",
+    "AuthResult",
+    "DeviceInfo",
+    "HttpResponseBody",
+    "OidcAuthUrl",
+    "OidcSession",
+    "UserInfo",
+    "UserPayload",
+    "UserSettings",
+    "WhitelistItem"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/hbbs_http/downloader.rs",
+   "lang": "rs",
+   "loc": 328,
+   "imports": [],
+   "declares": [
+    "DownloadData",
+    "DownloadOptions",
+    "DownloadRequest",
+    "Downloader",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/hbbs_http/http_client.rs",
+   "lang": "rs",
+   "loc": 391,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/hbbs_http/record_upload.rs",
+   "lang": "rs",
+   "loc": 211,
+   "imports": [],
+   "declares": [
+    "RecordUploader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/hbbs_http/sync.rs",
+   "lang": "rs",
+   "loc": 447,
+   "imports": [],
+   "declares": [
+    "InfoUploaded",
+    "StrategyOptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/hbbs_http.rs",
+   "lang": "rs",
+   "loc": 40,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/ipc/auth.rs",
+   "lang": "rs",
+   "loc": 966,
+   "imports": [],
+   "declares": [
+    "TempDirGuard"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ipc/drm.rs",
+   "lang": "rs",
+   "loc": 1996,
+   "imports": [],
+   "declares": [
+    "DmabufDesc",
+    "DrmAuthGuard",
+    "DrmCmsgBuf",
+    "DrmConn",
+    "DrmConnGuard",
+    "DrmDisplayInfo",
+    "DrmStopGuard",
+    "RefreshSlot"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ipc/fs.rs",
+   "lang": "rs",
+   "loc": 985,
+   "imports": [],
+   "declares": [
+    "FdGuard"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ipc.rs",
+   "lang": "rs",
+   "loc": 2323,
+   "imports": [],
+   "declares": [
+    "CheckIfRestart",
+    "ClipboardNonFile",
+    "ConnectionTmpl",
+    "UserMainIpcScope"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/kcp_stream.rs",
+   "lang": "rs",
+   "loc": 278,
+   "imports": [],
+   "declares": [
+    "KcpStream"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/keyboard/shortcuts.rs",
+   "lang": "rs",
+   "loc": 1614,
+   "imports": [],
+   "declares": [
+    "Binding",
+    "Bindings"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/keyboard.rs",
+   "lang": "rs",
+   "loc": 1699,
+   "imports": [],
+   "declares": [
+    "GrabOwnerState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/lan.rs",
+   "lang": "rs",
+   "loc": 352,
+   "imports": [],
+   "declares": [
+    "found",
+    "in"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ar.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/az.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/be.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/bg.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ca.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/cn.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/cs.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/da.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/de.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/el.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/en.rs",
+   "lang": "rs",
+   "loc": 292,
+   "imports": [],
+   "declares": [
+    "as",
+    "requires"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/eo.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/es.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/et.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/eu.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/fa.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/fi.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/fr.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ge.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/gl.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/gu.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/he.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/hi.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/hr.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/hu.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/id.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/it.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ja.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ko.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/kz.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/lt.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/lv.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ml.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/nb.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/nl.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/pl.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/pt_BR.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/pt_PT.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ro.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ru.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/sc.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/sk.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/sl.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/sq.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/sr.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/sv.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ta.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/template.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/th.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/tr.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/tw.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/uk.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/ur.rs",
+   "lang": "rs",
+   "loc": 818,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang/vi.rs",
+   "lang": "rs",
+   "loc": 817,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lang.rs",
+   "lang": "rs",
+   "loc": 368,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/lib.rs",
+   "lang": "rs",
+   "loc": 79,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main.rs",
+   "lang": "rs",
+   "loc": 41,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/manual_update.rs",
+   "lang": "rs",
+   "loc": 210,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/naming.rs",
+   "lang": "rs",
+   "loc": 28,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/android_ifaddrs.c",
+   "lang": "c",
+   "loc": 404,
+   "imports": [
+    "errno.h",
+    "ifaddrs.h",
+    "linux/netlink.h",
+    "linux/rtnetlink.h",
+    "net/if.h",
+    "netinet/in.h",
+    "stdlib.h",
+    "string.h",
+    "sys/socket.h",
+    "unistd.h"
+   ],
+   "declares": [
+    "ifaddrmsg",
+    "ifaddrs",
+    "ifinfomsg",
+    "nlmsgerr",
+    "nlmsghdr",
+    "rd_addr_ctx",
+    "rd_ifaddrs_storage",
+    "rd_link_info",
+    "rd_link_table",
+    "rtattr",
+    "rtgenmsg",
+    "sockaddr",
+    "sockaddr_in",
+    "sockaddr_in6",
+    "sockaddr_nl",
+    "sockaddr_storage",
+    "we"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/delegate.rs",
+   "lang": "rs",
+   "loc": 277,
+   "imports": [],
+   "declares": [
+    "DelegateState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/gtk_sudo.rs",
+   "lang": "rs",
+   "loc": 772,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/linux.rs",
+   "lang": "rs",
+   "loc": 2963,
+   "imports": [],
+   "declares": [
+    "ActiveUserLookupCache",
+    "Desktop",
+    "SessionIdleInhibit",
+    "SessionInhibitTarget",
+    "WakeLock",
+    "WallPaperRemover",
+    "XErrorEvent",
+    "prioritizes",
+    "tried",
+    "xcb_xfixes_get_cursor_image"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/macos/update_temp.rs",
+   "lang": "rs",
+   "loc": 231,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/macos/verified_dmg.rs",
+   "lang": "rs",
+   "loc": 240,
+   "imports": [],
+   "declares": [
+    "DmgGuard",
+    "VerifiedDmg"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/macos/verified_dmg_tests.rs",
+   "lang": "rs",
+   "loc": 163,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/macos.rs",
+   "lang": "rs",
+   "loc": 2174,
+   "imports": [],
+   "declares": [
+    "WakeLock",
+    "affects",
+    "returns"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/mobile_wheel.rs",
+   "lang": "rs",
+   "loc": 18,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/mod.rs",
+   "lang": "rs",
+   "loc": 265,
+   "imports": [],
+   "declares": [
+    "InstallingService",
+    "WakeLock",
+    "does"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/win_device.rs",
+   "lang": "rs",
+   "loc": 459,
+   "imports": [],
+   "declares": [
+    "DeviceInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows/acl.rs",
+   "lang": "rs",
+   "loc": 875,
+   "imports": [],
+   "declares": [
+    "LocalAllocGuard"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows/installer_handoff/directory.rs",
+   "lang": "rs",
+   "loc": 185,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows/installer_handoff.rs",
+   "lang": "rs",
+   "loc": 325,
+   "imports": [],
+   "declares": [
+    "InstallCommandScript"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows/installer_shell.rs",
+   "lang": "rs",
+   "loc": 300,
+   "imports": [],
+   "declares": [
+    "ProcessHandle",
+    "ShellComGuard"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows/msi_registry.rs",
+   "lang": "rs",
+   "loc": 96,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows/verified_update/file.rs",
+   "lang": "rs",
+   "loc": 314,
+   "imports": [],
+   "declares": [
+    "VerifiedUpdateFile"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows/verified_update.rs",
+   "lang": "rs",
+   "loc": 221,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows.cc",
+   "lang": "cc",
+   "loc": 1087,
+   "imports": [
+    "comdef.h",
+    "cstdint",
+    "cstdio",
+    "intrin.h",
+    "memory",
+    "sddl.h",
+    "shlobj.h",
+    "string",
+    "tlhelp32.h",
+    "userenv.h",
+    "vector",
+    "versionhelpers.h",
+    "windows.h",
+    "wtsapi32.h",
+    "xpsprint.h"
+   ],
+   "declares": [
+    "factory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows.rs",
+   "lang": "rs",
+   "loc": 4855,
+   "imports": [],
+   "declares": [
+    "BitmapDC",
+    "CompatibleDC",
+    "Context",
+    "DC",
+    "IconInfo",
+    "RegRecovery",
+    "WakeLock",
+    "WallPaperRemover",
+    "docs",
+    "return",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/platform/windows_delete_test_cert.cc",
+   "lang": "cc",
+   "loc": 406,
+   "imports": [
+    "Windows.h",
+    "iostream",
+    "strsafe.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/port_forward.rs",
+   "lang": "rs",
+   "loc": 749,
+   "imports": [],
+   "declares": [
+    "LoginOutcome",
+    "Ui",
+    "over"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/port_forward_mux.rs",
+   "lang": "rs",
+   "loc": 1336,
+   "imports": [],
+   "declares": [
+    "ChannelEntry",
+    "Harness",
+    "NoUi",
+    "RecvWindow",
+    "SendCredit",
+    "Tunnel",
+    "TunnelHandle"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/privacy_mode/macos.rs",
+   "lang": "rs",
+   "loc": 81,
+   "imports": [],
+   "declares": [
+    "PrivacyModeImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/privacy_mode/win_exclude_from_capture.rs",
+   "lang": "rs",
+   "loc": 11,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/privacy_mode/win_input.rs",
+   "lang": "rs",
+   "loc": 265,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/privacy_mode/win_mag.rs",
+   "lang": "rs",
+   "loc": 57,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/privacy_mode/win_topmost_window.rs",
+   "lang": "rs",
+   "loc": 634,
+   "imports": [],
+   "declares": [
+    "PrivacyModeImpl",
+    "WindowHandlers"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/privacy_mode/win_virtual_display.rs",
+   "lang": "rs",
+   "loc": 586,
+   "imports": [],
+   "declares": [
+    "Display",
+    "PrivacyModeImpl",
+    "TurnOnGuard",
+    "changes",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/privacy_mode.rs",
+   "lang": "rs",
+   "loc": 459,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/rendezvous_mediator.rs",
+   "lang": "rs",
+   "loc": 1811,
+   "imports": [],
+   "declares": [
+    "AnswererSlot",
+    "CheckIfResendPk",
+    "IceRoute",
+    "PunchPool",
+    "PunchSlot",
+    "RendezvousMediator",
+    "address",
+    "and",
+    "detects"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/audio_service/audio_capture.rs",
+   "lang": "rs",
+   "loc": 144,
+   "imports": [],
+   "declares": [
+    "CaptureFrameBuffer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/audio_service/audio_capture_encoder.rs",
+   "lang": "rs",
+   "loc": 128,
+   "imports": [],
+   "declares": [
+    "CaptureEncoderState",
+    "CaptureStatsReporter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/audio_service/audio_capture_encoder_tests.rs",
+   "lang": "rs",
+   "loc": 84,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/audio_service/audio_capture_error.rs",
+   "lang": "rs",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "CaptureErrorHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/audio_service/audio_capture_queue.rs",
+   "lang": "rs",
+   "loc": 295,
+   "imports": [],
+   "declares": [
+    "CaptureEncoderConfig",
+    "CaptureEncoderContext",
+    "CaptureEncoderWorker",
+    "CapturePcmBuffers",
+    "CapturePcmHandoff",
+    "CapturePcmLoss",
+    "CapturePcmReceiver",
+    "CapturePcmSender",
+    "CapturePcmStats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/audio_service/audio_capture_queue_tests.rs",
+   "lang": "rs",
+   "loc": 90,
+   "imports": [],
+   "declares": [
+    "WorkerPause"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/audio_service.rs",
+   "lang": "rs",
+   "loc": 708,
+   "imports": [],
+   "declares": [
+    "ActiveCaptureStream",
+    "AudioEncoder",
+    "CaptureFrameProcessor",
+    "CaptureFrameProcessorConfig",
+    "CaptureStreamOutput",
+    "State"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/clipboard_service.rs",
+   "lang": "rs",
+   "loc": 363,
+   "imports": [],
+   "declares": [
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/connection.rs",
+   "lang": "rs",
+   "loc": 7831,
+   "imports": [],
+   "declares": [
+    "AuthedConn",
+    "AuthedConnID",
+    "ConnInner",
+    "Connection",
+    "ConnectionID",
+    "ControlPermissionsID",
+    "FileActionLog",
+    "FileRemoveLogControl",
+    "FileRenameLog",
+    "InputMouse",
+    "PortableState",
+    "Retina",
+    "Session",
+    "SessionKey",
+    "StartCmIpcPara",
+    "State",
+    "UnauthorizedID",
+    "UnauthorizedShared",
+    "key"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/dbus.rs",
+   "lang": "rs",
+   "loc": 92,
+   "imports": [],
+   "declares": [
+    "DbusError",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/display_service.rs",
+   "lang": "rs",
+   "loc": 1136,
+   "imports": [],
+   "declares": [
+    "ChangedResolution",
+    "SyncDisplaysInfo",
+    "WaylandLayout",
+    "WaylandUinputRect",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/drm_capturer.rs",
+   "lang": "rs",
+   "loc": 3574,
+   "imports": [],
+   "declares": [
+    "CalContext",
+    "CursorCal",
+    "DisplayHealth",
+    "DrmCursorData",
+    "EncoderPace",
+    "FrameSlot",
+    "IpcDrmCapturer",
+    "ProbeInFlightGuard",
+    "Shared",
+    "UinputRefreshGuard",
+    "WaitStamp",
+    "literal",
+    "so"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/drm_cursor_theme.rs",
+   "lang": "rs",
+   "loc": 48,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/input_service.rs",
+   "lang": "rs",
+   "loc": 2838,
+   "imports": [],
+   "declares": [
+    "CursorShapes",
+    "Input",
+    "LockModesHandler",
+    "MouseCursorService",
+    "MouseCursorSub",
+    "PeerAbsSample",
+    "StateCursor",
+    "StatePos",
+    "StateWindowFocus",
+    "TemporaryMouseMoveHandle",
+    "VirtualInputState",
+    "already",
+    "may",
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/login_failure_check.rs",
+   "lang": "rs",
+   "loc": 192,
+   "imports": [],
+   "declares": [
+    "OsCredentialFailureState",
+    "OsCredentialPolicyDecision"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/port_forward_mux.rs",
+   "lang": "rs",
+   "loc": 500,
+   "imports": [],
+   "declares": [
+    "Entry",
+    "PortForwardMux"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/portable_service.rs",
+   "lang": "rs",
+   "loc": 1608,
+   "imports": [],
+   "declares": [
+    "CapturerPara",
+    "CapturerPortable",
+    "FrameInfo",
+    "SharedMemory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/printer_service.rs",
+   "lang": "rs",
+   "loc": 163,
+   "imports": [],
+   "declares": [
+    "LibWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/rdp_input.rs",
+   "lang": "rs",
+   "loc": 644,
+   "imports": [],
+   "declares": [
+    "ModifierState",
+    "RdpInputKeyboard",
+    "RdpInputMouse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/service.rs",
+   "lang": "rs",
+   "loc": 358,
+   "imports": [],
+   "declares": [
+    "EmptyExtraFieldService",
+    "ServiceInner",
+    "ServiceSwap",
+    "ServiceTmpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/terminal_helper.rs",
+   "lang": "rs",
+   "loc": 1092,
+   "imports": [],
+   "declares": [
+    "EnvironmentBlockGuard",
+    "HelperProcessGuard",
+    "HelperProcessInfo",
+    "OwnedHandle",
+    "SendableHandle",
+    "UserToken",
+    "call",
+    "is",
+    "requires"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/terminal_service.rs",
+   "lang": "rs",
+   "loc": 2148,
+   "imports": [],
+   "declares": [
+    "OutputBuffer",
+    "PersistentTerminalService",
+    "ServiceMetadata",
+    "TerminalService",
+    "TerminalServiceProxy",
+    "TerminalSession",
+    "UserToken",
+    "Utf8ChunkAccumulator",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/uinput/layout/cache.rs",
+   "lang": "rs",
+   "loc": 259,
+   "imports": [],
+   "declares": [
+    "Refresh"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/uinput/layout/source/ibus.rs",
+   "lang": "rs",
+   "loc": 86,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/uinput/layout/source.rs",
+   "lang": "rs",
+   "loc": 179,
+   "imports": [],
+   "declares": [
+    "Names",
+    "UnreliableSource"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/uinput/layout/wayland.rs",
+   "lang": "rs",
+   "loc": 151,
+   "imports": [],
+   "declares": [
+    "KeyboardState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/uinput/layout/xwayland.rs",
+   "lang": "rs",
+   "loc": 150,
+   "imports": [],
+   "declares": [
+    "Connection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/uinput/layout.rs",
+   "lang": "rs",
+   "loc": 298,
+   "imports": [],
+   "declares": [
+    "Keymap",
+    "LayoutKey",
+    "Modifier",
+    "State",
+    "XkbKeymap"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/uinput.rs",
+   "lang": "rs",
+   "loc": 1577,
+   "imports": [],
+   "declares": [
+    "InputAbsinfo",
+    "InputEvent",
+    "InputId",
+    "LayoutContext",
+    "TimeVal",
+    "UInputKeyboard",
+    "UInputMouse",
+    "UInputMouseManager",
+    "UInputSetup",
+    "UinputAbsSetup",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_qos/tests/adaptation.rs",
+   "lang": "rs",
+   "loc": 91,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_qos/tests/baseline.rs",
+   "lang": "rs",
+   "loc": 65,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_qos/tests/jitter.rs",
+   "lang": "rs",
+   "loc": 127,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_qos/tests/recovery.rs",
+   "lang": "rs",
+   "loc": 85,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_qos/tests/sim.rs",
+   "lang": "rs",
+   "loc": 910,
+   "imports": [],
+   "declares": [
+    "Encoder",
+    "Link",
+    "LinkTrace",
+    "Packet",
+    "Report",
+    "Rng",
+    "Scenario",
+    "Summary"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_qos/tests/smoke.rs",
+   "lang": "rs",
+   "loc": 67,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_qos/tests/startup.rs",
+   "lang": "rs",
+   "loc": 102,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_qos.rs",
+   "lang": "rs",
+   "loc": 979,
+   "imports": [],
+   "declares": [
+    "DisplayData",
+    "RttCalculator",
+    "UserData",
+    "UserDelay",
+    "VideoQoS"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_service/static_refresh/error_tests.rs",
+   "lang": "rs",
+   "loc": 579,
+   "imports": [],
+   "declares": [
+    "ScriptedEncoder",
+    "State"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_service/static_refresh.rs",
+   "lang": "rs",
+   "loc": 745,
+   "imports": [],
+   "declares": [
+    "CountingEncoder",
+    "FrameEncodeResult",
+    "StaticRefresh"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/video_service.rs",
+   "lang": "rs",
+   "loc": 1592,
+   "imports": [],
+   "declares": [
+    "CapturerInfo",
+    "DxgiRecoveryState",
+    "Raii",
+    "Screenshot",
+    "VideoFrameController",
+    "VideoService",
+    "is",
+    "works"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server/wayland.rs",
+   "lang": "rs",
+   "loc": 890,
+   "imports": [],
+   "declares": [
+    "CapDisplayInfo",
+    "CapturerPtr",
+    "if",
+    "is",
+    "runs"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/server.rs",
+   "lang": "rs",
+   "loc": 946,
+   "imports": [],
+   "declares": [
+    "ConnectionMeta",
+    "Server"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/service.rs",
+   "lang": "rs",
+   "loc": 19,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/tray.rs",
+   "lang": "rs",
+   "loc": 318,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/ui/cm.rs",
+   "lang": "rs",
+   "loc": 198,
+   "imports": [],
+   "declares": [
+    "SciterConnectionManager",
+    "SciterHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ui/remote.rs",
+   "lang": "rs",
+   "loc": 944,
+   "imports": [],
+   "declares": [
+    "SciterHandler",
+    "SciterSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ui.rs",
+   "lang": "rs",
+   "loc": 878,
+   "imports": [],
+   "declares": [
+    "UI",
+    "UIHostHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ui_cm_interface.rs",
+   "lang": "rs",
+   "loc": 1851,
+   "imports": [],
+   "declares": [
+    "Client",
+    "ConnectionManager",
+    "IpcTaskRunner"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ui_interface.rs",
+   "lang": "rs",
+   "loc": 1770,
+   "imports": [],
+   "declares": [
+    "LoginDeviceInfo",
+    "UiStatus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ui_session_interface.rs",
+   "lang": "rs",
+   "loc": 2111,
+   "imports": [],
+   "declares": [
+    "ChangeDisplayRecord",
+    "ConnectionRoundState",
+    "Session",
+    "SessionPermissionConfig",
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/update_hash.rs",
+   "lang": "rs",
+   "loc": 98,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/update_metadata/artifact.rs",
+   "lang": "rs",
+   "loc": 84,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/update_metadata/offline.rs",
+   "lang": "rs",
+   "loc": 71,
+   "imports": [],
+   "declares": [
+    "OfflineMetadataHeader",
+    "OfflineUpdateMetadataRequirements",
+    "OfflineVerificationOptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/update_metadata/offline_tests.rs",
+   "lang": "rs",
+   "loc": 85,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/update_metadata.rs",
+   "lang": "rs",
+   "loc": 271,
+   "imports": [],
+   "declares": [
+    "MetadataRequirements",
+    "TrustedUpdateKey",
+    "UpdateArtifact",
+    "UpdateArtifactQuery",
+    "UpdateMetadata",
+    "UpdateMetadataRequirements",
+    "UpdateSignature",
+    "VerificationOptions",
+    "VerifiedUpdateArtifact"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/update_metadata_tests.rs",
+   "lang": "rs",
+   "loc": 208,
+   "imports": [],
+   "declares": [
+    "Fixture"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/updater/artifact.rs",
+   "lang": "rs",
+   "loc": 245,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/updater/download/tests.rs",
+   "lang": "rs",
+   "loc": 64,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/updater/download.rs",
+   "lang": "rs",
+   "loc": 227,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/updater.rs",
+   "lang": "rs",
+   "loc": 636,
+   "imports": [],
+   "declares": [
+    "MacUpdateLock"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/virtual_display_manager.rs",
+   "lang": "rs",
+   "loc": 926,
+   "imports": [],
+   "declares": [
+    "VirtualDisplayManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/whiteboard/client.rs",
+   "lang": "rs",
+   "loc": 258,
+   "imports": [],
+   "declares": [
+    "Conn",
+    "LastCursorEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/whiteboard/linux.rs",
+   "lang": "rs",
+   "loc": 463,
+   "imports": [],
+   "declares": [
+    "WhiteboardApplication",
+    "WindowState",
+    "XRectangle"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/whiteboard/macos.rs",
+   "lang": "rs",
+   "loc": 323,
+   "imports": [],
+   "declares": [
+    "CursorInfo",
+    "WindowState"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/whiteboard/mod.rs",
+   "lang": "rs",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "Cursor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/whiteboard/server.rs",
+   "lang": "rs",
+   "loc": 171,
+   "imports": [],
+   "declares": [
+    "Ripple"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/whiteboard/win_linux.rs",
+   "lang": "rs",
+   "loc": 180,
+   "imports": [],
+   "declares": [
+    "PathBuilderWrapper",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/whiteboard/windows.rs",
+   "lang": "rs",
+   "loc": 230,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  }
+ ]
+}

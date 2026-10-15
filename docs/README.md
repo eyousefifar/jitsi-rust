@@ -13,6 +13,22 @@ Research and architecture documents for the Rust port of the Jitsi server stack.
 | [06](06-topology.md) | Topology and Conformance Matrix | P2P vs SFU vs hybrid; the full-parity feature matrix; test strategy |
 | [07](07-rust-port-architecture.md) | Rust Port Architecture | Workspace layout, dependency decisions, roadmap M0-M9, risks |
 | [08](08-file-analysis-system.md) | File Analysis System | The traverse-and-think system: manifests, records, pipeline |
+| [09](09-rustdesk-transport-lessons.md) | RustDesk Transport Lessons | Production Rust video-pipeline patterns we adopt (and reject) |
+| [10](10-performance-playbook.md) | Performance Playbook | The checklist every hot-path record must answer |
+| [11](11-agent-knowledge-base.md) | Agent Knowledge Base | Record format, linking rules, and how reimplementation agents consume the corpus |
+
+## The analysis loop
+
+The per-file analysis run lives outside `docs/`:
+
+| File | Role |
+|---|---|
+| `analysis/ANCHOR.md` | Mission anchor. Agents re-read it every session. |
+| `analysis/GOAL.md` | The loop procedure: batches, subagent prompts, review, state rules. |
+| `analysis/worklist.json` | Source of truth: every in-scope file with priority, target, status. |
+| `analysis/TODO.md` | Rendered checkbox view of the worklist. |
+| `analysis/STATE.md` | Progress counters + batch log. |
+| `analysis/records/` | One knowledge record per upstream file. |
 
 ## Reading order
 

@@ -1,0 +1,1407 @@
+{
+ "repo": "jigasi",
+ "commit": "2f0afc23f6a3d2dd8874aaf0b3615563a1da6576",
+ "generated": "2026-10-15T16:38:14+00:00",
+ "file_count": 118,
+ "total_loc": 33102,
+ "files": [
+  {
+   "path": "src/main/java/org/jitsi/jigasi/AbstractGateway.java",
+   "lang": "java",
+   "loc": 384,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "AbstractGateway"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/AbstractGatewaySession.java",
+   "lang": "java",
+   "loc": 478,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode"
+   ],
+   "declares": [
+    "AbstractGatewaySession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/AudioModeration.java",
+   "lang": "java",
+   "loc": 699,
+   "imports": [],
+   "declares": [
+    "AVModerationListener",
+    "AudioModeration",
+    "MuteIqHandler",
+    "id"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/CallContext.java",
+   "lang": "java",
+   "loc": 733,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "CallContext"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/CallManager.java",
+   "lang": "java",
+   "loc": 694,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "AnswerCallThread",
+    "CallManager",
+    "HangupCallThread",
+    "InviteToConferenceCallThread",
+    "MergeExistingCalls"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/GatewayListener.java",
+   "lang": "java",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "GatewayListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/GatewaySessionListener.java",
+   "lang": "java",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "GatewaySessionListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java",
+   "lang": "java",
+   "loc": 417,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "JigasiBundleActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/JvbConference.java",
+   "lang": "java",
+   "loc": 2907,
+   "imports": [
+    " + peerAddress);\n            }\n\n            if (peerAddress == null\n                || !peerAddress.equals(gatewaySession.getFocusResourceAddr()))\n            {\n                if (logger.isTraceEnabled())\n                {\n                    logger.trace(",
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "io.opentelemetry.api.trace.Span",
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "A",
+    "ChatRoomPresenceListener",
+    "JvbCallChangeListener",
+    "JvbCallListener",
+    "JvbConference",
+    "JvbConferenceStopTimeout",
+    "MediaActivityChecker",
+    "RoomConfigurationChangeListener",
+    "RoomMetadataListener",
+    "VisitorIqHandler",
+    "VisitorsMessagesListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/Main.java",
+   "lang": "java",
+   "loc": 368,
+   "imports": [],
+   "declares": [
+    "Main"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/ServerSecurityAuthority.java",
+   "lang": "java",
+   "loc": 92,
+   "imports": [],
+   "declares": [
+    "ServerSecurityAuthority"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/SipCallTransformer.java",
+   "lang": "java",
+   "loc": 279,
+   "imports": [],
+   "declares": [
+    "KeepAliveIncomingMedia",
+    "RTCPTransformer",
+    "SipCallTransformer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/SipGateway.java",
+   "lang": "java",
+   "loc": 238,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "SipCallListener",
+    "SipGateway"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/SipGatewaySession.java",
+   "lang": "java",
+   "loc": 1802,
+   "imports": [
+    "io.opentelemetry.api.trace.Span",
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "CallHeartbeat",
+    "CallPeerListener",
+    "ExpireMediaStream",
+    "SipCallStateListener",
+    "SipGatewaySession",
+    "WaitForJvbRoomNameThread",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/SsrcRewriter.java",
+   "lang": "java",
+   "loc": 99,
+   "imports": [],
+   "declares": [
+    "RTCPTransformer",
+    "SsrcRewriter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/TranscriptionGateway.java",
+   "lang": "java",
+   "loc": 287,
+   "imports": [
+    "org.jitsi.jigasi.util.Util"
+   ],
+   "declares": [
+    "TranscriptionGateway",
+    "name",
+    "retrieved"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java",
+   "lang": "java",
+   "loc": 820,
+   "imports": [],
+   "declares": [
+    "TranscriptionGatewaySession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/cmd/CmdLine.java",
+   "lang": "java",
+   "loc": 180,
+   "imports": [],
+   "declares": [
+    "CmdLine",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/cmd/ParseException.java",
+   "lang": "java",
+   "loc": 34,
+   "imports": [],
+   "declares": [
+    "ParseException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/health/Health.java",
+   "lang": "java",
+   "loc": 138,
+   "imports": [],
+   "declares": [
+    "Health"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.java",
+   "lang": "java",
+   "loc": 453,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils"
+   ],
+   "declares": [
+    "SipHealthPeriodicChecker"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/lobby/Lobby.java",
+   "lang": "java",
+   "loc": 403,
+   "imports": [],
+   "declares": [
+    "Lobby"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/metrics/JigasiMetricsContainer.java",
+   "lang": "java",
+   "loc": 31,
+   "imports": [],
+   "declares": [
+    "JigasiMetricsContainer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/osgi/EmptyHidServiceActivator.java",
+   "lang": "java",
+   "loc": 61,
+   "imports": [],
+   "declares": [
+    "EmptyHidServiceActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/osgi/EmptyMasterPasswordInputServiceActivator.java",
+   "lang": "java",
+   "loc": 21,
+   "imports": [],
+   "declares": [
+    "EmptyMasterPasswordInputServiceActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/osgi/EmptyUiServiceActivator.java",
+   "lang": "java",
+   "loc": 312,
+   "imports": [
+    "java.util.List",
+    "net.java.sip.communicator.service.gui.Container"
+   ],
+   "declares": [
+    "EmptyUiServiceActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/osgi/JigasiBundleConfig.java",
+   "lang": "java",
+   "loc": 127,
+   "imports": [],
+   "declares": [
+    "JigasiBundleConfig"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/rest/AbstractJSONHandler.java",
+   "lang": "java",
+   "loc": 315,
+   "imports": [],
+   "declares": [
+    "AbstractJSONHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.java",
+   "lang": "java",
+   "loc": 376,
+   "imports": [],
+   "declares": [
+    "AbstractJettyBundleActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/rest/HandlerImpl.java",
+   "lang": "java",
+   "loc": 474,
+   "imports": [
+    "com.fasterxml.jackson.databind.node.JsonNodeFactory",
+    "com.fasterxml.jackson.databind.node.ObjectNode",
+    "org.jitsi.jigasi.health.Health",
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "HandlerImpl",
+    "of",
+    "or",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/rest/MetricsHandler.java",
+   "lang": "java",
+   "loc": 78,
+   "imports": [],
+   "declares": [
+    "MediaTypeComparator",
+    "MetricsHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/rest/RESTBundleActivator.java",
+   "lang": "java",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "RESTBundleActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/rest/RESTUtil.java",
+   "lang": "java",
+   "loc": 60,
+   "imports": [],
+   "declares": [
+    "RESTUtil"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.java",
+   "lang": "java",
+   "loc": 68,
+   "imports": [],
+   "declares": [
+    "TranscriptServerBundleActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/sip/SipInfoJsonProtocol.java",
+   "lang": "java",
+   "loc": 343,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "MESSAGE_HEADER",
+    "MESSAGE_TYPE",
+    "SipInfoJsonProtocol",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/sounds/PlaybackQueue.java",
+   "lang": "java",
+   "loc": 260,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "PlaybackData",
+    "PlaybackDelegate",
+    "PlaybackQueue",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java",
+   "lang": "java",
+   "loc": 907,
+   "imports": [],
+   "declares": [
+    "SoundNotificationManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/sounds/SoundRateLimiter.java",
+   "lang": "java",
+   "loc": 88,
+   "imports": [],
+   "declares": [
+    "SoundRateLimiter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/stats/Statistics.java",
+   "lang": "java",
+   "loc": 916,
+   "imports": [
+    "net.java.sip.communicator.util.osgi.ServiceUtils",
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "Statistics"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptPublisher.java",
+   "lang": "java",
+   "loc": 776,
+   "imports": [],
+   "declares": [
+    "AbstractTranscriptPublisher",
+    "BaseFormatter",
+    "BasePromise"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptionService.java",
+   "lang": "java",
+   "loc": 51,
+   "imports": [],
+   "declares": [
+    "AbstractTranscriptionService"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/BingTranslationService.java",
+   "lang": "java",
+   "loc": 241,
+   "imports": [
+    "com.google.gson.Gson",
+    "com.google.gson.GsonBuilder",
+    "com.google.gson.JsonArray",
+    "com.google.gson.JsonObject",
+    "java.io.IOException",
+    "java.net.URLEncoder",
+    "java.nio.charset.StandardCharsets",
+    "java.util.List",
+    "org.apache.http.HttpResponse",
+    "org.apache.http.client.methods.HttpPost",
+    "org.apache.http.entity.ContentType",
+    "org.apache.http.entity.StringEntity",
+    "org.apache.http.impl.client.CloseableHttpClient",
+    "org.apache.http.impl.client.HttpClientBuilder",
+    "org.apache.http.util.EntityUtils",
+    "org.jitsi.jigasi.JigasiBundleActivator",
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "BingResponse",
+    "BingTranslation",
+    "BingTranslationService",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranscriptionService.java",
+   "lang": "java",
+   "loc": 1145,
+   "imports": [],
+   "declares": [
+    "GoogleCloudCostLogger",
+    "GoogleCloudStreamingRecognitionSession",
+    "GoogleCloudTranscriptionService",
+    "RequestApiStreamObserverManager",
+    "ResponseApiStreamingObserver",
+    "TerminatingSessionThread"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranslationService.java",
+   "lang": "java",
+   "loc": 65,
+   "imports": [],
+   "declares": [
+    "GoogleCloudTranslationService",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/LibreTranslateTranslationService.java",
+   "lang": "java",
+   "loc": 140,
+   "imports": [
+    "com.google.gson.Gson",
+    "com.google.gson.GsonBuilder",
+    "com.google.gson.JsonObject",
+    "java.io.IOException",
+    "org.apache.http.HttpResponse",
+    "org.apache.http.client.methods.HttpPost",
+    "org.apache.http.entity.ContentType",
+    "org.apache.http.entity.StringEntity",
+    "org.apache.http.impl.client.CloseableHttpClient",
+    "org.apache.http.impl.client.HttpClientBuilder",
+    "org.apache.http.util.EntityUtils",
+    "org.jitsi.jigasi.JigasiBundleActivator",
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "LibreTranslateResponse",
+    "LibreTranslateTranslationService",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java",
+   "lang": "java",
+   "loc": 551,
+   "imports": [],
+   "declares": [
+    "JSONFormatter",
+    "JSONPublishPromise",
+    "LocalJsonTranscriptHandler",
+    "by",
+    "described",
+    "fields",
+    "is",
+    "representing",
+    "stores",
+    "the",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.java",
+   "lang": "java",
+   "loc": 476,
+   "imports": [],
+   "declares": [
+    "LocalTxtTranscriptHandler",
+    "TxtFormatter",
+    "TxtPublishPromise"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java",
+   "lang": "java",
+   "loc": 387,
+   "imports": [],
+   "declares": [
+    "OracleStreamingSession",
+    "OracleTranscriptionService"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceCaptureDevice.java",
+   "lang": "java",
+   "loc": 397,
+   "imports": [],
+   "declares": [
+    "AudioSilenceStream",
+    "PCMAudioSilenceCaptureDevice"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceMediaDevice.java",
+   "lang": "java",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "PCMAudioSilenceMediaDevice"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/Participant.java",
+   "lang": "java",
+   "loc": 816,
+   "imports": [
+    "org.jitsi.jigasi.util.Util"
+   ],
+   "declares": [
+    "Participant",
+    "describes",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/RemotePublisherTranscriptionHandler.java",
+   "lang": "java",
+   "loc": 110,
+   "imports": [],
+   "declares": [
+    "RemotePublisherTranscriptionHandler",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/SilenceFilter.java",
+   "lang": "java",
+   "loc": 128,
+   "imports": [],
+   "declares": [
+    "SilenceFilter",
+    "used",
+    "uses"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/SpeechEvent.java",
+   "lang": "java",
+   "loc": 58,
+   "imports": [],
+   "declares": [
+    "SpeechEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/Transcriber.java",
+   "lang": "java",
+   "loc": 946,
+   "imports": [],
+   "declares": [
+    "Transcriber",
+    "keeps",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscribingAudioMixerMediaDevice.java",
+   "lang": "java",
+   "loc": 49,
+   "imports": [],
+   "declares": [
+    "TranscribingAudioMixerMediaDevice"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/Transcript.java",
+   "lang": "java",
+   "loc": 331,
+   "imports": [],
+   "declares": [
+    "Transcript",
+    "which",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptEvent.java",
+   "lang": "java",
+   "loc": 164,
+   "imports": [],
+   "declares": [
+    "TranscriptEvent",
+    "is",
+    "will"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptHandler.java",
+   "lang": "java",
+   "loc": 291,
+   "imports": [],
+   "declares": [
+    "TranscriptHandler",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptPublisher.java",
+   "lang": "java",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "Promise",
+    "TranscriptPublisher",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptionAlternative.java",
+   "lang": "java",
+   "loc": 79,
+   "imports": [],
+   "declares": [
+    "TranscriptionAlternative"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptionEventListener.java",
+   "lang": "java",
+   "loc": 33,
+   "imports": [],
+   "declares": [
+    "TranscriptionEventListener",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptionListener.java",
+   "lang": "java",
+   "loc": 60,
+   "imports": [],
+   "declares": [
+    "TranscriptionListener",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptionRequest.java",
+   "lang": "java",
+   "loc": 112,
+   "imports": [],
+   "declares": [
+    "TranscriptionRequest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java",
+   "lang": "java",
+   "loc": 286,
+   "imports": [],
+   "declares": [
+    "TranscriptionResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java",
+   "lang": "java",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "TranscriptionResultPublisher",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranscriptionService.java",
+   "lang": "java",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "StreamingRecognitionSession",
+    "TranscriptionService",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranslationManager.java",
+   "lang": "java",
+   "loc": 210,
+   "imports": [
+    "org.jitsi.jigasi.util.Util"
+   ],
+   "declares": [
+    "TranslationManager",
+    "manages"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranslationResult.java",
+   "lang": "java",
+   "loc": 92,
+   "imports": [],
+   "declares": [
+    "TranslationResult",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranslationResultListener.java",
+   "lang": "java",
+   "loc": 30,
+   "imports": [],
+   "declares": [
+    "TranslationResultListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/TranslationService.java",
+   "lang": "java",
+   "loc": 38,
+   "imports": [],
+   "declares": [
+    "TranslationService",
+    "allows"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/Util.java",
+   "lang": "java",
+   "loc": 73,
+   "imports": [],
+   "declares": [
+    "Util",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/VoskTranscriptionService.java",
+   "lang": "java",
+   "loc": 451,
+   "imports": [],
+   "declares": [
+    "VoskTranscriptionService",
+    "VoskWebsocketSession",
+    "VoskWebsocketStreamingSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/WhisperTranscriptionService.java",
+   "lang": "java",
+   "loc": 209,
+   "imports": [],
+   "declares": [
+    "WhisperTranscriptionService",
+    "WhisperWebsocketStreamingSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.java",
+   "lang": "java",
+   "loc": 559,
+   "imports": [
+    "org.jitsi.jigasi.util.Util"
+   ],
+   "declares": [
+    "WhisperWebsocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/action/ActionHandler.java",
+   "lang": "java",
+   "loc": 92,
+   "imports": [],
+   "declares": [
+    "ActionHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java",
+   "lang": "java",
+   "loc": 260,
+   "imports": [
+    "net.java.sip.communicator.util.osgi.ServiceUtils",
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "ActionServicesHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClient.java",
+   "lang": "java",
+   "loc": 327,
+   "imports": [],
+   "declares": [
+    "OracleRealtimeClient"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClientListener.java",
+   "lang": "java",
+   "loc": 35,
+   "imports": [],
+   "declares": [
+    "OracleRealtimeClientListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/transcription/oracle/OracleServiceDisruptionException.java",
+   "lang": "java",
+   "loc": 29,
+   "imports": [],
+   "declares": [
+    "OracleServiceDisruptionException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/util/RegisterThread.java",
+   "lang": "java",
+   "loc": 66,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "RegisterThread"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/util/TracingUtil.java",
+   "lang": "java",
+   "loc": 178,
+   "imports": [],
+   "declares": [
+    "TracingUtil"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/util/Util.java",
+   "lang": "java",
+   "loc": 399,
+   "imports": [
+    "org.apache.commons.lang3.StringUtils",
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "Util"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/version/AbstractVersionActivator.java",
+   "lang": "java",
+   "loc": 164,
+   "imports": [
+    "org.jitsi.utils.version.Version"
+   ],
+   "declares": [
+    "AbstractVersionActivator",
+    "VersionServiceImpl",
+    "containing",
+    "corresponding",
+    "must"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/version/CurrentVersionImpl.java",
+   "lang": "java",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "CurrentVersionImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/version/VersionActivator.java",
+   "lang": "java",
+   "loc": 37,
+   "imports": [],
+   "declares": [
+    "VersionActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/visitor/StompUtils.java",
+   "lang": "java",
+   "loc": 75,
+   "imports": [],
+   "declares": [
+    "StompUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/visitor/WebsocketClient.java",
+   "lang": "java",
+   "loc": 426,
+   "imports": [],
+   "declares": [
+    "WebsocketClient"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/xmpp/CallControl.java",
+   "lang": "java",
+   "loc": 436,
+   "imports": [
+    "io.opentelemetry.api.trace.Span",
+    "io.opentelemetry.context.Context",
+    "org.jitsi.jigasi.util.TracingUtil",
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "CallControl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/xmpp/CallControlAuthorizationException.java",
+   "lang": "java",
+   "loc": 66,
+   "imports": [],
+   "declares": [
+    "CallControlAuthorizationException"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java",
+   "lang": "java",
+   "loc": 818,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "CallControlMucActivator",
+    "DialIqHandler",
+    "HangUpIqHandler",
+    "RayoIqHandler",
+    "WaitToJoinRoom"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/xmpp/extensions/RaiseHandExtension.java",
+   "lang": "java",
+   "loc": 58,
+   "imports": [],
+   "declares": [
+    "RaiseHandExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java",
+   "lang": "java",
+   "loc": 61,
+   "imports": [],
+   "declares": [
+    "VisitorsPromotionResponseExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockAccountID.java",
+   "lang": "java",
+   "loc": 51,
+   "imports": [],
+   "declares": [
+    "MockAccountID"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockBasicTeleOpSet.java",
+   "lang": "java",
+   "loc": 149,
+   "imports": [],
+   "declares": [
+    "MockBasicTeleOpSet"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockCall.java",
+   "lang": "java",
+   "loc": 85,
+   "imports": [],
+   "declares": [
+    "MockCall"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockCallPeer.java",
+   "lang": "java",
+   "loc": 171,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "MockCallPeer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockJitsiMeetTools.java",
+   "lang": "java",
+   "loc": 155,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "MockJitsiMeetTools"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockPeerMediaHandler.java",
+   "lang": "java",
+   "loc": 64,
+   "imports": [],
+   "declares": [
+    "MockPeerMediaHandler",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProvider.java",
+   "lang": "java",
+   "loc": 155,
+   "imports": [],
+   "declares": [
+    "MockProtocolProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProviderFactoriesActivator.java",
+   "lang": "java",
+   "loc": 77,
+   "imports": [],
+   "declares": [
+    "MockProtocolProviderFactoriesActivator"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProviderFactory.java",
+   "lang": "java",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "MockProtocolProviderFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMucShare.java",
+   "lang": "java",
+   "loc": 125,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "MockMucShare",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMultiUserChat.java",
+   "lang": "java",
+   "loc": 535,
+   "imports": [],
+   "declares": [
+    "MockMultiUserChat"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMultiUserChatOpSet.java",
+   "lang": "java",
+   "loc": 134,
+   "imports": [],
+   "declares": [
+    "MockMultiUserChatOpSet"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockRoomMember.java",
+   "lang": "java",
+   "loc": 105,
+   "imports": [],
+   "declares": [
+    "MockRoomMember"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/CallListenerAdapter.java",
+   "lang": "java",
+   "loc": 48,
+   "imports": [],
+   "declares": [
+    "CallListenerAdapter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/CallPeerStateListener.java",
+   "lang": "java",
+   "loc": 95,
+   "imports": [],
+   "declares": [
+    "CallPeerStateListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/CallStateListener.java",
+   "lang": "java",
+   "loc": 71,
+   "imports": [],
+   "declares": [
+    "CallStateListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/CallsHandlingTest.java",
+   "lang": "java",
+   "loc": 707,
+   "imports": [
+    ");\n        dialIq.setFrom(JidCreate.from(",
+    "net.java.sip.communicator.util.osgi.ServiceUtils",
+    "org.jitsi.jigasi.util.TracingUtil",
+    "org.jitsi.utils.logging.Logger",
+    "org.junit.jupiter.api.Test"
+   ],
+   "declares": [
+    "CallsHandlingTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/GatewaySessionAsserts.java",
+   "lang": "java",
+   "loc": 69,
+   "imports": [],
+   "declares": [
+    "GatewaySessionAsserts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/GatewaySessions.java",
+   "lang": "java",
+   "loc": 69,
+   "imports": [],
+   "declares": [
+    "GatewaySessions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/MockJvbConferenceFocus.java",
+   "lang": "java",
+   "loc": 227,
+   "imports": [
+    "org.jitsi.utils.logging.Logger"
+   ],
+   "declares": [
+    "MockJvbConferenceFocus"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/OSGiHandler.java",
+   "lang": "java",
+   "loc": 113,
+   "imports": [],
+   "declares": [
+    "MockSipActivator",
+    "OSGiHandler",
+    "takes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/OutCallListener.java",
+   "lang": "java",
+   "loc": 74,
+   "imports": [],
+   "declares": [
+    "OutCallListener",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/cmd/CmdLineArgsTest.java",
+   "lang": "java",
+   "loc": 85,
+   "imports": [],
+   "declares": [
+    "CmdLineArgsTest"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/rest/RESTUtilTests.java",
+   "lang": "java",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "RESTUtilTests"
+   ],
+   "test_of": "src/main/java/org/jitsi/jigasi/rest/RESTUtil.java"
+  },
+  {
+   "path": "src/test/java/org/jitsi/jigasi/util/TracingUtilTest.java",
+   "lang": "java",
+   "loc": 136,
+   "imports": [],
+   "declares": [
+    "TracingUtilTest"
+   ],
+   "test_of": "src/main/java/org/jitsi/jigasi/util/TracingUtil.java"
+  }
+ ]
+}

@@ -1,0 +1,653 @@
+{
+ "repo": "jitsi-hammer",
+ "commit": "0eacbcf1d7dbeb90af55639d7568e1d82513eeea",
+ "generated": "2026-10-15T16:38:14+00:00",
+ "file_count": 49,
+ "total_loc": 12105,
+ "files": [
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/SmackV4InteroperabilityLayer.java",
+   "lang": "java",
+   "loc": 78,
+   "imports": [],
+   "declares": [
+    "SmackV4InteroperabilityLayer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/ConferenceInitiationIQ.java",
+   "lang": "java",
+   "loc": 121,
+   "imports": [],
+   "declares": [
+    "ConferenceInitiationIQ",
+    "associated"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/ConferenceInitiationIQProvider.java",
+   "lang": "java",
+   "loc": 48,
+   "imports": [
+    "java.io.IOException",
+    "org.jivesoftware.smack.provider.IntrospectionProvider",
+    "org.xmlpull.v1.XmlPullParser",
+    "org.xmlpull.v1.XmlPullParserException"
+   ],
+   "declares": [
+    "ConferenceInitiationIQProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/ConferencePropertyPacketExtension.java",
+   "lang": "java",
+   "loc": 107,
+   "imports": [
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewAbstractExtensionElement"
+   ],
+   "declares": [
+    "ConferencePropertyPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/JingleProvider.java",
+   "lang": "java",
+   "loc": 99,
+   "imports": [
+    "java.io.IOException",
+    "org.jivesoftware.smack.packet.Element",
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.provider.IntrospectionProvider",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.xmlpull.v1.XmlPullParser",
+    "org.xmlpull.v1.XmlPullParserException"
+   ],
+   "declares": [
+    "JingleProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewAbstractExtensionElement.java",
+   "lang": "java",
+   "loc": 451,
+   "imports": [
+    "java.net.URI",
+    "java.net.URISyntaxException",
+    "java.util.ArrayList",
+    "java.util.LinkedHashMap",
+    "java.util.List",
+    "java.util.Map",
+    "java.util.stream.Collectors",
+    "org.jivesoftware.smack.packet.Element",
+    "org.jivesoftware.smack.packet.ExtensionElement",
+    "org.jivesoftware.smack.packet.NamedElement",
+    "org.jivesoftware.smack.util.XmlStringBuilder"
+   ],
+   "declares": [
+    "NewAbstractExtensionElement"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewAbstractExtensionElementProvider.java",
+   "lang": "java",
+   "loc": 146,
+   "imports": [],
+   "declares": [
+    "NewAbstractExtensionElementProvider",
+    "and"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewBandwidthPacketExtension.java",
+   "lang": "java",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "NewBandwidthPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewCandidatePacketExtension.java",
+   "lang": "java",
+   "loc": 461,
+   "imports": [
+    "org.ice4j.ice.CandidateTcpType"
+   ],
+   "declares": [
+    "NewCandidatePacketExtension",
+    "in",
+    "is",
+    "relies",
+    "that",
+    "would"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewCandidateType.java",
+   "lang": "java",
+   "loc": 24,
+   "imports": [],
+   "declares": [
+    "was"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewContentPacketExtension.java",
+   "lang": "java",
+   "loc": 300,
+   "imports": [],
+   "declares": [
+    "NewContentPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewCryptoPacketExtension.java",
+   "lang": "java",
+   "loc": 346,
+   "imports": [
+    "java.util.Objects"
+   ],
+   "declares": [
+    "NewCryptoPacketExtension",
+    "in",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewDtlsFingerprintPacketExtension.java",
+   "lang": "java",
+   "loc": 161,
+   "imports": [],
+   "declares": [
+    "NewDtlsFingerprintPacketExtension",
+    "utilized"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewEncryptionPacketExtension.java",
+   "lang": "java",
+   "loc": 140,
+   "imports": [],
+   "declares": [
+    "NewEncryptionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewIceUdpTransportPacketExtension.java",
+   "lang": "java",
+   "loc": 341,
+   "imports": [],
+   "declares": [
+    "NewIceUdpTransportPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewJingleAction.java",
+   "lang": "java",
+   "loc": 240,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewJingleIQ.java",
+   "lang": "java",
+   "loc": 188,
+   "imports": [
+    "java.util.ArrayList",
+    "java.util.List",
+    "org.jivesoftware.smack.packet.IQ"
+   ],
+   "declares": [
+    "NewJingleIQ"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewParameterPacketExtension.java",
+   "lang": "java",
+   "loc": 126,
+   "imports": [],
+   "declares": [
+    "NewParameterPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewPayloadTypePacketExtension.java",
+   "lang": "java",
+   "loc": 296,
+   "imports": [],
+   "declares": [
+    "NewPayloadTypePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewRTPHdrExtPacketExtension.java",
+   "lang": "java",
+   "loc": 187,
+   "imports": [
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewContentPacketExtension.SendersEnum"
+   ],
+   "declares": [
+    "NewRTPHdrExtPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewRawUdpTransportPacketExtension.java",
+   "lang": "java",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "NewRawUdpTransportPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewRemoteCandidatePacketExtension.java",
+   "lang": "java",
+   "loc": 40,
+   "imports": [],
+   "declares": [
+    "NewRemoteCandidatePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewRtcpFbPacketExtension.java",
+   "lang": "java",
+   "loc": 110,
+   "imports": [],
+   "declares": [
+    "NewRtcpFbPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewRtcpmuxPacketExtension.java",
+   "lang": "java",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "NewRtcpmuxPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewRtpDescriptionPacketExtension.java",
+   "lang": "java",
+   "loc": 301,
+   "imports": [],
+   "declares": [
+    "NewRtpDescriptionPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewSSRCInfoPacketExtension.java",
+   "lang": "java",
+   "loc": 117,
+   "imports": [],
+   "declares": [
+    "NewSSRCInfoPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewSourceGroupPacketExtension.java",
+   "lang": "java",
+   "loc": 126,
+   "imports": [],
+   "declares": [
+    "NewSourceGroupPacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewSourcePacketExtension.java",
+   "lang": "java",
+   "loc": 140,
+   "imports": [],
+   "declares": [
+    "NewSourcePacketExtension"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/jinglesdp/HammerJingleUtils.java",
+   "lang": "java",
+   "loc": 119,
+   "imports": [
+    "java.util.ArrayList",
+    "java.util.List",
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewPayloadTypePacketExtension",
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewRtpDescriptionPacketExtension",
+    "net.java.sip.communicator.service.protocol.media.DynamicPayloadTypeRegistry",
+    "net.java.sip.communicator.util.Logger",
+    "org.jitsi.service.libjitsi.LibJitsi",
+    "org.jitsi.service.neomedia.format.MediaFormat"
+   ],
+   "declares": [
+    "HammerJingleUtils",
+    "and",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/net/java/sip/communicator/impl/protocol/jabber/jinglesdp/NewJingleUtils.java",
+   "lang": "java",
+   "loc": 702,
+   "imports": [
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewContentPacketExtension.CreatorEnum",
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewContentPacketExtension.SendersEnum",
+    "net.java.sip.communicator.util.Logger"
+   ],
+   "declares": [
+    "NewJingleUtils",
+    "and",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/FakeUser.java",
+   "lang": "java",
+   "loc": 1114,
+   "imports": [
+    "java.beans.PropertyChangeEvent",
+    "java.beans.PropertyChangeListener",
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.JingleProvider",
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewAbstractExtensionElementProvider",
+    "net.java.sip.communicator.impl.protocol.jabber.jinglesdp.HammerJingleUtils",
+    "net.java.sip.communicator.service.protocol.media.DynamicPayloadTypeRegistry",
+    "net.java.sip.communicator.service.protocol.media.DynamicRTPExtensionsRegistry",
+    "org.jitsi.hammer.extension.MediaPacketExtension",
+    "org.jitsi.impl.neomedia.transform.dtls.DtlsControlImpl",
+    "org.jitsi.service.neomedia.format.MediaFormat",
+    "org.jitsi.util.Logger",
+    "org.jivesoftware.smack.iqrequest.AbstractIqRequestHandler",
+    "org.jivesoftware.smack.iqrequest.IQRequestHandler",
+    "org.jivesoftware.smack.provider.ProviderManager",
+    "org.jxmpp.jid.Jid",
+    "org.jxmpp.jid.impl.JidCreate",
+    "org.jxmpp.jid.parts.Resourcepart",
+    "org.jxmpp.stringprep.XmppStringprepException"
+   ],
+   "declares": [
+    "FakeUser",
+    "and",
+    "layout",
+    "of",
+    "simply",
+    "use",
+    "used"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/Hammer.java",
+   "lang": "java",
+   "loc": 568,
+   "imports": [
+    "java.io.IOException",
+    "org.jitsi.hammer.utils.Credential",
+    "org.jitsi.hammer.utils.HostInfo",
+    "org.jitsi.util.Logger"
+   ],
+   "declares": [
+    "ComponentImpl",
+    "Hammer",
+    "and",
+    "associated",
+    "belonging",
+    "is",
+    "of",
+    "run",
+    "will",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/Main.java",
+   "lang": "java",
+   "loc": 311,
+   "imports": [
+    "java.util.List"
+   ],
+   "declares": [
+    "Main",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/extension/MediaPacketExtension.java",
+   "lang": "java",
+   "loc": 58,
+   "imports": [
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewAbstractExtensionElement",
+    "net.java.sip.communicator.impl.protocol.jabber.extensions.jingle.NewSourcePacketExtension"
+   ],
+   "declares": [
+    "MediaPacketExtension",
+    "is",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/extension/MediaProvider.java",
+   "lang": "java",
+   "loc": 120,
+   "imports": [
+    "java.security.cert.Extension",
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.provider.PacketExtensionProvider"
+   ],
+   "declares": [
+    "MediaProvider",
+    "equivalent",
+    "parse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/extension/SsrcPacketExtension.java",
+   "lang": "java",
+   "loc": 200,
+   "imports": [],
+   "declares": [
+    "SsrcPacketExtension",
+    "carries",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/extension/SsrcProvider.java",
+   "lang": "java",
+   "loc": 116,
+   "imports": [
+    "org.jivesoftware.smack.provider.ExtensionElementProvider",
+    "org.jivesoftware.smack.provider.PacketExtensionProvider"
+   ],
+   "declares": [
+    "SsrcProvider",
+    "equivalent",
+    "parse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/stats/FakeUserStats.java",
+   "lang": "java",
+   "loc": 250,
+   "imports": [],
+   "declares": [
+    "FakeUserStats"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/stats/HammerStats.java",
+   "lang": "java",
+   "loc": 1123,
+   "imports": [
+    "org.jitsi.service.neomedia.MediaStreamStats",
+    "org.jitsi.service.neomedia.MediaType",
+    "org.jitsi.util.Logger"
+   ],
+   "declares": [
+    "HammerStats",
+    "HammerSummaryStats",
+    "and",
+    "is",
+    "used"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/utils/BOSHUrl.java",
+   "lang": "java",
+   "loc": 87,
+   "imports": [],
+   "declares": [
+    "BOSHUrl",
+    "provides"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/utils/CmdLineArguments.java",
+   "lang": "java",
+   "loc": 462,
+   "imports": [
+    ", required = true)\n    private String BOSHuri;\n    \n    /**\n     * The domain name of the XMPP server.\n     */\n    @Option(name="
+   ],
+   "declares": [
+    "CmdLineArguments",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/utils/ConferenceInfo.java",
+   "lang": "java",
+   "loc": 154,
+   "imports": [],
+   "declares": [
+    "ConferenceInfo",
+    "encapsulating"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/utils/Credential.java",
+   "lang": "java",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "Credential",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/utils/HammerUtils.java",
+   "lang": "java",
+   "loc": 703,
+   "imports": [
+    "org.jitsi.util.Logger"
+   ],
+   "declares": [
+    "HammerUtils",
+    "and",
+    "contained",
+    "contains",
+    "from",
+    "of",
+    "prefer",
+    "return"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/utils/HostInfo.java",
+   "lang": "java",
+   "loc": 263,
+   "imports": [],
+   "declares": [
+    "HostInfo",
+    "contains"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/utils/IceMediaStreamGenerator.java",
+   "lang": "java",
+   "loc": 160,
+   "imports": [],
+   "declares": [
+    "IceMediaStreamGenerator",
+    "is",
+    "proposes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/hammer/utils/MediaDeviceChooser.java",
+   "lang": "java",
+   "loc": 205,
+   "imports": [
+    "org.jitsi.service.neomedia.format.MediaFormatFactory",
+    "org.jitsi.util.Logger"
+   ],
+   "declares": [
+    "MediaDeviceChooser",
+    "and",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/videobridge/AudioSilenceCaptureDevice.java",
+   "lang": "java",
+   "loc": 365,
+   "imports": [],
+   "declares": [
+    "AudioSilenceCaptureDevice",
+    "AudioSilenceStream"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/main/java/org/jitsi/videobridge/AudioSilenceMediaDevice.java",
+   "lang": "java",
+   "loc": 58,
+   "imports": [],
+   "declares": [
+    "AudioSilenceMediaDevice"
+   ],
+   "test_of": null
+  }
+ ]
+}

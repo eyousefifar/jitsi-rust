@@ -1,0 +1,5765 @@
+{
+ "repo": "prosody",
+ "commit": "bcc17c5720aa3ca2a56038788ca837c637cbe7d0",
+ "generated": "2026-10-15T16:38:19+00:00",
+ "file_count": 365,
+ "total_loc": 85857,
+ "files": [
+  {
+   "path": "core/certmanager.lua",
+   "lang": "lua",
+   "loc": 351,
+   "imports": [],
+   "declares": [
+    "create_context",
+    "find_cert",
+    "find_cert_in_index",
+    "find_host_cert",
+    "find_matching_key",
+    "find_service_cert",
+    "index_certs",
+    "reload_ssl_config",
+    "would"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/configmanager.lua",
+   "lang": "lua",
+   "loc": 428,
+   "imports": [],
+   "declares": [
+    "_M",
+    "_M.files",
+    "_M.get",
+    "_M.getconfig",
+    "_M.load",
+    "_M.rawget",
+    "_M.set",
+    "_M.set_credential_fallback_mode",
+    "_M.set_credentials_directory",
+    "env",
+    "env.Component",
+    "env.Include",
+    "env.RunScript",
+    "env.VirtualHost",
+    "filereader",
+    "get_line_number",
+    "handle_config_options",
+    "is_config_option_proxy",
+    "linereader",
+    "parser",
+    "parser.load",
+    "rawget_option",
+    "set"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/features.lua",
+   "lang": "lua",
+   "loc": 46,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "core/hostmanager.lua",
+   "lang": "lua",
+   "loc": 171,
+   "imports": [
+    "prosody.core.s2smanager"
+   ],
+   "declares": [
+    "activate",
+    "deactivate",
+    "get_children",
+    "host_mt",
+    "host_send",
+    "host_session",
+    "load_enabled_hosts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/loggingmanager.lua",
+   "lang": "lua",
+   "loc": 271,
+   "imports": [],
+   "declares": [
+    "add_rule",
+    "apply_sink_rules",
+    "get_levels",
+    "id",
+    "is",
+    "log_to_console",
+    "log_to_file",
+    "log_to_nowhere",
+    "log_to_stdout",
+    "log_to_syslog",
+    "register_sink_type",
+    "reload_logging",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/moduleapi.lua",
+   "lang": "lua",
+   "loc": 830,
+   "imports": [],
+   "declares": [
+    "api",
+    "error_handler",
+    "get_shared_table_from_path",
+    "module",
+    "result_handler",
+    "timer_callback",
+    "timer_methods"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/modulemanager.lua",
+   "lang": "lua",
+   "loc": 473,
+   "imports": [],
+   "declares": [
+    "call_module_method",
+    "do_load_module",
+    "do_reload_module",
+    "do_unload_module",
+    "get_items",
+    "get_module",
+    "get_modules",
+    "get_modules_for_host",
+    "is_loaded",
+    "load",
+    "load_modules_for_host",
+    "module_has_method",
+    "plugin_load_filter_cb",
+    "reload",
+    "unload"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/portmanager.lua",
+   "lang": "lua",
+   "loc": 330,
+   "imports": [],
+   "declares": [
+    "activate",
+    "add_sni_host",
+    "close",
+    "deactivate",
+    "error_to_friendly_message",
+    "get_active_services",
+    "get_port_ssl_ctx",
+    "get_registered_services",
+    "get_service",
+    "get_service_at",
+    "get_tls_config_at",
+    "in",
+    "register_service",
+    "unregister_service"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/rostermanager.lua",
+   "lang": "lua",
+   "loc": 433,
+   "imports": [],
+   "declares": [
+    "_get_online_roster_subscription",
+    "add_to_roster",
+    "is_contact_pending_in",
+    "is_contact_pending_out",
+    "is_contact_preapproved",
+    "is_contact_subscribed",
+    "is_user_subscribed",
+    "load_roster",
+    "process_inbound_subscription_approval",
+    "process_inbound_subscription_cancellation",
+    "process_inbound_unsubscribe",
+    "process_outbound_subscription_approval",
+    "process_outbound_subscription_request",
+    "remove_from_roster",
+    "roster_metadata",
+    "roster_push",
+    "save_roster",
+    "set_contact_pending_in",
+    "set_contact_pending_out",
+    "subscribed",
+    "unsubscribe",
+    "unsubscribed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/s2smanager.lua",
+   "lang": "lua",
+   "loc": 136,
+   "imports": [],
+   "declares": [
+    "destroy_session",
+    "new_incoming",
+    "new_outgoing",
+    "retire_session",
+    "session",
+    "session.data",
+    "session.send"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/sessionmanager.lua",
+   "lang": "lua",
+   "loc": 328,
+   "imports": [],
+   "declares": [
+    "bind_resource",
+    "destroy_session",
+    "make_authenticated",
+    "new_session",
+    "retire_session",
+    "send_to_available_resources",
+    "send_to_interested_resources",
+    "session",
+    "session.data",
+    "session.rawsend",
+    "session.send",
+    "update_session"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/stanza_router.lua",
+   "lang": "lua",
+   "loc": 230,
+   "imports": [],
+   "declares": [
+    "core_post_stanza",
+    "core_process_stanza",
+    "core_route_stanza",
+    "ends",
+    "handle_unhandled_stanza"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/statsmanager.lua",
+   "lang": "lua",
+   "loc": 279,
+   "imports": [],
+   "declares": [
+    "collect",
+    "cork",
+    "dummy_mt",
+    "dummy_mt.__newindex",
+    "measure",
+    "metric",
+    "new_legacy_metric",
+    "of",
+    "uncork",
+    "unwrap_legacy_extra"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/storagemanager.lua",
+   "lang": "lua",
+   "loc": 348,
+   "imports": [],
+   "declares": [
+    "check_async_wrapper",
+    "create_map_shim",
+    "datamanager",
+    "datamanager.load",
+    "datamanager.purge",
+    "datamanager.store",
+    "datamanager.stores",
+    "datamanager.users",
+    "get_driver",
+    "get_storage_config",
+    "initialize_host",
+    "load_driver",
+    "open",
+    "open_combined",
+    "purge"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "core/usermanager.lua",
+   "lang": "lua",
+   "loc": 422,
+   "imports": [],
+   "declares": [
+    "add_user_secondary_role",
+    "call_method",
+    "call_quiet_method",
+    "create_user",
+    "create_user_with_role",
+    "delete_user",
+    "disable_user",
+    "dummy",
+    "dummy_get_sasl_handler",
+    "enable_user",
+    "get_account_info",
+    "get_all_roles",
+    "get_jid_role",
+    "get_jids_with_role",
+    "get_password",
+    "get_provider",
+    "get_provider_method",
+    "get_role_by_name",
+    "get_sasl_handler",
+    "get_user_role",
+    "get_user_secondary_roles",
+    "get_users_with_role",
+    "initialize_host",
+    "is_admin",
+    "new_null_provider",
+    "provider_helpers",
+    "remove_user_secondary_role",
+    "set_jid_role",
+    "set_password",
+    "set_user_role",
+    "test_password",
+    "user_can_assume_role",
+    "user_exists",
+    "user_is_enabled",
+    "users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "doc/net.server.lua",
+   "lang": "lua",
+   "loc": 279,
+   "imports": [],
+   "declares": [
+    "add_task",
+    "addclient",
+    "addserver",
+    "closeall",
+    "get_backend",
+    "handle_methods",
+    "hook_signal",
+    "link",
+    "listen",
+    "listeners",
+    "listeners.onconnect",
+    "listeners.ondetach",
+    "listeners.ondisconnect",
+    "listeners.ondrain",
+    "listeners.onincoming",
+    "listeners.onreadtimeout",
+    "listeners.onstatus",
+    "loop",
+    "setquitting",
+    "to",
+    "underlying",
+    "watchfd",
+    "with",
+    "wrapclient"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "fallbacks/bit.lua",
+   "lang": "lua",
+   "loc": 145,
+   "imports": [],
+   "declares": [
+    "_arshift1",
+    "_cast",
+    "_lshift1",
+    "_rshift1",
+    "arshift",
+    "band",
+    "bnot",
+    "bor",
+    "bxor",
+    "do_bop",
+    "do_uop",
+    "lshift",
+    "rshift",
+    "wrap1",
+    "wrap2"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "fallbacks/lxp.lua",
+   "lang": "lua",
+   "loc": 149,
+   "imports": [],
+   "declares": [
+    "apply_ns",
+    "new",
+    "parse_tag",
+    "parser",
+    "peek",
+    "pop",
+    "push",
+    "read_before",
+    "read_until",
+    "xml_unescape"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "loader.lua",
+   "lang": "lua",
+   "loc": 33,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "net/adns.lua",
+   "lang": "lua",
+   "loc": 140,
+   "imports": [],
+   "declares": [
+    "async_resolver_methods",
+    "dummy_send",
+    "handler",
+    "listener",
+    "listener.ondisconnect",
+    "listener.onincoming",
+    "measure",
+    "new_async_resolver",
+    "new_async_socket",
+    "query_methods"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/connect.lua",
+   "lang": "lua",
+   "loc": 122,
+   "imports": [],
+   "declares": [
+    "attempt_connection",
+    "between",
+    "connect",
+    "pending_connection_listeners",
+    "pending_connection_listeners.onconnect",
+    "pending_connection_listeners.ondisconnect",
+    "pending_connection_methods",
+    "when"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/cqueues.lua",
+   "lang": "lua",
+   "loc": 44,
+   "imports": [],
+   "declares": [
+    "cq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/dns.lua",
+   "lang": "lua",
+   "loc": 1237,
+   "imports": [],
+   "declares": [
+    "LOC_tostring_degrees",
+    "augment",
+    "cache_metatable",
+    "cache_metatable.__tostring",
+    "codes",
+    "comp_mx",
+    "default_rr_tostring",
+    "dns",
+    "dns.cache",
+    "dns.cancel",
+    "dns.feed",
+    "dns.lookup",
+    "dns.peek",
+    "dns.purge",
+    "dns.query",
+    "dns.random",
+    "dns.resolver",
+    "dns.settimeout",
+    "dns.socket_wrapper_set",
+    "dns.tohostname",
+    "encode",
+    "encodeHeader",
+    "encodeName",
+    "encodeQuestion",
+    "highbyte",
+    "hint",
+    "prune",
+    "resolver",
+    "resolver.LOC_tostring",
+    "resolver.print",
+    "rr_metatable",
+    "rr_metatable.__tostring",
+    "rrs_metatable",
+    "rrs_metatable.__tostring",
+    "standardize"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/http/codes.lua",
+   "lang": "lua",
+   "loc": 86,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "net/http/errors.lua",
+   "lang": "lua",
+   "loc": 119,
+   "imports": [],
+   "declares": [
+    "given",
+    "new",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/http/files.lua",
+   "lang": "lua",
+   "loc": 150,
+   "imports": [],
+   "declares": [
+    "sanitize_path",
+    "serve",
+    "serve_file"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/http/parser.lua",
+   "lang": "lua",
+   "loc": 232,
+   "imports": [],
+   "declares": [
+    "httpstream",
+    "httpstream.new",
+    "preprocess_path"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/http/server.lua",
+   "lang": "lua",
+   "loc": 450,
+   "imports": [],
+   "declares": [
+    "_M",
+    "_M.add_handler",
+    "_M.add_host",
+    "_M.finish_response",
+    "_M.fire_event",
+    "_M.get_request_from_conn",
+    "_M.hijack_response",
+    "_M.listen_on",
+    "_M.remove_handler",
+    "_M.remove_host",
+    "_M.send_file",
+    "_M.send_head_response",
+    "_M.send_response",
+    "_M.set_default_host",
+    "_M.set_option",
+    "_M.write_headers",
+    "error_cb",
+    "handle_request",
+    "handle_result",
+    "is_wildcard_event",
+    "is_wildcard_match",
+    "listener",
+    "listener.onconnect",
+    "listener.ondetach",
+    "listener.ondisconnect",
+    "listener.ondrain",
+    "listener.onincoming",
+    "noop",
+    "options_cb",
+    "or",
+    "prepare_header",
+    "runner_callbacks",
+    "success_cb"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/http.lua",
+   "lang": "lua",
+   "loc": 410,
+   "imports": [],
+   "declares": [
+    "cancel_request",
+    "destroy_request",
+    "error_cb",
+    "handleerr",
+    "listener",
+    "listener.onattach",
+    "listener.onconnect",
+    "listener.ondetach",
+    "listener.ondisconnect",
+    "listener.onfail",
+    "listener.onincoming",
+    "log_if_failed",
+    "make_id",
+    "new",
+    "options_cb",
+    "req",
+    "request",
+    "request_reader",
+    "success_cb"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/resolvers/basic.lua",
+   "lang": "lua",
+   "loc": 161,
+   "imports": [],
+   "declares": [
+    "do_dns_lookup",
+    "merge_targets",
+    "methods",
+    "new"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/resolvers/chain.lua",
+   "lang": "lua",
+   "loc": 38,
+   "imports": [],
+   "declares": [
+    "methods",
+    "new"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/resolvers/manual.lua",
+   "lang": "lua",
+   "loc": 26,
+   "imports": [],
+   "declares": [
+    "methods",
+    "new"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/resolvers/service.lua",
+   "lang": "lua",
+   "loc": 171,
+   "imports": [],
+   "declares": [
+    "methods",
+    "new",
+    "new_target_selector",
+    "ready"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/server.lua",
+   "lang": "lua",
+   "loc": 135,
+   "imports": [
+    "prosody.net.server_"
+   ],
+   "declares": [
+    "load_config",
+    "log",
+    "server",
+    "server.get_backend",
+    "server.tls_builder",
+    "set_config",
+    "signal",
+    "signal.signal"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/server_epoll.lua",
+   "lang": "lua",
+   "loc": 1341,
+   "imports": [],
+   "declares": [
+    "addclient",
+    "addserver",
+    "addtimer",
+    "closeall",
+    "closetimer",
+    "dispatch",
+    "f",
+    "from",
+    "has",
+    "hook_signal",
+    "interface",
+    "interface_mt",
+    "link",
+    "listen",
+    "local",
+    "loop",
+    "loop_once",
+    "noop",
+    "object",
+    "onevent",
+    "reschedule",
+    "runtimers",
+    "setquitting",
+    "to",
+    "watchfd",
+    "wrapclient",
+    "wrapserver",
+    "wrapsocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/server_event.lua",
+   "lang": "lua",
+   "loc": 998,
+   "imports": [],
+   "declares": [
+    "_handler",
+    "add_task",
+    "addclient",
+    "addserver",
+    "closeallservers",
+    "debug",
+    "end",
+    "get_backend",
+    "handle",
+    "handleclient",
+    "handleserver",
+    "hook_signal",
+    "if",
+    "interface_mt",
+    "link",
+    "list",
+    "listen",
+    "local",
+    "locked",
+    "loop",
+    "methods",
+    "newevent",
+    "noreading",
+    "or",
+    "receiver",
+    "self",
+    "sender",
+    "setquitting",
+    "to",
+    "watchfd",
+    "wrapclient",
+    "wrapserver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/server_select.lua",
+   "lang": "lua",
+   "loc": 1196,
+   "imports": [],
+   "declares": [
+    "add_task",
+    "get_backend",
+    "handler",
+    "handler.set_sslctx",
+    "if",
+    "link",
+    "provides",
+    "reads",
+    "receiver",
+    "receiver.sendbuffer",
+    "removes",
+    "sender",
+    "sender.readbuffer",
+    "sends",
+    "setlogger",
+    "setquitting",
+    "step",
+    "with",
+    "wraps"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/stun.lua",
+   "lang": "lua",
+   "loc": 320,
+   "imports": [],
+   "declares": [
+    "_serialize_attribute",
+    "get_long_term_auth_key",
+    "get_user_pass_from_secret",
+    "lookup_table",
+    "new_packet",
+    "or",
+    "packet_methods"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/tls_luasec.lua",
+   "lang": "lua",
+   "loc": 117,
+   "imports": [],
+   "declares": [
+    "context_api",
+    "new_context",
+    "test_option"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/unbound.lua",
+   "lang": "lua",
+   "loc": 246,
+   "imports": [],
+   "declares": [
+    "_M",
+    "_M.resolver",
+    "add_defaults",
+    "callback",
+    "callback_wrapper",
+    "connect_server",
+    "initialize",
+    "lookup",
+    "lookup_promise",
+    "lookup_sync",
+    "measure",
+    "not_implemented",
+    "prep_answer",
+    "purge"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/websocket/frames.lua",
+   "lang": "lua",
+   "loc": 171,
+   "imports": [],
+   "declares": [
+    "apply_mask",
+    "build_close",
+    "build_frame",
+    "pack_uint16be",
+    "pack_uint64be",
+    "parse_close",
+    "parse_frame",
+    "parse_frame_body",
+    "parse_frame_header",
+    "read_uint16be",
+    "read_uint64be"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "net/websocket.lua",
+   "lang": "lua",
+   "loc": 278,
+   "imports": [],
+   "declares": [
+    "close_timeout_cb",
+    "connect",
+    "fail",
+    "websocket_listeners",
+    "websocket_listeners.ondetach",
+    "websocket_listeners.ondisconnect",
+    "websocket_listeners.onincoming",
+    "websocket_methods"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/adhoc/adhoc.lib.lua",
+   "lang": "lua",
+   "loc": 103,
+   "imports": [],
+   "declares": [
+    "_M",
+    "_M.handle_cmd",
+    "_M.new",
+    "_cmdtag"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/adhoc/mod_adhoc.lua",
+   "lang": "lua",
+   "loc": 89,
+   "imports": [],
+   "declares": [
+    "adhoc_added",
+    "adhoc_removed",
+    "check_permissions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_account_activity.lua",
+   "lang": "lua",
+   "loc": 170,
+   "imports": [],
+   "declares": [
+    "get_last_active"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_admin_adhoc.lua",
+   "lang": "lua",
+   "loc": 907,
+   "imports": [],
+   "declares": [
+    "config_reload_handler",
+    "disconnect_user",
+    "generate_error_message",
+    "list_modules_handler",
+    "list_s2s_this_handler",
+    "send_to_online",
+    "session_flags"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_admin_shell.lua",
+   "lang": "lua",
+   "loc": 3120,
+   "imports": [
+    "..host);\n\n\t\t\t\tif configured_modules:contains(name) or name == component then\n\t\t\t\t\tself.session.print(",
+    "mod_debug_stanzas/watcher"
+   ],
+   "declares": [
+    "_capitalize_and_colon",
+    "_sort_by_jid",
+    "_sort_hosts",
+    "_sort_s2s",
+    "build_reason",
+    "capitalize",
+    "check_muc",
+    "clear_host_commands",
+    "commands",
+    "commands.help",
+    "console",
+    "def_env",
+    "describe_command",
+    "format_time",
+    "get_c2s",
+    "get_colspec",
+    "get_hosts_set",
+    "get_hosts_with_module",
+    "get_jid",
+    "get_muc",
+    "get_resolver",
+    "get_s2s_hosts",
+    "handle_line",
+    "handler",
+    "help_topic",
+    "hidden_command",
+    "host_module",
+    "host_module.unload",
+    "human",
+    "in",
+    "item_name",
+    "match",
+    "match_s2s_jid",
+    "match_wildcard",
+    "module",
+    "module.add_host",
+    "module.unload",
+    "new_host_command_handler",
+    "new_item_handlers",
+    "new_section",
+    "new_stats_context",
+    "normalize_time",
+    "on_command_added",
+    "on_command_removed",
+    "onchange",
+    "pre",
+    "pretty_fingerprint",
+    "print",
+    "print_errors",
+    "print_subject",
+    "printbanner",
+    "process_cmd_line",
+    "redirect_output",
+    "request_repl_input",
+    "runner_callbacks",
+    "send_repl_output",
+    "send_result",
+    "show_c2s",
+    "stats_methods",
+    "stats_tostring",
+    "suf",
+    "task_timefmt",
+    "then",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_admin_socket.lua",
+   "lang": "lua",
+   "loc": 100,
+   "imports": [],
+   "declares": [
+    "accept_connection",
+    "fire_admin_event",
+    "module",
+    "module.load",
+    "module.unload"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_admin_telnet.lua",
+   "lang": "lua",
+   "loc": 176,
+   "imports": [],
+   "declares": [
+    "console",
+    "console_listener",
+    "console_listener.onconnect",
+    "console_listener.ondetach",
+    "console_listener.ondisconnect",
+    "console_listener.onincoming",
+    "console_listener.onreadtimeout",
+    "module",
+    "module.restore",
+    "module.save",
+    "printbanner",
+    "runner_callbacks"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_announce.lua",
+   "lang": "lua",
+   "loc": 183,
+   "imports": [],
+   "declares": [
+    "announce_handler",
+    "handle_announcement",
+    "send_to_all",
+    "send_to_online",
+    "send_to_role"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_auth_anonymous.lua",
+   "lang": "lua",
+   "loc": 78,
+   "imports": [],
+   "declares": [
+    "dm_callback",
+    "module",
+    "module.load",
+    "module.unload",
+    "provider",
+    "provider.create_user",
+    "provider.get_password",
+    "provider.get_sasl_handler",
+    "provider.set_password",
+    "provider.test_password",
+    "provider.user_exists",
+    "provider.users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_auth_insecure.lua",
+   "lang": "lua",
+   "loc": 60,
+   "imports": [],
+   "declares": [
+    "provider",
+    "provider.create_user",
+    "provider.delete_user",
+    "provider.get_sasl_handler",
+    "provider.set_password",
+    "provider.test_password",
+    "provider.user_exists"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_auth_internal_hashed.lua",
+   "lang": "lua",
+   "loc": 195,
+   "imports": [],
+   "declares": [
+    "provider",
+    "provider.create_user",
+    "provider.delete_user",
+    "provider.disable",
+    "provider.enable",
+    "provider.get_account_info",
+    "provider.get_sasl_handler",
+    "provider.is_enabled",
+    "provider.set_password",
+    "provider.test_password",
+    "provider.user_exists",
+    "provider.users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_auth_internal_plain.lua",
+   "lang": "lua",
+   "loc": 115,
+   "imports": [],
+   "declares": [
+    "provider",
+    "provider.create_user",
+    "provider.delete_user",
+    "provider.get_account_info",
+    "provider.get_password",
+    "provider.get_sasl_handler",
+    "provider.set_password",
+    "provider.test_password",
+    "provider.user_exists",
+    "provider.users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_auth_ldap.lua",
+   "lang": "lua",
+   "loc": 142,
+   "imports": [],
+   "declares": [
+    "get_user",
+    "ldap_do",
+    "ldap_do_once",
+    "ldap_filter_escape",
+    "provider",
+    "provider.create_user",
+    "provider.get_password",
+    "provider.get_sasl_handler",
+    "provider.set_password",
+    "provider.test_password",
+    "provider.user_exists",
+    "test_password"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_authz_internal.lua",
+   "lang": "lua",
+   "loc": 359,
+   "imports": [
+    "prosody.core.storagemanager"
+   ],
+   "declares": [
+    "add_default_permission",
+    "add_user_secondary_role",
+    "do_migration",
+    "for",
+    "get_all_roles",
+    "get_jid_role",
+    "get_jids_with_role",
+    "get_role_by_name",
+    "get_user_role",
+    "get_user_secondary_roles",
+    "get_users_with_role",
+    "is",
+    "module",
+    "module.command",
+    "register_role",
+    "remove_user_secondary_role",
+    "role_filter",
+    "set_jid_role",
+    "set_user_role",
+    "user_can_assume_role"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_blocklist.lua",
+   "lang": "lua",
+   "loc": 360,
+   "imports": [],
+   "declares": [
+    "bounce_iq",
+    "bounce_message",
+    "bounce_outgoing",
+    "bounce_stanza",
+    "drop_outgoing",
+    "drop_stanza",
+    "edit_blocklist",
+    "get_blocklist",
+    "is_blocked",
+    "migrate_privacy_list",
+    "set_blocklist"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_bookmarks.lua",
+   "lang": "lua",
+   "loc": 490,
+   "imports": [],
+   "declares": [
+    "broadcast_legacy_removal",
+    "compare_bookmark2",
+    "generate_legacy_storage",
+    "legacy_broadcast",
+    "migrate_legacy_bookmarks",
+    "on_publish_legacy_pep",
+    "on_publish_private_xml",
+    "on_retrieve_legacy_pep",
+    "on_retrieve_private_xml",
+    "publish_to_pep"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_bosh.lua",
+   "lang": "lua",
+   "loc": 580,
+   "imports": [],
+   "declares": [
+    "GET_response",
+    "after_bosh_wait",
+    "bosh_close_stream",
+    "bosh_reset_stream",
+    "handle_POST",
+    "handleerr",
+    "module",
+    "module.add_host",
+    "on_destroy_request",
+    "runner_callbacks",
+    "session",
+    "session.rawsend",
+    "session_timeout",
+    "stream_callbacks",
+    "stream_callbacks.error",
+    "stream_callbacks.handlestanza",
+    "stream_callbacks.streamclosed",
+    "stream_callbacks.streamopened"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_c2s.lua",
+   "lang": "lua",
+   "loc": 559,
+   "imports": [],
+   "declares": [
+    "disconnect_user_sessions",
+    "keepalive",
+    "listener",
+    "listener.associate_session",
+    "listener.onconnect",
+    "listener.ondisconnect",
+    "listener.ondrain",
+    "listener.onincoming",
+    "listener.onpredrain",
+    "listener.onreadtimeout",
+    "module",
+    "module.add_host",
+    "runner_callbacks",
+    "session",
+    "session.data",
+    "session.reset_stream",
+    "session.send",
+    "session_close",
+    "session_events",
+    "session_events.callback",
+    "session_events.streamclosed",
+    "session_events.streamopened",
+    "stop_session_timers",
+    "stream_callbacks",
+    "stream_callbacks.error",
+    "stream_callbacks.handlestanza",
+    "stream_callbacks.streamclosed",
+    "stream_callbacks.streamopened"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_carbons.lua",
+   "lang": "lua",
+   "loc": 174,
+   "imports": [],
+   "declares": [
+    "c2s_message_handler",
+    "is_bare",
+    "message_handler",
+    "should_copy",
+    "toggle_carbons"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_cloud_notify.lua",
+   "lang": "lua",
+   "loc": 635,
+   "imports": [],
+   "declares": [
+    "account_dico_info",
+    "ack_delayed",
+    "api",
+    "archive_message_added",
+    "get_push_settings",
+    "handle_notify_request",
+    "handle_push_error",
+    "handle_push_success",
+    "hibernate_session",
+    "is_important",
+    "is_urgent",
+    "module",
+    "module.unload",
+    "process_smacks_stanza",
+    "process_stanza",
+    "process_stanza_queue",
+    "push_disable",
+    "push_enable",
+    "restore_session",
+    "send_ping",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_component.lua",
+   "lang": "lua",
+   "loc": 370,
+   "imports": [],
+   "declares": [
+    "handle_component_auth",
+    "handle_stanza",
+    "handleerr",
+    "keepalive",
+    "listener",
+    "listener.onconnect",
+    "listener.ondetach",
+    "listener.ondisconnect",
+    "listener.onincoming",
+    "listener.onreadtimeout",
+    "module",
+    "module.add_host",
+    "on_destroy",
+    "session",
+    "session.data",
+    "session.reset_stream",
+    "session_close",
+    "stream_callbacks",
+    "stream_callbacks.error",
+    "stream_callbacks.handlestanza",
+    "stream_callbacks.streamclosed",
+    "stream_callbacks.streamopened"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_cron.lua",
+   "lang": "lua",
+   "loc": 116,
+   "imports": [
+    "prosody.util.async",
+    "prosody.util.human.io",
+    "prosody.util.iterators"
+   ],
+   "declares": [
+    "host_module",
+    "host_module.unload",
+    "module",
+    "module.add_host",
+    "restore_task",
+    "run_task",
+    "save_task",
+    "should_run",
+    "spread",
+    "task_added",
+    "task_removed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_csi.lua",
+   "lang": "lua",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "refire_event"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_csi_simple.lua",
+   "lang": "lua",
+   "loc": 301,
+   "imports": [],
+   "declares": [
+    "disable_optimizations",
+    "enable_optimizations",
+    "flush_buffer",
+    "is_important",
+    "manage_buffer",
+    "module",
+    "module.command",
+    "module.load",
+    "module.unload",
+    "resume_optimizations",
+    "should_flush",
+    "stream_callbacks",
+    "with_timestamp"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_debug_reset.lua",
+   "lang": "lua",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "do_reset",
+    "module",
+    "module.add_host"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_debug_sql.lua",
+   "lang": "lua",
+   "loc": 27,
+   "imports": [],
+   "declares": [
+    "module",
+    "module.unload"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_debug_stanzas/watcher.lib.lua",
+   "lang": "lua",
+   "loc": 220,
+   "imports": [],
+   "declares": [
+    "add_stanza_watcher",
+    "cleanup",
+    "filtering_handler",
+    "remove_stanza_watcher",
+    "subscribe_session_stanzas",
+    "unsubscribe_all_from_session",
+    "unsubscribe_handler_from_all",
+    "unsubscribe_session_stanzas"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_dialback.lua",
+   "lang": "lua",
+   "loc": 202,
+   "imports": [],
+   "declares": [
+    "generate_dialback",
+    "initiate_dialback",
+    "module",
+    "module.restore",
+    "module.save",
+    "verify_dialback"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_disco.lua",
+   "lang": "lua",
+   "loc": 231,
+   "imports": [],
+   "declares": [
+    "build_server_disco_info",
+    "clear_disco_cache",
+    "get_server_caps_feature",
+    "get_server_caps_hash",
+    "get_server_disco_info"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_external_services.lua",
+   "lang": "lua",
+   "loc": 291,
+   "imports": [],
+   "declares": [
+    "behave_turn_rest_credentials",
+    "get_services",
+    "handle_credentials",
+    "handle_services",
+    "module",
+    "module.load",
+    "prepare",
+    "services_xml"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_flags.lua",
+   "lang": "lua",
+   "loc": 157,
+   "imports": [],
+   "declares": [
+    "add_flag",
+    "get_flag_info",
+    "get_username",
+    "has_flag",
+    "remove_flag"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_groups.lua",
+   "lang": "lua",
+   "loc": 130,
+   "imports": [],
+   "declares": [
+    "group_contains",
+    "import_jids_to_roster",
+    "inject_roster_contacts",
+    "module",
+    "module.load",
+    "module.unload",
+    "remove_virtual_contacts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_http.lua",
+   "lang": "lua",
+   "loc": 440,
+   "imports": [],
+   "declares": [
+    "apply_cors_headers",
+    "cors_handler",
+    "for",
+    "get_base_path",
+    "get_forwarded_connection_info",
+    "get_http_event",
+    "handler",
+    "header_set_tostring",
+    "http_app_added",
+    "http_app_removed",
+    "is_trusted_proxy",
+    "module",
+    "module.add_host",
+    "module.unload",
+    "moduleapi",
+    "moduleapi.http_url",
+    "normal_ip",
+    "options_handler",
+    "redir_handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_http_altconnect.lua",
+   "lang": "lua",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "GET_json",
+    "GET_xml",
+    "get_supported"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_http_errors.lua",
+   "lang": "lua",
+   "loc": 136,
+   "imports": [],
+   "declares": [
+    "as",
+    "get_page"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_http_file_share.lua",
+   "lang": "lua",
+   "loc": 663,
+   "imports": [],
+   "declares": [
+    "B",
+    "check_files",
+    "event",
+    "get_authz",
+    "get_daily_quota",
+    "get_filename",
+    "get_url",
+    "handle_download",
+    "handle_slot_request",
+    "handle_upload",
+    "may_upload",
+    "sleep"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_http_files.lua",
+   "lang": "lua",
+   "loc": 77,
+   "imports": [],
+   "declares": [
+    "get_calling_module",
+    "serve",
+    "wrap_route"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_http_openmetrics.lua",
+   "lang": "lua",
+   "loc": 60,
+   "imports": [],
+   "declares": [
+    "get_metrics",
+    "is_permitted"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_invites.lua",
+   "lang": "lua",
+   "loc": 511,
+   "imports": [],
+   "declares": [
+    "add_landing_url",
+    "create_account",
+    "create_account_reset",
+    "create_contact",
+    "create_group",
+    "create_invite",
+    "delete_account_invite",
+    "get",
+    "get_account_invite_info",
+    "get_uri",
+    "is_valid_invite",
+    "module",
+    "module.command",
+    "pending_account_invites",
+    "subcommands",
+    "subcommands.generate",
+    "use",
+    "valid_invite_methods"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_invites_adhoc.lua",
+   "lang": "lua",
+   "loc": 130,
+   "imports": [
+    "adhoc"
+   ],
+   "declares": [
+    "may_invite_new_users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_invites_register.lua",
+   "lang": "lua",
+   "loc": 190,
+   "imports": [],
+   "declares": [
+    "subscribe",
+    "subscribe_both"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_iq.lua",
+   "lang": "lua",
+   "loc": 76,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_lastactivity.lua",
+   "lang": "lua",
+   "loc": 49,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_legacyauth.lua",
+   "lang": "lua",
+   "loc": 90,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_limits.lua",
+   "lang": "lua",
+   "loc": 247,
+   "imports": [],
+   "declares": [
+    "default_filter_set",
+    "default_filter_set.bytes_in",
+    "filter_hook",
+    "get_truncated_ip",
+    "limit_ip_sessions",
+    "module",
+    "module.add_host",
+    "module.load",
+    "module.unload",
+    "parse_burst",
+    "parse_rate",
+    "unlimited"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_mam/mamprefs.lib.lua",
+   "lang": "lua",
+   "loc": 79,
+   "imports": [],
+   "declares": [
+    "get_prefs",
+    "set_prefs"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_mam/mamprefsxml.lib.lua",
+   "lang": "lua",
+   "loc": 70,
+   "imports": [],
+   "declares": [
+    "fromstanza",
+    "tostanza"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_mam/mod_mam.lua",
+   "lang": "lua",
+   "loc": 637,
+   "imports": [],
+   "declares": [
+    "c2s_message_handler",
+    "has_in_roster",
+    "message_handler",
+    "schedule_cleanup",
+    "shall_store",
+    "should_store",
+    "strip_stanza_id",
+    "strip_stanza_id_after_other_events"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_message.lua",
+   "lang": "lua",
+   "loc": 91,
+   "imports": [],
+   "declares": [
+    "process_to_bare"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_mimicking.lua",
+   "lang": "lua",
+   "loc": 86,
+   "imports": [],
+   "declares": [
+    "module",
+    "module.command",
+    "module.load"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_motd.lua",
+   "lang": "lua",
+   "loc": 27,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_muc_mam.lua",
+   "lang": "lua",
+   "loc": 561,
+   "imports": [],
+   "declares": [
+    "archiving_enabled",
+    "event",
+    "event.next_stanza",
+    "get_historylength",
+    "save_to_history",
+    "schedule_cleanup"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_muc_unique.lua",
+   "lang": "lua",
+   "loc": 12,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_net_multiplex.lua",
+   "lang": "lua",
+   "loc": 107,
+   "imports": [],
+   "declares": [
+    "add_service",
+    "listener",
+    "listener.onconnect",
+    "listener.ondisconnect",
+    "listener.onincoming"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_offline.lua",
+   "lang": "lua",
+   "loc": 153,
+   "imports": [],
+   "declares": [
+    "schedule_cleanup"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_pep.lua",
+   "lang": "lua",
+   "loc": 536,
+   "imports": [
+    "mod_pubsub/commands"
+   ],
+   "declares": [
+    "check_node_config",
+    "get_broadcaster",
+    "get_caps_hash_from_presence",
+    "get_pep_service",
+    "get_subscriber_filter",
+    "handle_pubsub_iq",
+    "is_item_stanza",
+    "local",
+    "module",
+    "module.restore",
+    "module.save",
+    "nodestore",
+    "passed",
+    "resend_last_item",
+    "simple_broadcast",
+    "simple_itemstore",
+    "store",
+    "subscription_presence",
+    "tonumber_max_items",
+    "update_subscriptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_pep_plus.lua",
+   "lang": "lua",
+   "loc": 2,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_pep_simple.lua",
+   "lang": "lua",
+   "loc": 335,
+   "imports": [],
+   "declares": [
+    "get_caps_hash_from_presence",
+    "publish_all",
+    "subscription_presence"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_ping.lua",
+   "lang": "lua",
+   "loc": 19,
+   "imports": [],
+   "declares": [
+    "ping_handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_posix.lua",
+   "lang": "lua",
+   "loc": 11,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_presence.lua",
+   "lang": "lua",
+   "loc": 418,
+   "imports": [],
+   "declares": [
+    "handle_inbound_presence_subscriptions_and_probes",
+    "handle_normal_presence",
+    "handle_outbound_presence_subscriptions_and_probes",
+    "send_presence_of_available_resources"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_private.lua",
+   "lang": "lua",
+   "loc": 49,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_proxy65.lua",
+   "lang": "lua",
+   "loc": 195,
+   "imports": [],
+   "declares": [
+    "is",
+    "is_permitted",
+    "listener",
+    "listener.ondisconnect",
+    "listener.onincoming",
+    "module",
+    "module.add_host"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_pubsub/commands.lib.lua",
+   "lang": "lua",
+   "loc": 239,
+   "imports": [
+    "mod_pubsub/pubsub"
+   ],
+   "declares": [
+    "add_commands"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_pubsub/mod_pubsub.lua",
+   "lang": "lua",
+   "loc": 302,
+   "imports": [
+    "commands"
+   ],
+   "declares": [
+    "add_disco_features_from_service",
+    "check_node_config",
+    "create_simple_itemstore",
+    "get_affiliation",
+    "get_item_metadata",
+    "get_service",
+    "handle_pubsub_iq",
+    "handle_pubsub_message",
+    "is_item_stanza",
+    "local",
+    "module",
+    "module.load",
+    "module.restore",
+    "module.save",
+    "set_service",
+    "simple_broadcast",
+    "tonumber_max_items"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_pubsub/pubsub.lib.lua",
+   "lang": "lua",
+   "loc": 1118,
+   "imports": [],
+   "declares": [
+    "_M",
+    "_M.add_service_hooks",
+    "_M.form_handlers.subscribe_authorization",
+    "_M.get_feature_set",
+    "_M.handle_disco_info_node",
+    "_M.handle_disco_items_node",
+    "_M.handle_pubsub_iq",
+    "_M.handle_pubsub_message",
+    "archive_itemstore",
+    "create_encapsulating_item",
+    "dataform_error_message",
+    "get_set",
+    "handlers",
+    "handlers.get_affiliations",
+    "handlers.get_items",
+    "handlers.get_options",
+    "handlers.get_subscriptions",
+    "handlers.owner_get_affiliations",
+    "handlers.owner_get_configure",
+    "handlers.owner_get_default",
+    "handlers.owner_get_subscriptions",
+    "handlers.owner_set_affiliations",
+    "handlers.owner_set_configure",
+    "handlers.owner_set_delete",
+    "handlers.owner_set_purge",
+    "handlers.owner_set_subscriptions",
+    "handlers.set_create",
+    "handlers.set_options",
+    "handlers.set_publish",
+    "handlers.set_retract",
+    "handlers.set_subscribe",
+    "handlers.set_unsubscribe",
+    "notify_subscription_request",
+    "pubsub_error_reply"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_register.lua",
+   "lang": "lua",
+   "loc": 17,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_register_ibr.lua",
+   "lang": "lua",
+   "loc": 229,
+   "imports": [],
+   "declares": [
+    "parse_response"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_register_limits.lua",
+   "lang": "lua",
+   "loc": 105,
+   "imports": [],
+   "declares": [
+    "check_throttle",
+    "ip_in_set"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_roster.lua",
+   "lang": "lua",
+   "loc": 349,
+   "imports": [],
+   "declares": [
+    "iter",
+    "sort_func",
+    "subscribe",
+    "subscribe_both",
+    "unsubscribe",
+    "unsubscribe_both"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_s2s.lua",
+   "lang": "lua",
+   "loc": 1183,
+   "imports": [],
+   "declares": [
+    "bounce_sendq",
+    "check_auth_policy",
+    "check_cert_status",
+    "friendly_cert_error",
+    "hostprep",
+    "initialize_session",
+    "keepalive",
+    "listener",
+    "listener.onattach",
+    "listener.onconnect",
+    "listener.ondetach",
+    "listener.ondisconnect",
+    "listener.ondrain",
+    "listener.onfail",
+    "listener.onincoming",
+    "listener.onpredrain",
+    "listener.onreadtimeout",
+    "listener.onstatus",
+    "listener.register_outgoing",
+    "make_authenticated",
+    "mark_connected",
+    "module",
+    "module.add_host",
+    "module.unload",
+    "route_to_existing_session",
+    "route_to_new_session",
+    "runner_callbacks",
+    "session",
+    "session.data",
+    "session.dispatch_stanza",
+    "session.reset_stream",
+    "session.sends2s",
+    "session_close",
+    "session_events",
+    "session_events.callback",
+    "session_events.streamclosed",
+    "session_events.streamopened",
+    "session_secure",
+    "session_stream_attrs",
+    "stream_callbacks",
+    "stream_callbacks.error",
+    "stream_callbacks.handlestanza",
+    "stream_callbacks.streamclosed",
+    "stream_callbacks.streamopened"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_s2s_auth_certs.lua",
+   "lang": "lua",
+   "loc": 59,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_s2s_auth_dane_in.lua",
+   "lang": "lua",
+   "loc": 132,
+   "imports": [],
+   "declares": [
+    "ensure_secure",
+    "fetch_tlsa",
+    "flatten",
+    "lazy_hash"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_s2s_bidi.lua",
+   "lang": "lua",
+   "loc": 49,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_saslauth.lua",
+   "lang": "lua",
+   "loc": 491,
+   "imports": [],
+   "declares": [
+    "build_reply",
+    "handle_legacy_session",
+    "handle_status",
+    "needed",
+    "s2s_external_auth",
+    "sasl_process_cdata",
+    "sasl_tls_exporter",
+    "selection",
+    "tls_exporter",
+    "tls_server_end_point",
+    "tls_unique"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_scansion_record.lua",
+   "lang": "lua",
+   "loc": 128,
+   "imports": [],
+   "declares": [
+    "record",
+    "record_event",
+    "record_header",
+    "record_object",
+    "record_stanza",
+    "record_stanza_in",
+    "record_stanza_out"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_server_contact_info.lua",
+   "lang": "lua",
+   "loc": 47,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_server_info.lua",
+   "lang": "lua",
+   "loc": 55,
+   "imports": [],
+   "declares": [
+    "add_fields",
+    "module",
+    "module.load",
+    "remove_fields",
+    "update_form"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_smacks.lua",
+   "lang": "lua",
+   "loc": 766,
+   "imports": [],
+   "declares": [
+    "ack_delayed",
+    "can_do_smacks",
+    "clear_old_session",
+    "count_incoming_stanzas",
+    "do_enable",
+    "do_resume",
+    "format_h",
+    "handle_a",
+    "handle_enable",
+    "handle_enabled",
+    "handle_r",
+    "handle_read_timeout",
+    "handle_resume",
+    "handle_s2s_destroyed",
+    "handle_unacked_stanzas",
+    "outgoing_stanza_filter",
+    "registry_key",
+    "request_ack",
+    "request_ack_now_if_needed",
+    "save_old_session",
+    "should_ack",
+    "to",
+    "track_session",
+    "wrap_session",
+    "wrap_session_in",
+    "wrap_session_out"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_stanza_debug.lua",
+   "lang": "lua",
+   "loc": 28,
+   "imports": [],
+   "declares": [
+    "init_raw_logging",
+    "log_recv",
+    "log_send",
+    "module",
+    "module.unload"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_storage_internal.lua",
+   "lang": "lua",
+   "loc": 473,
+   "imports": [],
+   "declares": [
+    "archive",
+    "binary_search",
+    "driver",
+    "keyval"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_storage_memory.lua",
+   "lang": "lua",
+   "loc": 350,
+   "imports": [],
+   "declares": [
+    "NULL",
+    "_purge_store",
+    "_users",
+    "archive_store",
+    "driver",
+    "keyval_store"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_storage_none.lua",
+   "lang": "lua",
+   "loc": 40,
+   "imports": [],
+   "declares": [
+    "driver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_storage_sql.lua",
+   "lang": "lua",
+   "loc": 1082,
+   "imports": [],
+   "declares": [
+    "archive_store",
+    "archive_where",
+    "archive_where_id_range",
+    "create_table",
+    "deserialize",
+    "driver",
+    "get_sql_lib",
+    "has_upsert",
+    "iterator",
+    "keyval_store",
+    "keyval_store_get",
+    "keyval_store_set",
+    "map_store",
+    "module",
+    "module.command",
+    "module.load",
+    "normalize_database",
+    "normalize_params",
+    "serialize",
+    "upgrade_table"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_storage_xep0227.lua",
+   "lang": "lua",
+   "loc": 762,
+   "imports": [],
+   "declares": [
+    "base64_to_hex",
+    "createOuterXml",
+    "default_get_user_xml",
+    "default_set_user_xml",
+    "driver",
+    "getUserElement",
+    "get_store_names",
+    "get_store_names_from_xml",
+    "hex_to_base64",
+    "users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_time.lua",
+   "lang": "lua",
+   "loc": 27,
+   "imports": [],
+   "declares": [
+    "time_handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_tls.lua",
+   "lang": "lua",
+   "loc": 213,
+   "imports": [],
+   "declares": [
+    "can_do_tls",
+    "module",
+    "module.load"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_tokenauth.lua",
+   "lang": "lua",
+   "loc": 354,
+   "imports": [],
+   "declares": [
+    "_get_validated_grant_info",
+    "_get_validated_token_info",
+    "clear_expired_grant_tokens",
+    "create_grant",
+    "create_token",
+    "get_grant_info",
+    "get_token_info",
+    "get_token_session",
+    "get_user_grants",
+    "parse_token",
+    "revoke_grant",
+    "revoke_token",
+    "sasl_handler",
+    "select_role"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_tombstones.lua",
+   "lang": "lua",
+   "loc": 174,
+   "imports": [],
+   "declares": [
+    "clear_tombstone",
+    "has_tombstone",
+    "local",
+    "set_tombstone"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_turn_external.lua",
+   "lang": "lua",
+   "loc": 42,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_unknown.lua",
+   "lang": "lua",
+   "loc": 4,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_uptime.lua",
+   "lang": "lua",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "uptime_command_handler",
+    "uptime_text"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_user_account_management.lua",
+   "lang": "lua",
+   "loc": 238,
+   "imports": [],
+   "declares": [
+    "capture_session_properties",
+    "cleanup_soft_deleted_accounts",
+    "handle_registration_stanza",
+    "restore_account"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_vcard.lua",
+   "lang": "lua",
+   "loc": 73,
+   "imports": [],
+   "declares": [
+    "get_avatar_hash",
+    "handle_vcard"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_vcard4.lua",
+   "lang": "lua",
+   "loc": 45,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_vcard_legacy.lua",
+   "lang": "lua",
+   "loc": 370,
+   "imports": [],
+   "declares": [
+    "handle_error",
+    "inject_xep153",
+    "save_to_pep",
+    "vcard_to_pep"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_version.lua",
+   "lang": "lua",
+   "loc": 50,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_watchregistrations.lua",
+   "lang": "lua",
+   "loc": 33,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_websocket.lua",
+   "lang": "lua",
+   "loc": 385,
+   "imports": [],
+   "declares": [
+    "filter_open_close",
+    "handle_frame",
+    "handle_request",
+    "keepalive",
+    "module",
+    "module.add_host",
+    "session",
+    "session.send",
+    "session_close",
+    "session_open_stream",
+    "validate_frame",
+    "websocket_close",
+    "websocket_handle_error"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_welcome.lua",
+   "lang": "lua",
+   "loc": 21,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/mod_windows.lua",
+   "lang": "lua",
+   "loc": 4,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/config_form_sections.lib.lua",
+   "lang": "lua",
+   "loc": 27,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/description.lib.lua",
+   "lang": "lua",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "add_disco_form",
+    "add_form_option",
+    "get_description",
+    "set_description"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/gc3.lib.lua",
+   "lang": "lua",
+   "loc": 57,
+   "imports": [],
+   "declares": [
+    "fetch_participant_list",
+    "room_event_handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/hats.lib.lua",
+   "lang": "lua",
+   "loc": 44,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/hidden.lib.lua",
+   "lang": "lua",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "get_hidden",
+    "set_hidden"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/history.lib.lua",
+   "lang": "lua",
+   "loc": 231,
+   "imports": [],
+   "declares": [
+    "event",
+    "event.next_stanza",
+    "get_defaulthistorymessages",
+    "get_historylength",
+    "parse_history",
+    "send_history",
+    "set_defaulthistorymessages",
+    "set_historylength",
+    "set_max_history_length"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/language.lib.lua",
+   "lang": "lua",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "add_disco_form",
+    "add_form_option",
+    "get_language",
+    "set_language"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/lock.lib.lua",
+   "lang": "lua",
+   "loc": 62,
+   "imports": [],
+   "declares": [
+    "is_locked",
+    "lock",
+    "unlock"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/members_only.lib.lua",
+   "lang": "lua",
+   "loc": 172,
+   "imports": [],
+   "declares": [
+    "get_allow_member_invites",
+    "get_members_only",
+    "set_allow_member_invites",
+    "set_members_only"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/mod_muc.lua",
+   "lang": "lua",
+   "loc": 619,
+   "imports": [],
+   "declares": [
+    "all_rooms",
+    "create_room",
+    "delete_room",
+    "each_room",
+    "forget_room",
+    "get_room_from_jid",
+    "handle_broken_room",
+    "is_join_presence",
+    "live_rooms",
+    "module",
+    "module.unload",
+    "restore_room",
+    "room_mt",
+    "room_save",
+    "set_room_defaults",
+    "shutdown_component",
+    "track_room"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/moderated.lib.lua",
+   "lang": "lua",
+   "loc": 54,
+   "imports": [],
+   "declares": [
+    "get_moderated",
+    "set_moderated"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/muc.lib.lua",
+   "lang": "lua",
+   "loc": 1799,
+   "imports": [],
+   "declares": [
+    "_M",
+    "_M.new_room",
+    "_M.restore_room",
+    "add_item",
+    "can_see_real_jids",
+    "event",
+    "event.update_option",
+    "for",
+    "get_anon_p",
+    "get_full_p",
+    "get_p",
+    "next_copied_occupant",
+    "room_mt",
+    "room_mt.save"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/name.lib.lua",
+   "lang": "lua",
+   "loc": 46,
+   "imports": [],
+   "declares": [
+    "get_name",
+    "insert_name_into_form",
+    "set_name"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/occupant.lib.lua",
+   "lang": "lua",
+   "loc": 101,
+   "imports": [],
+   "declares": [
+    "_session_iter",
+    "copy_occupant",
+    "get_filtered_presence",
+    "new_occupant",
+    "occupant_mt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/occupant_id.lib.lua",
+   "lang": "lua",
+   "loc": 82,
+   "imports": [],
+   "declares": [
+    "get_occupant_id",
+    "get_occupant_id_from_jid",
+    "get_room_salt",
+    "muc_private",
+    "update_occupant"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/password.lib.lua",
+   "lang": "lua",
+   "loc": 79,
+   "imports": [],
+   "declares": [
+    "get_password",
+    "set_password"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/persistent.lib.lua",
+   "lang": "lua",
+   "loc": 61,
+   "imports": [],
+   "declares": [
+    "get_persistent",
+    "set_persistent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/presence_broadcast.lib.lua",
+   "lang": "lua",
+   "loc": 83,
+   "imports": [],
+   "declares": [
+    "get_presence_broadcast",
+    "set_presence_broadcast"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/register.lib.lua",
+   "lang": "lua",
+   "loc": 249,
+   "imports": [],
+   "declares": [
+    "enforce_nick_policy",
+    "get_registered_jid",
+    "get_registered_nick",
+    "get_reserved_nicks",
+    "handle_register_iq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/request.lib.lua",
+   "lang": "lua",
+   "loc": 132,
+   "imports": [],
+   "declares": [
+    "handle_request"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/restrict_pm.lib.lua",
+   "lang": "lua",
+   "loc": 125,
+   "imports": [],
+   "declares": [
+    "get_allow_modpm",
+    "get_allow_pm",
+    "set_allow_modpm",
+    "set_allow_pm"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/subject.lib.lua",
+   "lang": "lua",
+   "loc": 125,
+   "imports": [],
+   "declares": [
+    "create_subject_message",
+    "get_changesubject",
+    "get_subject",
+    "send_subject",
+    "set_changesubject",
+    "set_subject"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/util.lib.lua",
+   "lang": "lua",
+   "loc": 71,
+   "imports": [],
+   "declares": [
+    "_M",
+    "_M.add_filtered_namespace",
+    "_M.filter_muc_x",
+    "_M.is_kickable_error",
+    "_M.only_with_min_role",
+    "muc_ns_filter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/vcard.lib.lua",
+   "lang": "lua",
+   "loc": 83,
+   "imports": [],
+   "declares": [
+    "get_avatar_hash",
+    "send_avatar_hash"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "plugins/muc/whois.lib.lua",
+   "lang": "lua",
+   "loc": 66,
+   "imports": [],
+   "declares": [
+    "get_whois",
+    "set_whois"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/core_configmanager_spec.lua",
+   "lang": "lua",
+   "loc": 33,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/core_moduleapi_spec.lua",
+   "lang": "lua",
+   "loc": 76,
+   "imports": [],
+   "declares": [
+    "module",
+    "module.get_option",
+    "module.log",
+    "test_option_value"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/core_storagemanager_spec.lua",
+   "lang": "lua",
+   "loc": 831,
+   "imports": [],
+   "declares": [
+    "mock_prosody"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/inputs/test_keys.lua",
+   "lang": "lua",
+   "loc": 179,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/mod_bosh_spec.lua",
+   "lang": "lua",
+   "loc": 674,
+   "imports": [],
+   "declares": [
+    "err_wait",
+    "request",
+    "run_async",
+    "sleep",
+    "test",
+    "test_bosh"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/muc_util_spec.lua",
+   "lang": "lua",
+   "loc": 47,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/net_http_parser_spec.lua",
+   "lang": "lua",
+   "loc": 214,
+   "imports": [],
+   "declares": [
+    "CRLF",
+    "options_cb",
+    "test_stream"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/net_http_server_spec.lua",
+   "lang": "lua",
+   "loc": 13,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/net_resolvers_service_spec.lua",
+   "lang": "lua",
+   "loc": 241,
+   "imports": [],
+   "declares": [
+    "handle_target",
+    "record_target",
+    "run"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/net_stun_spec.lua",
+   "lang": "lua",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "parse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/net_websocket_frames_spec.lua",
+   "lang": "lua",
+   "loc": 103,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/scansion/prosody.cfg.lua",
+   "lang": "lua",
+   "loc": 138,
+   "imports": [],
+   "declares": [
+    "on"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/tls/config1/prosody.cfg.lua",
+   "lang": "lua",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/tls/config2/prosody.cfg.lua",
+   "lang": "lua",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/tls/config3/prosody.cfg.lua",
+   "lang": "lua",
+   "loc": 28,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_argparse_spec.lua",
+   "lang": "lua",
+   "loc": 104,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_array_spec.lua",
+   "lang": "lua",
+   "loc": 181,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_async_spec.lua",
+   "lang": "lua",
+   "loc": 719,
+   "imports": [
+    "util.logger"
+   ],
+   "declares": [
+    "generic_logging_watcher",
+    "mock_watchers",
+    "new",
+    "queue"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_bitcompat_spec.lua",
+   "lang": "lua",
+   "loc": 31,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_cache_spec.lua",
+   "lang": "lua",
+   "loc": 412,
+   "imports": [],
+   "declares": [
+    "expect_kv",
+    "set",
+    "vs"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_crypto_spec.lua",
+   "lang": "lua",
+   "loc": 205,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_dataforms_spec.lua",
+   "lang": "lua",
+   "loc": 512,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_datamanager_spec.lua",
+   "lang": "lua",
+   "loc": 76,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_datamapper_spec.lua",
+   "lang": "lua",
+   "loc": 243,
+   "imports": [],
+   "declares": [
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_datetime_spec.lua",
+   "lang": "lua",
+   "loc": 104,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_dbuffer_spec.lua",
+   "lang": "lua",
+   "loc": 222,
+   "imports": [],
+   "declares": [
+    "test_byte",
+    "test_sub",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_debug_spec.lua",
+   "lang": "lua",
+   "loc": 93,
+   "imports": [
+    "util.signal"
+   ],
+   "declares": [
+    "f1",
+    "f2",
+    "f3",
+    "hook"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_encodings_spec.lua",
+   "lang": "lua",
+   "loc": 55,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_envload_spec.lua",
+   "lang": "lua",
+   "loc": 22,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_error_spec.lua",
+   "lang": "lua",
+   "loc": 219,
+   "imports": [],
+   "declares": [
+    "test"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_events_spec.lua",
+   "lang": "lua",
+   "loc": 250,
+   "imports": [],
+   "declares": [
+    "f",
+    "g"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_format_spec.lua",
+   "lang": "lua",
+   "loc": 899,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_fsm_spec.lua",
+   "lang": "lua",
+   "loc": 250,
+   "imports": [],
+   "declares": [
+    "test_machine"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_hashes_spec.lua",
+   "lang": "lua",
+   "loc": 110,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_hashring_spec.lua",
+   "lang": "lua",
+   "loc": 93,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_hmac_spec.lua",
+   "lang": "lua",
+   "loc": 106,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_http_spec.lua",
+   "lang": "lua",
+   "loc": 133,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_human_io_spec.lua",
+   "lang": "lua",
+   "loc": 179,
+   "imports": [],
+   "declares": [
+    "cmp_version",
+    "should_fail",
+    "test"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_human_units_spec.lua",
+   "lang": "lua",
+   "loc": 15,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_indexedbheap_spec.lua",
+   "lang": "lua",
+   "loc": 33,
+   "imports": [],
+   "declares": [
+    "verify_heap_property"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_interpolation_spec.lua",
+   "lang": "lua",
+   "loc": 66,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_ip_spec.lua",
+   "lang": "lua",
+   "loc": 129,
+   "imports": [],
+   "declares": [
+    "assert_cidr",
+    "assert_cpl4",
+    "assert_cpl6",
+    "assert_proto"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_iterators_spec.lua",
+   "lang": "lua",
+   "loc": 54,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_jid_spec.lua",
+   "lang": "lua",
+   "loc": 254,
+   "imports": [],
+   "declares": [
+    "test"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_json_spec.lua",
+   "lang": "lua",
+   "loc": 80,
+   "imports": [],
+   "declares": [
+    "test"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_jsonpointer_spec.lua",
+   "lang": "lua",
+   "loc": 40,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_jsonschema_spec.lua",
+   "lang": "lua",
+   "loc": 111,
+   "imports": [],
+   "declares": [
+    "label"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_jwt_spec.lua",
+   "lang": "lua",
+   "loc": 259,
+   "imports": [],
+   "declares": [
+    "do_sign_verify_test",
+    "do_verify_test",
+    "jwt_reference_token"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_multitable_spec.lua",
+   "lang": "lua",
+   "loc": 60,
+   "imports": [],
+   "declares": [
+    "assert_has_all",
+    "has_items"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_paseto_spec.lua",
+   "lang": "lua",
+   "loc": 292,
+   "imports": [],
+   "declares": [
+    "new_keypair",
+    "parse_test_cases"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_paths_spec.lua",
+   "lang": "lua",
+   "loc": 39,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_poll_spec.lua",
+   "lang": "lua",
+   "loc": 107,
+   "imports": [],
+   "declares": [
+    "ready_batch"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_promise_spec.lua",
+   "lang": "lua",
+   "loc": 731,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_pubsub_spec.lua",
+   "lang": "lua",
+   "loc": 618,
+   "imports": [],
+   "declares": [
+    "nodestore"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_queue_spec.lua",
+   "lang": "lua",
+   "loc": 159,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_random_spec.lua",
+   "lang": "lua",
+   "loc": 19,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_ringbuffer_spec.lua",
+   "lang": "lua",
+   "loc": 148,
+   "imports": [],
+   "declares": [
+    "test_byte",
+    "test_find",
+    "test_sub",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_roles_spec.lua",
+   "lang": "lua",
+   "loc": 134,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_rsm_spec.lua",
+   "lang": "lua",
+   "loc": 132,
+   "imports": [],
+   "declares": [
+    "strip"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_sasl_spec.lua",
+   "lang": "lua",
+   "loc": 141,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_serialization_spec.lua",
+   "lang": "lua",
+   "loc": 79,
+   "imports": [],
+   "declares": [
+    "by",
+    "test"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_smqueue_spec.lua",
+   "lang": "lua",
+   "loc": 165,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_stanza_spec.lua",
+   "lang": "lua",
+   "loc": 586,
+   "imports": [],
+   "declares": [
+    "one_filter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_strbitop_spec.lua",
+   "lang": "lua",
+   "loc": 85,
+   "imports": [],
+   "declares": [
+    "B",
+    "test"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_table_spec.lua",
+   "lang": "lua",
+   "loc": 59,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_throttle_spec.lua",
+   "lang": "lua",
+   "loc": 151,
+   "imports": [],
+   "declares": [
+    "later"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_time_spec.lua",
+   "lang": "lua",
+   "loc": 31,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_tlsref_spec.lua",
+   "lang": "lua",
+   "loc": 168,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_uuid_spec.lua",
+   "lang": "lua",
+   "loc": 47,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_xml_spec.lua",
+   "lang": "lua",
+   "loc": 59,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_xmppstream_spec.lua",
+   "lang": "lua",
+   "loc": 136,
+   "imports": [],
+   "declares": [
+    "test",
+    "test_stanza"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "spec/util_xtemplate_spec.lua",
+   "lang": "lua",
+   "loc": 46,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tools/cfgdump.lua",
+   "lang": "lua",
+   "loc": 131,
+   "imports": [],
+   "declares": [
+    "printsection",
+    "sort_anything"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/dnsregistry.lua",
+   "lang": "lua",
+   "loc": 49,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tools/ejabberd2prosody.lua",
+   "lang": "lua",
+   "loc": 328,
+   "imports": [],
+   "declares": [
+    "build_jid",
+    "build_stanza",
+    "build_time",
+    "hex",
+    "muc_room",
+    "offline_msg",
+    "password",
+    "privacy",
+    "private_storage",
+    "roster",
+    "roster_pending",
+    "vcard"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/ejabberdsql2prosody.lua",
+   "lang": "lua",
+   "loc": 327,
+   "imports": [
+    "\n\telseif subscription == "
+   ],
+   "declares": [
+    "offline_msg",
+    "parseFile",
+    "peek",
+    "private_storage",
+    "read",
+    "readFile",
+    "readInsert",
+    "readItem",
+    "readNonString",
+    "readString",
+    "readTableName",
+    "readTuple",
+    "readTuples",
+    "roster",
+    "roster_group",
+    "roster_pending",
+    "unescape"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/erlparse.lua",
+   "lang": "lua",
+   "loc": 198,
+   "imports": [],
+   "declares": [
+    "_M",
+    "_M.parseFile",
+    "isAtom",
+    "isLowerAlpha",
+    "isNumeric",
+    "isSpace",
+    "peek",
+    "pushback",
+    "read",
+    "readAtom1",
+    "readAtom2",
+    "readBinary",
+    "readChunk",
+    "readFile",
+    "readNumber",
+    "readString",
+    "readTuple"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/form2table.lua",
+   "lang": "lua",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "from_stanza"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/generate_format_spec.lua",
+   "lang": "lua",
+   "loc": 52,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tools/http-status-codes.lua",
+   "lang": "lua",
+   "loc": 46,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tools/jabberd14sql2prosody.lua",
+   "lang": "lua",
+   "loc": 657,
+   "imports": [
+    " or item.subscription == "
+   ],
+   "declares": [
+    "datetime_parse",
+    "parse_sql",
+    "store_offline_messages",
+    "store_password",
+    "store_roster",
+    "store_subscription_request",
+    "store_vcard"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/linedebug.lua",
+   "lang": "lua",
+   "loc": 18,
+   "imports": [],
+   "declares": [
+    "linehook"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/make_repo.lua",
+   "lang": "lua",
+   "loc": 44,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tools/migration/migrator/jabberd14.lua",
+   "lang": "lua",
+   "loc": 146,
+   "imports": [],
+   "declares": [
+    "clean_path",
+    "is_dir",
+    "is_file",
+    "load_spool_file",
+    "load_xml",
+    "loop_over_hosts",
+    "loop_over_users",
+    "reader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/migration/migrator.cfg.lua",
+   "lang": "lua",
+   "loc": 60,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tools/migration/prosody-migrator.lua",
+   "lang": "lua",
+   "loc": 290,
+   "imports": [
+    "prosody.loader"
+   ],
+   "declares": [
+    "filter_relative_paths",
+    "get_driver",
+    "is_relative",
+    "log_err",
+    "prepare_config",
+    "sanitise_paths",
+    "usage",
+    "users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/modtrace.lua",
+   "lang": "lua",
+   "loc": 159,
+   "imports": [],
+   "declares": [
+    "stringify_call",
+    "stringify_params",
+    "stringify_result",
+    "stringify_value",
+    "trace",
+    "wrap_function",
+    "wrap_metamethod",
+    "wrap_method",
+    "wrap_mt",
+    "wrap_new",
+    "wrap_obj"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tools/openfire2prosody.lua",
+   "lang": "lua",
+   "loc": 113,
+   "imports": [
+    ", ["
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tools/test_mutants.sh.lua",
+   "lang": "lua",
+   "loc": 217,
+   "imports": [],
+   "declares": [
+    "FILTER",
+    "emit",
+    "mutant_searcher",
+    "mutate",
+    "should_mutate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/adhoc.lua",
+   "lang": "lua",
+   "loc": 39,
+   "imports": [],
+   "declares": [
+    "new_initial_data_form",
+    "new_simple_form"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/adminstream.lua",
+   "lang": "lua",
+   "loc": 348,
+   "imports": [],
+   "declares": [
+    "client",
+    "client.rawsend",
+    "client.send",
+    "destroy_session",
+    "listeners",
+    "listeners.onconnect",
+    "listeners.ondisconnect",
+    "listeners.onincoming",
+    "listeners.onreadtimeout",
+    "new_client",
+    "new_connection",
+    "new_server",
+    "runner_callbacks",
+    "s",
+    "s.listeners.onconnect",
+    "s.listeners.ondisconnect",
+    "s.listeners.onincoming",
+    "s.listeners.onreadtimeout",
+    "session",
+    "session.data",
+    "session.rawsend",
+    "session.send",
+    "session_close",
+    "stream_callbacks",
+    "stream_callbacks._streamclosed",
+    "stream_callbacks._streamopened",
+    "stream_callbacks.error",
+    "stream_callbacks.handlestanza",
+    "stream_callbacks.streamclosed",
+    "stream_callbacks.streamopened"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/argparse.lua",
+   "lang": "lua",
+   "loc": 86,
+   "imports": [],
+   "declares": [
+    "parse"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/array.lua",
+   "lang": "lua",
+   "loc": 261,
+   "imports": [],
+   "declares": [
+    "array",
+    "array.collect",
+    "array.new",
+    "array_base",
+    "array_base.filter",
+    "array_base.map",
+    "array_base.pluck",
+    "array_base.reverse",
+    "array_base.slice",
+    "array_base.sort",
+    "array_base.unique",
+    "array_methods",
+    "array_mt",
+    "array_mt.__add",
+    "array_mt.__div",
+    "array_mt.__eq",
+    "new_array"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/async.lua",
+   "lang": "lua",
+   "loc": 312,
+   "imports": [],
+   "declares": [
+    "call_watcher",
+    "checkthread",
+    "default_error_watcher",
+    "default_func",
+    "exit",
+    "guarder",
+    "ready",
+    "runner",
+    "runner_continue",
+    "runner_create_thread",
+    "runner_from_thread",
+    "runner_mt",
+    "sleep",
+    "wait_for",
+    "waiter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/bit53.lua",
+   "lang": "lua",
+   "loc": 36,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util/bitcompat.lua",
+   "lang": "lua",
+   "loc": 18,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util/cache.lua",
+   "lang": "lua",
+   "loc": 183,
+   "imports": [],
+   "declares": [
+    "_insert",
+    "_remove",
+    "cache_methods",
+    "new"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/caps.lua",
+   "lang": "lua",
+   "loc": 64,
+   "imports": [],
+   "declares": [
+    "calculate_hash"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/dataforms.lua",
+   "lang": "lua",
+   "loc": 373,
+   "imports": [],
+   "declares": [
+    "form_t",
+    "form_t.data",
+    "form_t.form",
+    "get_form_type",
+    "new",
+    "simple_text"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/datamanager.lua",
+   "lang": "lua",
+   "loc": 733,
+   "imports": [],
+   "declares": [
+    "add_callback",
+    "append",
+    "atomic_append",
+    "atomic_store",
+    "build_list_index",
+    "callback",
+    "do_remove",
+    "for",
+    "get_list_index",
+    "getpath",
+    "list_append",
+    "list_close",
+    "list_load",
+    "list_load_one",
+    "list_open",
+    "list_shift",
+    "list_store",
+    "load",
+    "mkdir",
+    "purge",
+    "remove_callback",
+    "set_data_path",
+    "shift_index",
+    "store",
+    "store_list_index",
+    "stores",
+    "users"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/datamapper.lua",
+   "lang": "lua",
+   "loc": 348,
+   "imports": [
+    "prosody.util.json",
+    "prosody.util.jsonpointer",
+    "prosody.util.jsonschema",
+    "prosody.util.mathcompat",
+    "prosody.util.stanza"
+   ],
+   "declares": [
+    "extract_value",
+    "guess_schema_type",
+    "parse",
+    "parse_array",
+    "parse_object",
+    "resolve_schema",
+    "toboolean",
+    "totype",
+    "toxmlstring",
+    "unpack_propschema",
+    "unparse",
+    "unparse_property"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/datetime.lua",
+   "lang": "lua",
+   "loc": 75,
+   "imports": [],
+   "declares": [
+    "date",
+    "datetime",
+    "legacy",
+    "parse",
+    "time"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/dbuffer.lua",
+   "lang": "lua",
+   "loc": 213,
+   "imports": [],
+   "declares": [
+    "dbuffer_methods",
+    "new"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/debug.lua",
+   "lang": "lua",
+   "loc": 213,
+   "imports": [],
+   "declares": [
+    "_traceback",
+    "build_source_boundary_marker",
+    "get_locals_table",
+    "get_traceback_table",
+    "get_upvalues_table",
+    "string_from_var_table",
+    "traceback",
+    "use"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/dependencies.lua",
+   "lang": "lua",
+   "loc": 190,
+   "imports": [],
+   "declares": [
+    "check_dependencies",
+    "log_warnings",
+    "missingdep",
+    "softreq"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/dns.lua",
+   "lang": "lua",
+   "loc": 242,
+   "imports": [],
+   "declares": [
+    "fallback_parser",
+    "parsers",
+    "parsers.MX",
+    "parsers.SOA",
+    "parsers.SRV",
+    "parsers.SVCB",
+    "parsers.TLSA",
+    "parsers.TXT",
+    "readDnsName"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/dnsregistry.lua",
+   "lang": "lua",
+   "loc": 127,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util/envload.lua",
+   "lang": "lua",
+   "loc": 24,
+   "imports": [],
+   "declares": [
+    "envload",
+    "envloadfile"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/error.lua",
+   "lang": "lua",
+   "loc": 170,
+   "imports": [],
+   "declares": [
+    "coerce",
+    "configure",
+    "error_mt",
+    "expand_registry",
+    "from_stanza",
+    "init",
+    "is_error",
+    "new",
+    "wrap"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/events.lua",
+   "lang": "lua",
+   "loc": 181,
+   "imports": [],
+   "declares": [
+    "_fire_event",
+    "_rebuild_index",
+    "add_handler",
+    "add_handlers",
+    "add_wrapper",
+    "c",
+    "fire_event",
+    "get_handlers",
+    "new",
+    "remove_handler",
+    "remove_handlers",
+    "remove_wrapper",
+    "set_debug_hook"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/filters.lua",
+   "lang": "lua",
+   "loc": 96,
+   "imports": [],
+   "declares": [
+    "add_filter",
+    "add_filter_hook",
+    "initialize",
+    "remove_filter",
+    "remove_filter_hook",
+    "session",
+    "session.filter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/format.lua",
+   "lang": "lua",
+   "loc": 153,
+   "imports": [],
+   "declares": [
+    "does",
+    "format"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/fsm.lua",
+   "lang": "lua",
+   "loc": 154,
+   "imports": [],
+   "declares": [
+    "do_transition",
+    "fsm_methods",
+    "is_fsm",
+    "new",
+    "notify_transition",
+    "notify_transitioned"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/gc.lua",
+   "lang": "lua",
+   "loc": 63,
+   "imports": [],
+   "declares": [
+    "configure"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/hashring.lua",
+   "lang": "lua",
+   "loc": 102,
+   "imports": [],
+   "declares": [
+    "generate_ring",
+    "hashring_methods",
+    "new"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/helpers.lua",
+   "lang": "lua",
+   "loc": 102,
+   "imports": [],
+   "declares": [
+    "event_handler_hook",
+    "events",
+    "events.fire_event",
+    "get_upvalue",
+    "log_events",
+    "log_host_events",
+    "revert_log_events",
+    "revert_log_host_events",
+    "show_events"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/hex.lua",
+   "lang": "lua",
+   "loc": 30,
+   "imports": [],
+   "declares": [
+    "from",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/hmac.lua",
+   "lang": "lua",
+   "loc": 22,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util/http.lua",
+   "lang": "lua",
+   "loc": 110,
+   "imports": [],
+   "declares": [
+    "_formencodepart",
+    "contains_token",
+    "formdecode",
+    "formencode",
+    "normalize_path",
+    "parse_forwarded",
+    "urldecode",
+    "urlencode"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/human/io.lua",
+   "lang": "lua",
+   "loc": 277,
+   "imports": [],
+   "declares": [
+    "calculate_column_widths",
+    "ellipsis",
+    "getchar",
+    "getline",
+    "getpass",
+    "new_table",
+    "padleft",
+    "padright",
+    "parse_duration",
+    "parse_duration_lax",
+    "printf",
+    "read_password",
+    "show_prompt",
+    "show_yesno",
+    "simple_version_compare",
+    "term_width",
+    "utf8_cut"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/human/units.lua",
+   "lang": "lua",
+   "loc": 72,
+   "imports": [],
+   "declares": [
+    "adjusted_unit",
+    "format"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/id.lua",
+   "lang": "lua",
+   "loc": 40,
+   "imports": [],
+   "declares": [
+    "b64url_random"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/import.lua",
+   "lang": "lua",
+   "loc": 23,
+   "imports": [],
+   "declares": [
+    "_G",
+    "_G.import"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/indexedbheap.lua",
+   "lang": "lua",
+   "loc": 157,
+   "imports": [],
+   "declares": [
+    "_heap_insert",
+    "_heap_pop",
+    "_percolate_down",
+    "_percolate_up",
+    "indexed_heap"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/interpolation.lua",
+   "lang": "lua",
+   "loc": 88,
+   "imports": [],
+   "declares": [
+    "and",
+    "expected",
+    "new_render",
+    "render",
+    "takes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/ip.lua",
+   "lang": "lua",
+   "loc": 250,
+   "imports": [],
+   "declares": [
+    "commonPrefixLength",
+    "ip_methods",
+    "ip_methods.packed_full",
+    "is_ip",
+    "label",
+    "match",
+    "new_ip",
+    "parse_cidr",
+    "precedence",
+    "truncate",
+    "v4scope",
+    "v6scope"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/iterators.lua",
+   "lang": "lua",
+   "loc": 247,
+   "imports": [],
+   "declares": [
+    "_join_iter",
+    "_keys_it",
+    "_range_iter",
+    "_ripairs_iter",
+    "filter",
+    "it",
+    "it.count",
+    "it.filter",
+    "it.head",
+    "it.join",
+    "it.keys",
+    "it.range",
+    "it.reverse",
+    "it.ripairs",
+    "it.select",
+    "it.skip",
+    "it.sorted_pairs",
+    "it.tail",
+    "it.to_array",
+    "it.to_table",
+    "it.unique",
+    "it.values",
+    "join_methods"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/jid.lua",
+   "lang": "lua",
+   "loc": 138,
+   "imports": [],
+   "declares": [
+    "bare",
+    "compare",
+    "escape",
+    "host",
+    "join",
+    "node",
+    "prep",
+    "prepped_split",
+    "resource",
+    "split",
+    "unescape",
+    "valid_ip"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/json.lua",
+   "lang": "lua",
+   "loc": 367,
+   "imports": [],
+   "declares": [
+    "_fixobject",
+    "_readarray",
+    "_readfalse",
+    "_readnull",
+    "_readnumber",
+    "_readobject",
+    "_readstring",
+    "_readtrue",
+    "_readvalue",
+    "_skip_whitespace",
+    "_unescape_func",
+    "_unescape_surrogate_func",
+    "arraysave",
+    "codepoint_to_utf8",
+    "eof",
+    "module",
+    "module.decode",
+    "module.encode",
+    "module.encode_array",
+    "module.encode_ordered",
+    "module.test",
+    "simplesave",
+    "stringsave",
+    "tablesave"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/jsonpointer.lua",
+   "lang": "lua",
+   "loc": 41,
+   "imports": [],
+   "declares": [
+    "resolve_json_pointer",
+    "unescape_token"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/jsonschema.lua",
+   "lang": "lua",
+   "loc": 366,
+   "imports": [
+    "prosody.util.encodings",
+    "prosody.util.json",
+    "prosody.util.jsonpointer",
+    "prosody.util.mathcompat"
+   ],
+   "declares": [
+    "mkerr",
+    "simple_validate",
+    "validate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/jwt.lua",
+   "lang": "lua",
+   "loc": 219,
+   "imports": [],
+   "declares": [
+    "b64url",
+    "decode_ecdsa_sig",
+    "decode_jwt",
+    "decode_raw_payload",
+    "encode_ecdsa_sig",
+    "init",
+    "load_key",
+    "new_crypto_algorithm",
+    "new_ecdsa_algorithm",
+    "new_hmac_algorithm",
+    "new_rsa_algorithm",
+    "new_signer",
+    "new_static_header",
+    "new_verifier",
+    "sign",
+    "unb64url",
+    "verify"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/logger.lua",
+   "lang": "lua",
+   "loc": 106,
+   "imports": [],
+   "declares": [
+    "add_level_sink",
+    "add_simple_sink",
+    "init",
+    "make_logger",
+    "remove_sink",
+    "reset",
+    "sink_function"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/mathcompat.lua",
+   "lang": "lua",
+   "loc": 13,
+   "imports": [],
+   "declares": [
+    "math_type"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/mercurial.lua",
+   "lang": "lua",
+   "loc": 34,
+   "imports": [],
+   "declares": [
+    "hg",
+    "hg.check_id"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/multitable.lua",
+   "lang": "lua",
+   "loc": 182,
+   "imports": [],
+   "declares": [
+    "add",
+    "get",
+    "it",
+    "iter",
+    "new",
+    "r",
+    "remove",
+    "s",
+    "search",
+    "search_add",
+    "set"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/openmetrics.lua",
+   "lang": "lua",
+   "loc": 391,
+   "imports": [],
+   "declares": [
+    "compose_name",
+    "equal_metric_family",
+    "escape",
+    "escape_name",
+    "histogram_metric_ctor",
+    "metric_family_mt",
+    "metric_registry_mt",
+    "new_metric_family",
+    "new_metric_proxy",
+    "new_metric_registry",
+    "render_histogram_le",
+    "repr_help",
+    "repr_label",
+    "repr_labels",
+    "repr_sample",
+    "repr_type",
+    "repr_unit",
+    "timed"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/openssl.lua",
+   "lang": "lua",
+   "loc": 175,
+   "imports": [],
+   "declares": [
+    "config",
+    "config.new",
+    "ia5string",
+    "serialize",
+    "shell_escape",
+    "ssl_config",
+    "utf8string"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/paseto.lua",
+   "lang": "lua",
+   "loc": 218,
+   "imports": [],
+   "declares": [
+    "b64url",
+    "le64",
+    "pae",
+    "unb64url",
+    "v3_local",
+    "v3_local.decrypt",
+    "v3_local.encrypt",
+    "v3_local.init",
+    "v3_local.new_key",
+    "v3_local.new_signer",
+    "v3_local.new_verifier",
+    "v3_local_derive_keys",
+    "v4_public",
+    "v4_public.init",
+    "v4_public.new_keypair",
+    "v4_public.new_signer",
+    "v4_public.new_verifier",
+    "v4_public.sign",
+    "v4_public.verify"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/paths.lua",
+   "lang": "lua",
+   "loc": 70,
+   "imports": [],
+   "declares": [
+    "path_util",
+    "path_util.complement_lua_path",
+    "path_util.glob_to_pattern",
+    "path_util.join",
+    "path_util.resolve_relative_path",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/pluginloader.lua",
+   "lang": "lua",
+   "loc": 115,
+   "imports": [],
+   "declares": [
+    "bind",
+    "init",
+    "pluginloader_methods"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/presence.lua",
+   "lang": "lua",
+   "loc": 37,
+   "imports": [],
+   "declares": [
+    "recalc_resource_map",
+    "select_top_resources"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/promise.lua",
+   "lang": "lua",
+   "loc": 208,
+   "imports": [],
+   "declares": [
+    "_on_catch_finally",
+    "_on_finally",
+    "_reject",
+    "_resolve",
+    "all",
+    "all_settled",
+    "is_promise",
+    "join",
+    "new",
+    "new_resolve_functions",
+    "next_fulfilled",
+    "next_pending",
+    "next_rejected",
+    "promise_methods",
+    "promise_mt",
+    "promise_settle",
+    "race",
+    "reject",
+    "resolve",
+    "try",
+    "wrap_handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/prosodyctl/cert.lua",
+   "lang": "lua",
+   "loc": 318,
+   "imports": [],
+   "declares": [
+    "cert",
+    "cert_commands",
+    "cert_commands.config",
+    "cert_commands.generate",
+    "cert_commands.import",
+    "cert_commands.key",
+    "cert_commands.request",
+    "copy",
+    "sh_esc",
+    "use_existing"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/prosodyctl/check.lua",
+   "lang": "lua",
+   "loc": 1902,
+   "imports": [],
+   "declares": [
+    "api",
+    "check",
+    "check_address",
+    "check_api",
+    "check_component",
+    "check_connectivity",
+    "check_module",
+    "check_ojn",
+    "check_probe",
+    "check_record",
+    "check_srv",
+    "check_turn_service",
+    "checks",
+    "checks.certs",
+    "checks.config",
+    "checks.connectivity",
+    "checks.disabled",
+    "checks.dns",
+    "checks.features",
+    "checks.turn",
+    "contains_match",
+    "disabled_hosts",
+    "enabled_components",
+    "enabled_hosts",
+    "enabled_user_hosts",
+    "instead_use",
+    "is_component_host",
+    "is_user_host",
+    "is_valid_domain",
+    "print_feature_status",
+    "problem",
+    "receive_packet",
+    "skip_bare_jid_hosts",
+    "soft_check_for_modules",
+    "to",
+    "trim_dns_name",
+    "validate_module_list"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/prosodyctl/shell.lua",
+   "lang": "lua",
+   "loc": 185,
+   "imports": [],
+   "declares": [
+    "check",
+    "printbanner",
+    "read_line",
+    "repl",
+    "send_line",
+    "start"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/prosodyctl.lua",
+   "lang": "lua",
+   "loc": 275,
+   "imports": [],
+   "declares": [
+    "adduser",
+    "call_luarocks",
+    "deluser",
+    "getpid",
+    "in",
+    "isrunning",
+    "passwd",
+    "reload",
+    "show_module_configuration_help",
+    "show_usage",
+    "start",
+    "stop",
+    "user_exists"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/pubsub.lua",
+   "lang": "lua",
+   "loc": 1080,
+   "imports": [],
+   "declares": [
+    "check_preconditions",
+    "delete_node_in_store",
+    "flatten_subscriptions",
+    "from",
+    "load_node_from_store",
+    "local",
+    "new",
+    "save_node_to_store",
+    "service"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/queue.lua",
+   "lang": "lua",
+   "loc": 84,
+   "imports": [],
+   "declares": [
+    "new"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/random.lua",
+   "lang": "lua",
+   "loc": 35,
+   "imports": [],
+   "declares": [
+    "bytes"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/roles.lua",
+   "lang": "lua",
+   "loc": 123,
+   "imports": [],
+   "declares": [
+    "_new_may",
+    "is_role",
+    "new",
+    "role_methods",
+    "role_mt",
+    "role_mt.__pairs",
+    "role_mt.__tostring"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/rsm.lua",
+   "lang": "lua",
+   "loc": 112,
+   "imports": [],
+   "declares": [
+    "generate",
+    "get",
+    "inttostr",
+    "parse",
+    "xs_int",
+    "xs_string"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sasl/anonymous.lua",
+   "lang": "lua",
+   "loc": 47,
+   "imports": [],
+   "declares": [
+    "anonymous",
+    "init"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sasl/external.lua",
+   "lang": "lua",
+   "loc": 28,
+   "imports": [],
+   "declares": [
+    "external",
+    "init"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sasl/oauthbearer.lua",
+   "lang": "lua",
+   "loc": 84,
+   "imports": [],
+   "declares": [
+    "init",
+    "oauthbearer",
+    "parse_initial_client_response"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sasl/plain.lua",
+   "lang": "lua",
+   "loc": 93,
+   "imports": [],
+   "declares": [
+    "init",
+    "plain"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sasl/scram.lua",
+   "lang": "lua",
+   "loc": 254,
+   "imports": [],
+   "declares": [
+    "get_scram_hasher",
+    "hashprep",
+    "init",
+    "registerSCRAMMechanism",
+    "scram_gen",
+    "scram_hash",
+    "validate_username"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sasl.lua",
+   "lang": "lua",
+   "loc": 150,
+   "imports": [
+    "prosody.util.sasl.anonymous",
+    "prosody.util.sasl.external",
+    "prosody.util.sasl.oauthbearer",
+    "prosody.util.sasl.plain",
+    "prosody.util.sasl.scram"
+   ],
+   "declares": [
+    "method",
+    "new",
+    "registerMechanism",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/serialization.lua",
+   "lang": "lua",
+   "loc": 292,
+   "imports": [
+    "prosody.util.mathcompat"
+   ],
+   "declares": [
+    "deserialize",
+    "fatal_error",
+    "new",
+    "nonfatal_fallback",
+    "rawpairs",
+    "ser",
+    "serialize_string",
+    "serialize_table",
+    "types",
+    "types.boolean",
+    "types.number",
+    "types.string",
+    "types.table"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/session.lua",
+   "lang": "lua",
+   "loc": 74,
+   "imports": [],
+   "declares": [
+    "new_session",
+    "session",
+    "session.send",
+    "set_conn",
+    "set_id",
+    "set_logger",
+    "set_role",
+    "set_send"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/set.lua",
+   "lang": "lua",
+   "loc": 199,
+   "imports": [],
+   "declares": [
+    "difference",
+    "intersection",
+    "is_set",
+    "items_mt",
+    "items_mt.__call",
+    "new",
+    "set",
+    "set_mt",
+    "set_mt.__add",
+    "set_mt.__call",
+    "set_mt.__div",
+    "set_mt.__eq",
+    "set_mt.__sub",
+    "set_mt.__tostring",
+    "union",
+    "xor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/smqueue.lua",
+   "lang": "lua",
+   "loc": 94,
+   "imports": [
+    "prosody.util.queue"
+   ],
+   "declares": [
+    "freeze",
+    "lib",
+    "lib.new",
+    "smqueue"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sql.lua",
+   "lang": "lua",
+   "loc": 391,
+   "imports": [],
+   "declares": [
+    "Column",
+    "Index",
+    "Table",
+    "column_mt",
+    "create_engine",
+    "db2uri",
+    "debugquery",
+    "debugwrap",
+    "engine",
+    "handleerr",
+    "index_mt",
+    "is_column",
+    "is_index",
+    "is_query",
+    "is_table",
+    "table_mt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sqlite3.lua",
+   "lang": "lua",
+   "loc": 389,
+   "imports": [],
+   "declares": [
+    "Column",
+    "Index",
+    "Table",
+    "column_mt",
+    "create_engine",
+    "db2uri",
+    "debugquery",
+    "debugwrap",
+    "engine",
+    "index_mt",
+    "is_column",
+    "is_index",
+    "is_query",
+    "is_table",
+    "iterator",
+    "table_mt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/sslconfig.lua",
+   "lang": "lua",
+   "loc": 196,
+   "imports": [],
+   "declares": [
+    "apply",
+    "build",
+    "clone",
+    "final",
+    "finalisers",
+    "finalisers.ciphers",
+    "finalisers.dhparam",
+    "finalisers.key",
+    "finalisers.options",
+    "handlers",
+    "handlers.options",
+    "new",
+    "protocol"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/stanza.lua",
+   "lang": "lua",
+   "loc": 650,
+   "imports": [],
+   "declares": [
+    "_clone",
+    "_dostring",
+    "check_attr",
+    "check_name",
+    "check_text",
+    "clone",
+    "deserialize",
+    "error_reply",
+    "if",
+    "iq",
+    "is_stanza",
+    "message",
+    "new_stanza",
+    "presence",
+    "preserialize",
+    "pretty",
+    "reply",
+    "stanza_mt",
+    "stanza_mt.__tostring",
+    "stanza_mt.add_error",
+    "stanza_mt.get_error",
+    "stanza_mt.get_text",
+    "stanza_mt.indent",
+    "stanza_mt.pretty_print",
+    "stanza_mt.pretty_top_tag",
+    "stanza_mt.top_tag",
+    "valid_xml_cdata",
+    "xml_escape"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/startup.lua",
+   "lang": "lua",
+   "loc": 994,
+   "imports": [
+    "prosody.core.hostmanager",
+    "prosody.core.modulemanager",
+    "prosody.core.portmanager",
+    "prosody.core.rostermanager",
+    "prosody.core.sessionmanager",
+    "prosody.core.stanza_router",
+    "prosody.core.statsmanager",
+    "prosody.core.storagemanager",
+    "prosody.core.usermanager",
+    "prosody.util.array",
+    "prosody.util.datetime",
+    "prosody.util.error",
+    "prosody.util.helpers",
+    "prosody.util.import",
+    "prosody.util.iterators",
+    "prosody.util.jid",
+    "prosody.util.mathcompat",
+    "prosody.util.paths",
+    "prosody.util.stanza",
+    "prosody.util.timer",
+    "prosody.util.xmppstream"
+   ],
+   "declares": [
+    "check_posix",
+    "is",
+    "m_counts",
+    "m_times",
+    "mt",
+    "mt.__index",
+    "mt.__newindex",
+    "mt.__tostring",
+    "prosody",
+    "prosody.lock_globals",
+    "prosody.reload_config",
+    "prosody.reopen_logfiles",
+    "prosody.shutdown",
+    "prosody.unlock_globals",
+    "remove_log_sinks",
+    "remove_pidfile",
+    "require",
+    "startup",
+    "startup.add_global_prosody_functions",
+    "startup.chdir",
+    "startup.check_dependencies",
+    "startup.check_unwriteable",
+    "startup.check_user",
+    "startup.cleanup",
+    "startup.detect_installed",
+    "startup.detect_platform",
+    "startup.exit",
+    "startup.force_console_logging",
+    "startup.hook_posix_signals",
+    "startup.init_async",
+    "startup.init_data_store",
+    "startup.init_errors",
+    "startup.init_gc",
+    "startup.init_global_protection",
+    "startup.init_global_state",
+    "startup.init_http_client",
+    "startup.init_logging",
+    "startup.init_promise",
+    "startup.instrument",
+    "startup.load_libraries",
+    "startup.load_secondary_libraries",
+    "startup.log_greeting",
+    "startup.log_startup_warnings",
+    "startup.make_dummy_hosts",
+    "startup.make_host",
+    "startup.notification_socket",
+    "startup.notify_started",
+    "startup.parse_args",
+    "startup.posix_daemonize",
+    "startup.prepare_to_start",
+    "startup.prosody",
+    "startup.prosodyctl",
+    "startup.read_config",
+    "startup.read_version",
+    "startup.sandbox_require",
+    "startup.sanity_check",
+    "startup.set_function_metatable",
+    "startup.set_umask",
+    "startup.setup_datadir",
+    "startup.setup_plugin_install_path",
+    "startup.setup_plugindir",
+    "startup.shutdown",
+    "startup.switch_user",
+    "startup.write_pidfile",
+    "test_writeable"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/statistics.lua",
+   "lang": "lua",
+   "loc": 191,
+   "imports": [],
+   "declares": [
+    "counter_metric_mt",
+    "gauge_metric_mt",
+    "histogram_metric_mt",
+    "new",
+    "new_counter_metric",
+    "new_gauge_metric",
+    "new_histogram_metric",
+    "new_summary_metric",
+    "summary_metric_mt"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/statsd.lua",
+   "lang": "lua",
+   "loc": 269,
+   "imports": [],
+   "declares": [
+    "build_metric_name",
+    "counter_metric_mt",
+    "counter_metric_mt.iter_samples",
+    "gauge_metric_mt",
+    "gauge_metric_mt.iter_samples",
+    "histogram_metric_mt",
+    "histogram_metric_mt.iter_samples",
+    "new",
+    "new_counter_metric",
+    "new_gauge_metric",
+    "new_histogram_metric",
+    "new_summary_metric",
+    "statsd_mt",
+    "summary_metric_mt",
+    "summary_metric_mt.iter_samples",
+    "summary_metric_mt.reset"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/template.lua",
+   "lang": "lua",
+   "loc": 98,
+   "imports": [],
+   "declares": [
+    "create_attr_string",
+    "create_clone_string",
+    "create_cloner",
+    "create_string_string",
+    "create_template",
+    "trim_xml"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/termcolours.lua",
+   "lang": "lua",
+   "loc": 125,
+   "imports": [],
+   "declares": [
+    "ansi2css",
+    "color",
+    "getstring",
+    "getstyle",
+    "gray",
+    "hex2rgb",
+    "setstyle",
+    "tohtml"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/throttle.lua",
+   "lang": "lua",
+   "loc": 48,
+   "imports": [],
+   "declares": [
+    "create",
+    "throttle"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/timer.lua",
+   "lang": "lua",
+   "loc": 125,
+   "imports": [],
+   "declares": [
+    "_on_timer",
+    "_traceback_handler",
+    "add_task",
+    "reschedule",
+    "stop"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/tlsref.lua",
+   "lang": "lua",
+   "loc": 232,
+   "imports": [],
+   "declares": [
+    "get_default_profile_name",
+    "get_default_version",
+    "get_latest_version",
+    "get_profile",
+    "get_valid_profile_names",
+    "get_valid_versions",
+    "sort_profile_by_pref"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/uuid.lua",
+   "lang": "lua",
+   "loc": 45,
+   "imports": [],
+   "declares": [
+    "generate",
+    "generate_v7",
+    "get_nibbles",
+    "get_twobits"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/watchdog.lua",
+   "lang": "lua",
+   "loc": 44,
+   "imports": [],
+   "declares": [
+    "new",
+    "watchdog_methods"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/x509.lua",
+   "lang": "lua",
+   "loc": 293,
+   "imports": [],
+   "declares": [
+    "compare_dnsname",
+    "compare_ipaddress",
+    "compare_srvname",
+    "compare_xmppaddr",
+    "der2pem",
+    "follows",
+    "get_identities",
+    "pem2der",
+    "verify_identity"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/xml.lua",
+   "lang": "lua",
+   "loc": 97,
+   "imports": [],
+   "declares": [
+    "handler",
+    "restricted_handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/xmppstream.lua",
+   "lang": "lua",
+   "loc": 337,
+   "imports": [],
+   "declares": [
+    "dummy_cb",
+    "handle_progress",
+    "new",
+    "new_sax_handlers",
+    "reset",
+    "restricted_handler",
+    "session",
+    "session.open_stream",
+    "set_max_elements",
+    "set_session",
+    "xml_handlers"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util/xpcall.lua",
+   "lang": "lua",
+   "loc": 9,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util/xtemplate.lua",
+   "lang": "lua",
+   "loc": 91,
+   "imports": [
+    "prosody.util.stanza"
+   ],
+   "declares": [
+    "render"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util-src/compat.c",
+   "lang": "c",
+   "loc": 33,
+   "imports": [
+    "lauxlib.h",
+    "lua.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util-src/crand.c",
+   "lang": "c",
+   "loc": 147,
+   "imports": [
+    "bsd/stdlib.h",
+    "errno.h",
+    "lauxlib.h",
+    "lualib.h",
+    "openssl/rand.h",
+    "stdlib.h",
+    "string.h",
+    "sys/random.h",
+    "sys/syscall.h",
+    "unistd.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util-src/crypto.c",
+   "lang": "c",
+   "loc": 736,
+   "imports": [
+    "inttypes.h",
+    "lauxlib.h",
+    "lua.h",
+    "managed_pointer.h",
+    "openssl/crypto.h",
+    "openssl/ecdsa.h",
+    "openssl/err.h",
+    "openssl/evp.h",
+    "openssl/obj_mac.h",
+    "openssl/param_build.h",
+    "openssl/pem.h",
+    "openssl/rsa.h",
+    "stdlib.h",
+    "string.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util-src/encodings.c",
+   "lang": "c",
+   "loc": 671,
+   "imports": [
+    "idn-free.h",
+    "idna.h",
+    "lauxlib.h",
+    "limits.h",
+    "lua.h",
+    "stdlib.h",
+    "string.h",
+    "stringprep.h",
+    "unicode/uidna.h",
+    "unicode/uspoof.h",
+    "unicode/usprep.h",
+    "unicode/ustdio.h",
+    "unicode/ustring.h",
+    "unicode/utrace.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util-src/hashes.c",
+   "lang": "c",
+   "loc": 330,
+   "imports": [
+    "inttypes.h",
+    "lauxlib.h",
+    "lua.h",
+    "openssl/crypto.h",
+    "openssl/err.h",
+    "openssl/evp.h",
+    "openssl/hmac.h",
+    "openssl/kdf.h",
+    "openssl/md5.h",
+    "openssl/sha.h",
+    "stdlib.h",
+    "string.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util-src/managed_pointer.h",
+   "lang": "h",
+   "loc": 61,
+   "imports": [],
+   "declares": [
+    "exits",
+    "is",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util-src/net.c",
+   "lang": "c",
+   "loc": 207,
+   "imports": [
+    "arpa/inet.h",
+    "errno.h",
+    "ifaddrs.h",
+    "lauxlib.h",
+    "lua.h",
+    "net/if.h",
+    "netinet/in.h",
+    "stddef.h",
+    "string.h",
+    "sys/ioctl.h",
+    "sys/socket.h",
+    "sys/types.h"
+   ],
+   "declares": [
+    "ifaddrs",
+    "sockaddr_in",
+    "sockaddr_in6"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util-src/poll.c",
+   "lang": "c",
+   "loc": 652,
+   "imports": [
+    "errno.h",
+    "lauxlib.h",
+    "lualib.h",
+    "poll.h",
+    "string.h",
+    "sys/epoll.h",
+    "sys/select.h",
+    "unistd.h"
+   ],
+   "declares": [
+    "Lpoll_state",
+    "epoll_event",
+    "pollfd",
+    "timeval"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util-src/pposix.c",
+   "lang": "c",
+   "loc": 997,
+   "imports": [
+    "errno.h",
+    "fcntl.h",
+    "grp.h",
+    "lauxlib.h",
+    "libgen.h",
+    "linux/falloc.h",
+    "lua.h",
+    "lualib.h",
+    "malloc.h",
+    "math.h",
+    "pwd.h",
+    "stdlib.h",
+    "string.h",
+    "sys/resource.h",
+    "sys/stat.h",
+    "sys/types.h",
+    "sys/utsname.h",
+    "syslog.h",
+    "unistd.h"
+   ],
+   "declares": [
+    "group",
+    "is",
+    "mallinfo",
+    "mallinfo2",
+    "passwd",
+    "rlimit",
+    "utsname"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util-src/ringbuffer.c",
+   "lang": "c",
+   "loc": 359,
+   "imports": [
+    "lauxlib.h",
+    "lua.h",
+    "stdlib.h",
+    "string.h",
+    "unistd.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util-src/signal.c",
+   "lang": "c",
+   "loc": 573,
+   "imports": [
+    "lauxlib.h",
+    "lua.h",
+    "signal.h",
+    "stdlib.h",
+    "sys/signalfd.h",
+    "unistd.h"
+   ],
+   "declares": [
+    "_must_",
+    "lsignalfd",
+    "luaL_Reg",
+    "lua_signal",
+    "signalfd_siginfo",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util-src/strbitop.c",
+   "lang": "c",
+   "loc": 129,
+   "imports": [
+    "lauxlib.h",
+    "limits.h",
+    "lua.h",
+    "sys/param.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util-src/struct.c",
+   "lang": "c",
+   "loc": 420,
+   "imports": [
+    "ctype.h",
+    "lauxlib.h",
+    "limits.h",
+    "lua.h",
+    "stddef.h",
+    "string.h"
+   ],
+   "declares": [
+    "Header",
+    "cD",
+    "luaL_Reg"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util-src/table.c",
+   "lang": "c",
+   "loc": 77,
+   "imports": [
+    "lauxlib.h",
+    "lua.h",
+    "stdint.h"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "util-src/time.c",
+   "lang": "c",
+   "loc": 58,
+   "imports": [
+    "lauxlib.h",
+    "lua.h",
+    "time.h"
+   ],
+   "declares": [
+    "has",
+    "timespec"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "util-src/windows.c",
+   "lang": "c",
+   "loc": 112,
+   "imports": [
+    "lauxlib.h",
+    "lua.h",
+    "stdio.h",
+    "windns.h",
+    "windows.h"
+   ],
+   "declares": [],
+   "test_of": null
+  }
+ ]
+}

@@ -111,11 +111,20 @@ Every row maps to requirements in documents 03 and 04. The conformance matrix (d
 
 The wire protocols stay stock. On top, the Rust servers may add a simple REST/WS control API (join, leave, mute, lobby) for our own tooling. This is additive. Stock clients never need it. We do not gate milestones on it.
 
+## 8. Web targets: Expo and react-native-web
+
+Project requirement: the apps also run as web apps (Expo web, react-native-web).
+
+1. On web, `react-native-webrtc` is replaced by the browser WebRTC API through `react-native-webrtc-web-shim`. The stock Jitsi web app proves the same stack works in browsers.
+2. Browser clients support E2EE (insertable streams in a Worker). Native clients do not. The server is indifferent to this difference; feature detection happens at signaling (XEP-0115 caps).
+3. The Nitro modules of section 5 exist only on native. On web, their JS fallback implementations run instead. This is why R-cl-002 exists.
+4. Expo specifics: use a development build or config plugin for the native WebRTC dependency. Expo Go does not support it. Unverified against the current Expo SDK; verify at client-workstream start.
+
 ## Sources
 
 - `jitsi-meet:react-native-sdk/README.md`, `react-native-sdk/index.tsx`
 - `jitsi-meet:config.js`, `react/features/base/connection/`
 - `lib-jitsi-meet`: `JitsiConference.ts`, `modules/xmpp/xmpp.ts`, `modules/xmpp/moderator.js`, `modules/RTC/BridgeChannel.ts`, `doc/e2ee.md`
-- `react-native-webrtc` README (platforms, M155)
+- `react-native-webrtc` README (platforms, M155), `react-native-webrtc-web-shim`
 - `xmpp.js` README (React Native support)
 - Nitro Modules: `react-native-nitro-modules` documentation (Margelo)

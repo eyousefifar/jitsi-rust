@@ -1,0 +1,1321 @@
+{
+ "repo": "webrtc",
+ "commit": "f6b017b0b8f3ed3e47b920b563620800898cfaf0",
+ "generated": "2026-10-15T16:38:22+00:00",
+ "file_count": 114,
+ "total_loc": 43505,
+ "files": [
+  {
+   "path": "examples/bandwidth-estimation-from-disk/bandwidth-estimation-from-disk.rs",
+   "lang": "rs",
+   "loc": 543,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler",
+    "ReportingEstimator",
+    "behind",
+    "from",
+    "in",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/broadcast/broadcast.rs",
+   "lang": "rs",
+   "loc": 389,
+   "imports": [],
+   "declares": [
+    "BroadcastHandler",
+    "Cli",
+    "ViewerHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/common/mod.rs",
+   "lang": "rs",
+   "loc": 81,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/custom-runtime/custom-runtime.rs",
+   "lang": "rs",
+   "loc": 105,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/custom-runtime/my_runtime.rs",
+   "lang": "rs",
+   "loc": 350,
+   "imports": [],
+   "declares": [
+    "MyInterval",
+    "MyJoinHandle",
+    "MyRuntime",
+    "MyTcpListener",
+    "MyTcpStream",
+    "MyUdpSocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels/data-channels.rs",
+   "lang": "rs",
+   "loc": 241,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "TestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels-close/data-channels-close.rs",
+   "lang": "rs",
+   "loc": 258,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "TestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels-create/data-channels-create.rs",
+   "lang": "rs",
+   "loc": 239,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "TestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels-flow-control/data-channels-flow-control.rs",
+   "lang": "rs",
+   "loc": 397,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "RequesterHandler",
+    "ResponderHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels-flow-control-multi/data-channels-flow-control-multi.rs",
+   "lang": "rs",
+   "loc": 310,
+   "imports": [],
+   "declares": [
+    "GatherHandler",
+    "ResponderHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels-offer-answer/data-channels-answer.rs",
+   "lang": "rs",
+   "loc": 229,
+   "imports": [],
+   "declares": [
+    "AnswerHandler",
+    "Cli"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels-offer-answer/data-channels-offer.rs",
+   "lang": "rs",
+   "loc": 230,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "OfferHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels-simple/data-channels-simple.rs",
+   "lang": "rs",
+   "loc": 302,
+   "imports": [],
+   "declares": [
+    "AppState",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/data-channels-stress-bench/data-channels-stress-bench.rs",
+   "lang": "rs",
+   "loc": 410,
+   "imports": [],
+   "declares": [
+    "GatherHandler",
+    "ResponderHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/ice-restart/ice-restart.rs",
+   "lang": "rs",
+   "loc": 291,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "IceRestartHandler",
+    "Shared"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/ice-tcp/ice-tcp.rs",
+   "lang": "rs",
+   "loc": 313,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "IceTcpHandler",
+    "Shared"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/ice-tcp-active-passive/ice-tcp-active-offer.rs",
+   "lang": "rs",
+   "loc": 280,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "OfferHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/ice-tcp-active-passive/ice-tcp-passive-answer.rs",
+   "lang": "rs",
+   "loc": 317,
+   "imports": [],
+   "declares": [
+    "AnswerHandler",
+    "Cli"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/insertable-streams/insertable-streams.rs",
+   "lang": "rs",
+   "loc": 326,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/mdns-query-and-gather/mdns-query-and-gather.rs",
+   "lang": "rs",
+   "loc": 257,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "MdnsHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/play-from-disk-fec/jsfiddle/demo.js",
+   "lang": "js",
+   "loc": 73,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/play-from-disk-fec/play-from-disk-fec.rs",
+   "lang": "rs",
+   "loc": 559,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "DropFilter",
+    "Handler",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/play-from-disk-h26x/play-from-disk-h26x.rs",
+   "lang": "rs",
+   "loc": 491,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/play-from-disk-playlist-control/play-from-disk-playlist-control.rs",
+   "lang": "rs",
+   "loc": 837,
+   "imports": [],
+   "declares": [
+    "AppState",
+    "BufferedPage",
+    "Cli",
+    "OggTrack",
+    "SessionHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/play-from-disk-playlist-control/web/app.js",
+   "lang": "js",
+   "loc": 197,
+   "imports": [],
+   "declares": [
+    "handleMessage",
+    "prettyDuration",
+    "renderNowPlaying",
+    "renderPlaylist",
+    "sendCommand",
+    "sendNext",
+    "sendPrev",
+    "sendRawCommand",
+    "startSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/play-from-disk-renegotiation/play-from-disk-renegotiation.rs",
+   "lang": "rs",
+   "loc": 552,
+   "imports": [],
+   "declares": [
+    "AppState",
+    "Cli",
+    "TestHandler",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/play-from-disk-vpx/play-from-disk-vpx.rs",
+   "lang": "rs",
+   "loc": 483,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/reflect/reflect.rs",
+   "lang": "rs",
+   "loc": 357,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "TestHandler",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/rtcp-processing/jsfiddle/demo.js",
+   "lang": "js",
+   "loc": 65,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/rtcp-processing/rtcp-processing.rs",
+   "lang": "rs",
+   "loc": 439,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler",
+    "RtcpForwarderBuilder",
+    "RtcpForwarderInterceptor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/rtp-forwarder/rtp-forwarder.rs",
+   "lang": "rs",
+   "loc": 324,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/rtp-to-webrtc/rtp-to-webrtc.rs",
+   "lang": "rs",
+   "loc": 280,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/save-to-disk-av1/save-to-disk-av1.rs",
+   "lang": "rs",
+   "loc": 321,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/save-to-disk-fec/save-to-disk-fec.rs",
+   "lang": "rs",
+   "loc": 487,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler",
+    "RecoveryCounter",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/save-to-disk-h26x/save-to-disk-h26x.rs",
+   "lang": "rs",
+   "loc": 386,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/save-to-disk-vpx/save-to-disk-vpx.rs",
+   "lang": "rs",
+   "loc": 389,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/simulcast/simulcast.rs",
+   "lang": "rs",
+   "loc": 362,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/simulcast_add_transceiver_from_kind/simulcast_add_transceiver_from_kind.rs",
+   "lang": "rs",
+   "loc": 360,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/stats/stats.rs",
+   "lang": "rs",
+   "loc": 260,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "TestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/swap-tracks/swap-tracks.rs",
+   "lang": "rs",
+   "loc": 426,
+   "imports": [],
+   "declares": [
+    "Cli",
+    "OutputState",
+    "Shared",
+    "SwapTracksHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/trickle-ice/trickle-ice.rs",
+   "lang": "rs",
+   "loc": 132,
+   "imports": [],
+   "declares": [
+    "Cli"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/trickle-ice-host/trickle-ice-host.rs",
+   "lang": "rs",
+   "loc": 49,
+   "imports": [],
+   "declares": [
+    "Cli"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/trickle-ice-relay/trickle-ice-relay.rs",
+   "lang": "rs",
+   "loc": 66,
+   "imports": [],
+   "declares": [
+    "Cli"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/trickle-ice-srflx/trickle-ice-srflx.rs",
+   "lang": "rs",
+   "loc": 52,
+   "imports": [],
+   "declares": [
+    "Cli"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/trickle_ice_common/mod.rs",
+   "lang": "rs",
+   "loc": 664,
+   "imports": [],
+   "declares": [
+    "TrickleCli",
+    "TrickleExampleConfig",
+    "TrickleHandler",
+    "createPeerConnection",
+    "setupDataChannel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/data_channel/mod.rs",
+   "lang": "rs",
+   "loc": 785,
+   "imports": [],
+   "declares": [
+    "DataChannelImpl",
+    "DefaultDataChannel"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/lib.rs",
+   "lang": "rs",
+   "loc": 142,
+   "imports": [],
+   "declares": [
+    "MyHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media_stream/mod.rs",
+   "lang": "rs",
+   "loc": 77,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/media_stream/track_local/mod.rs",
+   "lang": "rs",
+   "loc": 123,
+   "imports": [],
+   "declares": [
+    "TrackLocalContext",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media_stream/track_local/static_rtp.rs",
+   "lang": "rs",
+   "loc": 290,
+   "imports": [],
+   "declares": [
+    "TrackLocalStaticRTP"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media_stream/track_local/static_sample.rs",
+   "lang": "rs",
+   "loc": 361,
+   "imports": [],
+   "declares": [
+    "SampleWriter",
+    "TrackLocalStaticSample"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media_stream/track_remote/mod.rs",
+   "lang": "rs",
+   "loc": 94,
+   "imports": [],
+   "declares": [
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/media_stream/track_remote/static_rtp.rs",
+   "lang": "rs",
+   "loc": 153,
+   "imports": [],
+   "declares": [
+    "TrackRemoteStaticRTP"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/peer_connection/driver.rs",
+   "lang": "rs",
+   "loc": 2541,
+   "imports": [],
+   "declares": [
+    "BindAddr",
+    "DriverTask",
+    "PeerConnectionDriver",
+    "Restore",
+    "being",
+    "disappeared",
+    "explicitly",
+    "in",
+    "is",
+    "of",
+    "on",
+    "that",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/peer_connection/mod.rs",
+   "lang": "rs",
+   "loc": 2053,
+   "imports": [],
+   "declares": [
+    "DummyHandler",
+    "MyHandler",
+    "Peer",
+    "PeerConnectionBuilder",
+    "PeerConnectionImpl",
+    "PeerConnectionRef",
+    "StateRecorder",
+    "address",
+    "exists",
+    "of",
+    "safe"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/peer_connection/transport/mod.rs",
+   "lang": "rs",
+   "loc": 536,
+   "imports": [],
+   "declares": [
+    "DtlsTransportImpl",
+    "IceTransportImpl",
+    "SctpTransportImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/peer_connection/transport/stun_gatherer.rs",
+   "lang": "rs",
+   "loc": 856,
+   "imports": [],
+   "declares": [
+    "RTCStunGatherer",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/peer_connection/transport/tcp_transport.rs",
+   "lang": "rs",
+   "loc": 313,
+   "imports": [],
+   "declares": [
+    "RTCTcpTransport"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/peer_connection/transport/turn_relayer.rs",
+   "lang": "rs",
+   "loc": 1105,
+   "imports": [],
+   "declares": [
+    "ManagedTurnClient",
+    "PendingPermission",
+    "RTCTurnRelayer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp_transceiver/mod.rs",
+   "lang": "rs",
+   "loc": 584,
+   "imports": [],
+   "declares": [
+    "FailingSender",
+    "RtpTransceiverImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp_transceiver/rtp_receiver.rs",
+   "lang": "rs",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "RtpReceiverImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/rtp_transceiver/rtp_sender.rs",
+   "lang": "rs",
+   "loc": 150,
+   "imports": [],
+   "declares": [
+    "RtpSenderImpl"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/runtime/mock.rs",
+   "lang": "rs",
+   "loc": 724,
+   "imports": [],
+   "declares": [
+    "ClockState",
+    "Inbox",
+    "MockInterval",
+    "MockJoinHandle",
+    "MockRuntime",
+    "MockUDPNetwork",
+    "MockUdpSocket",
+    "Sleep",
+    "Timer",
+    "VirtualClock"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/runtime/mod.rs",
+   "lang": "rs",
+   "loc": 645,
+   "imports": [],
+   "declares": [
+    "Elapsed",
+    "FakeUdp",
+    "then"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/runtime/primitives.rs",
+   "lang": "rs",
+   "loc": 553,
+   "imports": [],
+   "declares": [
+    "BroadcastReceiver",
+    "BroadcastSendError",
+    "BroadcastSender",
+    "Mutex",
+    "Notify",
+    "Receiver",
+    "SendError",
+    "Sender",
+    "literal"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/runtime/smol.rs",
+   "lang": "rs",
+   "loc": 452,
+   "imports": [],
+   "declares": [
+    "ReactorPool",
+    "SmolInterval",
+    "SmolJoinHandle",
+    "SmolRuntime",
+    "TcpListener",
+    "TcpStream",
+    "UdpSocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/runtime/tokio.rs",
+   "lang": "rs",
+   "loc": 426,
+   "imports": [],
+   "declares": [
+    "ReactorPool",
+    "TcpListener",
+    "TcpStream",
+    "TokioInterval",
+    "TokioJoinHandle",
+    "TokioRuntime",
+    "UdpSocket"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/bind_failures_skip_addresses.rs",
+   "lang": "rs",
+   "loc": 137,
+   "imports": [],
+   "declares": [
+    "Handler",
+    "anywhere",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/close_ends_event_streams.rs",
+   "lang": "rs",
+   "loc": 151,
+   "imports": [],
+   "declares": [
+    "NoopHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/close_releases_connection_with_transceivers.rs",
+   "lang": "rs",
+   "loc": 112,
+   "imports": [],
+   "declares": [
+    "NoopHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/codec_negotiation.rs",
+   "lang": "rs",
+   "loc": 581,
+   "imports": [],
+   "declares": [
+    "TestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/common/mod.rs",
+   "lang": "rs",
+   "loc": 80,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/configuration_test.rs",
+   "lang": "rs",
+   "loc": 579,
+   "imports": [],
+   "declares": [
+    "ConfigTestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/crypto_provider_features.rs",
+   "lang": "rs",
+   "loc": 75,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "tests/crypto_provider_integration.rs",
+   "lang": "rs",
+   "loc": 382,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "CountingProvider",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/custom_runtime_interop.rs",
+   "lang": "rs",
+   "loc": 312,
+   "imports": [],
+   "declares": [
+    "Handler",
+    "Peer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_close_wakes_send.rs",
+   "lang": "rs",
+   "loc": 250,
+   "imports": [],
+   "declares": [
+    "GatherHandler",
+    "ReceiverHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_dropped_handle_does_not_stall.rs",
+   "lang": "rs",
+   "loc": 193,
+   "imports": [],
+   "declares": [
+    "Handler",
+    "Peer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_send_after_close.rs",
+   "lang": "rs",
+   "loc": 259,
+   "imports": [],
+   "declares": [
+    "GatherHandler",
+    "ReceiverHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_send_backpressure.rs",
+   "lang": "rs",
+   "loc": 333,
+   "imports": [],
+   "declares": [
+    "GatherHandler",
+    "ReceiverHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_send_blocking.rs",
+   "lang": "rs",
+   "loc": 268,
+   "imports": [],
+   "declares": [
+    "GatherHandler",
+    "ReceiverHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_send_unbounded.rs",
+   "lang": "rs",
+   "loc": 243,
+   "imports": [],
+   "declares": [
+    "GatherHandler",
+    "ReceiverHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_slow_consumer.rs",
+   "lang": "rs",
+   "loc": 571,
+   "imports": [],
+   "declares": [
+    "ConnectionWatch",
+    "Received",
+    "SenderHandler",
+    "SlowReceiverHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_stall_does_not_block_media.rs",
+   "lang": "rs",
+   "loc": 316,
+   "imports": [],
+   "declares": [
+    "MixedReceiverHandler",
+    "SenderHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channel_survives_send_failure.rs",
+   "lang": "rs",
+   "loc": 320,
+   "imports": [],
+   "declares": [
+    "FailingSendRuntime",
+    "FailingSendSocket",
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channels_close_by_rtc_interop.rs",
+   "lang": "rs",
+   "loc": 359,
+   "imports": [],
+   "declares": [
+    "WebrtcHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channels_close_by_webrtc_interop.rs",
+   "lang": "rs",
+   "loc": 342,
+   "imports": [],
+   "declares": [
+    "WebrtcHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channels_create_interop.rs",
+   "lang": "rs",
+   "loc": 370,
+   "imports": [],
+   "declares": [
+    "WebrtcHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/data_channels_interop.rs",
+   "lang": "rs",
+   "loc": 346,
+   "imports": [],
+   "declares": [
+    "WebrtcHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/dedicated_reactor_data_channel.rs",
+   "lang": "rs",
+   "loc": 219,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/dedicated_reactor_drop.rs",
+   "lang": "rs",
+   "loc": 163,
+   "imports": [],
+   "declares": [
+    "NoopHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/flexfec03_encoder_decoder.rs",
+   "lang": "rs",
+   "loc": 562,
+   "imports": [],
+   "declares": [
+    "DropFilter",
+    "Handler",
+    "RecoveryRecorder"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/ice_restart_by_rtc_interop.rs",
+   "lang": "rs",
+   "loc": 617,
+   "imports": [],
+   "declares": [
+    "WebrtcHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/ice_restart_by_webrtc_interop.rs",
+   "lang": "rs",
+   "loc": 689,
+   "imports": [],
+   "declares": [
+    "WebrtcHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/ice_restart_rebinds_sockets.rs",
+   "lang": "rs",
+   "loc": 813,
+   "imports": [],
+   "declares": [
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/ice_test.rs",
+   "lang": "rs",
+   "loc": 838,
+   "imports": [],
+   "declares": [
+    "CandidateTypeTracker",
+    "IceGatheringHandler",
+    "IceTestHandler",
+    "TestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/mdns_query_and_gather_webrtc2webrtc.rs",
+   "lang": "rs",
+   "loc": 216,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/media_only_negotiation_no_sctp.rs",
+   "lang": "rs",
+   "loc": 288,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/media_rejection.rs",
+   "lang": "rs",
+   "loc": 203,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/offer_answer_webrtc2webrtc.rs",
+   "lang": "rs",
+   "loc": 265,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/on_data_channel_only_for_remote.rs",
+   "lang": "rs",
+   "loc": 263,
+   "imports": [],
+   "declares": [
+    "Handler",
+    "Peer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/on_track_codings_ready.rs",
+   "lang": "rs",
+   "loc": 301,
+   "imports": [],
+   "declares": [
+    "TrackObservation",
+    "WebrtcHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/peer_connection_test.rs",
+   "lang": "rs",
+   "loc": 156,
+   "imports": [],
+   "declares": [
+    "TestHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/play_save_disk.rs",
+   "lang": "rs",
+   "loc": 387,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/remote_certificate_fingerprint.rs",
+   "lang": "rs",
+   "loc": 213,
+   "imports": [],
+   "declares": [
+    "Handler",
+    "Peer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/renegotiation.rs",
+   "lang": "rs",
+   "loc": 194,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/rtcp_processing_webrtc2webrtc.rs",
+   "lang": "rs",
+   "loc": 536,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "DeliverAllRtcp",
+    "OffererHandler",
+    "RtcpForwarderBuilder",
+    "RtcpForwarderInterceptor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/sctp_receive_buffer.rs",
+   "lang": "rs",
+   "loc": 182,
+   "imports": [],
+   "declares": [
+    "ReceiverHandler",
+    "SenderHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/simulcast_rtc_to_webrtc_interop.rs",
+   "lang": "rs",
+   "loc": 507,
+   "imports": [],
+   "declares": [
+    "WebrtcHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/statistics.rs",
+   "lang": "rs",
+   "loc": 227,
+   "imports": [],
+   "declares": [
+    "AnswererHandler",
+    "OffererHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/transport_objects.rs",
+   "lang": "rs",
+   "loc": 493,
+   "imports": [],
+   "declares": [
+    "Handler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/turn_credential_rotation.rs",
+   "lang": "rs",
+   "loc": 333,
+   "imports": [],
+   "declares": [
+    "Tracker",
+    "WireCounts"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/turn_release_on_close.rs",
+   "lang": "rs",
+   "loc": 426,
+   "imports": [],
+   "declares": [
+    "Counts",
+    "Handler",
+    "StallingHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "tests/wildcard_bind_expands_interfaces.rs",
+   "lang": "rs",
+   "loc": 256,
+   "imports": [],
+   "declares": [
+    "Handler",
+    "at",
+    "away",
+    "on",
+    "that"
+   ],
+   "test_of": null
+  }
+ ]
+}

@@ -1,0 +1,1861 @@
+{
+ "repo": "react-native-webrtc",
+ "commit": "580735e4020c1d1edbe62bcacdadae6feed163b6",
+ "generated": "2026-10-15T16:38:19+00:00",
+ "file_count": 128,
+ "total_loc": 10168,
+ "files": [
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/AbstractVideoCaptureController.java",
+   "lang": "java",
+   "loc": 115,
+   "imports": [
+    "android.util.Log",
+    "androidx.annotation.Nullable",
+    "androidx.core.util.Consumer",
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.bridge.WritableMap",
+    "org.webrtc.VideoCapturer"
+   ],
+   "declares": [
+    "AbstractVideoCaptureController",
+    "CapturerEventsListener"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/CameraCaptureController.java",
+   "lang": "java",
+   "loc": 333,
+   "imports": [
+    "android.content.Context",
+    "android.hardware.camera2.CameraManager",
+    "android.util.Log",
+    "android.util.Pair",
+    "androidx.annotation.Nullable",
+    "androidx.core.util.Consumer",
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.bridge.WritableMap",
+    "java.util.ArrayList",
+    "java.util.List",
+    "java.util.Objects",
+    "org.webrtc.Camera1Capturer",
+    "org.webrtc.Camera1Helper",
+    "org.webrtc.Camera2Capturer",
+    "org.webrtc.Camera2Helper",
+    "org.webrtc.CameraEnumerator",
+    "org.webrtc.CameraVideoCapturer",
+    "org.webrtc.Size",
+    "org.webrtc.VideoCapturer"
+   ],
+   "declares": [
+    "CameraCaptureController",
+    "CreateCapturerResult"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/CameraEventsHandler.java",
+   "lang": "java",
+   "loc": 49,
+   "imports": [
+    "android.util.Log",
+    "org.webrtc.CameraVideoCapturer"
+   ],
+   "declares": [
+    "CameraEventsHandler"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/DataChannelWrapper.java",
+   "lang": "java",
+   "loc": 99,
+   "imports": [
+    "android.util.Base64",
+    "androidx.annotation.Nullable",
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.WritableMap",
+    "java.nio.charset.StandardCharsets",
+    "org.webrtc.DataChannel"
+   ],
+   "declares": [
+    "DataChannelWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/DisplayUtils.java",
+   "lang": "java",
+   "loc": 16,
+   "imports": [
+    "android.app.Activity",
+    "android.content.Context",
+    "android.util.DisplayMetrics",
+    "android.view.WindowManager"
+   ],
+   "declares": [
+    "DisplayUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/EglUtils.java",
+   "lang": "java",
+   "loc": 66,
+   "imports": [
+    "android.os.Build.VERSION",
+    "android.util.Log",
+    "org.webrtc.EglBase"
+   ],
+   "declares": [
+    "EglUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/GetUserMediaImpl.java",
+   "lang": "java",
+   "loc": 604,
+   "imports": [
+    "android.app.Activity",
+    "android.content.Context",
+    "android.content.Intent",
+    "android.media.projection.MediaProjectionConfig",
+    "android.media.projection.MediaProjectionManager",
+    "android.os.Build",
+    "android.util.DisplayMetrics",
+    "android.util.Log",
+    "androidx.core.util.Consumer",
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.BaseActivityEventListener",
+    "com.facebook.react.bridge.Callback",
+    "com.facebook.react.bridge.Promise",
+    "com.facebook.react.bridge.ReactApplicationContext",
+    "com.facebook.react.bridge.ReadableArray",
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.bridge.ReadableType",
+    "com.facebook.react.bridge.UiThreadUtil",
+    "com.facebook.react.bridge.WritableArray",
+    "com.facebook.react.bridge.WritableMap",
+    "com.oney.WebRTCModule.videoEffects.ProcessorProvider",
+    "com.oney.WebRTCModule.videoEffects.VideoEffectProcessor",
+    "com.oney.WebRTCModule.videoEffects.VideoFrameProcessor",
+    "java.util.ArrayList",
+    "java.util.HashMap",
+    "java.util.List",
+    "java.util.Map",
+    "java.util.Objects",
+    "java.util.UUID",
+    "java.util.concurrent.TimeUnit",
+    "java.util.stream.Collectors"
+   ],
+   "declares": [
+    "BiConsumer",
+    "GetUserMediaImpl",
+    "TrackPrivate",
+    "has"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/LibraryLoader.java",
+   "lang": "java",
+   "loc": 21,
+   "imports": [
+    "org.webrtc.Logging",
+    "org.webrtc.NativeLibraryLoader"
+   ],
+   "declares": [
+    "LibraryLoader"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/MediaProjectionNotification.java",
+   "lang": "java",
+   "loc": 70,
+   "imports": [
+    "android.app.Notification",
+    "android.app.NotificationChannel",
+    "android.app.NotificationManager",
+    "android.app.Service",
+    "android.content.Context",
+    "android.os.Build",
+    "android.util.Log",
+    "androidx.core.app.NotificationCompat"
+   ],
+   "declares": [
+    "MediaProjectionNotification",
+    "for"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/MediaProjectionService.java",
+   "lang": "java",
+   "loc": 103,
+   "imports": [
+    "android.app.Notification",
+    "android.app.Service",
+    "android.content.ComponentName",
+    "android.content.Context",
+    "android.content.Intent",
+    "android.content.pm.ServiceInfo",
+    "android.os.Build",
+    "android.os.IBinder",
+    "android.util.Log",
+    "java.util.Random",
+    "java.util.concurrent.CompletableFuture"
+   ],
+   "declares": [
+    "MediaProjectionService",
+    "implements"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/PeerConnectionObserver.java",
+   "lang": "java",
+   "loc": 571,
+   "imports": [
+    "android.util.Base64",
+    "android.util.Log",
+    "androidx.annotation.Nullable",
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.Promise",
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.bridge.WritableArray",
+    "com.facebook.react.bridge.WritableMap",
+    "java.nio.ByteBuffer",
+    "java.nio.charset.StandardCharsets",
+    "java.util.HashMap",
+    "java.util.Map",
+    "java.util.Objects",
+    "java.util.UUID",
+    "org.webrtc.DataChannel",
+    "org.webrtc.IceCandidate",
+    "org.webrtc.MediaStream",
+    "org.webrtc.MediaStreamTrack",
+    "org.webrtc.PeerConnection",
+    "org.webrtc.RTCStatsReport",
+    "org.webrtc.RtpReceiver",
+    "org.webrtc.RtpSender",
+    "org.webrtc.RtpTransceiver",
+    "org.webrtc.SessionDescription",
+    "org.webrtc.VideoTrack"
+   ],
+   "declares": [
+    "PeerConnectionObserver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/RTCVideoViewManager.java",
+   "lang": "java",
+   "loc": 98,
+   "imports": [
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.uimanager.SimpleViewManager",
+    "com.facebook.react.uimanager.ThemedReactContext",
+    "com.facebook.react.uimanager.annotations.ReactProp",
+    "com.facebook.react.uimanager.events.RCTEventEmitter",
+    "java.util.HashMap",
+    "java.util.Map"
+   ],
+   "declares": [
+    "RTCVideoViewManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/ReactBridgeUtil.java",
+   "lang": "java",
+   "loc": 36,
+   "imports": [
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.bridge.ReadableType"
+   ],
+   "declares": [
+    "ReactBridgeUtil"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/ScreenCaptureController.java",
+   "lang": "java",
+   "loc": 89,
+   "imports": [
+    "android.app.Activity",
+    "android.content.Context",
+    "android.content.Intent",
+    "android.media.projection.MediaProjection",
+    "android.util.DisplayMetrics",
+    "android.util.Log",
+    "android.view.OrientationEventListener",
+    "org.webrtc.ScreenCapturerAndroid",
+    "org.webrtc.VideoCapturer"
+   ],
+   "declares": [
+    "ScreenCaptureController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/SerializeUtils.java",
+   "lang": "java",
+   "loc": 350,
+   "imports": [
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.ReadableArray",
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.bridge.ReadableMapKeySetIterator",
+    "com.facebook.react.bridge.ReadableType",
+    "com.facebook.react.bridge.WritableArray",
+    "com.facebook.react.bridge.WritableMap",
+    "java.util.ArrayList",
+    "java.util.HashMap",
+    "java.util.List",
+    "java.util.Map",
+    "java.util.stream.Collectors"
+   ],
+   "declares": [
+    "SerializeUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/StringUtils.java",
+   "lang": "java",
+   "loc": 101,
+   "imports": [
+    "android.util.Log",
+    "java.util.Map",
+    "org.webrtc.PeerConnection",
+    "org.webrtc.RTCStats",
+    "org.webrtc.RTCStatsReport"
+   ],
+   "declares": [
+    "StringUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/ThreadUtils.java",
+   "lang": "java",
+   "loc": 49,
+   "imports": [
+    "java.util.concurrent.Callable",
+    "java.util.concurrent.ExecutorService",
+    "java.util.concurrent.Executors",
+    "java.util.concurrent.Future"
+   ],
+   "declares": [
+    "ThreadUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/TrackCapturerEventsEmitter.java",
+   "lang": "java",
+   "loc": 34,
+   "imports": [
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.WritableMap",
+    "org.webrtc.CapturerObserver",
+    "org.webrtc.VideoFrame"
+   ],
+   "declares": [
+    "TrackCapturerEventsEmitter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/VideoTrackAdapter.java",
+   "lang": "java",
+   "loc": 137,
+   "imports": [
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.WritableMap",
+    "java.util.concurrent.atomic.AtomicInteger",
+    "org.webrtc.VideoFrame",
+    "org.webrtc.VideoSink",
+    "org.webrtc.VideoTrack"
+   ],
+   "declares": [
+    "TrackMuteUnmuteImpl",
+    "VideoTrackAdapter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/WebRTCModule.java",
+   "lang": "java",
+   "loc": 1519,
+   "imports": [
+    "android.util.Log",
+    "android.util.Pair",
+    "android.util.SparseArray",
+    "androidx.annotation.NonNull",
+    "androidx.annotation.Nullable",
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.Callback",
+    "com.facebook.react.bridge.Promise",
+    "com.facebook.react.bridge.ReactApplicationContext",
+    "com.facebook.react.bridge.ReactContextBaseJavaModule",
+    "com.facebook.react.bridge.ReactMethod",
+    "com.facebook.react.bridge.ReadableArray",
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.bridge.ReadableMapKeySetIterator",
+    "com.facebook.react.bridge.ReadableType",
+    "com.facebook.react.bridge.WritableArray",
+    "com.facebook.react.bridge.WritableMap",
+    "com.facebook.react.module.annotations.ReactModule",
+    "com.facebook.react.modules.core.DeviceEventManagerModule",
+    "com.oney.WebRTCModule.webrtcutils.H264AndSoftwareVideoDecoderFactory",
+    "com.oney.WebRTCModule.webrtcutils.H264AndSoftwareVideoEncoderFactory",
+    "java.io.ByteArrayInputStream",
+    "java.nio.charset.StandardCharsets",
+    "java.security.MessageDigest",
+    "java.security.cert.CertificateFactory",
+    "java.security.cert.X509Certificate",
+    "java.util.ArrayList",
+    "java.util.HashMap",
+    "java.util.List",
+    "java.util.Map",
+    "java.util.Objects",
+    "java.util.concurrent.Callable",
+    "java.util.concurrent.ExecutionException",
+    "org.webrtc.audio.AudioDeviceModule",
+    "org.webrtc.audio.JavaAudioDeviceModule"
+   ],
+   "declares": [
+    "WebRTCModule",
+    "specifying"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/WebRTCModuleOptions.java",
+   "lang": "java",
+   "loc": 27,
+   "imports": [
+    "org.webrtc.Loggable",
+    "org.webrtc.Logging",
+    "org.webrtc.VideoDecoderFactory",
+    "org.webrtc.VideoEncoderFactory",
+    "org.webrtc.audio.AudioDeviceModule"
+   ],
+   "declares": [
+    "WebRTCModuleOptions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/WebRTCModulePackage.java",
+   "lang": "java",
+   "loc": 21,
+   "imports": [
+    "com.facebook.react.ReactPackage",
+    "com.facebook.react.bridge.NativeModule",
+    "com.facebook.react.bridge.ReactApplicationContext",
+    "com.facebook.react.uimanager.ViewManager",
+    "java.util.Arrays",
+    "java.util.List"
+   ],
+   "declares": [
+    "WebRTCModulePackage"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/WebRTCView.java",
+   "lang": "java",
+   "loc": 611,
+   "imports": [
+    "android.annotation.SuppressLint",
+    "android.content.Context",
+    "android.graphics.Color",
+    "android.graphics.Point",
+    "android.util.Log",
+    "android.view.View",
+    "android.view.ViewGroup",
+    "androidx.core.view.ViewCompat",
+    "com.facebook.react.bridge.Arguments",
+    "com.facebook.react.bridge.Callback",
+    "com.facebook.react.bridge.ReactContext",
+    "com.facebook.react.bridge.ReadableMap",
+    "com.facebook.react.bridge.WritableMap",
+    "com.facebook.react.uimanager.events.RCTEventEmitter",
+    "java.lang.reflect.InvocationTargetException",
+    "java.lang.reflect.Method",
+    "java.util.List",
+    "java.util.Objects",
+    "org.webrtc.EglBase",
+    "org.webrtc.Logging",
+    "org.webrtc.MediaStream",
+    "org.webrtc.RendererCommon",
+    "org.webrtc.RendererCommon.RendererEvents",
+    "org.webrtc.RendererCommon.ScalingType",
+    "org.webrtc.SurfaceViewRenderer",
+    "org.webrtc.VideoTrack"
+   ],
+   "declares": [
+    "WebRTCView"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/videoEffects/ProcessorProvider.java",
+   "lang": "java",
+   "loc": 38,
+   "imports": [
+    "java.util.HashMap",
+    "java.util.Map"
+   ],
+   "declares": [
+    "ProcessorProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/videoEffects/VideoEffectProcessor.java",
+   "lang": "java",
+   "loc": 59,
+   "imports": [
+    "java.util.List",
+    "org.webrtc.SurfaceTextureHelper",
+    "org.webrtc.VideoFrame",
+    "org.webrtc.VideoProcessor",
+    "org.webrtc.VideoSink"
+   ],
+   "declares": [
+    "VideoEffectProcessor",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/videoEffects/VideoFrameProcessor.java",
+   "lang": "java",
+   "loc": 19,
+   "imports": [
+    "org.webrtc.SurfaceTextureHelper",
+    "org.webrtc.VideoFrame"
+   ],
+   "declares": [
+    "VideoFrameProcessor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/videoEffects/VideoFrameProcessorFactoryInterface.java",
+   "lang": "java",
+   "loc": 12,
+   "imports": [],
+   "declares": [
+    "VideoFrameProcessorFactoryInterface"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/webrtcutils/H264AndSoftwareVideoDecoderFactory.java",
+   "lang": "java",
+   "loc": 73,
+   "imports": [
+    "androidx.annotation.Nullable",
+    "java.util.ArrayList",
+    "java.util.Arrays",
+    "java.util.List",
+    "org.webrtc.EglBase",
+    "org.webrtc.HardwareVideoDecoderFactory",
+    "org.webrtc.VideoCodecInfo",
+    "org.webrtc.VideoDecoder",
+    "org.webrtc.VideoDecoderFactory"
+   ],
+   "declares": [
+    "H264AndSoftwareVideoDecoderFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/webrtcutils/H264AndSoftwareVideoEncoderFactory.java",
+   "lang": "java",
+   "loc": 73,
+   "imports": [
+    "androidx.annotation.Nullable",
+    "java.util.ArrayList",
+    "java.util.Arrays",
+    "java.util.List",
+    "org.webrtc.EglBase",
+    "org.webrtc.HardwareVideoEncoderFactory",
+    "org.webrtc.VideoCodecInfo",
+    "org.webrtc.VideoEncoder",
+    "org.webrtc.VideoEncoderFactory"
+   ],
+   "declares": [
+    "H264AndSoftwareVideoEncoderFactory"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/webrtcutils/SoftwareVideoDecoderFactoryProxy.java",
+   "lang": "java",
+   "loc": 36,
+   "imports": [
+    "androidx.annotation.Nullable",
+    "org.webrtc.SoftwareVideoDecoderFactory",
+    "org.webrtc.VideoCodecInfo",
+    "org.webrtc.VideoDecoder",
+    "org.webrtc.VideoDecoderFactory"
+   ],
+   "declares": [
+    "SoftwareVideoDecoderFactoryProxy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/com/oney/WebRTCModule/webrtcutils/SoftwareVideoEncoderFactoryProxy.java",
+   "lang": "java",
+   "loc": 36,
+   "imports": [
+    "androidx.annotation.Nullable",
+    "org.webrtc.SoftwareVideoEncoderFactory",
+    "org.webrtc.VideoCodecInfo",
+    "org.webrtc.VideoEncoder",
+    "org.webrtc.VideoEncoderFactory"
+   ],
+   "declares": [
+    "SoftwareVideoEncoderFactoryProxy"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/org/webrtc/Camera1Helper.java",
+   "lang": "java",
+   "loc": 54,
+   "imports": [
+    "androidx.annotation.Nullable",
+    "java.util.ArrayList",
+    "java.util.List"
+   ],
+   "declares": [
+    "Camera1Helper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "android/src/main/java/org/webrtc/Camera2Helper.java",
+   "lang": "java",
+   "loc": 52,
+   "imports": [
+    "android.hardware.camera2.CameraManager",
+    "androidx.annotation.Nullable",
+    "java.util.ArrayList",
+    "java.util.List"
+   ],
+   "declares": [
+    "Camera2Helper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/.eslintrc.js",
+   "lang": "js",
+   "loc": 4,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/.prettierrc.js",
+   "lang": "js",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/App.js",
+   "lang": "js",
+   "loc": 106,
+   "imports": [
+    "react",
+    "react-native",
+    "react-native-webrtc",
+    "react-native/Libraries/NewAppScreen"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/__tests__/App-test.js",
+   "lang": "js",
+   "loc": 14,
+   "imports": [
+    "../App",
+    "react",
+    "react-test-renderer"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/android/app/src/debug/java/com/gumtestapp/ReactNativeFlipper.java",
+   "lang": "java",
+   "loc": 72,
+   "imports": [
+    "android.content.Context",
+    "com.facebook.flipper.android.AndroidFlipperClient",
+    "com.facebook.flipper.android.utils.FlipperUtils",
+    "com.facebook.flipper.core.FlipperClient",
+    "com.facebook.flipper.plugins.crashreporter.CrashReporterPlugin",
+    "com.facebook.flipper.plugins.databases.DatabasesFlipperPlugin",
+    "com.facebook.flipper.plugins.fresco.FrescoFlipperPlugin",
+    "com.facebook.flipper.plugins.inspector.DescriptorMapping",
+    "com.facebook.flipper.plugins.inspector.InspectorFlipperPlugin",
+    "com.facebook.flipper.plugins.network.FlipperOkhttpInterceptor",
+    "com.facebook.flipper.plugins.network.NetworkFlipperPlugin",
+    "com.facebook.flipper.plugins.react.ReactFlipperPlugin",
+    "com.facebook.flipper.plugins.sharedpreferences.SharedPreferencesFlipperPlugin",
+    "com.facebook.react.ReactInstanceManager",
+    "com.facebook.react.bridge.ReactContext",
+    "com.facebook.react.modules.network.NetworkingModule",
+    "okhttp3.OkHttpClient"
+   ],
+   "declares": [
+    "ReactNativeFlipper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/android/app/src/main/java/com/gumtestapp/MainActivity.java",
+   "lang": "java",
+   "loc": 15,
+   "imports": [
+    "com.facebook.react.ReactActivity"
+   ],
+   "declares": [
+    "MainActivity"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/android/app/src/main/java/com/gumtestapp/MainApplication.java",
+   "lang": "java",
+   "loc": 80,
+   "imports": [
+    "android.app.Application",
+    "android.content.Context",
+    "com.facebook.react.PackageList",
+    "com.facebook.react.ReactApplication",
+    "com.facebook.react.ReactInstanceManager",
+    "com.facebook.react.ReactNativeHost",
+    "com.facebook.react.ReactPackage",
+    "com.facebook.soloader.SoLoader",
+    "java.lang.reflect.InvocationTargetException",
+    "java.util.List"
+   ],
+   "declares": [
+    "MainApplication",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/babel.config.js",
+   "lang": "js",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/index.js",
+   "lang": "js",
+   "loc": 9,
+   "imports": [
+    "./App",
+    "./app.json",
+    "react-native"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/ios/GumTestApp/AppDelegate.h",
+   "lang": "h",
+   "loc": 6,
+   "imports": [],
+   "declares": [
+    "AppDelegate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp/metro.config.js",
+   "lang": "js",
+   "loc": 17,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/.eslintrc.js",
+   "lang": "js",
+   "loc": 4,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/.prettierrc.js",
+   "lang": "js",
+   "loc": 6,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/App.js",
+   "lang": "js",
+   "loc": 86,
+   "imports": [
+    "react",
+    "react-native",
+    "react-native-webrtc",
+    "react-native/Libraries/NewAppScreen"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/__tests__/App-test.js",
+   "lang": "js",
+   "loc": 14,
+   "imports": [
+    "../App",
+    "react",
+    "react-test-renderer"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/android/app/src/debug/java/com/gumtestapp_macos/ReactNativeFlipper.java",
+   "lang": "java",
+   "loc": 72,
+   "imports": [
+    "android.content.Context",
+    "com.facebook.flipper.android.AndroidFlipperClient",
+    "com.facebook.flipper.android.utils.FlipperUtils",
+    "com.facebook.flipper.core.FlipperClient",
+    "com.facebook.flipper.plugins.crashreporter.CrashReporterPlugin",
+    "com.facebook.flipper.plugins.databases.DatabasesFlipperPlugin",
+    "com.facebook.flipper.plugins.fresco.FrescoFlipperPlugin",
+    "com.facebook.flipper.plugins.inspector.DescriptorMapping",
+    "com.facebook.flipper.plugins.inspector.InspectorFlipperPlugin",
+    "com.facebook.flipper.plugins.network.FlipperOkhttpInterceptor",
+    "com.facebook.flipper.plugins.network.NetworkFlipperPlugin",
+    "com.facebook.flipper.plugins.react.ReactFlipperPlugin",
+    "com.facebook.flipper.plugins.sharedpreferences.SharedPreferencesFlipperPlugin",
+    "com.facebook.react.ReactInstanceManager",
+    "com.facebook.react.bridge.ReactContext",
+    "com.facebook.react.modules.network.NetworkingModule",
+    "okhttp3.OkHttpClient"
+   ],
+   "declares": [
+    "ReactNativeFlipper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/android/app/src/main/java/com/gumtestapp_macos/MainActivity.java",
+   "lang": "java",
+   "loc": 15,
+   "imports": [
+    "com.facebook.react.ReactActivity"
+   ],
+   "declares": [
+    "MainActivity"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/android/app/src/main/java/com/gumtestapp_macos/MainApplication.java",
+   "lang": "java",
+   "loc": 80,
+   "imports": [
+    "android.app.Application",
+    "android.content.Context",
+    "com.facebook.react.PackageList",
+    "com.facebook.react.ReactApplication",
+    "com.facebook.react.ReactInstanceManager",
+    "com.facebook.react.ReactNativeHost",
+    "com.facebook.react.ReactPackage",
+    "com.facebook.soloader.SoLoader",
+    "java.lang.reflect.InvocationTargetException",
+    "java.util.List"
+   ],
+   "declares": [
+    "MainApplication",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/babel.config.js",
+   "lang": "js",
+   "loc": 3,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/index.js",
+   "lang": "js",
+   "loc": 9,
+   "imports": [
+    "./App",
+    "./app.json",
+    "react-native"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/ios/GumTestApp_macOS/AppDelegate.h",
+   "lang": "h",
+   "loc": 8,
+   "imports": [],
+   "declares": [
+    "AppDelegate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/macos/GumTestApp_macOS-iOS/AppDelegate.h",
+   "lang": "h",
+   "loc": 8,
+   "imports": [],
+   "declares": [
+    "AppDelegate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/macos/GumTestApp_macOS-macOS/AppDelegate.h",
+   "lang": "h",
+   "loc": 9,
+   "imports": [],
+   "declares": [
+    "AppDelegate",
+    "RCTBridge"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/macos/GumTestApp_macOS-macOS/ViewController.h",
+   "lang": "h",
+   "loc": 5,
+   "imports": [],
+   "declares": [
+    "ViewController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/metro.config.js",
+   "lang": "js",
+   "loc": 17,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/metro.config.macos.js",
+   "lang": "js",
+   "loc": 19,
+   "imports": [
+    "metro-config/src/defaults/blacklist",
+    "path"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "examples/GumTestApp_macOS/react-native.config.js",
+   "lang": "js",
+   "loc": 9,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/CaptureController.h",
+   "lang": "h",
+   "loc": 18,
+   "imports": [],
+   "declares": [
+    "CaptureController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/CapturerEventsDelegate.h",
+   "lang": "h",
+   "loc": 12,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/DataChannelWrapper.h",
+   "lang": "h",
+   "loc": 27,
+   "imports": [],
+   "declares": [
+    "DataChannelWrapper"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/I420Converter.h",
+   "lang": "h",
+   "loc": 22,
+   "imports": [],
+   "declares": [
+    "I420Converter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/PIPController.h",
+   "lang": "h",
+   "loc": 24,
+   "imports": [],
+   "declares": [
+    "PIPController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/RCTConvert+WebRTC.h",
+   "lang": "h",
+   "loc": 16,
+   "imports": [],
+   "declares": [
+    "RCTConvert"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/RTCMediaStreamTrack+React.h",
+   "lang": "h",
+   "loc": 10,
+   "imports": [],
+   "declares": [
+    "CaptureController",
+    "RTCMediaStreamTrack"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/RTCVideoViewManager.h",
+   "lang": "h",
+   "loc": 29,
+   "imports": [],
+   "declares": [
+    "RTCVideoViewManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/SampleBufferVideoCallView.h",
+   "lang": "h",
+   "loc": 12,
+   "imports": [],
+   "declares": [
+    "SampleBufferVideoCallView"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/ScreenCaptureController.h",
+   "lang": "h",
+   "loc": 20,
+   "imports": [],
+   "declares": [
+    "ScreenCaptureController",
+    "ScreenCapturer"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/ScreenCapturePickerViewManager.h",
+   "lang": "h",
+   "loc": 7,
+   "imports": [],
+   "declares": [
+    "ScreenCapturePickerViewManager"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/ScreenCapturer.h",
+   "lang": "h",
+   "loc": 19,
+   "imports": [],
+   "declares": [
+    "ScreenCapturer",
+    "SocketConnection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/SerializeUtils.h",
+   "lang": "h",
+   "loc": 28,
+   "imports": [],
+   "declares": [
+    "SerializeUtils"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/SocketConnection.h",
+   "lang": "h",
+   "loc": 13,
+   "imports": [],
+   "declares": [
+    "SocketConnection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/TrackCapturerEventsEmitter.h",
+   "lang": "h",
+   "loc": 14,
+   "imports": [],
+   "declares": [
+    "TrackCapturerEventsEmitter"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/VideoCaptureController.h",
+   "lang": "h",
+   "loc": 21,
+   "imports": [],
+   "declares": [
+    "VideoCaptureController"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/WebRTCModule+RTCDataChannel.h",
+   "lang": "h",
+   "loc": 14,
+   "imports": [],
+   "declares": [
+    "RTCDataChannel",
+    "WebRTCModule"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/WebRTCModule+RTCMediaStream.h",
+   "lang": "h",
+   "loc": 13,
+   "imports": [],
+   "declares": [
+    "WebRTCModule"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/WebRTCModule+RTCPeerConnection.h",
+   "lang": "h",
+   "loc": 19,
+   "imports": [],
+   "declares": [
+    "RTCPeerConnection",
+    "WebRTCModule"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/WebRTCModule+VideoTrackAdapter.h",
+   "lang": "h",
+   "loc": 12,
+   "imports": [],
+   "declares": [
+    "RTCPeerConnection"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/WebRTCModule.h",
+   "lang": "h",
+   "loc": 39,
+   "imports": [],
+   "declares": [
+    "WebRTCModule"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/WebRTCModuleOptions.h",
+   "lang": "h",
+   "loc": 21,
+   "imports": [],
+   "declares": [
+    "WebRTCModuleOptions",
+    "is"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/videoEffects/ProcessorProvider.h",
+   "lang": "h",
+   "loc": 9,
+   "imports": [],
+   "declares": [
+    "ProcessorProvider"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/videoEffects/VideoEffectProcessor.h",
+   "lang": "h",
+   "loc": 13,
+   "imports": [],
+   "declares": [
+    "VideoEffectProcessor"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "ios/RCTWebRTC/videoEffects/VideoFrameProcessor.h",
+   "lang": "h",
+   "loc": 8,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "metro.config.js",
+   "lang": "js",
+   "loc": 7,
+   "imports": [
+    "metro-config/src/defaults/blacklist"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "metro.config.macos.js",
+   "lang": "js",
+   "loc": 14,
+   "imports": [
+    "metro-config/src/defaults/blacklist",
+    "path"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "react-native.config.js",
+   "lang": "js",
+   "loc": 11,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/Constraints.ts",
+   "lang": "ts",
+   "loc": 21,
+   "imports": [],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/EventEmitter.ts",
+   "lang": "ts",
+   "loc": 61,
+   "imports": [
+    "react-native",
+    "react-native/Libraries/vendor/emitter/EventEmitter"
+   ],
+   "declares": [
+    "addListener",
+    "removeListener",
+    "setupNativeEvents"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/Logger.ts",
+   "lang": "ts",
+   "loc": 49,
+   "imports": [
+    "debug"
+   ],
+   "declares": [
+    "Logger"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/MediaDevices.ts",
+   "lang": "ts",
+   "loc": 54,
+   "imports": [
+    "./getDisplayMedia",
+    "./getUserMedia",
+    "./vendor/event-target-shim",
+    "react-native"
+   ],
+   "declares": [
+    "MediaDevices"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/MediaStream.ts",
+   "lang": "ts",
+   "loc": 169,
+   "imports": [
+    "./MediaStreamTrack",
+    "./MediaStreamTrackEvent",
+    "./RTCUtil",
+    "./vendor/event-target-shim",
+    "react-native"
+   ],
+   "declares": [
+    "MediaStream"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/MediaStreamError.ts",
+   "lang": "ts",
+   "loc": 12,
+   "imports": [],
+   "declares": [
+    "MediaStreamError"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/MediaStreamErrorEvent.ts",
+   "lang": "ts",
+   "loc": 11,
+   "imports": [
+    "./MediaStreamError"
+   ],
+   "declares": [
+    "MediaStreamErrorEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/MediaStreamTrack.ts",
+   "lang": "ts",
+   "loc": 261,
+   "imports": [
+    "./Constraints",
+    "./EventEmitter",
+    "./Logger",
+    "./RTCUtil",
+    "./vendor/event-target-shim",
+    "react-native"
+   ],
+   "declares": [
+    "MediaStreamTrack",
+    "listing",
+    "which"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/MediaStreamTrackEvent.ts",
+   "lang": "ts",
+   "loc": 25,
+   "imports": [
+    "./MediaStreamTrack",
+    "./vendor/event-target-shim"
+   ],
+   "declares": [
+    "IMediaStreamTrackEventInitDict",
+    "MediaStreamTrackEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/MessageEvent.ts",
+   "lang": "ts",
+   "loc": 26,
+   "imports": [
+    "./vendor/event-target-shim"
+   ],
+   "declares": [
+    "IMessageEventInitDict",
+    "MessageEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/Permissions.ts",
+   "lang": "ts",
+   "loc": 133,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [
+    "Permissions"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCAudioSession.ts",
+   "lang": "ts",
+   "loc": 25,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [
+    "RTCAudioSession"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCCertificate.ts",
+   "lang": "ts",
+   "loc": 24,
+   "imports": [],
+   "declares": [
+    "RTCCertificate"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCDataChannel.ts",
+   "lang": "ts",
+   "loc": 225,
+   "imports": [
+    "./EventEmitter",
+    "./MessageEvent",
+    "./RTCDataChannelEvent",
+    "./vendor/event-target-shim",
+    "base64-js",
+    "react-native"
+   ],
+   "declares": [
+    "RTCDataChannel",
+    "to"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCDataChannelEvent.ts",
+   "lang": "ts",
+   "loc": 28,
+   "imports": [
+    "./RTCDataChannel",
+    "./vendor/event-target-shim"
+   ],
+   "declares": [
+    "IRTCDataChannelEventInitDict",
+    "RTCDataChannelEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCErrorEvent.ts",
+   "lang": "ts",
+   "loc": 21,
+   "imports": [
+    "./vendor/event-target-shim"
+   ],
+   "declares": [
+    "RTCErrorEvent",
+    "Represents"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCIceCandidate.ts",
+   "lang": "ts",
+   "loc": 29,
+   "imports": [],
+   "declares": [
+    "RTCIceCandidate",
+    "RTCIceCandidateInfo"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCIceCandidateEvent.ts",
+   "lang": "ts",
+   "loc": 26,
+   "imports": [
+    "./RTCIceCandidate",
+    "./vendor/event-target-shim"
+   ],
+   "declares": [
+    "IRTCDataChannelEventInitDict",
+    "RTCIceCandidateEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCPIPView.tsx",
+   "lang": "tsx",
+   "loc": 47,
+   "imports": [
+    "./RTCView",
+    "react",
+    "react-native"
+   ],
+   "declares": [
+    "RTCPIPViewProps",
+    "startIOSPIP",
+    "stopIOSPIP"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCPeerConnection.ts",
+   "lang": "ts",
+   "loc": 946,
+   "imports": [
+    "./EventEmitter",
+    "./Logger",
+    "./MediaStream",
+    "./MediaStreamTrack",
+    "./MediaStreamTrackEvent",
+    "./RTCCertificate",
+    "./RTCDataChannel",
+    "./RTCDataChannelEvent",
+    "./RTCIceCandidate",
+    "./RTCIceCandidateEvent",
+    "./RTCRtpReceiveParameters",
+    "./RTCRtpReceiver",
+    "./RTCRtpSendParameters",
+    "./RTCRtpSender",
+    "./RTCRtpTransceiver",
+    "./RTCSessionDescription",
+    "./RTCTrackEvent",
+    "./RTCUtil",
+    "./vendor/event-target-shim",
+    "react-native"
+   ],
+   "declares": [
+    "RTCPeerConnection",
+    "from",
+    "if",
+    "to",
+    "with"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtcpParameters.ts",
+   "lang": "ts",
+   "loc": 23,
+   "imports": [],
+   "declares": [
+    "RTCRtcpParameters",
+    "RTCRtcpParametersInit"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpCapabilities.ts",
+   "lang": "ts",
+   "loc": 16,
+   "imports": [
+    "./RTCRtpCodecCapability"
+   ],
+   "declares": [
+    "RTCRtpCapabilities"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpCodecCapability.ts",
+   "lang": "ts",
+   "loc": 13,
+   "imports": [],
+   "declares": [
+    "RTCRtpCodecCapability"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpCodecParameters.ts",
+   "lang": "ts",
+   "loc": 44,
+   "imports": [],
+   "declares": [
+    "RTCRtpCodecParameters",
+    "RTCRtpCodecParametersInit"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpEncodingParameters.ts",
+   "lang": "ts",
+   "loc": 110,
+   "imports": [],
+   "declares": [
+    "RTCRtpEncodingParameters",
+    "RTCRtpEncodingParametersInit"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpHeaderExtension.ts",
+   "lang": "ts",
+   "loc": 27,
+   "imports": [],
+   "declares": [
+    "RTCRtpHeaderExtension",
+    "RTCRtpHeaderExtensionInit"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpParameters.ts",
+   "lang": "ts",
+   "loc": 37,
+   "imports": [
+    "./RTCRtcpParameters",
+    "./RTCRtpCodecParameters",
+    "./RTCRtpHeaderExtension",
+    "./RTCUtil"
+   ],
+   "declares": [
+    "RTCRtpParameters",
+    "RTCRtpParametersInit"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpReceiveParameters.ts",
+   "lang": "ts",
+   "loc": 7,
+   "imports": [
+    "./RTCRtpParameters"
+   ],
+   "declares": [
+    "RTCRtpReceiveParameters"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpReceiver.ts",
+   "lang": "ts",
+   "loc": 60,
+   "imports": [
+    "./MediaStreamTrack",
+    "./RTCRtpCapabilities",
+    "./RTCRtpParameters",
+    "./RTCRtpReceiveParameters",
+    "react-native"
+   ],
+   "declares": [
+    "RTCRtpReceiver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpSendParameters.ts",
+   "lang": "ts",
+   "loc": 63,
+   "imports": [
+    "./RTCRtpEncodingParameters",
+    "./RTCRtpParameters",
+    "./RTCUtil"
+   ],
+   "declares": [
+    "DegradationPreference",
+    "RTCRtpSendParameters",
+    "RTCRtpSendParametersInit"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpSender.ts",
+   "lang": "ts",
+   "loc": 78,
+   "imports": [
+    "./MediaStreamTrack",
+    "./RTCRtpCapabilities",
+    "./RTCRtpSendParameters",
+    "react-native"
+   ],
+   "declares": [
+    "RTCRtpSender"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCRtpTransceiver.ts",
+   "lang": "ts",
+   "loc": 107,
+   "imports": [
+    "./RTCRtpCodecCapability",
+    "./RTCRtpReceiver",
+    "./RTCRtpSender",
+    "react-native"
+   ],
+   "declares": [
+    "RTCRtpTransceiver"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCSessionDescription.ts",
+   "lang": "ts",
+   "loc": 30,
+   "imports": [],
+   "declares": [
+    "RTCSessionDescription",
+    "RTCSessionDescriptionInit"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCTrackEvent.ts",
+   "lang": "ts",
+   "loc": 42,
+   "imports": [
+    "./MediaStream",
+    "./MediaStreamTrack",
+    "./RTCRtpReceiver",
+    "./RTCRtpTransceiver",
+    "./vendor/event-target-shim"
+   ],
+   "declares": [
+    "IRTCTrackEventInitDict",
+    "RTCTrackEvent"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCUtil.ts",
+   "lang": "ts",
+   "loc": 211,
+   "imports": [],
+   "declares": [
+    "chr4",
+    "deepClone",
+    "extractNumber",
+    "extractString",
+    "getDefaultMediaConstraints",
+    "isSdpTypeValid",
+    "normalizeConstraints",
+    "normalizeMediaConstraints",
+    "normalizeOfferOptions",
+    "to",
+    "uniqueID"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/RTCView.ts",
+   "lang": "ts",
+   "loc": 122,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [
+    "RTCIOSPIPOptions",
+    "RTCVideoViewProps",
+    "containing",
+    "that"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/ScreenCapturePickerView.ts",
+   "lang": "ts",
+   "loc": 4,
+   "imports": [
+    "react-native"
+   ],
+   "declares": [],
+   "test_of": null
+  },
+  {
+   "path": "src/getDisplayMedia.ts",
+   "lang": "ts",
+   "loc": 37,
+   "imports": [
+    "./MediaStream",
+    "./MediaStreamError",
+    "react-native"
+   ],
+   "declares": [
+    "Constraints",
+    "getDisplayMedia"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/getUserMedia.ts",
+   "lang": "ts",
+   "loc": 111,
+   "imports": [
+    "./Constraints",
+    "./MediaStream",
+    "./MediaStreamError",
+    "./Permissions",
+    "./RTCUtil",
+    "react-native"
+   ],
+   "declares": [
+    "Constraints",
+    "getUserMedia"
+   ],
+   "test_of": null
+  },
+  {
+   "path": "src/index.ts",
+   "lang": "ts",
+   "loc": 94,
+   "imports": [
+    "./EventEmitter",
+    "./Logger",
+    "./MediaDevices",
+    "./MediaStream",
+    "./MediaStreamTrack",
+    "./MediaStreamTrackEvent",
+    "./Permissions",
+    "./RTCAudioSession",
+    "./RTCCertificate",
+    "./RTCErrorEvent",
+    "./RTCIceCandidate",
+    "./RTCPIPView",
+    "./RTCPeerConnection",
+    "./RTCRtpEncodingParameters",
+    "./RTCRtpReceiver",
+    "./RTCRtpSendParameters",
+    "./RTCRtpSender",
+    "./RTCRtpTransceiver",
+    "./RTCSessionDescription",
+    "./RTCView",
+    "./ScreenCapturePickerView",
+    "react-native"
+   ],
+   "declares": [
+    "registerGlobals"
+   ],
+   "test_of": null
+  }
+ ]
+}
