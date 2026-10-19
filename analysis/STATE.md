@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-19T22:24:34+00:00 by tools/build_worklist.py.
+Updated 2026-10-19T22:57:55+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **60** / doing: **0** / todo: **1608** / skipped: **0**
-- Complete: **3.6%**
+- done: **98** / doing: **0** / todo: **1570** / skipped: **0**
+- Complete: **5.9%**
 
 ### By rust target
 
-- `bridge`: 30/574 records done
+- `bridge`: 68/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 1/233 records done
@@ -45,3 +45,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-20 | batch 6 (wave 2) | 8 in | 8 done | jvb remotebitrateestimator core; review PASS (1 backlink fixed in RBEST)
 2026-10-20 | batch 7 (wave 2) | 5 in | 5 done | jvb RBEST/SSBE/PacketTransformer (2 dead-code drops); review PASS
 2026-10-20 | batch 8 (wave 2) | 12 in | 12 done | jvb nlj core (PacketInfo, desc/layer model, RtpReceiver/Impl, RtpSender); review PASS
+2026-10-20 | batch 9 (wave 3) | 8 in | 8 done | jvb nlj tail (Transceiver, RtpSenderImpl); review PASS after backlink/citation fixes
+2026-10-20 | batch 10 (wave 3) | 10 in | 10 done | jvb dtls stack (str0m/ring swap extraction, 1 dead-code drop); review PASS
+2026-10-20 | batch 11 (wave 3) | 11 in | 11 done | jvb format + rtcp handlers (KeyframeRequester risk-high); review PASS after fixes
+2026-10-20 | batch 12 (wave 3) | 9 in | 9 done | jvb rtp packet types + ClassicTransportCcEngine; review PASS after fixes
