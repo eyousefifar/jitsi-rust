@@ -1,0 +1,53 @@
+# Requirements → Records
+
+Coverage flag: at least one `done` record names the requirement.
+
+- `R-ar-001` [none]
+- `R-ar-002` [none]
+- `R-ar-003` [none]
+- `R-ar-010` [none]
+- `R-cl-001` [none]
+- `R-cl-002` [none]
+- `R-cl-003` [none]
+- `R-cl-004` [none]
+- `R-fc-001` [covered]: `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java`
+- `R-fc-002` [covered]: `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java`
+- `R-fc-003` [covered]: `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt`
+- `R-fc-004` [covered]: `jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java`, `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java`
+- `R-fc-005` [covered]: `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMetrics.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/IntraRegionBridgeSelectionStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleBridgeSelectionStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleMeshTopologyStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SplitBridgeSelectionStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/TopologySelectionStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorSelectionStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriAllocation.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Exceptions.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Extensions.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ParticipantInfo.kt`, `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java`
+- `R-fc-006` [covered]: `jicofo:jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMetrics.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMucDetector.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Util.kt`
+- `R-fc-007` [covered]: `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java`
+- `R-fc-008` [covered]: `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java`
+- `R-fc-009` [none]
+- `R-fc-010` [covered]: `jicofo:jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt`, `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/HealthCheckListener.kt`
+- `R-mx-001` [none]
+- `R-mx-002` [none]
+- `R-mx-003` [none]
+- `R-mx-004` [none]
+- `R-mx-005` [none]
+- `R-mx-006` [covered]: `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt`
+- `R-mx-007` [covered]: `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt`
+- `R-mx-008` [none]
+- `R-mx-009` [none]
+- `R-mx-010` [none]
+- `R-pr-001` [covered]: `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java`
+- `R-pr-002` [covered]: `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java`
+- `R-pr-003` [covered]: `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java`
+- `R-tp-001` [none]
+- `R-xs-001` [none]
+- `R-xs-002` [none]
+- `R-xs-003` [none]
+- `R-xs-004` [none]
+- `R-xs-005` [none]
+- `R-xs-006` [none]
+- `R-xs-007` [none]
+- `R-xs-008` [none]
+- `R-xs-010` [none]
+- `R-xs-011` [none]
+- `R-xs-012` [none]
+- `R-xs-020` [none]
+- `R-xs-021` [none]
+- `R-xs-022` [none]
+- `R-xs-023` [none]
+- `R-xs-024` [none]
+- `R-xs-025` [none]

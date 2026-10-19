@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-15T16:56:16+00:00",
+ "generated": "2026-10-19T21:55:13+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "todo": 1665,
-   "done": 3
+   "done": 31,
+   "todo": 1637
   }
  },
  "crate_level_notes": [
@@ -80,8 +80,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.md",
    "test_of": null
   },
   {
@@ -93,8 +93,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.md",
    "test_of": null
   },
   {
@@ -106,8 +106,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.md",
    "test_of": null
   },
   {
@@ -119,8 +119,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMetrics.md",
    "test_of": null
   },
   {
@@ -132,8 +132,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMucDetector.md",
    "test_of": null
   },
   {
@@ -145,8 +145,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.md",
    "test_of": null
   },
   {
@@ -158,8 +158,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.md",
    "test_of": null
   },
   {
@@ -171,8 +171,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.md",
    "test_of": null
   },
   {
@@ -184,8 +184,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/HealthCheckListener.md",
    "test_of": null
   },
   {
@@ -197,8 +197,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/IntraRegionBridgeSelectionStrategy.md",
    "test_of": null
   },
   {
@@ -210,8 +210,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.md",
    "test_of": null
   },
   {
@@ -223,8 +223,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleBridgeSelectionStrategy.md",
    "test_of": null
   },
   {
@@ -236,8 +236,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleMeshTopologyStrategy.md",
    "test_of": null
   },
   {
@@ -249,8 +249,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SplitBridgeSelectionStrategy.md",
    "test_of": null
   },
   {
@@ -262,8 +262,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/TopologySelectionStrategy.md",
    "test_of": null
   },
   {
@@ -275,8 +275,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Util.md",
    "test_of": null
   },
   {
@@ -288,8 +288,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorSelectionStrategy.md",
    "test_of": null
   },
   {
@@ -301,8 +301,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.md",
    "test_of": null
   },
   {
@@ -315,7 +315,7 @@
    "priority": 0,
    "target": "focus",
    "status": "done",
-   "record": "analysis/records/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.md",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.md",
    "test_of": null
   },
   {
@@ -327,8 +327,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriAllocation.md",
    "test_of": null
   },
   {
@@ -340,8 +340,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.md",
    "test_of": null
   },
   {
@@ -353,8 +353,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.md",
    "test_of": null
   },
   {
@@ -366,8 +366,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.md",
    "test_of": null
   },
   {
@@ -379,8 +379,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Exceptions.md",
    "test_of": null
   },
   {
@@ -392,8 +392,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Extensions.md",
    "test_of": null
   },
   {
@@ -405,8 +405,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ParticipantInfo.md",
    "test_of": null
   },
   {
@@ -418,8 +418,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.md",
    "test_of": null
   },
   {
@@ -431,8 +431,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.md",
    "test_of": null
   },
   {
@@ -444,8 +444,8 @@
    "kind": "source",
    "priority": 0,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.md",
    "test_of": null
   },
   {
@@ -1303,7 +1303,7 @@
    "priority": 0,
    "target": "bridge",
    "status": "done",
-   "record": "analysis/records/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.md",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.md",
    "test_of": null
   },
   {
@@ -11235,7 +11235,7 @@
    "priority": 1,
    "target": "protocol",
    "status": "done",
-   "record": "analysis/records/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.md",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.md",
    "test_of": null
   },
   {

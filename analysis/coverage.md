@@ -1,12 +1,12 @@
 # Coverage — Analysis Records
 
-Generated 2026-10-15T16:56:16+00:00.
+Generated 2026-10-19T21:55:13+00:00.
 
 | Repo | total | done | doing | todo | skipped |
 |---|---|---|---|---|---|
 | docker-jitsi-meet | 10 | 0 | 0 | 10 | 0 |
 | jibri | 124 | 0 | 0 | 124 | 0 |
-| jicofo | 228 | 1 | 0 | 227 | 0 |
+| jicofo | 228 | 29 | 0 | 199 | 0 |
 | jigasi | 118 | 0 | 0 | 118 | 0 |
 | jitsi-hammer | 49 | 0 | 0 | 49 | 0 |
 | jitsi-meet | 84 | 0 | 0 | 84 | 0 |

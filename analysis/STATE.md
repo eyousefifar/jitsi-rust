@@ -1,18 +1,18 @@
 # STATE — Analysis Run
 
-Updated 2026-10-15T16:56:16+00:00 by tools/build_worklist.py.
+Updated 2026-10-19T21:55:13+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **3** / doing: **0** / todo: **1665** / skipped: **0**
-- Complete: **0.2%**
+- done: **31** / doing: **0** / todo: **1637** / skipped: **0**
+- Complete: **1.9%**
 
 ### By rust target
 
 - `bridge`: 1/574 records done
 - `client`: 0/248 records done
-- `focus`: 1/228 records done
+- `focus`: 29/228 records done
 - `protocol`: 1/233 records done
 - `recorder`: 0/124 records done
 - `shared`: 0/59 records done
@@ -37,3 +37,7 @@ Updated 2026-10-15T16:56:16+00:00 by tools/build_worklist.py.
 Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 
 2026-10-15 | batch 0 (pilot) | 3 in | 3 done | jvb ResumableStreamRewriter, xmpp-ext ConferenceIq, jicofo Colibri2Session; format validated against docs/11
+2026-10-20 | batch 1 (wave 1) | 10 in | 10 done | jicofo bridge core (JvbDoctor..IntraRegion); review PASS after fixes
+2026-10-20 | batch 2 (wave 1) | 10 in | 10 done | jicofo strategies + colibri v1; review PASS
+2026-10-20 | batch 3 (wave 1) | 5 in | 5 done | jicofo colibri2 cluster (V2SessionManager 1127 loc); review PASS
+2026-10-20 | batch 4 (wave 1) | 3 in | 3 done | jicofo conference core (JitsiMeetConferenceImpl 3255 loc + notes sidecar); review PASS

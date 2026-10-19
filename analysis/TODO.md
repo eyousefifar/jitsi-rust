@@ -1,11 +1,11 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-15T16:56:16+00:00.
+Generated 2026-10-19T21:55:13+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |
 |---|---|---|---|---|---|
-| P0 core-hot-path | 427 | 425 | 0 | 2 | 0 |
+| P0 core-hot-path | 427 | 397 | 0 | 30 | 0 |
 | P1 control-correctness | 479 | 478 | 0 | 1 | 0 |
 | P2 ops-tests | 762 | 762 | 0 | 0 | 0 |
 | P3 reference | 0 | 0 | 0 | 0 | 0 |
@@ -14,35 +14,35 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 
 ## jicofo
 
-- [ ] **P0** `jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java` (398 loc, java)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt` (390 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt` (231 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMetrics.kt` (33 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMucDetector.kt` (54 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt` (364 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt` (302 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt` (326 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/HealthCheckListener.kt` (26 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/IntraRegionBridgeSelectionStrategy.kt` (47 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.kt` (123 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleBridgeSelectionStrategy.kt` (57 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleMeshTopologyStrategy.kt` (36 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SplitBridgeSelectionStrategy.kt` (63 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/TopologySelectionStrategy.kt` (36 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Util.kt` (24 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorSelectionStrategy.kt` (54 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.kt` (99 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java` (398 loc, java)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt` (390 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt` (231 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMetrics.kt` (33 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMucDetector.kt` (54 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt` (364 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt` (302 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt` (326 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/HealthCheckListener.kt` (26 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/IntraRegionBridgeSelectionStrategy.kt` (47 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.kt` (123 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleBridgeSelectionStrategy.kt` (57 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleMeshTopologyStrategy.kt` (36 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SplitBridgeSelectionStrategy.kt` (63 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/TopologySelectionStrategy.kt` (36 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Util.kt` (24 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorSelectionStrategy.kt` (54 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.kt` (99 loc, kt)
 - [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt` (717 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriAllocation.kt` (35 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.kt` (184 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt` (1127 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.kt` (69 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Exceptions.kt` (39 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Extensions.kt` (149 loc, kt)
-- [ ] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ParticipantInfo.kt` (78 loc, kt)
-- [ ] **P0** `jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java` (187 loc, java)
-- [ ] **P0** `jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java` (3255 loc, java)
-- [ ] **P0** `jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt` (351 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriAllocation.kt` (35 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.kt` (184 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt` (1127 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.kt` (69 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Exceptions.kt` (39 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Extensions.kt` (149 loc, kt)
+- [x] **P0** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ParticipantInfo.kt` (78 loc, kt)
+- [x] **P0** `jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java` (187 loc, java)
+- [x] **P0** `jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java` (3255 loc, java)
+- [x] **P0** `jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt` (351 loc, kt)
 ## jitsi-videobridge
 
 - [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/DePacketizer.java` (114 loc, java)

@@ -2,7 +2,7 @@
 id: jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt
 repo: jitsi-videobridge
 path: jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt
-lang: kotlin
+lang: kt
 loc: 259
 kind: source
 priority: 0
