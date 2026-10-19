@@ -1,11 +1,11 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-19T21:55:13+00:00.
+Generated 2026-10-19T22:24:34+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |
 |---|---|---|---|---|---|
-| P0 core-hot-path | 427 | 397 | 0 | 30 | 0 |
+| P0 core-hot-path | 427 | 368 | 0 | 59 | 0 |
 | P1 control-correctness | 479 | 478 | 0 | 1 | 0 |
 | P2 ops-tests | 762 | 762 | 0 | 0 | 0 |
 | P3 reference | 0 | 0 | 0 | 0 | 0 |
@@ -45,37 +45,37 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P0** `jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt` (351 loc, kt)
 ## jitsi-videobridge
 
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/DePacketizer.java` (114 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264.java` (83 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp8/DePacketizer.java` (595 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp9/DePacketizer.java` (810 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/AimdRateControl.java` (532 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/BandwidthUsage.java` (35 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/InterArrival.java` (374 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OverUseDetectorOptions.java` (44 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseDetector.java` (203 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseEstimator.java` (330 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RateControlInput.java` (58 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RateControlRegion.java` (28 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RateControlState.java` (28 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RemoteBitrateEstimatorAbsSendTime.java` (463 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RemoteBitrateObserver.java` (38 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/sendsidebandwidthestimation/SendSideBandwidthEstimation.java` (882 loc, java)
-- [ ] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/transform/PacketTransformer.java` (53 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/DePacketizer.java` (114 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264.java` (83 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp8/DePacketizer.java` (595 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp9/DePacketizer.java` (810 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/AimdRateControl.java` (532 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/BandwidthUsage.java` (35 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/InterArrival.java` (374 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OverUseDetectorOptions.java` (44 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseDetector.java` (203 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseEstimator.java` (330 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RateControlInput.java` (58 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RateControlRegion.java` (28 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RateControlState.java` (28 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RemoteBitrateEstimatorAbsSendTime.java` (463 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RemoteBitrateObserver.java` (38 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/sendsidebandwidthestimation/SendSideBandwidthEstimation.java` (882 loc, java)
+- [x] **P0** `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/transform/PacketTransformer.java` (53 loc, java)
 - [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/AudioLevelListener.kt` (29 loc, kt)
 - [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/DebugStateMode.kt` (27 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Event.kt` (27 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/EventHandler.kt` (20 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Features.kt` (21 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt` (222 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt` (75 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketHandler.kt` (81 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt` (298 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpEncodingDesc.kt` (203 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt` (280 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiver.kt` (83 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt` (358 loc, kt)
-- [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSender.kt` (68 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Event.kt` (27 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/EventHandler.kt` (20 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Features.kt` (21 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt` (222 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt` (75 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketHandler.kt` (81 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt` (298 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpEncodingDesc.kt` (203 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt` (280 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiver.kt` (83 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt` (358 loc, kt)
+- [x] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSender.kt` (68 loc, kt)
 - [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt` (391 loc, kt)
 - [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Stoppable.kt` (20 loc, kt)
 - [ ] **P0** `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt` (410 loc, kt)

@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-19T21:55:13+00:00 by tools/build_worklist.py.
+Updated 2026-10-19T22:24:34+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **31** / doing: **0** / todo: **1637** / skipped: **0**
-- Complete: **1.9%**
+- done: **60** / doing: **0** / todo: **1608** / skipped: **0**
+- Complete: **3.6%**
 
 ### By rust target
 
-- `bridge`: 1/574 records done
+- `bridge`: 30/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 1/233 records done
@@ -41,3 +41,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-20 | batch 2 (wave 1) | 10 in | 10 done | jicofo strategies + colibri v1; review PASS
 2026-10-20 | batch 3 (wave 1) | 5 in | 5 done | jicofo colibri2 cluster (V2SessionManager 1127 loc); review PASS
 2026-10-20 | batch 4 (wave 1) | 3 in | 3 done | jicofo conference core (JitsiMeetConferenceImpl 3255 loc + notes sidecar); review PASS
+2026-10-20 | batch 5 (wave 2) | 4 in | 4 done | jvb codec depacketizers (h264 dead-code drop, vp8/vp9 hot path); review PASS
+2026-10-20 | batch 6 (wave 2) | 8 in | 8 done | jvb remotebitrateestimator core; review PASS (1 backlink fixed in RBEST)
+2026-10-20 | batch 7 (wave 2) | 5 in | 5 done | jvb RBEST/SSBE/PacketTransformer (2 dead-code drops); review PASS
+2026-10-20 | batch 8 (wave 2) | 12 in | 12 done | jvb nlj core (PacketInfo, desc/layer model, RtpReceiver/Impl, RtpSender); review PASS
