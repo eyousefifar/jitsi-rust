@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-19T22:57:55+00:00",
+ "generated": "2026-10-19T23:31:05+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 98,
-   "todo": 1570
+   "done": 130,
+   "todo": 1538
   }
  },
  "crate_level_notes": [
@@ -1211,8 +1211,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpSrUpdater.md",
    "test_of": null
   },
   {
@@ -1354,8 +1354,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/TransportCcEngine.md",
    "test_of": null
   },
   {
@@ -1367,8 +1367,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/VideoRtpPacket.md",
    "test_of": null
   },
   {
@@ -1380,8 +1380,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/BandwidthEstimator.md",
    "test_of": null
   },
   {
@@ -1393,8 +1393,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/BandwidthEstimatorConfig.md",
    "test_of": null
   },
   {
@@ -1406,8 +1406,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/GoogleCcEstimator.md",
    "test_of": null
   },
   {
@@ -1419,8 +1419,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AcknowledgedBitrateEstimator.md",
    "test_of": null
   },
   {
@@ -1432,8 +1432,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AcknowledgedBitrateEstimatorInterface.md",
    "test_of": null
   },
   {
@@ -1445,8 +1445,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControl.md",
    "test_of": null
   },
   {
@@ -1458,8 +1458,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AlrDetector.md",
    "test_of": null
   },
   {
@@ -1471,8 +1471,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateEstimator.md",
    "test_of": null
   },
   {
@@ -1484,8 +1484,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProber.md",
    "test_of": null
   },
   {
@@ -1497,8 +1497,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BweDefines.md",
    "test_of": null
   },
   {
@@ -1510,8 +1510,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/CongestionWindowPushbackController.md",
    "test_of": null
   },
   {
@@ -1523,8 +1523,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBwe.md",
    "test_of": null
   },
   {
@@ -1536,8 +1536,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayIncreaseDetectorInterface.md",
    "test_of": null
   },
   {
@@ -1549,8 +1549,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcFactory.md",
    "test_of": null
   },
   {
@@ -1562,8 +1562,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.md",
    "test_of": null
   },
   {
@@ -1575,8 +1575,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.md",
    "test_of": null
   },
   {
@@ -1588,8 +1588,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/InterArrivalDelta.md",
    "test_of": null
   },
   {
@@ -1601,8 +1601,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/IntervalBudget.md",
    "test_of": null
   },
   {
@@ -1614,8 +1614,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LinkCapacityEstimator.md",
    "test_of": null
   },
   {
@@ -1627,8 +1627,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2.md",
    "test_of": null
   },
   {
@@ -1640,8 +1640,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/NetworkController.md",
    "test_of": null
   },
   {
@@ -1653,8 +1653,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/NetworkTypes.md",
    "test_of": null
   },
   {
@@ -1666,8 +1666,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeBitrateEstimator.md",
    "test_of": null
   },
   {
@@ -1679,8 +1679,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeController.md",
    "test_of": null
   },
   {
@@ -1692,8 +1692,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/RobustThroughputEstimator.md",
    "test_of": null
   },
   {
@@ -1705,8 +1705,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimation.md",
    "test_of": null
   },
   {
@@ -1718,8 +1718,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SentPacketInfo.md",
    "test_of": null
   },
   {
@@ -1731,8 +1731,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.md",
    "test_of": null
   },
   {
@@ -1744,8 +1744,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TrendlineEstimator.md",
    "test_of": null
   },
   {

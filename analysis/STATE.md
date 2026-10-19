@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-19T22:57:55+00:00 by tools/build_worklist.py.
+Updated 2026-10-19T23:31:05+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **98** / doing: **0** / todo: **1570** / skipped: **0**
-- Complete: **5.9%**
+- done: **130** / doing: **0** / todo: **1538** / skipped: **0**
+- Complete: **7.8%**
 
 ### By rust target
 
-- `bridge`: 68/574 records done
+- `bridge`: 100/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 1/233 records done
@@ -49,3 +49,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-20 | batch 10 (wave 3) | 10 in | 10 done | jvb dtls stack (str0m/ring swap extraction, 1 dead-code drop); review PASS
 2026-10-20 | batch 11 (wave 3) | 11 in | 11 done | jvb format + rtcp handlers (KeyframeRequester risk-high); review PASS after fixes
 2026-10-20 | batch 12 (wave 3) | 9 in | 9 done | jvb rtp packet types + ClassicTransportCcEngine; review PASS after fixes
+2026-10-20 | batch 13 (wave 4) | 6 in | 6 done | jvb legacy bwe + rtcp/rtp tail; review PASS
+2026-10-20 | batch 14 (wave 4) | 10 in | 10 done | jvb bwe2 part 1 (AimdRateControl2, DelayBasedBwe); review PASS
+2026-10-20 | batch 15 (wave 4) | 8 in | 8 done | jvb bwe2 GoogCC core (NetworkController 817 loc + notes); review PASS after fixes
+2026-10-20 | batch 16 (wave 4) | 8 in | 8 done | jvb bwe2 loss/probe (LossBasedBweV2 1169 loc + notes); review PASS after fixes
