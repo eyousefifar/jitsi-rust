@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-19T23:31:05+00:00 by tools/build_worklist.py.
+Updated 2026-10-20T00:05:36+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **130** / doing: **0** / todo: **1538** / skipped: **0**
-- Complete: **7.8%**
+- done: **168** / doing: **0** / todo: **1500** / skipped: **0**
+- Complete: **10.1%**
 
 ### By rust target
 
-- `bridge`: 100/574 records done
+- `bridge`: 138/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 1/233 records done
@@ -53,3 +53,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-20 | batch 14 (wave 4) | 10 in | 10 done | jvb bwe2 part 1 (AimdRateControl2, DelayBasedBwe); review PASS
 2026-10-20 | batch 15 (wave 4) | 8 in | 8 done | jvb bwe2 GoogCC core (NetworkController 817 loc + notes); review PASS after fixes
 2026-10-20 | batch 16 (wave 4) | 8 in | 8 done | jvb bwe2 loss/probe (LossBasedBweV2 1169 loc + notes); review PASS after fixes
+2026-10-20 | batch 17 (wave 5) | 9 in | 9 done | jvb codec parsers (av1/vp8/vp9, 19 vp9 vectors); review PASS after count fix
+2026-10-20 | batch 18 (wave 5) | 11 in | 11 done | jvb srtp + stats; review PASS
+2026-10-20 | batch 19 (wave 5) | 10 in | 10 done | jvb transform core (Node 576 loc); review PASS after fixes
+2026-10-20 | batch 20 (wave 5) | 8 in | 8 done | jvb pcap/debug/parse nodes (3 dead-code drops); review PASS after fixes

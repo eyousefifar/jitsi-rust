@@ -17,7 +17,7 @@ rust_crates: [bytes]
 perf_items: 0
 tests_to_port: []
 fixtures_needed: []
-links: []
+links:
 ---
 
 ## Purpose

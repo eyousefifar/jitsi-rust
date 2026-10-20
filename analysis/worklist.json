@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-19T23:31:05+00:00",
+ "generated": "2026-10-20T00:05:36+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 130,
-   "todo": 1538
+   "done": 168,
+   "todo": 1500
   }
  },
  "crate_level_notes": [
@@ -1757,8 +1757,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/VideoCodecParser.md",
    "test_of": null
   },
   {
@@ -1770,8 +1770,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacket.md",
    "test_of": null
   },
   {
@@ -1783,8 +1783,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDParser.md",
    "test_of": null
   },
   {
@@ -1796,8 +1796,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDRtpLayerDesc.md",
    "test_of": null
   },
   {
@@ -1809,8 +1809,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp8/Vp8Packet.md",
    "test_of": null
   },
   {
@@ -1822,8 +1822,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp8/Vp8Parser.md",
    "test_of": null
   },
   {
@@ -1835,8 +1835,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.md",
    "test_of": null
   },
   {
@@ -1848,8 +1848,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Parser.md",
    "test_of": null
   },
   {
@@ -1861,8 +1861,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vpx/VpxRtpLayerDesc.md",
    "test_of": null
   },
   {
@@ -1874,8 +1874,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpConfig.md",
    "test_of": null
   },
   {
@@ -1887,8 +1887,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpProfileInformation.md",
    "test_of": null
   },
   {
@@ -1900,8 +1900,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpTransformer.md",
    "test_of": null
   },
   {
@@ -1913,8 +1913,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.md",
    "test_of": null
   },
   {
@@ -1926,8 +1926,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/DelayStats.md",
    "test_of": null
   },
   {
@@ -1939,8 +1939,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.md",
    "test_of": null
   },
   {
@@ -1952,8 +1952,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/JitterStats.md",
    "test_of": null
   },
   {
@@ -1965,8 +1965,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/NodeStatsBlock.md",
    "test_of": null
   },
   {
@@ -1978,8 +1978,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.md",
    "test_of": null
   },
   {
@@ -1991,8 +1991,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketStreamStats.md",
    "test_of": null
   },
   {
@@ -2004,8 +2004,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/TransceiverStats.md",
    "test_of": null
   },
   {
@@ -2017,8 +2017,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/NodeStatsProducer.md",
    "test_of": null
   },
   {
@@ -2030,8 +2030,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/NodeVisitor.md",
    "test_of": null
   },
   {
@@ -2043,8 +2043,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/PipelineDsl.md",
    "test_of": null
   },
   {
@@ -2056,8 +2056,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/AudioRedHandler.md",
    "test_of": null
   },
   {
@@ -2069,8 +2069,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/Node.md",
    "test_of": null
   },
   {
@@ -2082,8 +2082,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/NodePlugin.md",
    "test_of": null
   },
   {
@@ -2095,8 +2095,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/PacketCacher.md",
    "test_of": null
   },
   {
@@ -2108,8 +2108,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/PacketLossNode.md",
    "test_of": null
   },
   {
@@ -2121,8 +2121,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/PacketParser.md",
    "test_of": null
   },
   {
@@ -2134,8 +2134,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/PacketStreamStatsNode.md",
    "test_of": null
   },
   {
@@ -2147,8 +2147,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/PcapWriter.md",
    "test_of": null
   },
   {
@@ -2160,8 +2160,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/RtpParser.md",
    "test_of": null
   },
   {
@@ -2173,8 +2173,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/SrtpTransformerNode.md",
    "test_of": null
   },
   {
@@ -2186,8 +2186,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/ToggleablePcapWriter.md",
    "test_of": null
   },
   {
@@ -2199,8 +2199,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/debug/BufferTracePlugin.md",
    "test_of": null
   },
   {
@@ -2212,8 +2212,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/debug/PayloadVerificationPlugin.md",
    "test_of": null
   },
   {
@@ -2225,8 +2225,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/debug/RtpPacketTraceNode.md",
    "test_of": null
   },
   {
@@ -2238,8 +2238,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/AudioLevelReader.md",
    "test_of": null
   },
   {

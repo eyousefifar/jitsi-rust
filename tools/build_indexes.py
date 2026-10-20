@@ -64,7 +64,7 @@ def load_registry() -> set:
 
 
 def parse_record(path: Path):
-    """Return (frontmatter dict, body str) or raise ValueError."""
+    """Return (frontmatter dict, body str, raw frontmatter text) or raise ValueError."""
     text = path.read_text()
     m = re.match(r"^---\n(.*?)\n---\n?(.*)$", text, re.S)
     if not m:
@@ -75,7 +75,7 @@ def parse_record(path: Path):
         raise ValueError(f"frontmatter YAML parse error: {e}")
     if not isinstance(fm, dict):
         raise ValueError("frontmatter is not a mapping")
-    return fm, m.group(2)
+    return fm, m.group(2), m.group(1)
 
 
 def norm_list(v):
@@ -90,7 +90,7 @@ def lint_record(path: Path, items_by_id: dict, registry: set, ref_root: Path) ->
     """Return a list of violation strings for one record."""
     v = []
     try:
-        fm, body = parse_record(path)
+        fm, body, raw_fm = parse_record(path)
     except ValueError as e:
         return [f"parse: {e}"]
 
@@ -161,7 +161,7 @@ def lint_record(path: Path, items_by_id: dict, registry: set, ref_root: Path) ->
         if lid not in items_by_id and not (ref_root / repo / p).is_file():
             v.append(f"link [[{link}]] unresolvable (not a worklist id, not in reference/)")
 
-    for link in LINK_RE.findall(yaml.safe_dump(fm)):
+    for link in LINK_RE.findall(raw_fm):
         _check_link(link, "frontmatter")
     for link in LINK_RE.findall(body):
         _check_link(link, "body")
@@ -251,7 +251,7 @@ def main() -> int:
     for rf in record_files:
         rel = rf.relative_to(RECORDS)
         try:
-            fm, body = parse_record(rf)
+            fm, body, _raw = parse_record(rf)
         except ValueError as e:
             if not lint_only:
                 failures.append((str(rel), [f"parse: {e}"]))
