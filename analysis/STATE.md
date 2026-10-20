@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-20T00:44:06+00:00 by tools/build_worklist.py.
+Updated 2026-10-20T08:12:06+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **204** / doing: **0** / todo: **1464** / skipped: **0**
-- Complete: **12.2%**
+- done: **241** / doing: **0** / todo: **1427** / skipped: **0**
+- Complete: **14.4%**
 
 ### By rust target
 
-- `bridge`: 174/574 records done
+- `bridge`: 211/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 1/233 records done
@@ -61,3 +61,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-20 | batch 22 (wave 6) | 6 in | 6 done | jvb incoming nodes 2 (VideoParser, TccGenerator); review PASS after fixes
 2026-10-20 | batch 23 (wave 6) | 9 in | 9 done | jvb outgoing nodes (ProbingDataSender risk-high); review PASS after fixes
 2026-10-20 | batch 24 (wave 6) | 12 in | 12 done | jvb util layer (2 dead-code drops; resetAt resolved to jvb cc callers); review PASS after fixes
+2026-10-20 | batch 25 (wave 7) | 15 in | 15 done | jvb util tail + estimator configs (3 drops, TimeExpiringCache dead); review PASS after fixes
+2026-10-20 | batch 26 (wave 7) | 7 in | 7 done | jvb cc projection core + VP8 ctx (VP8ASC risk-high, 1208-line oracle test); review PASS
+2026-10-20 | batch 27 (wave 7) | 6 in | 6 done | jvb VP8 frame map/projection/filter + ColibriWebSocket + BandwidthProbing; review PASS
+2026-10-20 | batch 28 (wave 7) | 9 in | 9 done | jvb cc/allocation (BandwidthAllocator, SingleSourceAllocation); review PASS after Endpoint.kt:292 fixes
+2026-10-20 | note | - | - | docs/04 gap flagged: colibri-relay-ws touchpoint (ColibriWebSocketService.kt:109) not yet named in docs/04 tables — add at doc-update pass; keepalive-ping inversion (ColibriWebSocket.java:145-146 vs reference.conf comment) recorded as open question, parity-first

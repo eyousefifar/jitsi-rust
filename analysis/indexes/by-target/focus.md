@@ -5,7 +5,7 @@
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt` — control.colibri2port/mediumlinks 12
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt` — control.bridge-selectionport/mediumlinks 8
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt` — control.bridge-selectionport/mediumlinks 7
-- [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt` — control.colibri2port/mediumlinks 7
+- [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt` — control.colibri2port/mediumlinks 9
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt` — control.bridge-selectionport/lowlinks 4
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt` — control.bridge-selectionport/mediumlinks 9
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt` — control.bridge-selectionport/mediumlinks 4

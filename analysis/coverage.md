@@ -1,6 +1,6 @@
 # Coverage — Analysis Records
 
-Generated 2026-10-20T00:44:06+00:00.
+Generated 2026-10-20T08:12:06+00:00.
 
 | Repo | total | done | doing | todo | skipped |
 |---|---|---|---|---|---|
@@ -10,6 +10,6 @@ Generated 2026-10-20T00:44:06+00:00.
 | jigasi | 118 | 0 | 0 | 118 | 0 |
 | jitsi-hammer | 49 | 0 | 0 | 49 | 0 |
 | jitsi-meet | 84 | 0 | 0 | 84 | 0 |
-| jitsi-videobridge | 574 | 174 | 0 | 400 | 0 |
+| jitsi-videobridge | 574 | 211 | 0 | 363 | 0 |
 | jitsi-xmpp-extensions | 233 | 1 | 0 | 232 | 0 |
 | lib-jitsi-meet | 248 | 0 | 0 | 248 | 0 |
