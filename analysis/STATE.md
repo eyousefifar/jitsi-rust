@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-20T00:05:36+00:00 by tools/build_worklist.py.
+Updated 2026-10-20T00:44:06+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **168** / doing: **0** / todo: **1500** / skipped: **0**
-- Complete: **10.1%**
+- done: **204** / doing: **0** / todo: **1464** / skipped: **0**
+- Complete: **12.2%**
 
 ### By rust target
 
-- `bridge`: 138/574 records done
+- `bridge`: 174/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 1/233 records done
@@ -57,3 +57,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-20 | batch 18 (wave 5) | 11 in | 11 done | jvb srtp + stats; review PASS
 2026-10-20 | batch 19 (wave 5) | 10 in | 10 done | jvb transform core (Node 576 loc); review PASS after fixes
 2026-10-20 | batch 20 (wave 5) | 8 in | 8 done | jvb pcap/debug/parse nodes (3 dead-code drops); review PASS after fixes
+2026-10-20 | batch 21 (wave 6) | 9 in | 9 done | jvb incoming nodes 1 (BitrateCalculator, trackers); review PASS
+2026-10-20 | batch 22 (wave 6) | 6 in | 6 done | jvb incoming nodes 2 (VideoParser, TccGenerator); review PASS after fixes
+2026-10-20 | batch 23 (wave 6) | 9 in | 9 done | jvb outgoing nodes (ProbingDataSender risk-high); review PASS after fixes
+2026-10-20 | batch 24 (wave 6) | 12 in | 12 done | jvb util layer (2 dead-code drops; resetAt resolved to jvb cc callers); review PASS after fixes
