@@ -1,19 +1,19 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T10:00:51+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T10:57:48+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **346** / doing: **0** / todo: **1322** / skipped: **0**
-- Complete: **20.7%**
+- done: **392** / doing: **0** / todo: **1276** / skipped: **0**
+- Complete: **23.5%**
 
 ### By rust target
 
 - `bridge`: 286/574 records done
-- `client`: 0/248 records done
+- `client`: 10/248 records done
 - `focus`: 29/228 records done
-- `protocol`: 31/233 records done
+- `protocol`: 67/233 records done
 - `recorder`: 0/124 records done
 - `shared`: 0/59 records done
 - `sip`: 0/118 records done
@@ -80,3 +80,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 39 (wave 10) | 9 in | 9 done | colibri2 wire model part 2 (MediaSource/Transport risk-high, fixture-gated); review PASS after fixes
 2026-10-21 | batch 40 (wave 10) | 12 in | 12 done | jingle wire part 1 (Encryption addCrypto latent bug recorded; Candidate ordering = wire-adjacent); review PASS after fixes
 2026-10-21 | note | - | - | docs/04 updates flagged: endpoint attribute row stale (muc-role/diarize vs visitor/ready/ice-controlling); DefaultPacketExtensionProvider child-drop = R-pr-003 upstream behavior
+2026-10-21 | batch 41 (wave 11) | 14 in | 14 done | jingle part 2 (IceUdpTransport pivot, JingleIQ/provider/factory); review PASS after fixes
+2026-10-21 | batch 42 (wave 11) | 17 in | 17 done | jingle part 3 (RtpDescription parse-bug recorded; 2 legacy drops); review PASS after fixes
+2026-10-21 | batch 43 (wave 11) | 5 in | 5 done | colibri2 Connect/Connects/InitialLastN + JSON pair (framing corrected: REST path, not bridge channel); review PASS after fixes
+2026-10-21 | batch 44 (wave 11) | 10 in | 10 done | lib-jitsi-meet part 1 (JitsiConference 5451 loc + notes, BridgeChannel colibriClass catalog); review PASS after fixes
+2026-10-21 | note | - | - | docs/04 gap: BridgeChannel colibriClass catalog (SyntheticSourceSendingChangeEvent, SenderSourceConstraints) newer than docs/04 inventory — add at doc-update pass

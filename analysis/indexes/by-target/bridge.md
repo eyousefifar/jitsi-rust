@@ -8,12 +8,12 @@
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/Node.kt` — media.pipelinereplace/highlinks 22
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt` — media.pipelineport/mediumlinks 23
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt` — media.bweport/highlinks 19
-- [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt` — media.pipelineport/mediumlinks 28
+- [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt` — media.pipelineport/mediumlinks 29
 - [x] `jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.kt` — media.rtpport/highlinks 10
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt` — media.allocationport/mediumlinks 23
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/BitrateCalculator.kt` — media.pipelineport/mediumlinks 16
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoParser.kt` — media.pipelineport/highlinks 14
-- [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt` — media.allocationport/mediumlinks 15
+- [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt` — media.allocationport/mediumlinks 17
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt` — media.pipelineport/mediumlinks 17
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.kt` — media.bweport/highlinks 16
 - [x] `jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/AdaptiveSourceProjection.java` — media.projectionport/mediumlinks 15
@@ -89,7 +89,7 @@
 - [x] `jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacket.kt` — media.rtcpport/highlinks 7
 - [x] `jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpHeader.kt` — media.rtpport/highlinks 4
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsServerImpl.kt` — media.transportreplace/highlinks 8
-- [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt` — control.colibri2port/mediumlinks 25
+- [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt` — control.colibri2port/mediumlinks 32
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/AllocationSettings.kt` — media.allocationport/lowlinks 7
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/BandwidthUsage.java` — media.bweport/lowlinks 6
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseDetector.java` — media.bweport/mediumlinks 5
@@ -97,7 +97,7 @@
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProber.kt` — media.bweport/mediumlinks 5
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Bandwidth.kt` — media.bweport/lowlinks 6
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/BandwidthEstimatorConfig.kt` — media.estimationport/lowlinks 6
-- [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/format/PayloadType.kt` — media.formatport/lowlinks 7
+- [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/format/PayloadType.kt` — media.formatport/lowlinks 9
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/AudioRtpPacket.kt` — media.pipelineport/lowlinks 7
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt` — media.pipelineport/mediumlinks 6
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/VideoCodecParser.kt` — media.pipelineport/lowlinks 6
@@ -120,7 +120,7 @@
 - [x] `jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/bytearray/ByteArrayExtensions.kt` — media.utilreplace/lowlinks 6
 - [x] `jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/BufferPool.kt` — media.utilreplace/mediumlinks 6
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.kt` — control.colibri2port/mediumlinks 7
-- [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt` — media.allocationport/lowlinks 4
+- [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt` — media.allocationport/lowlinks 6
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/Prioritize.kt` — media.allocationport/lowlinks 6
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseEstimator.java` — media.bweport/mediumlinks 5
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.kt` — media.bweport/mediumlinks 6
@@ -183,7 +183,7 @@
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsConfig.kt` — media.transportadapt/lowlinks 4
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpProfileInformation.kt` — media.transportadapt/lowlinks 4
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpTransport.kt` — media.transportreplace/mediumlinks 6
-- [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/dtls/DtlsTransport.kt` — media.transportadapt/mediumlinks 6
+- [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/dtls/DtlsTransport.kt` — media.transportadapt/mediumlinks 7
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/SsrcAssociation.kt` — media.utilport/lowlinks 6
 - [x] `jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/SsrcAssociationStore.kt` — media.utilport/mediumlinks 4
 - [x] `jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/FieldParsers.kt` — media.utilport/lowlinks 4
@@ -220,8 +220,8 @@
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/sctp/SctpConfig.kt` — media.transportport/lowlinks 5
 - [x] `jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/Byte.kt` — media.utildrop/lowlinks 3
 - [x] `jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/BitReader.kt` — media.utilport/lowlinks 2
-- [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt` — transport.iceadapt/highlinks 9
-- [x] `jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.java` — control.colibri2port/lowlinks 7
+- [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt` — transport.iceadapt/highlinks 10
+- [x] `jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.java` — control.colibri2port/lowlinks 8
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt` — control.colibri2port/lowlinks 7
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/IqProcessingException.kt` — control.colibri2port/lowlinks 2
 - [x] `jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketPassword.kt` — control.colibri2port/lowlinks 4
