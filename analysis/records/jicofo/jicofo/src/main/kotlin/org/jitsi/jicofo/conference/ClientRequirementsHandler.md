@@ -22,6 +22,7 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ClientRequirementsConfig.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceMetrics.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.kt]]"
+  - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.kt]]"
 ---
 
 ## Purpose

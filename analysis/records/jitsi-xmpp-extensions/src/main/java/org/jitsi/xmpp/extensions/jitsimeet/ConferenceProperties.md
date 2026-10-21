@@ -21,6 +21,7 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
 ---
 
 ## Purpose

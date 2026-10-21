@@ -27,6 +27,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/RoomMetadata.ts]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.kt]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.kt]]"
 ---
 
 ## Purpose

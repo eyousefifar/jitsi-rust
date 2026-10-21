@@ -23,6 +23,7 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/ErrorFactory.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt]]"
 ---
 
 ## Purpose

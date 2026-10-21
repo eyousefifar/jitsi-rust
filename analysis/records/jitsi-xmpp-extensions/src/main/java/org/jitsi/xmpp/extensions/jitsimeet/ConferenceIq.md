@@ -28,6 +28,9 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceProperties.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IceStatePacketExtension.java]]"
+  - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.kt]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
 ---
 
 ## Purpose

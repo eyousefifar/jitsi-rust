@@ -18,6 +18,7 @@ perf_items: 2
 tests_to_port: ["jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/JibriSessionTest.kt"]
 fixtures_needed: ["jibri/"]
 links:
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriStats.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/BaseJibri.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.kt]]"
@@ -28,6 +29,7 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/BadRequestPacketExt.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.java]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt]]"
 ---
 
 ## Purpose

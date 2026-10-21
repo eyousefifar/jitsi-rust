@@ -8,7 +8,7 @@
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt` — recorder.statusport/lowlinks 8
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt` — recorder.service.implport/highlinks 12
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt` — recorder.apiport/mediumlinks 12
-- [x] `jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt` — recorder.apiport/highlinks 19
+- [x] `jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt` — recorder.apiport/highlinks 20
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt` — recorder.statusport/mediumlinks 13
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/Main.kt` — recorder.bootstrapport/mediumlinks 11
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessStatePublisher.kt` — recorder.subprocessport/mediumlinks 12

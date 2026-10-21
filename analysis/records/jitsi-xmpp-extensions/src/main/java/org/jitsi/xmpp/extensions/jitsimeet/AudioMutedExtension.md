@@ -24,6 +24,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.kt]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/AudioModeration.java]]"
 
 ---
 

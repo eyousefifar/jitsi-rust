@@ -1,22 +1,22 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T15:39:58+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T16:29:27+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **620** / doing: **0** / todo: **1048** / skipped: **0**
-- Complete: **37.2%**
+- done: **667** / doing: **0** / todo: **1001** / skipped: **0**
+- Complete: **40.0%**
 
 ### By rust target
 
 - `bridge`: 286/574 records done
 - `client`: 58/248 records done
-- `focus`: 76/228 records done
-- `protocol`: 112/233 records done
+- `focus`: 103/228 records done
+- `protocol`: 122/233 records done
 - `recorder`: 88/124 records done
 - `shared`: 0/59 records done
-- `sip`: 0/118 records done
+- `sip`: 10/118 records done
 - `xmpp`: 0/84 records done
 
 ## Crate-level research notes (no per-file records)
@@ -108,3 +108,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 62 (wave 16) | 12 in | 12 done | jicofo-common xmpp infra + JingleSession (XmppProvider 412 risk-high); review PASS after fixes
 2026-10-21 | batch 63 (wave 16) | 11 in | 11 done | jicofo muc (ChatRoomImpl 906 + notes) + auth authority (531 + notes); review PASS after fixes
 2026-10-21 | batch 64 (wave 16) | 12 in | 12 done | jicofo conference periphery (JibriSession 1050 + notes, ParticipantInviteRunnable 497); review PASS after fixes
+2026-10-21 | batch 65 (wave 17) | 14 in | 14 done | jicofo conference/jibri family (Participant 589 risk-high, JibriDetector); review PASS after fixes
+2026-10-21 | batch 66 (wave 17) | 13 in | 13 done | jicofo IQ handlers + visitors (2 upstream bugs recorded: unsent conflict error, unhandled promotion IQs); review PASS after fixes
+2026-10-21 | batch 67 (wave 17) | 10 in | 10 done | jxe P1 tail (visitors wire family, focusjid Smack round-trip gap recorded); review PASS after fixes
+2026-10-21 | batch 68 (wave 17) | 10 in | 10 done | jigasi part 1 (JvbConference 2907 + notes; per-call XMPP account model); review PASS after fixes
