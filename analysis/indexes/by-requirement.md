@@ -40,8 +40,8 @@ Coverage flag: at least one `done` record names the requirement.
 - `R-xs-004` [covered]: `jitsi-meet:resources/prosody-plugins/mod_conference_duration.lua`, `lib-jitsi-meet:modules/xmpp/Caps.ts`, `lib-jitsi-meet:modules/xmpp/sha1.ts`, `lib-jitsi-meet:modules/xmpp/strophe.disco.js`, `lib-jitsi-meet:modules/xmpp/xmpp.ts`
 - `R-xs-005` [covered]: `lib-jitsi-meet:modules/xmpp/strophe.jingle.js`, `lib-jitsi-meet:modules/xmpp/xmpp.ts`
 - `R-xs-006` [covered]: `lib-jitsi-meet:modules/xmpp/strophe.ping.ts`
-- `R-xs-007` [partial]: `jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua`, `jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua`, `jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua`
-- `R-xs-008` [partial]: `jitsi-meet:resources/prosody-plugins/mod_certs_s2soutinjection.lua`
+- `R-xs-007` [covered]: `jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua`, `jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua`, `jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua`
+- `R-xs-008` [covered]: `jitsi-meet:resources/prosody-plugins/mod_certs_s2soutinjection.lua`
 - `R-xs-010` [covered]: `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt`, `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.kt`, `jitsi-meet:resources/prosody-plugins/mod_conference_duration.lua`, `lib-jitsi-meet:modules/e2ee/OlmAdapter.js`, `lib-jitsi-meet:modules/xmpp/ChatRoom.ts`, `lib-jitsi-meet:modules/xmpp/strophe.emuc.ts`
 - `R-xs-011` [none]
 - `R-xs-012` [none]

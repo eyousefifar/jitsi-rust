@@ -1,12 +1,12 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T18:03:46+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T18:05:01+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **750** / doing: **0** / todo: **918** / skipped: **0**
-- Complete: **45.0%**
+- done: **760** / doing: **0** / todo: **908** / skipped: **0**
+- Complete: **45.6%**
 
 ### By rust target
 
@@ -17,7 +17,7 @@ Updated 2026-10-21T18:03:46+00:00 by tools/build_worklist.py.
 - `recorder`: 88/124 records done
 - `shared`: 0/59 records done
 - `sip`: 93/118 records done
-- `xmpp`: 0/84 records done
+- `xmpp`: 10/84 records done
 
 ## Crate-level research notes (no per-file records)
 

@@ -1,12 +1,12 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-21T18:03:46+00:00.
+Generated 2026-10-21T18:05:01+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |
 |---|---|---|---|---|---|
 | P0 core-hot-path | 427 | 0 | 0 | 427 | 0 |
-| P1 control-correctness | 479 | 156 | 0 | 323 | 0 |
+| P1 control-correctness | 479 | 146 | 0 | 333 | 0 |
 | P2 ops-tests | 762 | 762 | 0 | 0 | 0 |
 | P3 reference | 0 | 0 | 0 | 0 | 0 |
 
@@ -710,16 +710,16 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P1** `src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java` (61 loc, java)
 ## jitsi-meet
 
-- [ ] **P1** `resources/prosody-plugins/luajwtjitsi.lib.lua` (271 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_audio_translation_component.lua` (697 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_auth_jitsi-anonymous.lua` (97 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_auth_jitsi-shared-secret.lua` (69 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_auth_token.lua` (277 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_av_moderation_component.lua` (437 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_certs_s2soutinjection.lua` (23 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_client_proxy.lua` (205 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_conference_duration.lua` (51 loc, lua)
-- [ ] **P1** `resources/prosody-plugins/mod_debug_traceback.lua` (54 loc, lua)
+- [x] **P1** `resources/prosody-plugins/luajwtjitsi.lib.lua` (271 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_audio_translation_component.lua` (697 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_auth_jitsi-anonymous.lua` (97 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_auth_jitsi-shared-secret.lua` (69 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_auth_token.lua` (277 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_av_moderation_component.lua` (437 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_certs_s2soutinjection.lua` (23 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_client_proxy.lua` (205 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_conference_duration.lua` (51 loc, lua)
+- [x] **P1** `resources/prosody-plugins/mod_debug_traceback.lua` (54 loc, lua)
 - [ ] **P1** `resources/prosody-plugins/mod_end_conference.lua` (102 loc, lua)
 - [ ] **P1** `resources/prosody-plugins/mod_features_identity.lua` (8 loc, lua)
 - [ ] **P1** `resources/prosody-plugins/mod_filesharing_component.lua` (245 loc, lua)
