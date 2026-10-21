@@ -33,6 +33,10 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/util/BrowserFileHandler.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/JibriServiceStateMachine.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/RandomUtils.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/LoggingUtils.kt]]"
 ---
 
 ## Purpose

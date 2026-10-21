@@ -23,6 +23,8 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/Errors.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessStatePublisher.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/NotifyingStateMachine.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
 ---
 
 ## Purpose

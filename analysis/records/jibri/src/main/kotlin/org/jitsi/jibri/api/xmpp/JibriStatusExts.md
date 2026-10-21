@@ -20,6 +20,8 @@ fixtures_needed: ["jibri/"]
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentBusyStatus.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentHealthStatus.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriBusyStatusPacketExt.java]]"
 ---

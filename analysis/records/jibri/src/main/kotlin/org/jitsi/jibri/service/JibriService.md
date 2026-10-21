@@ -24,6 +24,8 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StatefulJibriService.kt]]"
+
 ---
 
 ## Purpose

@@ -32,7 +32,7 @@ Detects that jibri's own participant was kicked from the conference and ends the
 
 ## In the system
 
-Added to the check list only when `JibriSeleniumOptions.enableLocalParticipantStatusChecks` is on; default off, used by the SIP gateway (jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt:136, 238-240; jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt:93). Requires the matching tracker script injected at join time (JibriSelenium.kt:288-292). The flag it reads is `window._isLocalParticipantKicked` on AppCallPage (AppCallPage.kt:350-365, set by the `xmpp.kicked` self-presence listener at 234-260) and `window.jibriPageState.localParticipantKicked` on ExternalAPIPage (ExternalAPIPage.kt:284-291).
+Added to the check list only when `JibriSeleniumOptions.enableLocalParticipantStatusChecks` is on; default off, used by the SIP gateway (jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt:136, 238-240; jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt:90). Requires the matching tracker script injected at join time (JibriSelenium.kt:288-292). The flag it reads is `window._isLocalParticipantKicked` on AppCallPage (AppCallPage.kt:350-365, set by the `xmpp.kicked` self-presence listener at 234-260) and `window.jibriPageState.localParticipantKicked` on ExternalAPIPage (ExternalAPIPage.kt:284-291).
 
 ## Behavior notes
 

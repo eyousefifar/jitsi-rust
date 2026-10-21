@@ -23,6 +23,8 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/TaskPools.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/extensions/SchedulerExecutorServiceExts.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/config/JibriConfig.kt]]"

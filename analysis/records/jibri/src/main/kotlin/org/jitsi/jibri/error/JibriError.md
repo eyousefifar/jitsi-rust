@@ -24,6 +24,7 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/Error.kt]]"
 ---
 
 ## Purpose

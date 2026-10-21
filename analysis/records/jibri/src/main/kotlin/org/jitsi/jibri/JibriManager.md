@@ -28,6 +28,7 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/Screen.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/StatusPublisher.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/TaskPools.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/config/JibriConfig.kt]]"

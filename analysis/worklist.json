@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-21T12:47:03+00:00",
+ "generated": "2026-10-21T13:39:21+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 476,
-   "todo": 1192
+   "done": 516,
+   "todo": 1152
   }
  },
  "crate_level_notes": [
@@ -6255,8 +6255,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/service/impl/JibriServiceFinalizeCommandRunner.md",
    "test_of": null
   },
   {
@@ -6268,8 +6268,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.md",
    "test_of": null
   },
   {
@@ -6281,8 +6281,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.md",
    "test_of": null
   },
   {
@@ -6294,8 +6294,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/service/impl/StatefulJibriService.md",
    "test_of": null
   },
   {
@@ -6307,8 +6307,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.md",
    "test_of": null
   },
   {
@@ -6320,8 +6320,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sink/Sink.md",
    "test_of": null
   },
   {
@@ -6333,8 +6333,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.md",
    "test_of": null
   },
   {
@@ -6346,8 +6346,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sink/impl/StreamSink.md",
    "test_of": null
   },
   {
@@ -6359,8 +6359,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/SipClient.md",
    "test_of": null
   },
   {
@@ -6372,8 +6372,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.md",
    "test_of": null
   },
   {
@@ -6385,8 +6385,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/Error.md",
    "test_of": null
   },
   {
@@ -6398,8 +6398,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/OutputParser.md",
    "test_of": null
   },
   {
@@ -6411,8 +6411,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/PjsuaFileHandler.md",
    "test_of": null
   },
   {
@@ -6424,8 +6424,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/status/ComponentBusyStatus.md",
    "test_of": null
   },
   {
@@ -6437,8 +6437,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/status/ComponentHealthStatus.md",
    "test_of": null
   },
   {
@@ -6450,8 +6450,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/status/ComponentStates.md",
    "test_of": null
   },
   {
@@ -6463,8 +6463,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.md",
    "test_of": null
   },
   {
@@ -6476,8 +6476,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/FileUtils.md",
    "test_of": null
   },
   {
@@ -6489,8 +6489,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.md",
    "test_of": null
   },
   {
@@ -6502,8 +6502,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/LoggingUtils.md",
    "test_of": null
   },
   {
@@ -6515,8 +6515,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/NameableThreadFactory.md",
    "test_of": null
   },
   {
@@ -6528,8 +6528,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/NotifyingStateMachine.md",
    "test_of": null
   },
   {
@@ -6541,8 +6541,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/OsDetector.md",
    "test_of": null
   },
   {
@@ -6554,8 +6554,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/ProcessFactory.md",
    "test_of": null
   },
   {
@@ -6567,8 +6567,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/ProcessState.md",
    "test_of": null
   },
   {
@@ -6580,8 +6580,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/ProcessStatePublisher.md",
    "test_of": null
   },
   {
@@ -6593,8 +6593,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.md",
    "test_of": null
   },
   {
@@ -6606,8 +6606,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/RandomUtils.md",
    "test_of": null
   },
   {
@@ -6619,8 +6619,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/RegexUtils.md",
    "test_of": null
   },
   {
@@ -6632,8 +6632,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/Resolution.md",
    "test_of": null
   },
   {
@@ -6645,8 +6645,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/StateUtils.md",
    "test_of": null
   },
   {
@@ -6658,8 +6658,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/StatusPublisher.md",
    "test_of": null
   },
   {
@@ -6671,8 +6671,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/Tail.md",
    "test_of": null
   },
   {
@@ -6684,8 +6684,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/TaskPools.md",
    "test_of": null
   },
   {
@@ -6697,8 +6697,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/Tee.md",
    "test_of": null
   },
   {
@@ -6710,8 +6710,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/XmppUtils.md",
    "test_of": null
   },
   {
@@ -6723,8 +6723,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/Xrandr.md",
    "test_of": null
   },
   {
@@ -6736,8 +6736,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/extensions/SchedulerExecutorServiceExts.md",
    "test_of": null
   },
   {
@@ -6749,8 +6749,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/webhooks/v1/Events.md",
    "test_of": null
   },
   {
@@ -6762,8 +6762,8 @@
    "kind": "source",
    "priority": 1,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.md",
    "test_of": null
   },
   {

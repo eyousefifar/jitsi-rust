@@ -447,6 +447,15 @@
    "rtcp/"
   ]
  },
+ "RTMP": {
+  "records": [
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/sink/Sink.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/sink/impl/StreamSink.kt"
+  ],
+  "fixtures": []
+ },
  "RTP": {
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/DePacketizer.java",
@@ -685,6 +694,15 @@
   ],
   "fixtures": [
    "sdp/"
+  ]
+ },
+ "SIP": {
+  "records": [
+   "jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/SipClient.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt"
+  ],
+  "fixtures": [
+   "sip/"
   ]
  },
  "SRTCP": {
@@ -1464,7 +1482,8 @@
    "jibri:src/main/kotlin/org/jitsi/jibri/service/JibriServiceStateMachine.kt",
    "jibri:src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt",
    "jibri:src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt",
-   "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt"
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt"
   ],
   "fixtures": [
    "jibri/",

@@ -26,6 +26,7 @@ links:
   - "[[jibri:src/main/java/org/jitsi/jibri/RecordingSinkType.java]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
 ---
 
 ## Purpose

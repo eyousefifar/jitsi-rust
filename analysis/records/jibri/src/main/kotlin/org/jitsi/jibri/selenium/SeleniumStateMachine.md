@@ -18,6 +18,9 @@ perf_items: 0
 tests_to_port: ["src/test/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachineTest.kt"]
 fixtures_needed: []
 links:
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheck.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheck.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/CallStatusCheck.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/Errors.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"

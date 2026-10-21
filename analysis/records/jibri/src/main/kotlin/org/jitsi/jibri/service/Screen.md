@@ -22,6 +22,8 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Resolution.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt]]"
+
 ---
 
 ## Purpose

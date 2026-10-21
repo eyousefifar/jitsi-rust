@@ -29,6 +29,7 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/StateUtils.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/FileUtils.kt]]"
 ---
 
 ## Purpose

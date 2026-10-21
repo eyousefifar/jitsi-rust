@@ -19,6 +19,7 @@ tests_to_port: []
 fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/PjsuaFileHandler.kt]]"
 ---
 
 ## Purpose

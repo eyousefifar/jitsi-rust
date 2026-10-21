@@ -1,12 +1,12 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T12:47:03+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T13:39:21+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **476** / doing: **0** / todo: **1192** / skipped: **0**
-- Complete: **28.5%**
+- done: **516** / doing: **0** / todo: **1152** / skipped: **0**
+- Complete: **30.9%**
 
 ### By rust target
 
@@ -14,7 +14,7 @@ Updated 2026-10-21T12:47:03+00:00 by tools/build_worklist.py.
 - `client`: 46/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 67/233 records done
-- `recorder`: 48/124 records done
+- `recorder`: 88/124 records done
 - `shared`: 0/59 records done
 - `sip`: 0/118 records done
 - `xmpp`: 0/84 records done
@@ -94,3 +94,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 50 (wave 13) | 12 in | 12 done | jibri ffmpeg machine + config/error/health/metrics (metric names = parity surface); review PASS after fixes
 2026-10-21 | batch 51 (wave 13) | 12 in | 12 done | jibri selenium (CDP-replaces-WebDriver decision; page objects = JS-probe behavior contracts); review PASS after fixes
 2026-10-21 | batch 52 (wave 13) | 12 in | 12 done | jibri status-check tail + service layer (FileRecordingJibriService risk-high); review PASS after fixes
+2026-10-21 | batch 53 (wave 14) | 10 in | 10 done | jibri services/sinks/SIP gateway (pjsua exit-code map, DTMF FIFO); review PASS after fixes
+2026-10-21 | batch 54 (wave 14) | 10 in | 10 done | jibri status model + subprocess layer; review PASS after fixes
+2026-10-21 | batch 55 (wave 14) | 10 in | 10 done | jibri process utils (ProcessWrapper SIGINT:49 verified; Tail EOF-null, Tee mangling quirks recorded); review PASS after fixes
+2026-10-21 | batch 56 (wave 14) | 10 in | 10 done | jibri util tail + webhooks (autoscaler JSON parity gate); review PASS after fixes
+2026-10-21 | note | - | - | jibri complete (88/88). docs/04 gap: RTMP/SIP touchpoints have no docs/04 elements — add at doc-update pass
