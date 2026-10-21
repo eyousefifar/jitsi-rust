@@ -1,19 +1,19 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T09:08:11+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T10:00:51+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **309** / doing: **0** / todo: **1359** / skipped: **0**
-- Complete: **18.5%**
+- done: **346** / doing: **0** / todo: **1322** / skipped: **0**
+- Complete: **20.7%**
 
 ### By rust target
 
-- `bridge`: 279/574 records done
+- `bridge`: 286/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
-- `protocol`: 1/233 records done
+- `protocol`: 31/233 records done
 - `recorder`: 0/124 records done
 - `shared`: 0/59 records done
 - `sip`: 0/118 records done
@@ -75,3 +75,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 34 (wave 9) | 10 in | 10 done | vendored rtp/ rtcp core (SDES offset defect + unsigned-24 cumulative-lost recorded); review PASS after fixes
 2026-10-21 | batch 35 (wave 9) | 11 in | 11 done | vendored rtp/ rtcp feedback family (TCC codec, CCFB dead path verified); review PASS after fixes
 2026-10-21 | batch 36 (wave 9) | 11 in | 11 done | vendored rtp/ RtpPacket/RtpHeader + header extensions (Av1DD codec 936 loc + notes); review PASS after fixes
+2026-10-21 | batch 37 (wave 10) | 7 in | 7 done | vendored rtp/util (BitReader/BitWriter/RtpUtils full boxes, 2 drops); review PASS after fixes
+2026-10-21 | batch 38 (wave 10) | 9 in | 9 done | colibri2 wire model part 1 (docs/04:63 endpoint-attr staleness flagged); review PASS after fixes
+2026-10-21 | batch 39 (wave 10) | 9 in | 9 done | colibri2 wire model part 2 (MediaSource/Transport risk-high, fixture-gated); review PASS after fixes
+2026-10-21 | batch 40 (wave 10) | 12 in | 12 done | jingle wire part 1 (Encryption addCrypto latent bug recorded; Candidate ordering = wire-adjacent); review PASS after fixes
+2026-10-21 | note | - | - | docs/04 updates flagged: endpoint attribute row stale (muc-role/diarize vs visitor/ready/ice-controlling); DefaultPacketExtensionProvider child-drop = R-pr-003 upstream behavior

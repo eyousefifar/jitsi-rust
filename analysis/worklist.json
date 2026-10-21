@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-21T09:08:11+00:00",
+ "generated": "2026-10-21T10:00:51+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 309,
-   "todo": 1359
+   "done": 346,
+   "todo": 1322
   }
  },
  "crate_level_notes": [
@@ -4084,8 +4084,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/util/BitReader.md",
    "test_of": null
   },
   {
@@ -4097,8 +4097,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/util/BitWriter.md",
    "test_of": null
   },
   {
@@ -4110,8 +4110,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/util/BufferPool.md",
    "test_of": null
   },
   {
@@ -4123,8 +4123,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/util/ByteBufferUtils.md",
    "test_of": null
   },
   {
@@ -4136,8 +4136,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/util/FieldParsers.md",
    "test_of": null
   },
   {
@@ -4149,8 +4149,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.md",
    "test_of": null
   },
   {
@@ -4162,8 +4162,8 @@
    "kind": "source",
    "priority": 0,
    "target": "bridge",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/util/SrtpUtils.md",
    "test_of": null
   },
   {
@@ -4175,8 +4175,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceEntity.md",
    "test_of": null
   },
   {
@@ -4188,8 +4188,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.md",
    "test_of": null
   },
   {
@@ -4201,8 +4201,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Capability.md",
    "test_of": null
   },
   {
@@ -4214,8 +4214,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.md",
    "test_of": null
   },
   {
@@ -4227,8 +4227,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Error.md",
    "test_of": null
   },
   {
@@ -4240,8 +4240,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Relay.md",
    "test_of": null
   },
   {
@@ -4253,8 +4253,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifiedIQ.md",
    "test_of": null
   },
   {
@@ -4266,8 +4266,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifiedIQProvider.md",
    "test_of": null
   },
   {
@@ -4279,8 +4279,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.md",
    "test_of": null
   },
   {
@@ -4292,8 +4292,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQProvider.md",
    "test_of": null
   },
   {
@@ -4305,8 +4305,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Endpoints.md",
    "test_of": null
   },
   {
@@ -4318,8 +4318,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ForceMute.md",
    "test_of": null
   },
   {
@@ -4331,8 +4331,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/IqProviderUtils.md",
    "test_of": null
   },
   {
@@ -4344,8 +4344,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Media.md",
    "test_of": null
   },
   {
@@ -4357,8 +4357,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.md",
    "test_of": null
   },
   {
@@ -4370,8 +4370,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.md",
    "test_of": null
   },
   {
@@ -4383,8 +4383,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Sources.md",
    "test_of": null
   },
   {
@@ -4396,8 +4396,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Transport.md",
    "test_of": null
   },
   {
@@ -4409,8 +4409,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/BandwidthPacketExtension.md",
    "test_of": null
   },
   {
@@ -4422,8 +4422,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/CandidatePacketExtension.md",
    "test_of": null
   },
   {
@@ -4435,8 +4435,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/CandidateType.md",
    "test_of": null
   },
   {
@@ -4448,8 +4448,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/CoinPacketExtension.md",
    "test_of": null
   },
   {
@@ -4461,8 +4461,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ContentPacketExtension.md",
    "test_of": null
   },
   {
@@ -4474,8 +4474,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/CryptoPacketExtension.md",
    "test_of": null
   },
   {
@@ -4487,8 +4487,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/DtlsFingerprintPacketExtension.md",
    "test_of": null
   },
   {
@@ -4500,8 +4500,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/EncryptionPacketExtension.md",
    "test_of": null
   },
   {
@@ -4513,8 +4513,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ExtmapAllowMixedPacketExtension.md",
    "test_of": null
   },
   {
@@ -4526,8 +4526,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/GroupPacketExtension.md",
    "test_of": null
   },
   {
@@ -4539,8 +4539,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/IceCandidatePacketExtension.md",
    "test_of": null
   },
   {
@@ -4552,8 +4552,8 @@
    "kind": "source",
    "priority": 0,
    "target": "protocol",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/IceRtcpmuxPacketExtension.md",
    "test_of": null
   },
   {
