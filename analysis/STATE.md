@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T08:09:51+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T09:08:11+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **268** / doing: **0** / todo: **1400** / skipped: **0**
-- Complete: **16.1%**
+- done: **309** / doing: **0** / todo: **1359** / skipped: **0**
+- Complete: **18.5%**
 
 ### By rust target
 
-- `bridge`: 238/574 records done
+- `bridge`: 279/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 1/233 records done
@@ -71,3 +71,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 31 (wave 8) | 8 in | 8 done | jvb colibri2 handler (597 loc) + dcsctp/sctp + DtlsTransport + IceStatistics; review PASS (ICE-restart refusal claim verified vs Colibri2ConferenceHandler.kt:335-339)
 2026-10-21 | batch 32 (wave 8) | 5 in | 5 done | jvb IceTransport (1207 loc + notes) + websocket service/config; review PASS (password-vs-ICE-pwd docs/04:105 contradiction verified; URL shapes verified)
 2026-10-21 | note | - | - | wave-8 review run inline by orchestrator (subagent quota exhausted until 2026-10-25); global reciprocity sweep: 5 true backlinks added, 8 covered by body links; docs/04 updates flagged: websocket password is NOT the ICE pwd (docs/04:105 wrong), colibri-relay-ws + ice-generation missing from docs/04
+2026-10-21 | batch 33 (wave 9) | 9 in | 9 done | vendored rtp/ core + extensions (Packet.kt replace-decision; 4 drops); review PASS after fixes
+2026-10-21 | batch 34 (wave 9) | 10 in | 10 done | vendored rtp/ rtcp core (SDES offset defect + unsigned-24 cumulative-lost recorded); review PASS after fixes
+2026-10-21 | batch 35 (wave 9) | 11 in | 11 done | vendored rtp/ rtcp feedback family (TCC codec, CCFB dead path verified); review PASS after fixes
+2026-10-21 | batch 36 (wave 9) | 11 in | 11 done | vendored rtp/ RtpPacket/RtpHeader + header extensions (Av1DD codec 936 loc + notes); review PASS after fixes
