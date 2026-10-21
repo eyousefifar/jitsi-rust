@@ -1,12 +1,12 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T11:56:21+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T12:47:03+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **428** / doing: **0** / todo: **1240** / skipped: **0**
-- Complete: **25.7%**
+- done: **476** / doing: **0** / todo: **1192** / skipped: **0**
+- Complete: **28.5%**
 
 ### By rust target
 
@@ -14,7 +14,7 @@ Updated 2026-10-21T11:56:21+00:00 by tools/build_worklist.py.
 - `client`: 46/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 67/233 records done
-- `recorder`: 0/124 records done
+- `recorder`: 48/124 records done
 - `shared`: 0/59 records done
 - `sip`: 0/118 records done
 - `xmpp`: 0/84 records done
@@ -90,3 +90,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 47 (wave 12) | 11 in | 11 done | meet xmpp J-S (JingleSessionPC 3160 loc + notes, SignalingLayerImpl); review PASS after fixes
 2026-10-21 | batch 48 (wave 12) | 12 in | 12 done | meet xmpp tail (XmppConnection, xmpp.ts 1431 + notes; 3 drops); review PASS after fixes
 2026-10-21 | note | - | - | ALL P0 FILES DONE (427/427). docs/04 updates flagged: ice-generation jitsi extension (transport-info attr) not in XEP-0166/docs/04
+2026-10-21 | batch 49 (wave 13) | 12 in | 12 done | jibri core (JibriManager, XmppApi 528, Main, HTTP APIs); review PASS after fixes
+2026-10-21 | batch 50 (wave 13) | 12 in | 12 done | jibri ffmpeg machine + config/error/health/metrics (metric names = parity surface); review PASS after fixes
+2026-10-21 | batch 51 (wave 13) | 12 in | 12 done | jibri selenium (CDP-replaces-WebDriver decision; page objects = JS-probe behavior contracts); review PASS after fixes
+2026-10-21 | batch 52 (wave 13) | 12 in | 12 done | jibri status-check tail + service layer (FileRecordingJibriService risk-high); review PASS after fixes

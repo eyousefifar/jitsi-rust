@@ -34,6 +34,7 @@ links:
   - "[[lib-jitsi-meet:JitsiConferenceEventManager.ts]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.rayo.ts]]"
+  - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt]]"
 ---
 
 ## Purpose

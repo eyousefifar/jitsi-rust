@@ -2,7 +2,7 @@
 
 46 record(s), dependency order (linked-as-dependency first).
 
-- [x] `lib-jitsi-meet:modules/xmpp/ChatRoom.ts` — client.xmpp.mucadapt/highlinks 16
+- [x] `lib-jitsi-meet:modules/xmpp/ChatRoom.ts` — client.xmpp.mucadapt/highlinks 17
 - [x] `lib-jitsi-meet:JitsiConference.ts` — client.conferenceadapt/highlinks 21
 - [x] `lib-jitsi-meet:modules/xmpp/xmpp.ts` — client.xmppadapt/highlinks 15
 - [x] `lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts` — client.jingleadapt/highlinks 19

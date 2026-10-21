@@ -1451,6 +1451,28 @@
    "muc/"
   ]
  },
+ "jibri@http://jitsi.org/protocol/jibri": {
+  "records": [
+   "jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/Main.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriIqHelper.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/Errors.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/JibriService.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/JibriServiceStateMachine.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt",
+   "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt"
+  ],
+  "fixtures": [
+   "jibri/",
+   "recorder/metadata-json/",
+   "recorder/session-lifecycle/",
+   "recorder/state-transitions/"
+  ]
+ },
  "jiconop push at bind": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/xmpp.ts"
