@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-21T14:38:35+00:00",
+ "generated": "2026-10-21T15:39:58+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 573,
-   "todo": 1095
+   "done": 620,
+   "todo": 1048
   }
  },
  "crate_level_notes": [
@@ -6775,8 +6775,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/ExcludeXmppPackets.md",
    "test_of": null
   },
   {
@@ -6788,8 +6788,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/IncludeXmppPackets.md",
    "test_of": null
   },
   {
@@ -6801,8 +6801,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/PacketDebugger.md",
    "test_of": null
   },
   {
@@ -6814,8 +6814,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/XmppPacketsFileHandler.md",
    "test_of": null
   },
   {
@@ -6827,8 +6827,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/java/org/jitsi/jicofo/xmpp/BaseBrewery.md",
    "test_of": null
   },
   {
@@ -6840,8 +6840,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.md",
    "test_of": null
   },
   {
@@ -6853,8 +6853,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.md",
    "test_of": null
   },
   {
@@ -6866,8 +6866,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.md",
    "test_of": null
   },
   {
@@ -6879,8 +6879,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.md",
    "test_of": null
   },
   {
@@ -6892,8 +6892,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupSemantics.md",
    "test_of": null
   },
   {
@@ -6905,8 +6905,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMap.md",
    "test_of": null
   },
   {
@@ -6918,8 +6918,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/VideoType.md",
    "test_of": null
   },
   {
@@ -6931,8 +6931,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandler.md",
    "test_of": null
   },
   {
@@ -6944,8 +6944,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.md",
    "test_of": null
   },
   {
@@ -6957,8 +6957,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JingleUtils.md",
    "test_of": null
   },
   {
@@ -6970,8 +6970,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.md",
    "test_of": null
   },
   {
@@ -6983,8 +6983,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.md",
    "test_of": null
   },
   {
@@ -6996,8 +6996,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppCapsStats.md",
    "test_of": null
   },
   {
@@ -7009,8 +7009,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConfig.md",
    "test_of": null
   },
   {
@@ -7022,8 +7022,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConnectionEnum.md",
    "test_of": null
   },
   {
@@ -7035,8 +7035,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.md",
    "test_of": null
   },
   {
@@ -7048,8 +7048,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleIqRequestHandler.md",
    "test_of": null
   },
   {
@@ -7061,8 +7061,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleRequestHandler.md",
    "test_of": null
   },
   {
@@ -7074,8 +7074,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.md",
    "test_of": null
   },
   {
@@ -7100,8 +7100,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoom.md",
    "test_of": null
   },
   {
@@ -7113,8 +7113,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.md",
    "test_of": null
   },
   {
@@ -7126,8 +7126,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomListener.md",
    "test_of": null
   },
   {
@@ -7139,8 +7139,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMember.md",
    "test_of": null
   },
   {
@@ -7152,8 +7152,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.md",
    "test_of": null
   },
   {
@@ -7165,8 +7165,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.md",
    "test_of": null
   },
   {
@@ -7178,8 +7178,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.md",
    "test_of": null
   },
   {
@@ -7191,8 +7191,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.md",
    "test_of": null
   },
   {
@@ -7204,8 +7204,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.md",
    "test_of": null
   },
   {
@@ -7217,8 +7217,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationListener.md",
    "test_of": null
   },
   {
@@ -7230,8 +7230,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationSession.md",
    "test_of": null
   },
   {
@@ -7243,8 +7243,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/ErrorFactory.md",
    "test_of": null
   },
   {
@@ -7256,8 +7256,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/ExternalJWTAuthority.md",
    "test_of": null
   },
   {
@@ -7269,8 +7269,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/XMPPDomainAuthAuthority.md",
    "test_of": null
   },
   {
@@ -7282,8 +7282,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConference.md",
    "test_of": null
   },
   {
@@ -7295,8 +7295,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/MuteResult.md",
    "test_of": null
   },
   {
@@ -7308,8 +7308,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.md",
    "test_of": null
   },
   {
@@ -7321,8 +7321,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.md",
    "test_of": null
   },
   {
@@ -7334,8 +7334,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/auth/AuthConfig.md",
    "test_of": null
   },
   {
@@ -7347,8 +7347,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.md",
    "test_of": null
   },
   {
@@ -7360,8 +7360,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceMetrics.md",
    "test_of": null
   },
   {
@@ -7373,8 +7373,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceUtil.md",
    "test_of": null
   },
   {
@@ -7386,8 +7386,8 @@
    "kind": "source",
    "priority": 1,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/JitsiMeetConfig.md",
    "test_of": null
   },
   {

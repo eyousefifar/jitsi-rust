@@ -36,6 +36,7 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/JibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/error/JibriError.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/health/JibriHealth.kt]]"
+  - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java]]"
 ---
 
 ## Purpose

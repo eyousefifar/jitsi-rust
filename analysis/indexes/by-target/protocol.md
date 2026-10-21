@@ -15,7 +15,7 @@
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.java` — control.colibri2port/lowlinks 8
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.java` — control.colibri2port/mediumlinks 9
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Media.java` — protocol.colibri2replace/mediumlinks 8
-- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java` — protocol.colibri2replace/highlinks 9
+- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java` — protocol.colibri2replace/highlinks 10
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Sources.java` — protocol.colibri2replace/mediumlinks 7
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Transport.java` — protocol.colibri2replace/highlinks 9
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java` — protocol.jibriport/highlinks 12
@@ -93,8 +93,8 @@
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectPacketExtension.java` — protocol.jingledrop/lowlinks 2
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectProvider.java` — protocol.jingledrop/lowlinks 2
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtensionProvider.java` — protocol.jingleport/lowlinks 2
-- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.java` — protocol.jingleport/mediumlinks 4
-- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java` — protocol.messageport/lowlinks 5
+- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.java` — protocol.jingleport/mediumlinks 5
+- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java` — protocol.messageport/lowlinks 6
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeNotAvailablePacketExt.java` — protocol.presenceport/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceProperties.java` — protocol.presenceport/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/Email.java` — protocol.presenceport/lowlinks 1
@@ -103,12 +103,12 @@
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.java` — protocol.presenceport/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Error.java` — control.colibri2port/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SessionInvalidPacketExtension.java` — protocol.focusport/lowlinks 4
-- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java` — protocol.presenceport/lowlinks 5
+- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java` — protocol.presenceport/lowlinks 6
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ComponentVersionsExtension.java` — protocol.presenceport/lowlinks 2
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/EtherpadPacketExt.java` — protocol.presenceport/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IdentityPacketExtension.java` — protocol.presenceport/mediumlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.java` — protocol.presenceport/lowlinks 3
-- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.java` — protocol.presenceport/lowlinks 3
+- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.java` — protocol.presenceport/lowlinks 4
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionLanguageExtension.java` — protocol.presenceport/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.java` — protocol.presenceport/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java` — protocol.presenceport/lowlinks 3

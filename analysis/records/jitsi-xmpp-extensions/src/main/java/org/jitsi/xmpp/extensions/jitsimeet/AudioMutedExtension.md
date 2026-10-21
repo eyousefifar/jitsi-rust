@@ -23,6 +23,8 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]]"
+  - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.kt]]"
+
 ---
 
 ## Purpose

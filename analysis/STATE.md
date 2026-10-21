@@ -1,18 +1,18 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T14:38:35+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T15:39:58+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **573** / doing: **0** / todo: **1095** / skipped: **0**
-- Complete: **34.4%**
+- done: **620** / doing: **0** / todo: **1048** / skipped: **0**
+- Complete: **37.2%**
 
 ### By rust target
 
 - `bridge`: 286/574 records done
 - `client`: 58/248 records done
-- `focus`: 29/228 records done
+- `focus`: 76/228 records done
 - `protocol`: 112/233 records done
 - `recorder`: 88/124 records done
 - `shared`: 0/59 records done
@@ -104,3 +104,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 59 (wave 15) | 18 in | 18 done | jxe jitsimeet wire part 2 (LoginUrl namespace-is-ConferenceIq correction; legacy extensions marked); review PASS after fixes
 2026-10-21 | batch 60 (wave 15) | 12 in | 12 done | lib-jitsi-meet e2ee (OlmAdapter 1362 + notes; olm-over-MUC protocol extracted; utils drop); review PASS after fixes
 2026-10-21 | note | - | - | docs/04 gap: jitsi-participant-metadata presence + jitsi_participant_e2ee dotted children not in docs/04 tables
+2026-10-21 | batch 61 (wave 16) | 12 in | 12 done | jicofo-common log/brewery/source model (BaseBrewery 425, VCSM 358); review PASS after fixes
+2026-10-21 | batch 62 (wave 16) | 12 in | 12 done | jicofo-common xmpp infra + JingleSession (XmppProvider 412 risk-high); review PASS after fixes
+2026-10-21 | batch 63 (wave 16) | 11 in | 11 done | jicofo muc (ChatRoomImpl 906 + notes) + auth authority (531 + notes); review PASS after fixes
+2026-10-21 | batch 64 (wave 16) | 12 in | 12 done | jicofo conference periphery (JibriSession 1050 + notes, ParticipantInviteRunnable 497); review PASS after fixes

@@ -22,6 +22,8 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java]]"
+  - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt]]"
+
 ---
 
 ## Purpose

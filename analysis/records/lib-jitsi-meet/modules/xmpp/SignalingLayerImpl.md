@@ -27,6 +27,8 @@ links:
   - "[[lib-jitsi-meet:service/RTC/SignalingLayer.ts]]"
   - "[[lib-jitsi-meet:modules/flags/FeatureFlags.ts]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java]]"
+  - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
+
 ---
 
 ## Purpose

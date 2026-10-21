@@ -21,6 +21,8 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Extensions.kt]]"
+  - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
+
 ---
 
 ## Purpose

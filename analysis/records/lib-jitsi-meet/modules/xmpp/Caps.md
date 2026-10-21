@@ -24,6 +24,8 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/sha1.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.disco.js]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.emuc.ts]]"
+  - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
+
 ---
 
 ## Purpose
