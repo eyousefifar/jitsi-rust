@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-20T08:12:06+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T08:09:51+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **241** / doing: **0** / todo: **1427** / skipped: **0**
-- Complete: **14.4%**
+- done: **268** / doing: **0** / todo: **1400** / skipped: **0**
+- Complete: **16.1%**
 
 ### By rust target
 
-- `bridge`: 211/574 records done
+- `bridge`: 238/574 records done
 - `client`: 0/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 1/233 records done
@@ -66,3 +66,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-20 | batch 27 (wave 7) | 6 in | 6 done | jvb VP8 frame map/projection/filter + ColibriWebSocket + BandwidthProbing; review PASS
 2026-10-20 | batch 28 (wave 7) | 9 in | 9 done | jvb cc/allocation (BandwidthAllocator, SingleSourceAllocation); review PASS after Endpoint.kt:292 fixes
 2026-10-20 | note | - | - | docs/04 gap flagged: colibri-relay-ws touchpoint (ColibriWebSocketService.kt:109) not yet named in docs/04 tables — add at doc-update pass; keepalive-ping inversion (ColibriWebSocket.java:145-146 vs reference.conf comment) recorded as open question, parity-first
+2026-10-21 | batch 29 (wave 8) | 6 in | 6 done | jvb cc av1 cluster (Av1DD projection ctx 694 loc); review PASS (orchestrator inline: internalTargetDt dead-write verified)
+2026-10-21 | batch 30 (wave 8) | 8 in | 8 done | jvb cc vp9 cluster + cc configs (flagged defaults resolved: 5s / 360px / 30fps); review PASS
+2026-10-21 | batch 31 (wave 8) | 8 in | 8 done | jvb colibri2 handler (597 loc) + dcsctp/sctp + DtlsTransport + IceStatistics; review PASS (ICE-restart refusal claim verified vs Colibri2ConferenceHandler.kt:335-339)
+2026-10-21 | batch 32 (wave 8) | 5 in | 5 done | jvb IceTransport (1207 loc + notes) + websocket service/config; review PASS (password-vs-ICE-pwd docs/04:105 contradiction verified; URL shapes verified)
+2026-10-21 | note | - | - | wave-8 review run inline by orchestrator (subagent quota exhausted until 2026-10-25); global reciprocity sweep: 5 true backlinks added, 8 covered by body links; docs/04 updates flagged: websocket password is NOT the ICE pwd (docs/04:105 wrong), colibri-relay-ws + ice-generation missing from docs/04

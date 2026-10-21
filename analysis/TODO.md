@@ -1,11 +1,11 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-20T08:12:06+00:00.
+Generated 2026-10-21T08:09:51+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |
 |---|---|---|---|---|---|
-| P0 core-hot-path | 427 | 187 | 0 | 240 | 0 |
+| P0 core-hot-path | 427 | 160 | 0 | 267 | 0 |
 | P1 control-correctness | 479 | 478 | 0 | 1 | 0 |
 | P2 ops-tests | 762 | 762 | 0 | 0 | 0 |
 | P3 reference | 0 | 0 | 0 | 0 | 0 |
@@ -256,33 +256,33 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/Prioritize.kt` (99 loc, kt)
 - [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/ReceiverConstraintsMap.kt` (84 loc, kt)
 - [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocation.kt` (471 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/VideoConstraints.kt` (49 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt` (694 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrame.kt` (303 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.kt` (246 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameProjection.kt` (246 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilter.kt` (470 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BandwidthProbingConfig.kt` (37 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BitrateControllerConfig.kt` (142 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt` (636 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.kt` (400 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9FrameProjection.kt` (214 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Picture.kt` (212 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9PictureMap.kt` (274 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilter.kt` (488 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt` (597 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt` (60 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/IqProcessingException.kt` (36 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpHandler.kt` (69 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpTransport.kt` (204 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/sctp/SctpConfig.kt` (33 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/transport/dtls/DtlsTransport.kt` (279 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceStatistics.kt` (69 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt` (1207 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketPassword.kt` (32 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.kt` (123 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketServiceSupplier.kt` (34 loc, kt)
-- [ ] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfig.kt` (136 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/VideoConstraints.kt` (49 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt` (694 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrame.kt` (303 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.kt` (246 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameProjection.kt` (246 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilter.kt` (470 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BandwidthProbingConfig.kt` (37 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BitrateControllerConfig.kt` (142 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt` (636 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.kt` (400 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9FrameProjection.kt` (214 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Picture.kt` (212 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9PictureMap.kt` (274 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilter.kt` (488 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt` (597 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt` (60 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/IqProcessingException.kt` (36 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpHandler.kt` (69 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpTransport.kt` (204 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/sctp/SctpConfig.kt` (33 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/transport/dtls/DtlsTransport.kt` (279 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceStatistics.kt` (69 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt` (1207 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketPassword.kt` (32 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.kt` (123 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketServiceSupplier.kt` (34 loc, kt)
+- [x] **P0** `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfig.kt` (136 loc, kt)
 - [ ] **P0** `rtp/src/main/kotlin/org/jitsi/rtp/ByteArrayBufferImpl.java` (171 loc, java)
 - [ ] **P0** `rtp/src/main/kotlin/org/jitsi/rtp/Packet.kt` (69 loc, kt)
 - [ ] **P0** `rtp/src/main/kotlin/org/jitsi/rtp/UnparsedPacket.kt` (38 loc, kt)
