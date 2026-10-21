@@ -27,6 +27,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGateway.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/health/Health.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/HandlerImpl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java]]"

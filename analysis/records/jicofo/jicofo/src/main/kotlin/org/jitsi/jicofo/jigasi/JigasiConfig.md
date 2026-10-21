@@ -18,6 +18,7 @@ perf_items: 0
 tests_to_port: []
 fixtures_needed: ["config/"]
 links:
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConnectionEnum.kt]]"
@@ -29,7 +30,7 @@ Configuration for the jigasi (SIP audio bridge) brewery: its MUC JID, which XMPP
 
 ## In the system
 
-A singleton (`JigasiConfig.config`). `JicofoServices` reads `breweryJid` and `xmppConnectionName` to construct `JigasiDetector` (analogous to the jibri wiring in jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt:102-114). See [jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.kt] (its record covers the brewery consumer).
+A singleton (`JigasiConfig.config`). `XmppServices` reads `breweryJid` and `xmppConnectionName` to construct `JigasiDetector` (XmppServices.kt:75-86, 131); `JicofoServices` never references this config. See [jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.kt] (its record covers the brewery consumer).
 
 ## Behavior notes
 

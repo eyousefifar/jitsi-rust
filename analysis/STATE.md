@@ -1,12 +1,12 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T16:29:27+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T17:20:59+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **667** / doing: **0** / todo: **1001** / skipped: **0**
-- Complete: **40.0%**
+- done: **712** / doing: **0** / todo: **956** / skipped: **0**
+- Complete: **42.7%**
 
 ### By rust target
 
@@ -16,7 +16,7 @@ Updated 2026-10-21T16:29:27+00:00 by tools/build_worklist.py.
 - `protocol`: 122/233 records done
 - `recorder`: 88/124 records done
 - `shared`: 0/59 records done
-- `sip`: 10/118 records done
+- `sip`: 55/118 records done
 - `xmpp`: 0/84 records done
 
 ## Crate-level research notes (no per-file records)
@@ -112,3 +112,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 66 (wave 17) | 13 in | 13 done | jicofo IQ handlers + visitors (2 upstream bugs recorded: unsent conflict error, unhandled promotion IQs); review PASS after fixes
 2026-10-21 | batch 67 (wave 17) | 10 in | 10 done | jxe P1 tail (visitors wire family, focusjid Smack round-trip gap recorded); review PASS after fixes
 2026-10-21 | batch 68 (wave 17) | 10 in | 10 done | jigasi part 1 (JvbConference 2907 + notes; per-call XMPP account model); review PASS after fixes
+2026-10-21 | batch 69 (wave 18) | 12 in | 12 done | jigasi SIP gateway (SipGatewaySession 1802 + notes; dial-out-on-live=false corrected in review); review PASS after fixes
+2026-10-21 | batch 70 (wave 18) | 12 in | 12 done | jigasi osgi shims (3 drops) + REST contract (HandlerImpl routes verified); review PASS after fixes
+2026-10-21 | batch 71 (wave 18) | 9 in | 9 done | jigasi SIP JSON protocol + sounds + stats (Statistics metric names parity); review PASS
+2026-10-21 | batch 72 (wave 18) | 13 in | 12 done + 1 invalid-entry skip | jigasi transcription engine (5 upstream bugs recorded incl. Google addSpeechContexts no-op); review PASS after fixes
+2026-10-21 | note | - | - | docs gap: no transcription requirement IDs in docs 02-07 registries (4 records carry empty requirements + comment); invented R-fa-* IDs rejected at lint

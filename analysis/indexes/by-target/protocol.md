@@ -61,7 +61,7 @@
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIqProvider.java` — protocol.focusport/lowlinks 4
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.java` — protocol.focusport/mediumlinks 6
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.java` — protocol.focusport/lowlinks 6
-- [x] `jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIq.kt` — protocol.focusport/lowlinks 5
+- [x] `jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIq.kt` — protocol.focusport/lowlinks 6
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.java` — protocol.jibriport/mediumlinks 6
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.java` — protocol.jibriport/mediumlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/StanzaErrorPE.java` — protocol.jibrireplace/lowlinks 1
@@ -120,7 +120,7 @@
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.java` — protocol.presenceport/lowlinks 4
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionLanguageExtension.java` — protocol.presenceport/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.java` — protocol.presenceport/lowlinks 3
-- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java` — protocol.presenceport/lowlinks 3
+- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java` — protocol.presenceport/lowlinks 5
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranslationLanguageExtension.java` — protocol.presenceport/lowlinks 3
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.java` — protocol.presenceport/lowlinks 1
 - [x] `jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecList.kt` — protocol.presenceport/lowlinks 4

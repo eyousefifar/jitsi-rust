@@ -19,7 +19,7 @@
 - [x] `lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts` — client.tracksadapt/lowlinks 7
 - [x] `lib-jitsi-meet:modules/xmpp/strophe.emuc.ts` — client.xmppadapt/mediumlinks 9
 - [x] `lib-jitsi-meet:modules/e2ee/E2EEncryption.js` — client.e2eeadapt/lowlinks 8
-- [x] `lib-jitsi-meet:modules/xmpp/Lobby.js` — client.mucadapt/mediumlinks 6
+- [x] `lib-jitsi-meet:modules/xmpp/Lobby.js` — client.mucadapt/mediumlinks 7
 - [x] `lib-jitsi-meet:modules/RTC/RTCUtils.js` — client.rtcadapt/lowlinks 5
 - [x] `lib-jitsi-meet:modules/xmpp/StropheErrorHandler.ts` — client.xmppadapt/lowlinks 7
 - [x] `lib-jitsi-meet:modules/xmpp/moderator.js` — client.xmppadapt/highlinks 11

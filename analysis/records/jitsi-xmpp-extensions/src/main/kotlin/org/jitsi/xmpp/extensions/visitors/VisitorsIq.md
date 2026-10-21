@@ -43,9 +43,9 @@ Three directions share the element. Focus-to-component: `VisitorsManager` builds
 2. Serialization writes only the `room` attribute and opens the element; all payload is child extensions (lines 35-38).
 3. Typed getters return lists for connect/disconnect and the first broadcast extension (lines 40-49).
 4. Parsing gates on namespace and element, returns null otherwise (line 97); children parse through `IqProviderUtils.parseExtensions`, which drops unknown children with a warning (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/IqProviderUtils.java:87-95).
-5. `room` parses through `ConferenceIqProvider.getRoomJid`, so a missing `@` or a local part containing `@` throws `XmppStringprepException` and fails the whole IQ (jitsi-xmpp-extensions:.../VisitorsIq.kt:100; ConferenceIqProvider.java:196-219). The round-trip test confirms a bad room is a parse error (jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIqTest.kt:49-56).
-6. More than one `broadcast` child throws `SmackParsingException` (lines 102-104; VisitorsIqTest.kt:80-89).
-7. Wire gap: the model has no `focusjid` slot, but the component writes `focusjid` on the element and the client reads it for the promotion redirect (mod_visitors_component.lua:140-141; strophe.emuc.ts:276-278). A Smack round-trip drops it; the Rust model must keep it.
+5. `room` parses through `ConferenceIqProvider.getRoomJid`, so a missing `@` or a local part containing `@` throws `XmppStringprepException` and fails the whole IQ (jitsi-xmpp-extensions:.../VisitorsIq.kt:100; ConferenceIqProvider.java:196-219). The round-trip test confirms a bad room is a parse error (jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIqTest.kt:56-65).
+6. More than one `broadcast` child throws `SmackParsingException` (lines 102-104; VisitorsIqTest.kt:90-102).
+7. Wire gap: the model has no `focusjid` slot, but the component writes `focusjid` on the element and the client reads it for the promotion redirect (mod_visitors_component.lua:140-141; strophe.emuc.ts:274-275). A Smack round-trip drops it; the Rust model must keep it.
 8. `promotion-response` has no typed class in this repo; it survives parse only as an unknown dropped extension, yet it is the payload clients act on (strophe.emuc.ts:269-282). The Rust port needs a typed model for it.
 
 ## Rust design

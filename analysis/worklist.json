@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-21T16:29:27+00:00",
+ "generated": "2026-10-21T17:20:59+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 667,
-   "todo": 1001
+   "done": 712,
+   "todo": 956
   }
  },
  "crate_level_notes": [
@@ -7867,8 +7867,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/ServerSecurityAuthority.md",
    "test_of": null
   },
   {
@@ -7880,8 +7880,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/SipCallTransformer.md",
    "test_of": null
   },
   {
@@ -7893,8 +7893,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/SipGateway.md",
    "test_of": null
   },
   {
@@ -7906,8 +7906,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/SipGatewaySession.md",
    "test_of": null
   },
   {
@@ -7919,8 +7919,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/SsrcRewriter.md",
    "test_of": null
   },
   {
@@ -7932,8 +7932,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/TranscriptionGateway.md",
    "test_of": null
   },
   {
@@ -7945,8 +7945,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.md",
    "test_of": null
   },
   {
@@ -7958,8 +7958,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/cmd/CmdLine.md",
    "test_of": null
   },
   {
@@ -7971,8 +7971,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/cmd/ParseException.md",
    "test_of": null
   },
   {
@@ -7984,8 +7984,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/health/Health.md",
    "test_of": null
   },
   {
@@ -7997,8 +7997,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.md",
    "test_of": null
   },
   {
@@ -8010,8 +8010,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/lobby/Lobby.md",
    "test_of": null
   },
   {
@@ -8023,8 +8023,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/metrics/JigasiMetricsContainer.md",
    "test_of": null
   },
   {
@@ -8036,8 +8036,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/osgi/EmptyHidServiceActivator.md",
    "test_of": null
   },
   {
@@ -8049,8 +8049,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/osgi/EmptyMasterPasswordInputServiceActivator.md",
    "test_of": null
   },
   {
@@ -8062,8 +8062,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/osgi/EmptyUiServiceActivator.md",
    "test_of": null
   },
   {
@@ -8075,8 +8075,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/osgi/JigasiBundleConfig.md",
    "test_of": null
   },
   {
@@ -8088,8 +8088,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/AbstractJSONHandler.md",
    "test_of": null
   },
   {
@@ -8101,8 +8101,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.md",
    "test_of": null
   },
   {
@@ -8114,8 +8114,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/HandlerImpl.md",
    "test_of": null
   },
   {
@@ -8127,8 +8127,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/MetricsHandler.md",
    "test_of": null
   },
   {
@@ -8140,8 +8140,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/RESTBundleActivator.md",
    "test_of": null
   },
   {
@@ -8153,8 +8153,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/RESTUtil.md",
    "test_of": null
   },
   {
@@ -8166,8 +8166,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.md",
    "test_of": null
   },
   {
@@ -8179,8 +8179,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/sip/SipInfoJsonProtocol.md",
    "test_of": null
   },
   {
@@ -8192,8 +8192,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/sounds/PlaybackQueue.md",
    "test_of": null
   },
   {
@@ -8205,8 +8205,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.md",
    "test_of": null
   },
   {
@@ -8218,8 +8218,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/sounds/SoundRateLimiter.md",
    "test_of": null
   },
   {
@@ -8231,8 +8231,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/stats/Statistics.md",
    "test_of": null
   },
   {
@@ -8244,8 +8244,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptPublisher.md",
    "test_of": null
   },
   {
@@ -8257,8 +8257,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptionService.md",
    "test_of": null
   },
   {
@@ -8270,8 +8270,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/BingTranslationService.md",
    "test_of": null
   },
   {
@@ -8283,8 +8283,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranscriptionService.md",
    "test_of": null
   },
   {
@@ -8335,8 +8335,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.md",
    "test_of": null
   },
   {
@@ -8348,8 +8348,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.md",
    "test_of": null
   },
   {
@@ -8361,8 +8361,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceCaptureDevice.md",
    "test_of": null
   },
   {
@@ -8374,8 +8374,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceMediaDevice.md",
    "test_of": null
   },
   {
@@ -8387,8 +8387,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/Participant.md",
    "test_of": null
   },
   {
@@ -8400,8 +8400,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/RemotePublisherTranscriptionHandler.md",
    "test_of": null
   },
   {
@@ -8413,8 +8413,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/SilenceFilter.md",
    "test_of": null
   },
   {
@@ -8426,8 +8426,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/SpeechEvent.md",
    "test_of": null
   },
   {
@@ -8439,8 +8439,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/Transcriber.md",
    "test_of": null
   },
   {
@@ -8452,8 +8452,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscribingAudioMixerMediaDevice.md",
    "test_of": null
   },
   {
@@ -8465,8 +8465,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/Transcript.md",
    "test_of": null
   },
   {
@@ -8478,8 +8478,8 @@
    "kind": "source",
    "priority": 1,
    "target": "sip",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptEvent.md",
    "test_of": null
   },
   {

@@ -19,11 +19,13 @@ tests_to_port: ["src/test/java/org/jitsi/jigasi/CallsHandlingTest.java"]
 fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/AbstractGatewaySession.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/health/Health.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/CallContext.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
 ---
 
@@ -44,7 +46,7 @@ links:
 5. `HangupCallThread` collects all `CallPeer`s of the call (and optional conference/peer), hangs each up with the reason, and on `unloadAccount` unregisters the provider, unloads the account via the protocol factory, and removes the reconnect plugin property (598-671).
 6. `inviteToConferenceCall` groups callees by provider and reuses one `Call` per provider inside a `CallConference` (184-295); jigasi only uses the XMPP-side invite path.
 7. `mergeExistingCalls` puts locally-held peers off hold with a hard `Thread.sleep(400)` between peers (426-458). Not on the jigasi hot path.
-8. `restartPool` shuts the pool down, waits 5 s, throws `TimeoutException` if not terminated, and builds a new pool; the healthy flag stays false until a submit succeeds (682-693).
+8. `restartPool` shuts the pool down, waits 5 s, throws `TimeoutException` if not terminated, and builds a new pool; the healthy flag stays false for the process lifetime (one-way latch; no code path resets it) (682-693).
 
 ## Rust design
 

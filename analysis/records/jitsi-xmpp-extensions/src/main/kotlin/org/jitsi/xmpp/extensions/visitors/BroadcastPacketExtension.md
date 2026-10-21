@@ -32,9 +32,9 @@ jicofo models and parses it through `VisitorsIq.getBroadcastExtension` (jitsi-xm
 
 ## Behavior notes
 
-1. One required attribute `enabled`; a missing attribute is a hard parse error (jitsi-xmpp-extensions:.../BroadcastPacketExtension.kt:37-44; VisitorsIqTest.kt:69-78).
+1. One required attribute `enabled`; a missing attribute is a hard parse error (jitsi-xmpp-extensions:.../BroadcastPacketExtension.kt:37-44; VisitorsIqTest.kt:78-89).
 2. The value parses with Kotlin `String.toBoolean()`: "true" (any case) is true, every other string including "1" is false, never an error (jitsi-xmpp-extensions:.../BroadcastPacketExtension.kt:42).
-3. More than one broadcast child in one IQ fails the whole IQ parse (jitsi-xmpp-extensions:.../VisitorsIq.kt:102-104; VisitorsIqTest.kt:80-89).
+3. More than one broadcast child in one IQ fails the whole IQ parse (jitsi-xmpp-extensions:.../VisitorsIq.kt:102-104; VisitorsIqTest.kt:90-102).
 4. No in-tree sender exists; which component emits `broadcast` and with which semantics is unverified from the clones.
 
 ## Rust design

@@ -23,6 +23,11 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGateway.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGateway.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
 ---
 

@@ -14,12 +14,15 @@ risk: low
 requirements: [R-ar-001, R-ar-002]
 touchpoints: []
 rust_crates: [clap, tracing, tokio]
-perf_items: 1
+perf_items: 0
 tests_to_port: []
 fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/cmd/CmdLine.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/osgi/EmptyHidServiceActivator.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/osgi/EmptyMasterPasswordInputServiceActivator.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/osgi/EmptyUiServiceActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/osgi/JigasiBundleConfig.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/RESTBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.java]]"

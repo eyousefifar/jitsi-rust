@@ -19,6 +19,8 @@ tests_to_port: []
 fixtures_needed: ["xmpp/presence-transcription.xml"]
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptEvent.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---

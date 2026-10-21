@@ -8,11 +8,11 @@
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt` — control.colibri2port/mediumlinks 28
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.kt` — control.xmppport/highlinks 13
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt` — control.conferenceport/highlinks 11
-- [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt` — control.bridge-selectionport/mediumlinks 7
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt` — control.xmpp-stackadapt/mediumlinks 14
-- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt` — control.client-protocolport/mediumlinks 16
+- [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt` — control.bridge-selectionport/mediumlinks 7
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt` — control.rolesport/mediumlinks 8
-- [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt` — focus.mucport/mediumlinks 10
+- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt` — control.client-protocolport/mediumlinks 16
+- [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt` — focus.mucport/mediumlinks 11
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt` — control.bridge-selectionport/lowlinks 5
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/BaseJibri.kt` — control.jibriport/highlinks 10
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt` — control.jibriport/mediumlinks 6
@@ -30,7 +30,7 @@
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMap.kt` — control.source-signalingport/highlinks 7
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConfig.kt` — control.xmppport/lowlinks 6
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriConfig.kt` — control.configport/lowlinks 4
-- [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.java` — focus.authport/lowlinks 5
+- [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.java` — focus.authport/lowlinks 6
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt` — focus.mucport/mediumlinks 14
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.kt` — focus.mucport/lowlinks 5
 - [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/XMPPDomainAuthAuthority.java` — control.authport/mediumlinks 7
@@ -42,6 +42,7 @@
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt` — control.iqport/mediumlinks 6
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.kt` — control.iqport/mediumlinks 4
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.kt` — control.iqport/highlinks 5
+- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.kt` — control.iqport/mediumlinks 5
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.kt` — control.iqport/lowlinks 4
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleIqRequestHandler.kt` — control.jingleport/lowlinks 5
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/TopologySelectionStrategy.kt` — control.topologyport/lowlinks 5
@@ -52,10 +53,9 @@
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriAllocation.kt` — control.colibri2port/lowlinks 6
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourceSignaling.kt` — control.conferenceport/mediumlinks 3
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt` — control.iqport/lowlinks 5
-- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.kt` — control.iqport/mediumlinks 5
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.kt` — control.jibriport/mediumlinks 9
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt` — control.source-signalingport/lowlinks 6
-- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt` — control.visitorsport/mediumlinks 5
+- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt` — control.visitorsport/mediumlinks 6
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandler.kt` — control.xmppport/lowlinks 4
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt` — control.xmppport/lowlinks 3
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt` — control.xmppport/mediumlinks 4
@@ -98,7 +98,7 @@
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/IntraRegionBridgeSelectionStrategy.kt` — control.bridge-selectionport/lowlinks 3
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SplitBridgeSelectionStrategy.kt` — control.bridge-selectionport/lowlinks 3
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Util.kt` — control.bridge-selectionport/lowlinks 2
-- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiConfig.kt` — control.configport/lowlinks 3
+- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiConfig.kt` — control.configport/lowlinks 4
 - [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java` — control.jingleport/lowlinks 13
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JingleUtils.kt` — control.jingleport/lowlinks 3
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleStats.kt` — control.metricsport/lowlinks 2

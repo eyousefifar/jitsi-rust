@@ -24,6 +24,7 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:JitsiConferenceErrors.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java]]"
 ---
 
 ## Purpose

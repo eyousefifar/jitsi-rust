@@ -35,7 +35,7 @@ Producer: `JitsiMeetConferenceImpl` sends one in a `VisitorsIq` through `Visitor
 ## Behavior notes
 
 1. One required attribute `vnode`, a free-form string with no validation (jitsi-xmpp-extensions:.../ConnectVnodePacketExtension.kt:26-34).
-2. A missing `vnode` is a hard parse error, `RequiredAttributeMissingException` (lines 38-45; VisitorsIqTest.kt:58-67).
+2. A missing `vnode` is a hard parse error, `RequiredAttributeMissingException` (lines 38-45; VisitorsIqTest.kt:66-77).
 3. The vnode value equals the node of the visitor MUC room the focus joined (jicofo:.../JitsiMeetConferenceImpl.java:2203-2207 passes `node`).
 4. Multiple connect-vnode children in one IQ are allowed; the component loops over them (mod_visitors_component.lua:324-326), and the model keeps a list (jitsi-xmpp-extensions:.../VisitorsIq.kt:40-42).
 

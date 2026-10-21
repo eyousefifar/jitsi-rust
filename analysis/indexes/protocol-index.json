@@ -403,6 +403,8 @@
  },
  "RTCP": {
   "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/SipCallTransformer.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/SsrcRewriter.java",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiver.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt",
@@ -575,6 +577,8 @@
  },
  "RTP": {
   "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/SipCallTransformer.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/SsrcRewriter.java",
    "jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/DePacketizer.java",
    "jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264.java",
    "jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp8/DePacketizer.java",
@@ -1410,6 +1414,14 @@
    "colibri2/"
   ]
  },
+ "colibri-stats@http://jitsi.org/protocol/colibri": {
+  "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java"
+  ],
+  "fixtures": [
+   "jigasi-stats/"
+  ]
+ },
  "colibri-ws": {
   "records": [
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.java",
@@ -1551,12 +1563,15 @@
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/CallContext.java",
    "jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java",
-   "jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java"
+   "jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/SipGateway.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java"
   ],
   "fixtures": [
    "conference-iq/",
    "muc-presence/",
    "rayo/",
+   "sip/",
    "visitors/"
   ]
  },
@@ -2374,12 +2389,26 @@
  "json-message@http://jitsi.org/protocol/jitsi-meet": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/AudioModeration.java",
-   "jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java"
+   "jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGateway.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/sip/SipInfoJsonProtocol.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/RemotePublisherTranscriptionHandler.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcript.java"
   ],
   "fixtures": [
    "av-moderation/",
    "conference-iq/",
    "muc-presence/",
+   "sip-info-json/",
+   "sip-sounds/",
+   "sip/remote-publisher-json/",
+   "sip/transcript-events/",
+   "sip/transcript-json/",
+   "sip/transcript-txt/",
+   "transcription/",
    "visitors/"
   ]
  },
@@ -2535,6 +2564,30 @@
    "muc/breakout/"
   ]
  },
+ "muc#roominfo_jitsimetadata": {
+  "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java"
+  ],
+  "fixtures": [
+   "transcription/"
+  ]
+ },
+ "muc#roominfo_lobbyroom": {
+  "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java"
+  ],
+  "fixtures": [
+   "muc-presence/"
+  ]
+ },
+ "muc#roominfo_moderator_identity": {
+  "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java"
+  ],
+  "fixtures": [
+   "muc-presence/"
+  ]
+ },
  "muc#user extensions": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/ChatRoom.ts"
@@ -2605,6 +2658,14 @@
   ],
   "fixtures": [
    "jingle/session-info-mute.xml"
+  ]
+ },
+ "oracle-realtime-ws": {
+  "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java"
+  ],
+  "fixtures": [
+   "sip/oracle-ws/"
   ]
  },
  "parameter@urn:ietf:params:xml:ns:source": {
@@ -2699,10 +2760,16 @@
  "rayo@xmpp:jitsi.org:protocol/rayo": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/AbstractGateway.java",
-   "jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java"
+   "jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/SipGateway.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGateway.java"
   ],
   "fixtures": [
-   "rayo/"
+   "rayo/",
+   "sip-info/",
+   "sip/",
+   "transcription/"
   ]
  },
  "reason@urn:xmpp:jingle:1": {
@@ -3149,11 +3216,34 @@
    "jingle/transport-replace.xml"
   ]
  },
+ "transcription-language@jabber:client": {
+  "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/Participant.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java"
+  ],
+  "fixtures": [
+   "sip/participant-identity/",
+   "sip/transcription-session/"
+  ]
+ },
+ "transcription-request@jabber:client": {
+  "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/Participant.java"
+  ],
+  "fixtures": [
+   "sip/participant-identity/",
+   "sip/transcription-session/"
+  ]
+ },
  "transcription-status@jabber:client": {
   "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java",
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptEvent.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java"
   ],
   "fixtures": [
+   "sip/transcript-events/",
+   "sip/transcription-session/",
    "xmpp/presence-transcription.xml"
   ]
  },
@@ -3171,6 +3261,14 @@
   ],
   "fixtures": [
    "jingle/session-transfer.xml"
+  ]
+ },
+ "translation-language@jabber:client": {
+  "records": [
+   "jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java"
+  ],
+  "fixtures": [
+   "sip/transcription-session/"
   ]
  },
  "transport-cc": {
