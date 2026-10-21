@@ -22,6 +22,7 @@ links:
   - "[[lib-jitsi-meet:JitsiConferenceEventManager.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
+  - "[[lib-jitsi-meet:modules/xmpp/Lobby.js]]"
 ---
 
 ## Purpose

@@ -26,11 +26,19 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/BridgeChannel.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/JitsiLocalTrack.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts]]"
+  - "[[lib-jitsi-meet:modules/RTC/ScreenObtainer.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/AVModeration.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/BreakoutRooms.js]]"
+  - "[[lib-jitsi-meet:modules/xmpp/FileSharing.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[lib-jitsi-meet:modules/qualitycontrol/QualityController.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/Lobby.js]]"
+  - "[[lib-jitsi-meet:modules/xmpp/MediaSessionEvents.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/Polls.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/RoomMetadata.ts]]"
 ---
 
 ## Purpose

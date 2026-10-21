@@ -29,5 +29,5 @@
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/IntraRegionBridgeSelectionStrategy.kt` — control.bridge-selectionport/lowlinks 3
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SplitBridgeSelectionStrategy.kt` — control.bridge-selectionport/lowlinks 3
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Util.kt` — control.bridge-selectionport/lowlinks 2
-- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt` — control.client-protocolport/mediumlinks 5
-- [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java` — control.jingleport/lowlinks 12
+- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt` — control.client-protocolport/mediumlinks 8
+- [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java` — control.jingleport/lowlinks 13

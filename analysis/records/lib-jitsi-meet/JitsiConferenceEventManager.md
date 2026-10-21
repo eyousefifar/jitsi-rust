@@ -23,7 +23,9 @@ links:
   - "[[lib-jitsi-meet:JitsiConferenceEvents.ts]]"
   - "[[lib-jitsi-meet:modules/util/EventEmitterForwarder.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/AVModeration.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/RTC.js]]"
+  - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
 ---
 
 ## Purpose

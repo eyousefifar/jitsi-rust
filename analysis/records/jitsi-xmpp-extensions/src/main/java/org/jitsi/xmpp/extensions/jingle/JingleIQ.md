@@ -28,6 +28,8 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JingleUtils.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
+  - "[[lib-jitsi-meet:modules/xmpp/JingleSession.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/strophe.jingle.js]]"
 ---
 
 ## Purpose

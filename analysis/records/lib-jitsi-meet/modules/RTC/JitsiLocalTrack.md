@@ -22,6 +22,8 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/RTC.js]]"
   - "[[lib-jitsi-meet:modules/RTC/RTCUtils.js]]"
+  - "[[lib-jitsi-meet:modules/RTC/TPCUtils.ts]]"
+  - "[[lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
 ---

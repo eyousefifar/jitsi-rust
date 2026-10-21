@@ -10,7 +10,7 @@
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/IceUdpTransportPacketExtension.java` — protocol.jingleport/mediumlinks 18
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java` — control.colibri2port/mediumlinks 11
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceEntity.java` — control.colibri2port/lowlinks 9
-- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.java` — protocol.jingleport/mediumlinks 10
+- [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.java` — protocol.jingleport/mediumlinks 12
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.java` — control.colibri2port/lowlinks 8
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.java` — control.colibri2port/mediumlinks 9
 - [x] `jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Media.java` — protocol.colibri2replace/mediumlinks 8

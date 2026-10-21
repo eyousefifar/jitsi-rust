@@ -1,17 +1,17 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T10:57:48+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T11:56:21+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **392** / doing: **0** / todo: **1276** / skipped: **0**
-- Complete: **23.5%**
+- done: **428** / doing: **0** / todo: **1240** / skipped: **0**
+- Complete: **25.7%**
 
 ### By rust target
 
 - `bridge`: 286/574 records done
-- `client`: 10/248 records done
+- `client`: 46/248 records done
 - `focus`: 29/228 records done
 - `protocol`: 67/233 records done
 - `recorder`: 0/124 records done
@@ -85,3 +85,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 43 (wave 11) | 5 in | 5 done | colibri2 Connect/Connects/InitialLastN + JSON pair (framing corrected: REST path, not bridge channel); review PASS after fixes
 2026-10-21 | batch 44 (wave 11) | 10 in | 10 done | lib-jitsi-meet part 1 (JitsiConference 5451 loc + notes, BridgeChannel colibriClass catalog); review PASS after fixes
 2026-10-21 | note | - | - | docs/04 gap: BridgeChannel colibriClass catalog (SyntheticSourceSendingChangeEvent, SenderSourceConstraints) newer than docs/04 inventory — add at doc-update pass
+2026-10-21 | batch 45 (wave 12) | 5 in | 5 done | meet RTC tail (TraceablePeerConnection 3043 loc + notes, TPCUtils 995); review PASS after fixes
+2026-10-21 | batch 46 (wave 12) | 8 in | 8 done | meet xmpp A-J (ChatRoom 2844 loc + notes); review PASS after fixes
+2026-10-21 | batch 47 (wave 12) | 11 in | 11 done | meet xmpp J-S (JingleSessionPC 3160 loc + notes, SignalingLayerImpl); review PASS after fixes
+2026-10-21 | batch 48 (wave 12) | 12 in | 12 done | meet xmpp tail (XmppConnection, xmpp.ts 1431 + notes; 3 drops); review PASS after fixes
+2026-10-21 | note | - | - | ALL P0 FILES DONE (427/427). docs/04 updates flagged: ice-generation jitsi extension (transport-info attr) not in XEP-0166/docs/04

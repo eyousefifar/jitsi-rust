@@ -21,8 +21,10 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/JitsiTrack.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/JitsiLocalTrack.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts]]"
+  - "[[lib-jitsi-meet:modules/RTC/RemoteAudioWedgeDetector.ts]]"
   - "[[lib-jitsi-meet:modules/connectivity/TrackStreamingStatus.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
 ---
 
 ## Purpose

@@ -18,11 +18,14 @@ perf_items: 1
 tests_to_port: ["jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceIqHandlerTest.kt"]
 fixtures_needed: ["focus-iq/"]
 links:
+  - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilter.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt]]"
+  - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
 ---
 
 ## Purpose

@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-21T10:57:48+00:00",
+ "generated": "2026-10-21T11:56:21+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 392,
-   "todo": 1276
+   "done": 428,
+   "todo": 1240
   }
  },
  "crate_level_notes": [
@@ -5163,8 +5163,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/RTC/RTCUtils.md",
    "test_of": null
   },
   {
@@ -5176,8 +5176,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/RTC/RemoteAudioWedgeDetector.md",
    "test_of": null
   },
   {
@@ -5189,8 +5189,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/RTC/ScreenObtainer.md",
    "test_of": null
   },
   {
@@ -5202,8 +5202,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/RTC/TPCUtils.md",
    "test_of": null
   },
   {
@@ -5215,8 +5215,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/RTC/TraceablePeerConnection.md",
    "test_of": null
   },
   {
@@ -5228,8 +5228,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/AVModeration.md",
    "test_of": null
   },
   {
@@ -5241,8 +5241,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/BreakoutRooms.md",
    "test_of": null
   },
   {
@@ -5254,8 +5254,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/Caps.md",
    "test_of": null
   },
   {
@@ -5267,8 +5267,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md",
    "test_of": null
   },
   {
@@ -5280,8 +5280,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/ConnectionPlugin.md",
    "test_of": null
   },
   {
@@ -5293,8 +5293,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/FileSharing.md",
    "test_of": null
   },
   {
@@ -5306,8 +5306,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/JingleHelperFunctions.md",
    "test_of": null
   },
   {
@@ -5319,8 +5319,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/JingleSession.md",
    "test_of": null
   },
   {
@@ -5332,8 +5332,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/JingleSessionPC.md",
    "test_of": null
   },
   {
@@ -5345,8 +5345,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/JingleSessionState.md",
    "test_of": null
   },
   {
@@ -5358,8 +5358,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/Lobby.md",
    "test_of": null
   },
   {
@@ -5371,8 +5371,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/MediaSessionEvents.md",
    "test_of": null
   },
   {
@@ -5384,8 +5384,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/MockClasses.md",
    "test_of": null
   },
   {
@@ -5397,8 +5397,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/Polls.md",
    "test_of": null
   },
   {
@@ -5410,8 +5410,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/ResumeTask.md",
    "test_of": null
   },
   {
@@ -5423,8 +5423,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/RoomMetadata.md",
    "test_of": null
   },
   {
@@ -5436,8 +5436,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/SignalingLayerImpl.md",
    "test_of": null
   },
   {
@@ -5449,8 +5449,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/StropheErrorHandler.md",
    "test_of": null
   },
   {
@@ -5462,8 +5462,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/StropheLastSuccess.md",
    "test_of": null
   },
   {
@@ -5475,8 +5475,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/XmppConnection.md",
    "test_of": null
   },
   {
@@ -5488,8 +5488,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/moderator.md",
    "test_of": null
   },
   {
@@ -5501,8 +5501,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/sha1.md",
    "test_of": null
   },
   {
@@ -5514,8 +5514,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/strophe.disco.md",
    "test_of": null
   },
   {
@@ -5527,8 +5527,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/strophe.emuc.md",
    "test_of": null
   },
   {
@@ -5540,8 +5540,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/strophe.jingle.md",
    "test_of": null
   },
   {
@@ -5553,8 +5553,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/strophe.logger.md",
    "test_of": null
   },
   {
@@ -5566,8 +5566,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/strophe.ping.md",
    "test_of": null
   },
   {
@@ -5579,8 +5579,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/strophe.rayo.md",
    "test_of": null
   },
   {
@@ -5592,8 +5592,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/strophe.stream-management.md",
    "test_of": null
   },
   {
@@ -5605,8 +5605,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/strophe.util.md",
    "test_of": null
   },
   {
@@ -5618,8 +5618,8 @@
    "kind": "source",
    "priority": 0,
    "target": "client",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/lib-jitsi-meet/modules/xmpp/xmpp.md",
    "test_of": null
   },
   {
