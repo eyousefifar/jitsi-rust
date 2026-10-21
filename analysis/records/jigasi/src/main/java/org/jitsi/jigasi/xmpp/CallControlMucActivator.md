@@ -35,6 +35,7 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/DialIq.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/HangUp.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RefIq.java]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua]]"
 ---
 
 ## Purpose

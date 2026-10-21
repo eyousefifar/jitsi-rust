@@ -3,8 +3,8 @@
 58 record(s), dependency order (linked-as-dependency first).
 
 - [x] `lib-jitsi-meet:JitsiConference.ts` — client.conferenceadapt/highlinks 27
-- [x] `lib-jitsi-meet:modules/xmpp/ChatRoom.ts` — client.xmpp.mucadapt/highlinks 36
-- [x] `lib-jitsi-meet:modules/xmpp/xmpp.ts` — client.xmppadapt/highlinks 17
+- [x] `lib-jitsi-meet:modules/xmpp/ChatRoom.ts` — client.xmpp.mucadapt/highlinks 48
+- [x] `lib-jitsi-meet:modules/xmpp/xmpp.ts` — client.xmppadapt/highlinks 23
 - [x] `lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts` — client.jingleadapt/highlinks 22
 - [x] `lib-jitsi-meet:modules/xmpp/XmppConnection.ts` — client.xmppadapt/mediumlinks 10
 - [x] `lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts` — client.rtcadapt/highlinks 10
@@ -17,13 +17,13 @@
 - [x] `lib-jitsi-meet:modules/xmpp/strophe.jingle.js` — client.xmppadapt/highlinks 6
 - [x] `lib-jitsi-meet:JitsiConferenceEventManager.ts` — client.conferenceadapt/lowlinks 8
 - [x] `lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts` — client.tracksadapt/lowlinks 7
-- [x] `lib-jitsi-meet:modules/xmpp/strophe.emuc.ts` — client.xmppadapt/mediumlinks 9
+- [x] `lib-jitsi-meet:modules/xmpp/strophe.emuc.ts` — client.xmppadapt/mediumlinks 10
 - [x] `lib-jitsi-meet:modules/e2ee/E2EEncryption.js` — client.e2eeadapt/lowlinks 8
-- [x] `lib-jitsi-meet:modules/xmpp/Lobby.js` — client.mucadapt/mediumlinks 7
+- [x] `lib-jitsi-meet:modules/xmpp/Lobby.js` — client.mucadapt/mediumlinks 8
 - [x] `lib-jitsi-meet:modules/RTC/RTCUtils.js` — client.rtcadapt/lowlinks 5
 - [x] `lib-jitsi-meet:modules/xmpp/StropheErrorHandler.ts` — client.xmppadapt/lowlinks 7
-- [x] `lib-jitsi-meet:modules/xmpp/moderator.js` — client.xmppadapt/highlinks 12
-- [x] `lib-jitsi-meet:modules/xmpp/strophe.rayo.ts` — client.xmppadapt/lowlinks 4
+- [x] `lib-jitsi-meet:modules/xmpp/moderator.js` — client.xmppadapt/highlinks 13
+- [x] `lib-jitsi-meet:modules/xmpp/strophe.rayo.ts` — client.xmppadapt/lowlinks 5
 - [x] `lib-jitsi-meet:modules/xmpp/Caps.ts` — client.xmpp.capsadapt/lowlinks 7
 - [x] `lib-jitsi-meet:JitsiConferenceEvents.ts` — client.conferenceadapt/lowlinks 4
 - [x] `lib-jitsi-meet:modules/e2ee/Context.ts` — client.e2eeadapt/mediumlinks 3
@@ -46,8 +46,8 @@
 - [x] `lib-jitsi-meet:modules/e2ee/crypto-utils.ts` — client.e2eeadapt/mediumlinks 2
 - [x] `lib-jitsi-meet:modules/xmpp/JingleSessionState.ts` — client.jingleadapt/lowlinks 3
 - [x] `lib-jitsi-meet:modules/xmpp/MediaSessionEvents.ts` — client.jingleadapt/lowlinks 2
-- [x] `lib-jitsi-meet:modules/xmpp/Polls.ts` — client.mucadapt/lowlinks 3
-- [x] `lib-jitsi-meet:modules/xmpp/RoomMetadata.ts` — client.mucadapt/lowlinks 5
+- [x] `lib-jitsi-meet:modules/xmpp/Polls.ts` — client.mucadapt/lowlinks 4
+- [x] `lib-jitsi-meet:modules/xmpp/RoomMetadata.ts` — client.mucadapt/lowlinks 7
 - [x] `lib-jitsi-meet:modules/RTC/TPCUtils.ts` — client.rtcadapt/mediumlinks 4
 - [x] `lib-jitsi-meet:modules/RTC/MockClasses.ts` — client.testingadapt/lowlinks 3
 - [x] `lib-jitsi-meet:modules/xmpp/ConnectionPlugin.ts` — client.xmpp.coreadapt/lowlinks 5

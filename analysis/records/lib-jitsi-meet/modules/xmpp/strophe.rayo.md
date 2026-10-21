@@ -22,6 +22,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/XmppConnection.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/StropheErrorHandler.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua]]"
 ---
 
 ## Purpose

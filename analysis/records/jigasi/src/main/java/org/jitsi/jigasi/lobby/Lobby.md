@@ -24,6 +24,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/Lobby.js]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
 ---
 
 ## Purpose

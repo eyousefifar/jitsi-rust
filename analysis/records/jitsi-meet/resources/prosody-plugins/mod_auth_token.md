@@ -26,6 +26,14 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_token_verification.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_auth_ban.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-anonymous.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_test_observer_http.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_allowners.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_jitsi_permissions.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_limits_exception.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_presence_identity.lua]]"
 ---
 
 ## Purpose

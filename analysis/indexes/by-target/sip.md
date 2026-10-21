@@ -2,10 +2,10 @@
 
 93 record(s), dependency order (linked-as-dependency first).
 
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java` — sip.conferenceport/highlinks 26
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java` — sip.conferenceport/highlinks 28
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java` — sip.transcriptionport/lowlinks 15
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/CallContext.java` — sip.contextport/mediumlinks 14
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java` — sip.callcontrolport/highlinks 17
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java` — sip.callcontrolport/highlinks 18
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java` — sip.transcriptionport/highlinks 17
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java` — sip.sessionport/highlinks 14
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java` — sip.transcriptionport/highlinks 14
@@ -36,7 +36,7 @@
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptPublisher.java` — sip.transcriptionport/mediumlinks 9
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java` — sip.transcriptionport/lowlinks 6
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionService.java` — sip.transcriptionport/lowlinks 6
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java` — sip.lobbyport/mediumlinks 6
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java` — sip.lobbyport/mediumlinks 7
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/AudioModeration.java` — sip.moderationport/mediumlinks 7
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.java` — sip.transcriptionport/mediumlinks 8
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/RemotePublisherTranscriptionHandler.java` — sip.transcriptionport/mediumlinks 9

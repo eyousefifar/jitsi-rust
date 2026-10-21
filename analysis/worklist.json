@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-21T18:05:01+00:00",
+ "generated": "2026-10-21T19:06:50+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 760,
-   "todo": 908
+   "done": 833,
+   "todo": 835
   }
  },
  "crate_level_notes": [
@@ -9076,8 +9076,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_end_conference.md",
    "test_of": null
   },
   {
@@ -9089,8 +9089,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_features_identity.md",
    "test_of": null
   },
   {
@@ -9102,8 +9102,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.md",
    "test_of": null
   },
   {
@@ -9115,8 +9115,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_direct_messages.md",
    "test_of": null
   },
   {
@@ -9128,8 +9128,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_iq_jibri.md",
    "test_of": null
   },
   {
@@ -9141,8 +9141,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_iq_rayo.md",
    "test_of": null
   },
   {
@@ -9154,8 +9154,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_messages.md",
    "test_of": null
   },
   {
@@ -9167,8 +9167,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/actions.lib.md",
    "test_of": null
   },
   {
@@ -9180,8 +9180,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/conditions.lib.md",
    "test_of": null
   },
   {
@@ -9193,8 +9193,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/definitions.lib.md",
    "test_of": null
   },
   {
@@ -9206,8 +9206,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/marks.lib.md",
    "test_of": null
   },
   {
@@ -9219,8 +9219,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/mod_firewall.md",
    "test_of": null
   },
   {
@@ -9232,8 +9232,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/test.lib.md",
    "test_of": null
   },
   {
@@ -9245,8 +9245,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_fmuc.md",
    "test_of": null
   },
   {
@@ -9258,8 +9258,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_jibri_session.md",
    "test_of": null
   },
   {
@@ -9271,8 +9271,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_jiconop.md",
    "test_of": null
   },
   {
@@ -9284,8 +9284,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_jitsi_permissions.md",
    "test_of": null
   },
   {
@@ -9297,8 +9297,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_jitsi_session.md",
    "test_of": null
   },
   {
@@ -9310,8 +9310,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_limits_exception.md",
    "test_of": null
   },
   {
@@ -9323,8 +9323,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_log_ringbuffer.md",
    "test_of": null
   },
   {
@@ -9336,8 +9336,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_measure_message_count.md",
    "test_of": null
   },
   {
@@ -9349,8 +9349,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_measure_stanza_counts.md",
    "test_of": null
   },
   {
@@ -9362,8 +9362,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_allowners.md",
    "test_of": null
   },
   {
@@ -9375,8 +9375,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_auth_ban.md",
    "test_of": null
   },
   {
@@ -9388,8 +9388,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.md",
    "test_of": null
   },
   {
@@ -9401,8 +9401,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_census.md",
    "test_of": null
   },
   {
@@ -9414,8 +9414,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_cleanup_backend_services.md",
    "test_of": null
   },
   {
@@ -9427,8 +9427,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_displayname.md",
    "test_of": null
   },
   {
@@ -9440,8 +9440,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_domain_mapper.md",
    "test_of": null
   },
   {
@@ -9453,8 +9453,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_end_meeting.md",
    "test_of": null
   },
   {
@@ -9466,8 +9466,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_filter_access.md",
    "test_of": null
   },
   {
@@ -9479,8 +9479,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_flip.md",
    "test_of": null
   },
   {
@@ -9492,8 +9492,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_hide_all.md",
    "test_of": null
   },
   {
@@ -9505,8 +9505,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_jigasi_invite.md",
    "test_of": null
   },
   {
@@ -9518,8 +9518,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_kick_participant.md",
    "test_of": null
   },
   {
@@ -9531,8 +9531,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_limit_messages.md",
    "test_of": null
   },
   {
@@ -9544,8 +9544,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md",
    "test_of": null
   },
   {
@@ -9557,8 +9557,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_max_occupants.md",
    "test_of": null
   },
   {
@@ -9570,8 +9570,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_meeting_id.md",
    "test_of": null
   },
   {
@@ -9583,8 +9583,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.md",
    "test_of": null
   },
   {
@@ -9596,8 +9596,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_password_check.md",
    "test_of": null
   },
   {
@@ -9609,8 +9609,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_password_whitelist.md",
    "test_of": null
   },
   {
@@ -9622,8 +9622,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_rate_limit.md",
    "test_of": null
   },
   {
@@ -9635,8 +9635,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_resource_validate.md",
    "test_of": null
   },
   {
@@ -9648,8 +9648,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_size.md",
    "test_of": null
   },
   {
@@ -9661,8 +9661,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_wait_for_host.md",
    "test_of": null
   },
   {
@@ -9674,8 +9674,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_persistent_lobby.md",
    "test_of": null
   },
   {
@@ -9687,8 +9687,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_polls_component.md",
    "test_of": null
   },
   {
@@ -9700,8 +9700,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_presence_identity.md",
    "test_of": null
   },
   {
@@ -9713,8 +9713,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_rate_limit.md",
    "test_of": null
   },
   {
@@ -9726,8 +9726,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_reservations.md",
    "test_of": null
   },
   {
@@ -9739,8 +9739,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_room_destroy.md",
    "test_of": null
   },
   {
@@ -9752,8 +9752,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_room_metadata_component.md",
    "test_of": null
   },
   {
@@ -9765,8 +9765,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_roster_command.md",
    "test_of": null
   },
   {
@@ -9778,8 +9778,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_s2s_whitelist.md",
    "test_of": null
   },
   {
@@ -9791,8 +9791,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_s2sout_override.md",
    "test_of": null
   },
   {
@@ -9804,8 +9804,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_secure_interfaces.md",
    "test_of": null
   },
   {
@@ -9817,8 +9817,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_short_lived_token.md",
    "test_of": null
   },
   {
@@ -9830,8 +9830,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_speakerstats_component.md",
    "test_of": null
   },
   {
@@ -9843,8 +9843,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_system_chat_message.md",
    "test_of": null
   },
   {
@@ -9856,8 +9856,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_test_observer.md",
    "test_of": null
   },
   {
@@ -9869,8 +9869,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_test_observer_http.md",
    "test_of": null
   },
   {
@@ -9882,8 +9882,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_time_restricted.md",
    "test_of": null
   },
   {
@@ -9895,8 +9895,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_token_affiliation.md",
    "test_of": null
   },
   {
@@ -9908,8 +9908,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_token_verification.md",
    "test_of": null
   },
   {
@@ -9921,8 +9921,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_trace.md",
    "test_of": null
   },
   {
@@ -9934,8 +9934,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_turncredentials_http.md",
    "test_of": null
   },
   {
@@ -9947,8 +9947,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors.md",
    "test_of": null
   },
   {
@@ -9960,8 +9960,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors_component.md",
    "test_of": null
   },
   {
@@ -9973,8 +9973,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/otel.lib.md",
    "test_of": null
   },
   {
@@ -9986,8 +9986,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/token/jwk.lib.md",
    "test_of": null
   },
   {
@@ -9999,8 +9999,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/token/util.lib.md",
    "test_of": null
   },
   {
@@ -10012,8 +10012,8 @@
    "kind": "source",
    "priority": 1,
    "target": "xmpp",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jitsi-meet/resources/prosody-plugins/util.lib.md",
    "test_of": null
   },
   {

@@ -44,6 +44,8 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/TracingUtil.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_jigasi_invite.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
 ---
 
 ## Purpose

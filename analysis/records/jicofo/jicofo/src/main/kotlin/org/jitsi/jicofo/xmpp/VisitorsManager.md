@@ -26,6 +26,9 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/RaiseHandExtension.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_fmuc.lua]]"
 ---
 
 ## Purpose

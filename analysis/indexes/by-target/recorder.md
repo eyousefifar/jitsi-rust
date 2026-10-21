@@ -3,7 +3,7 @@
 88 record(s), dependency order (linked-as-dependency first).
 
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt` — recorder.seleniumreplace/highlinks 19
-- [x] `jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt` — recorder.coreport/highlinks 19
+- [x] `jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt` — recorder.coreport/highlinks 20
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt` — recorder.captureport/highlinks 17
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt` — recorder.statusport/lowlinks 8
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt` — recorder.service.implport/highlinks 12

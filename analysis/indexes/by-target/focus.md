@@ -2,7 +2,7 @@
 
 103 record(s), dependency order (linked-as-dependency first).
 
-- [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java` — control.conferenceport/highlinks 43
+- [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java` — control.conferenceport/highlinks 44
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt` — control.colibri2port/mediumlinks 16
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt` — control.bridge-selectionport/mediumlinks 8
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt` — control.colibri2port/mediumlinks 28
@@ -55,7 +55,7 @@
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt` — control.iqport/lowlinks 5
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.kt` — control.jibriport/mediumlinks 9
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt` — control.source-signalingport/lowlinks 6
-- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt` — control.visitorsport/mediumlinks 8
+- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt` — control.visitorsport/mediumlinks 11
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandler.kt` — control.xmppport/lowlinks 4
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt` — control.xmppport/lowlinks 3
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt` — control.xmppport/mediumlinks 4

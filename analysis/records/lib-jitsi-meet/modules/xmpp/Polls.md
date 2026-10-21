@@ -21,6 +21,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
 ---
 
 ## Purpose

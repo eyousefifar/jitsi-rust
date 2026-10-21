@@ -30,6 +30,7 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ReservationErrorPacketExt.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_reservations.lua]]"
 
 ---
 

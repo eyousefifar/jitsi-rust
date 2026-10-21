@@ -40,6 +40,49 @@
   ],
   "fixtures": []
  },
+ "ASAP Bearer token (RS256)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_password_check.lua"
+  ],
+  "fixtures": [
+   "http/room-info/"
+  ]
+ },
+ "ASAP key server (kid -> PEM)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_test_observer_http.lua",
+   "jitsi-meet:resources/prosody-plugins/token/util.lib.lua"
+  ],
+  "fixtures": [
+   "asap/",
+   "jwt/",
+   "jwt/jwk/"
+  ]
+ },
+ "ASAP key server responses": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/token/jwk.lib.lua"
+  ],
+  "fixtures": [
+   "jwt/jwk/"
+  ]
+ },
+ "ASAP system token": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_end_meeting.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_jigasi_invite.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_kick_participant.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_system_chat_message.lua"
+  ],
+  "fixtures": [
+   "http/system-chat/",
+   "jwt/",
+   "jwt/system-token/",
+   "muc/lifecycle/",
+   "muc/moderation/",
+   "sip/rayo-dial/"
+  ]
+ },
  "AV1 dependency descriptor": {
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacket.kt",
@@ -74,11 +117,36 @@
    "colibri-ws/"
   ]
  },
+ "Authorization: Bearer header": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jitsi_session.lua"
+  ],
+  "fixtures": [
+   "sasl/session-query/"
+  ]
+ },
  "BOSH (XEP-0124)": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/strophe.util.ts"
   ],
   "fixtures": []
+ },
+ "BOSH session init (XEP-0124)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jitsi_session.lua"
+  ],
+  "fixtures": [
+   "sasl/session-query/"
+  ]
+ },
+ "Bearer JWT to access manager": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_auth_ban.lua"
+  ],
+  "fixtures": [
+   "jwt/",
+   "muc/auth-ban/"
+  ]
  },
  "CCFB": {
   "records": [
@@ -208,11 +276,113 @@
    "colibri-ws/"
   ]
  },
+ "HTTP GET /room-census": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_census.lua"
+  ],
+  "fixtures": [
+   "muc/census/"
+  ]
+ },
+ "HTTP GET /room-size, /room, /sessions": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_size.lua"
+  ],
+  "fixtures": [
+   "http/room-size/"
+  ]
+ },
+ "HTTP GET/PUT /room-info": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_password_check.lua"
+  ],
+  "fixtures": [
+   "http/room-info/"
+  ]
+ },
+ "HTTP POST /end-meeting": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_end_meeting.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "muc/lifecycle/"
+  ]
+ },
+ "HTTP POST /invite-jigasi": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_jigasi_invite.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "sip/rayo-dial/"
+  ]
+ },
+ "HTTP PUT /kick-participant": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_kick_participant.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "muc/moderation/"
+  ]
+ },
+ "HTTP bearer tokens": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/util.lib.lua"
+  ],
+  "fixtures": [
+   "muc/jid-rewrite/"
+  ]
+ },
  "ICE": {
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.kt"
   ],
   "fixtures": []
+ },
+ "JSON {conference, passcodeProtected, lobbyEnabled}": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_password_check.lua"
+  ],
+  "fixtures": [
+   "http/room-info/"
+  ]
+ },
+ "JSON {valid}": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_password_check.lua"
+  ],
+  "fixtures": [
+   "http/room-info/"
+  ]
+ },
+ "JWK (RFC 7517) RSA public keys": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/token/jwk.lib.lua"
+  ],
+  "fixtures": [
+   "jwt/jwk/"
+  ]
+ },
+ "JWKS (cache_keys_url)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/token/util.lib.lua"
+  ],
+  "fixtures": [
+   "asap/",
+   "jwt/",
+   "jwt/jwk/"
+  ]
+ },
+ "JWT claims room/sub (docs/03 5.1)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_token_verification.lua"
+  ],
+  "fixtures": [
+   "jwt/",
+   "muc/join/"
+  ]
  },
  "JWT claims room/sub/context (docs/03 5.1)": {
   "records": [
@@ -225,11 +395,31 @@
  },
  "JWT claims room/sub/context/aud/iss/exp/nbf (docs/03 5.1)": {
   "records": [
-   "jitsi-meet:resources/prosody-plugins/luajwtjitsi.lib.lua"
+   "jitsi-meet:resources/prosody-plugins/luajwtjitsi.lib.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_short_lived_token.lua"
   ],
   "fixtures": [
    "jwt/",
-   "tests/prosody/fixtures/test-asap-public.pem"
+   "tests/prosody/fixtures/test-asap-public.pem",
+   "xep-0215/"
+  ]
+ },
+ "JWT claims room/sub/context/iss/aud/exp/nbf (docs/03 5.1)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/token/util.lib.lua"
+  ],
+  "fixtures": [
+   "asap/",
+   "jwt/",
+   "jwt/jwk/"
+  ]
+ },
+ "JWT room claims (jitsi_meet_room, jitsi_meet_domain)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_size.lua"
+  ],
+  "fixtures": [
+   "http/room-size/"
   ]
  },
  "Jingle (XEP-0166)": {
@@ -267,6 +457,14 @@
    "source-signaling/"
   ]
  },
+ "LIST backends (memory, http, file, pubsubitemid)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/definitions.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
  "LastNChangedEvent": {
   "records": [
    "lib-jitsi-meet:modules/RTC/BridgeChannel.ts",
@@ -276,6 +474,44 @@
    "colibri-ws/"
   ]
  },
+ "MUC 407 registration-required with lobbyroom": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua"
+  ],
+  "fixtures": [
+   "muc/lobby/"
+  ]
+ },
+ "MUC JID addressing": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_domain_mapper.lua"
+  ],
+  "fixtures": [
+   "xmpp/multitenancy/"
+  ]
+ },
+ "MUC affiliation (http://jabber.org/protocol/muc#user)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_token_affiliation.lua"
+  ],
+  "fixtures": [
+   "muc/affiliation/"
+  ]
+ },
+ "MUC affiliation owner": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_wait_for_host.lua"
+  ],
+  "fixtures": [
+   "muc/wait-for-host/"
+  ]
+ },
+ "MUC affiliations": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_test_observer_http.lua"
+  ],
+  "fixtures": []
+ },
  "MUC disco identity": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/RoomMetadata.ts"
@@ -284,13 +520,59 @@
    "muc/"
   ]
  },
+ "MUC groupchat message": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_limit_messages.lua"
+  ],
+  "fixtures": [
+   "muc/policy/"
+  ]
+ },
+ "MUC join <x xmlns='http://jabber.org/protocol/muc'><password>": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_password_whitelist.lua"
+  ],
+  "fixtures": [
+   "muc/password-whitelist/"
+  ]
+ },
+ "MUC occupant nickname (resourcepart)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_resource_validate.lua"
+  ],
+  "fixtures": [
+   "muc/resource-validate/"
+  ]
+ },
+ "MUC occupant presence": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_rate_limit.lua"
+  ],
+  "fixtures": [
+   "muc/rate-limit/"
+  ]
+ },
+ "MUC persistent flag": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_persistent_lobby.lua"
+  ],
+  "fixtures": [
+   "muc/persistent-lobby/"
+  ]
+ },
  "MUC presence": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_measure_stanza_counts.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_filter_access.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_max_occupants.lua",
    "lib-jitsi-meet:modules/xmpp/Lobby.js",
    "lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts"
   ],
   "fixtures": [
-   "muc/"
+   "muc/",
+   "muc/displayname/",
+   "muc/policy/"
   ]
  },
  "MUC presence (RFC 6121 MUC)": {
@@ -317,6 +599,38 @@
    "muc/kick/"
   ]
  },
+ "MUC presence (http://jabber.org/protocol/muc#user)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors.lua"
+  ],
+  "fixtures": [
+   "visitors/"
+  ]
+ },
+ "MUC presence (status 110)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_allowners.lua"
+  ],
+  "fixtures": [
+   "muc/allowners/"
+  ]
+ },
+ "MUC presence join": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_flip.lua"
+  ],
+  "fixtures": [
+   "muc/flip/"
+  ]
+ },
+ "MUC presence status 307": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua"
+  ],
+  "fixtures": [
+   "muc/meeting-id/"
+  ]
+ },
  "MUC private message": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/Polls.ts"
@@ -325,12 +639,54 @@
    "muc/"
   ]
  },
+ "MUC role change to none": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_kick_participant.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "muc/moderation/"
+  ]
+ },
  "MUC roles/affiliations (XEP-0045)": {
   "records": [
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.kt"
   ],
   "fixtures": [
    "muc/"
+  ]
+ },
+ "MUC room JID (multidomain `[sub]room@conference.domain`)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/util.lib.lua"
+  ],
+  "fixtures": [
+   "muc/jid-rewrite/"
+  ]
+ },
+ "MUC room destroy": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_room_destroy.lua"
+  ],
+  "fixtures": [
+   "muc/room-destroy/"
+  ]
+ },
+ "MUC room destroy with alternate venue": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_end_meeting.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "muc/lifecycle/"
+  ]
+ },
+ "MUC self-presence status 110": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua"
+  ],
+  "fixtures": [
+   "muc/room-metadata/"
   ]
  },
  "MUC user presence (http://jabber.org/protocol/muc#user)": {
@@ -343,10 +699,20 @@
  },
  "MUC#user invite": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua",
    "lib-jitsi-meet:modules/xmpp/Lobby.js"
   ],
   "fixtures": [
-   "muc/"
+   "muc/",
+   "muc/lobby/"
+  ]
+ },
+ "MUC#user item": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_allowners.lua"
+  ],
+  "fixtures": [
+   "muc/allowners/"
   ]
  },
  "MUCUser status 307": {
@@ -384,6 +750,14 @@
    "rtp/"
   ]
  },
+ "OTLP/HTTP ExportTraceServiceRequest": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/otel.lib.lua"
+  ],
+  "fixtures": [
+   "otlp/"
+  ]
+ },
  "PLI": {
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt",
@@ -397,6 +771,29 @@
   "fixtures": [
    "rtcp/",
    "rtp/"
+  ]
+ },
+ "POST/GET/DELETE /conference reservation API": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_reservations.lua"
+  ],
+  "fixtures": [
+   "http/reservations/",
+   "xmpp/reservation-error.xml"
+  ]
+ },
+ "Prosody log sink registry": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_log_ringbuffer.lua"
+  ],
+  "fixtures": []
+ },
+ "RATE throttles": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/definitions.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
   ]
  },
  "RED": {
@@ -818,6 +1215,15 @@
    "rayo-dial/"
   ]
  },
+ "Rayo dial (urn:xmpp:rayo:1, XEP-0327)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua"
+  ],
+  "fixtures": [
+   "muc/filters/rayo/",
+   "muc/filters/rayo/crlf/"
+  ]
+ },
  "ReceiverAudioSubscription": {
   "records": [
    "lib-jitsi-meet:modules/RTC/BridgeChannel.ts"
@@ -952,6 +1358,14 @@
    "colibri2/"
   ]
  },
+ "STARTTLS (RFC 7590) advertisement": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_secure_interfaces.lua"
+  ],
+  "fixtures": [
+   "xmpp/tls/"
+  ]
+ },
  "STOMP 1.2 over WebSocket (visitors queue)": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/visitor/StompUtils.java",
@@ -1037,6 +1451,14 @@
    "muc/"
   ]
  },
+ "URL query parameters room/prefix/token/previd/customusername": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jitsi_session.lua"
+  ],
+  "fixtures": [
+   "sasl/session-query/"
+  ]
+ },
  "VP9 payload descriptor": {
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.kt"
@@ -1068,11 +1490,35 @@
   ],
   "fixtures": []
  },
+ "WebSocket session init (RFC 7395)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jitsi_session.lua"
+  ],
+  "fixtures": [
+   "sasl/session-query/"
+  ]
+ },
  "X-Traceparent W3C trace context header (Rayo/SIP)": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/util/TracingUtil.java"
   ],
   "fixtures": []
+ },
+ "XEP-0045 presence status codes": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/util.lib.lua"
+  ],
+  "fixtures": [
+   "muc/jid-rewrite/"
+  ]
+ },
+ "XEP-0045 room discovery": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_hide_all.lua"
+  ],
+  "fixtures": [
+   "muc/disco/"
+  ]
  },
  "XEP-0114 component protocol": {
   "records": [
@@ -1080,6 +1526,14 @@
   ],
   "fixtures": [
    "focus-proxy/"
+  ]
+ },
+ "XEP-0114 style component ports 5269/5270": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_s2sout_override.lua"
+  ],
+  "fixtures": [
+   "xmpp/s2s/"
   ]
  },
  "XEP-0115 caps <c/> presence element": {
@@ -1106,6 +1560,14 @@
   ],
   "fixtures": [
    "xmpp/caps-ver.txt"
+  ]
+ },
+ "XEP-0172 nick presence child": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_size.lua"
+  ],
+  "fixtures": [
+   "http/room-size/"
   ]
  },
  "XEP-0198 stream management": {
@@ -1186,6 +1648,16 @@
    "muc/kick/"
   ]
  },
+ "XEP-0215 external services": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_short_lived_token.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_turncredentials_http.lua"
+  ],
+  "fixtures": [
+   "jwt/",
+   "xep-0215/"
+  ]
+ },
  "XMPP BOSH/WebSocket raw input": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/StropheLastSuccess.ts"
@@ -1197,6 +1669,16 @@
    "lib-jitsi-meet:modules/xmpp/MockClasses.ts"
   ],
   "fixtures": []
+ },
+ "XMPP error cancel/not-allowed": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_resource_validate.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua"
+  ],
+  "fixtures": [
+   "muc/resource-validate/",
+   "xmpp/s2s/"
+  ]
  },
  "XMPP error stanza": {
   "records": [
@@ -1214,12 +1696,26 @@
    "xmpp/"
   ]
  },
+ "XMPP roster subscription state (RFC 6121)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_roster_command.lua"
+  ],
+  "fixtures": []
+ },
  "XMPP stream (RFC 6120)": {
   "records": [
    "jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/PacketDebugger.java"
   ],
   "fixtures": [
    "xmpp-debug/"
+  ]
+ },
+ "XMPP stream error policy-violation": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_rate_limit.lua"
+  ],
+  "fixtures": [
+   "xmpp/rate-limit/"
   ]
  },
  "`<jibri>`": {
@@ -1244,6 +1740,14 @@
   ],
   "fixtures": [
    "visitors-iq/"
+  ]
+ },
+ "`conference-modify`@jitsi:colibri2": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_trace.lua"
+  ],
+  "fixtures": [
+   "otlp/"
   ]
  },
  "`conference`": {
@@ -1284,6 +1788,22 @@
    "rtp/"
   ]
  },
+ "abuse reporting (urn:xmpp:reporting:1)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/actions.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "allowner_issuers config": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_allowners.lua"
+  ],
+  "fixtures": [
+   "muc/allowners/"
+  ]
+ },
  "analytics connectivity fields": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/StropheLastSuccess.ts"
@@ -1315,6 +1835,23 @@
   "fixtures": [
    "muc/"
   ]
+ },
+ "auth/forbidden error": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua"
+  ],
+  "fixtures": [
+   "muc/filters/jibri/",
+   "muc/filters/rayo/",
+   "muc/filters/rayo/crlf/"
+  ]
+ },
+ "authentication-success event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_limits_exception.lua"
+  ],
+  "fixtures": []
  },
  "av-moderation@http://jitsi.org/protocol/av-moderation": {
   "records": [
@@ -1374,6 +1911,7 @@
  },
  "breakout_rooms message element": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua",
    "lib-jitsi-meet:modules/xmpp/BreakoutRooms.js"
   ],
   "fixtures": [
@@ -1423,6 +1961,32 @@
   ],
   "fixtures": [
    "jibri/status-presence.xml"
+  ]
+ },
+ "cancel/item-not-found error": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua"
+  ],
+  "fixtures": [
+   "muc/filters/jibri/"
+  ]
+ },
+ "cancel/not-allowed error": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_direct_messages.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_filter_messages.lua"
+  ],
+  "fixtures": [
+   "muc/filters/"
+  ]
+ },
+ "cancel/resource-constraint error": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua"
+  ],
+  "fixtures": [
+   "muc/filters/rayo/",
+   "muc/filters/rayo/crlf/"
   ]
  },
  "candidate": {
@@ -1567,11 +2131,22 @@
   "records": [
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java",
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.java",
-   "jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua"
+   "jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_reservations.lua"
   ],
   "fixtures": [
    "focus-iq/",
-   "focus-proxy/"
+   "focus-proxy/",
+   "http/reservations/",
+   "xmpp/reservation-error.xml"
+  ]
+ },
+ "conference IQ room attr": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_domain_mapper.lua"
+  ],
+  "fixtures": [
+   "xmpp/multitenancy/"
   ]
  },
  "conference-info@urn:xmpp:coin:1": {
@@ -1717,6 +2292,7 @@
  },
  "connect-vnode@jitsi:visitors": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/ConnectVnodePacketExtension.kt",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt"
   ],
@@ -1735,6 +2311,20 @@
    "colibri2/connect"
   ]
  },
+ "connect@jitsi:visitors": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors.lua"
+  ],
+  "fixtures": [
+   "visitors/"
+  ]
+ },
+ "connection byte-rate limit": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_limits_exception.lua"
+  ],
+  "fixtures": []
+ },
  "connects@jitsi:colibri2": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.java",
@@ -1752,12 +2342,61 @@
    "jingle/session-initiate.xml"
   ]
  },
+ "context.user.id and features.flip JWT claims": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_flip.lua"
+  ],
+  "fixtures": [
+   "muc/flip/"
+  ]
+ },
+ "create-lobby-room / destroy-lobby-room events": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua"
+  ],
+  "fixtures": [
+   "muc/lobby/"
+  ]
+ },
+ "create-persistent-lobby-room / create-lobby-room global events": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_persistent_lobby.lua"
+  ],
+  "fixtures": [
+   "muc/persistent-lobby/"
+  ]
+ },
+ "create-persistent-lobby-room event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_reservations.lua"
+  ],
+  "fixtures": [
+   "http/reservations/",
+   "xmpp/reservation-error.xml"
+  ]
+ },
+ "create-persistent-lobby-room global event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_wait_for_host.lua"
+  ],
+  "fixtures": [
+   "muc/wait-for-host/"
+  ]
+ },
  "crypto@urn:xmpp:jingle:apps:rtp:1": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/CryptoPacketExtension.java"
   ],
   "fixtures": [
    "jingle/session-initiate.xml"
+  ]
+ },
+ "delay (urn:xmpp:delay)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_fmuc.lua"
+  ],
+  "fixtures": [
+   "muc/visitors/"
   ]
  },
  "description@urn:xmpp:jingle:apps:rtp:1": {
@@ -1768,6 +2407,28 @@
   "fixtures": [
    "colibri2/",
    "jingle/session-initiate.xml"
+  ]
+ },
+ "destroy-lobby-room lobby event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_wait_for_host.lua"
+  ],
+  "fixtures": [
+   "muc/wait-for-host/"
+  ]
+ },
+ "dial iq@urn:xmpp:rayo:1": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_test_observer.lua"
+  ],
+  "fixtures": []
+ },
+ "disco#info": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_hide_all.lua"
+  ],
+  "fixtures": [
+   "muc/disco/"
   ]
  },
  "disco#info (XEP-0030)": {
@@ -1784,6 +2445,14 @@
   ],
   "fixtures": [
    "xmpp/"
+  ]
+ },
+ "disco#info identity": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_features_identity.lua"
+  ],
+  "fixtures": [
+   "disco/"
   ]
  },
  "disco#info identity type=audio-translation": {
@@ -1806,6 +2475,7 @@
  },
  "disco#info identity type=breakout_rooms": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua",
    "lib-jitsi-meet:modules/xmpp/BreakoutRooms.js"
   ],
   "fixtures": [
@@ -1820,12 +2490,61 @@
    "disco/"
   ]
  },
+ "disco#info identity type=end_conference": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_end_conference.lua"
+  ],
+  "fixtures": [
+   "muc/end-conference/"
+  ]
+ },
  "disco#info identity type=file-sharing": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filesharing_component.lua",
    "lib-jitsi-meet:modules/xmpp/FileSharing.ts"
   ],
   "fixtures": [
    "muc/filesharing/"
+  ]
+ },
+ "disco#info identity type=lobbyrooms": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua"
+  ],
+  "fixtures": [
+   "muc/lobby/"
+  ]
+ },
+ "disco#info identity type=polls": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_polls_component.lua"
+  ],
+  "fixtures": [
+   "muc/polls/"
+  ]
+ },
+ "disco#info identity type=room_metadata": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua"
+  ],
+  "fixtures": [
+   "muc/room-metadata/"
+  ]
+ },
+ "disco#info identity type=speakerstats": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_speakerstats_component.lua"
+  ],
+  "fixtures": [
+   "muc/speakerstats/"
+  ]
+ },
+ "disco#info query (http://jabber.org/protocol/disco#info)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jiconop.lua"
+  ],
+  "fixtures": [
+   "disco/jiconop/"
   ]
  },
  "disco#info@http://jabber.org/protocol/disco#info": {
@@ -1834,6 +2553,14 @@
   ],
   "fixtures": [
    "xmpp/disco-info.xml"
+  ]
+ },
+ "disco#items": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_hide_all.lua"
+  ],
+  "fixtures": [
+   "muc/disco/"
   ]
  },
  "disco#items@http://jabber.org/protocol/disco#items": {
@@ -1846,8 +2573,17 @@
  },
  "disconnect-vnode@jitsi:visitors": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/DisconnectVnodePacketExtension.kt",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt"
+  ],
+  "fixtures": [
+   "visitors/"
+  ]
+ },
+ "disconnect@jitsi:visitors": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors.lua"
   ],
   "fixtures": [
    "visitors/"
@@ -1876,6 +2612,14 @@
   ],
   "fixtures": [
    "jingle/session-initiate.xml"
+  ]
+ },
+ "end_conference message element": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_end_conference.lua"
+  ],
+  "fixtures": [
+   "muc/end-conference/"
   ]
  },
  "endpoint@jitsi:colibri2": {
@@ -1933,6 +2677,14 @@
    "jingle/session-initiate.xml"
   ]
  },
+ "faceLandmarks message@http://jitsi.org/jitmeet": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_speakerstats_component.lua"
+  ],
+  "fixtures": [
+   "muc/speakerstats/"
+  ]
+ },
  "feature@jabber:client": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/FeatureExtension.java"
@@ -1965,6 +2717,14 @@
    "muc/filesharing/"
   ]
  },
+ "file-sharing message element (http://jitsi.org/jitmeet)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filesharing_component.lua"
+  ],
+  "fixtures": [
+   "muc/filesharing/"
+  ]
+ },
  "fingerprint@urn:xmpp:jingle:apps:dtls:0": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/DtlsFingerprintPacketExtension.java",
@@ -1973,6 +2733,46 @@
   "fixtures": [
    "colibri2/",
    "jingle/session-initiate.xml"
+  ]
+ },
+ "firewall/chains/<name> event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/mod_firewall.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "firewall/chains/deliver event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/test.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "firewall/marked/user event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/marks.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "firewall/unmarked/user event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/marks.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "flip_device presence element": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_flip.lua"
+  ],
+  "fixtures": [
+   "muc/flip/"
   ]
  },
  "force-mute@jitsi:colibri2": {
@@ -2027,6 +2827,25 @@
    "xmpp/healthcheck-iq.xml"
   ]
  },
+ "host-disco-info-node event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jiconop.lua"
+  ],
+  "fixtures": [
+   "disco/jiconop/"
+  ]
+ },
+ "http://jabber.org/protocol/nick": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_kick_participant.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "muc/displayname/",
+   "muc/moderation/"
+  ]
+ },
  "http://jabber.org/protocol/rtp-mid": {
   "records": [
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtension.kt"
@@ -2041,6 +2860,23 @@
    "rtp/"
   ]
  },
+ "http://jitsi.org/protocol/colibri stats element": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_jigasi_invite.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "sip/rayo-dial/"
+  ]
+ },
+ "http://jitsi.org/protocol/display-name": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua"
+  ],
+  "fixtures": [
+   "muc/displayname/"
+  ]
+ },
  "http://jitsi.org/protocol/jibri (disco feature)": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/util/Util.java"
@@ -2052,6 +2888,14 @@
    "jigasi:src/main/java/org/jitsi/jigasi/util/Util.java"
   ],
   "fixtures": []
+ },
+ "http://jitsi.org/protocol/lobbyrooms#displayname_required": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua"
+  ],
+  "fixtures": [
+   "muc/lobby/"
+  ]
  },
  "http://jitsi.org/protocol/transcriber (disco feature)": {
   "records": [
@@ -2129,6 +2973,28 @@
    "muc/"
   ]
  },
+ "jibri IQ (http://jitsi.org/protocol/jibri)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua"
+  ],
+  "fixtures": [
+   "muc/filters/jibri/"
+  ]
+ },
+ "jibri IQ (http://jitsi.org/protocol/jibri) attribute app_data": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jibri_session.lua"
+  ],
+  "fixtures": [
+   "muc/jibri-session/"
+  ]
+ },
+ "jibri iq@http://jitsi.org/protocol/jibri": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_test_observer.lua"
+  ],
+  "fixtures": []
+ },
  "jibri-recording-status@http://jitsi.org/protocol/jibri": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.java"
@@ -2203,6 +3069,24 @@
   ],
   "fixtures": [
    "xmpp/"
+  ]
+ },
+ "jigasi initiator extension (http://jitsi.org/protocol/jigasi)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua"
+  ],
+  "fixtures": [
+   "muc/filters/rayo/",
+   "muc/filters/rayo/crlf/"
+  ]
+ },
+ "jigasibrewery brewery room": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_jigasi_invite.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "sip/rayo-dial/"
   ]
  },
  "jingle (XEP-0166)": {
@@ -2351,6 +3235,42 @@
    "jingle/"
   ]
  },
+ "jitsi-access-ban-check Prosody event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_auth_ban.lua"
+  ],
+  "fixtures": [
+   "jwt/",
+   "muc/auth-ban/"
+  ]
+ },
+ "jitsi-add-identity event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_features_identity.lua"
+  ],
+  "fixtures": [
+   "disco/"
+  ]
+ },
+ "jitsi-authentication-token-verified event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/token/util.lib.lua"
+  ],
+  "fixtures": [
+   "asap/",
+   "jwt/",
+   "jwt/jwk/"
+  ]
+ },
+ "jitsi-metadata-allow-moderation event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua"
+  ],
+  "fixtures": [
+   "muc/filters/rayo/",
+   "muc/filters/rayo/crlf/"
+  ]
+ },
  "jitsi-participant-metadata presence": {
   "records": [
    "lib-jitsi-meet:JitsiConference.ts",
@@ -2373,6 +3293,22 @@
   ],
   "fixtures": [
    "muc/"
+  ]
+ },
+ "jitsi-polls-update event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_polls_component.lua"
+  ],
+  "fixtures": [
+   "muc/polls/"
+  ]
+ },
+ "jitsi-pre-session-unbind event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua"
+  ],
+  "fixtures": [
+   "muc/breakout/"
   ]
  },
  "jitsi:client-requirements iq": {
@@ -2402,6 +3338,22 @@
   ],
   "fixtures": [
    "muc/av-moderation/"
+  ]
+ },
+ "jitsiMetadata.permissions.pollCreationRestricted": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_polls_component.lua"
+  ],
+  "fixtures": [
+   "muc/polls/"
+  ]
+ },
+ "jitsiMetadata.visitors": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua"
+  ],
+  "fixtures": [
+   "visitors/"
   ]
  },
  "jitsi_participant_* presence": {
@@ -2457,6 +3409,14 @@
    "muc-presence/"
   ]
  },
+ "jitsi_participant_region presence child": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua"
+  ],
+  "fixtures": [
+   "muc/meeting-id/"
+  ]
+ },
  "jitsi_participant_region@jabber:client": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.java"
@@ -2509,19 +3469,37 @@
  "json-message (http://jitsi.org/jitmeet)": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_filesharing_component.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_fmuc.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_measure_message_count.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_limit_messages.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_speakerstats_component.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_system_chat_message.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_time_restricted.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua",
    "lib-jitsi-meet:modules/xmpp/AVModeration.ts",
    "lib-jitsi-meet:modules/xmpp/BreakoutRooms.js",
    "lib-jitsi-meet:modules/xmpp/ChatRoom.ts",
    "lib-jitsi-meet:modules/xmpp/FileSharing.ts"
   ],
   "fixtures": [
+   "http/system-chat/",
+   "jwt/",
    "muc/",
    "muc/av-moderation/",
    "muc/breakout/",
    "muc/errors/",
    "muc/filesharing/",
    "muc/join/",
-   "muc/kick/"
+   "muc/kick/",
+   "muc/meeting-id/",
+   "muc/policy/",
+   "muc/speakerstats/",
+   "muc/time-restricted/",
+   "muc/visitors/",
+   "visitors/"
   ]
  },
  "json-message (http://jitsi.org/jitmeet) compact sources": {
@@ -2530,6 +3508,30 @@
   ],
   "fixtures": [
    "jingle/json-sources/"
+  ]
+ },
+ "json-message (http://jitsi.org/jitmeet) lobby-notify": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua"
+  ],
+  "fixtures": [
+   "muc/lobby/"
+  ]
+ },
+ "json-message (http://jitsi.org/jitmeet) polls payloads": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_polls_component.lua"
+  ],
+  "fixtures": [
+   "muc/polls/"
+  ]
+ },
+ "json-message metadata payloads": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua"
+  ],
+  "fixtures": [
+   "muc/room-metadata/"
   ]
  },
  "json-message payload in XML": {
@@ -2640,6 +3642,24 @@
    "xmpp/logout.xml"
   ]
  },
+ "maybe-destroy-room event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua"
+  ],
+  "fixtures": [
+   "muc/breakout/"
+  ]
+ },
+ "maybe-destroy-room global event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_persistent_lobby.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_room_destroy.lua"
+  ],
+  "fixtures": [
+   "muc/persistent-lobby/",
+   "muc/room-destroy/"
+  ]
+ },
  "media-source@jitsi:colibri2": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java"
@@ -2660,6 +3680,30 @@
    "jingle/session-initiate.xml"
   ]
  },
+ "message body filter": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_messages.lua"
+  ],
+  "fixtures": [
+   "muc/filters/"
+  ]
+ },
+ "message forwarding (urn:xmpp:forward:0)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/actions.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "message stanza routing": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_direct_messages.lua"
+  ],
+  "fixtures": [
+   "muc/filters/"
+  ]
+ },
  "message-retract/correct/fasten": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/ChatRoom.ts"
@@ -2671,6 +3715,14 @@
    "muc/kick/"
   ]
  },
+ "message/presence/iq event chains": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/mod_firewall.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
  "missing-feature@jitsi:client-requirements": {
   "records": [
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.kt",
@@ -2678,6 +3730,22 @@
   ],
   "fixtures": [
    "clientrequirements/"
+  ]
+ },
+ "muc#admin IQ set": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua"
+  ],
+  "fixtures": [
+   "muc/meeting-id/"
+  ]
+ },
+ "muc#admin affiliation IQ": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_allowners.lua"
+  ],
+  "fixtures": [
+   "muc/allowners/"
   ]
  },
  "muc#admin item IQ": {
@@ -2691,6 +3759,15 @@
    "muc/kick/"
   ]
  },
+ "muc#owner IQ": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_token_verification.lua"
+  ],
+  "fixtures": [
+   "jwt/",
+   "muc/join/"
+  ]
+ },
  "muc#owner config form": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/ChatRoom.ts"
@@ -2702,12 +3779,26 @@
    "muc/kick/"
   ]
  },
+ "muc#roomconfig forms": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_test_observer_http.lua"
+  ],
+  "fixtures": []
+ },
  "muc#roomconfig members_only": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/Lobby.js"
   ],
   "fixtures": [
    "muc/"
+  ]
+ },
+ "muc#roomconfig_membersonly": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua"
+  ],
+  "fixtures": [
+   "muc/lobby/"
   ]
  },
  "muc#roomconfig_whois": {
@@ -2729,6 +3820,7 @@
  },
  "muc#roominfo_breakout_main_room": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua",
    "lib-jitsi-meet:modules/xmpp/BreakoutRooms.js"
   ],
   "fixtures": [
@@ -2745,6 +3837,7 @@
  },
  "muc#roominfo_isbreakout": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua",
    "lib-jitsi-meet:modules/xmpp/BreakoutRooms.js"
   ],
   "fixtures": [
@@ -2761,10 +3854,28 @@
  },
  "muc#roominfo_lobbyroom": {
   "records": [
-   "jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java"
+   "jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua"
   ],
   "fixtures": [
-   "muc-presence/"
+   "muc-presence/",
+   "muc/breakout/"
+  ]
+ },
+ "muc#roominfo_meetingId disco form field": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua"
+  ],
+  "fixtures": [
+   "muc/meeting-id/"
+  ]
+ },
+ "muc#roominfo_messageModerationEnabled disco form field": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
+  ],
+  "fixtures": [
+   "muc/message-moderation/"
   ]
  },
  "muc#roominfo_moderator_identity": {
@@ -2784,6 +3895,153 @@
    "muc/errors/",
    "muc/join/",
    "muc/kick/"
+  ]
+ },
+ "muc#user item presence": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_fmuc.lua"
+  ],
+  "fixtures": [
+   "muc/visitors/"
+  ]
+ },
+ "muc#user status 110": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jitsi_permissions.lua"
+  ],
+  "fixtures": [
+   "muc/permissions/"
+  ]
+ },
+ "muc-add-history": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua"
+  ],
+  "fixtures": [
+   "muc/displayname/"
+  ]
+ },
+ "muc-broadcast-message": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua"
+  ],
+  "fixtures": [
+   "muc/displayname/"
+  ]
+ },
+ "muc-broadcast-presence": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_flip.lua"
+  ],
+  "fixtures": [
+   "muc/flip/"
+  ]
+ },
+ "muc-occupant-joined": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_time_restricted.lua"
+  ],
+  "fixtures": [
+   "muc/lifecycle/",
+   "muc/time-restricted/"
+  ]
+ },
+ "muc-occupant-left": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua"
+  ],
+  "fixtures": [
+   "muc/lifecycle/"
+  ]
+ },
+ "muc-occupant-left event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_rate_limit.lua"
+  ],
+  "fixtures": [
+   "muc/rate-limit/"
+  ]
+ },
+ "muc-occupant-pre-join": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_token_affiliation.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_token_verification.lua"
+  ],
+  "fixtures": [
+   "jwt/",
+   "muc/affiliation/",
+   "muc/join/"
+  ]
+ },
+ "muc-occupant-pre-join/joined/left": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_test_observer.lua"
+  ],
+  "fixtures": []
+ },
+ "muc-pre-set-affiliation event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jitsi_permissions.lua"
+  ],
+  "fixtures": [
+   "muc/permissions/"
+  ]
+ },
+ "muc-room-created/destroyed": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_time_restricted.lua"
+  ],
+  "fixtures": [
+   "muc/time-restricted/"
+  ]
+ },
+ "muc-room-destroyed": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_measure_message_count.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua"
+  ],
+  "fixtures": [
+   "muc/lifecycle/"
+  ]
+ },
+ "muc-room-pre-create": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_token_verification.lua"
+  ],
+  "fixtures": [
+   "jwt/",
+   "muc/join/"
+  ]
+ },
+ "muc-room-pre-create/created/destroyed": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_test_observer.lua"
+  ],
+  "fixtures": []
+ },
+ "muc_limit_messages_count config": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_limit_messages.lua"
+  ],
+  "fixtures": [
+   "muc/policy/"
+  ]
+ },
+ "muc_mapper_domain_base config": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_domain_mapper.lua"
+  ],
+  "fixtures": [
+   "xmpp/multitenancy/"
+  ]
+ },
+ "muc_max_occupants config": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_max_occupants.lua"
+  ],
+  "fixtures": [
+   "muc/policy/"
   ]
  },
  "mute iq (jitmeet/{audio,video,desktop})": {
@@ -2847,6 +4105,14 @@
    "jingle/session-info-mute.xml"
   ]
  },
+ "nick (http://jabber.org/protocol/nick)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filesharing_component.lua"
+  ],
+  "fixtures": [
+   "muc/filesharing/"
+  ]
+ },
  "oracle-realtime-ws": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java",
@@ -2890,6 +4156,60 @@
    "jingle/transport-info.xml"
   ]
  },
+ "per-IP login throttle": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_rate_limit.lua"
+  ],
+  "fixtures": [
+   "xmpp/rate-limit/"
+  ]
+ },
+ "per-session stanza throttles": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_rate_limit.lua"
+  ],
+  "fixtures": [
+   "xmpp/rate-limit/"
+  ]
+ },
+ "permissions element (http://jitsi.org/jitmeet) in self-presence": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jitsi_permissions.lua"
+  ],
+  "fixtures": [
+   "muc/permissions/"
+  ]
+ },
+ "poll-created": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_measure_message_count.lua"
+  ],
+  "fixtures": []
+ },
+ "poll-created / answer-poll events": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_polls_component.lua"
+  ],
+  "fixtures": [
+   "muc/polls/"
+  ]
+ },
+ "pre-message/pre-presence/pre-iq event chains": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/mod_firewall.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "presence <identity><user>/<group> child": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_presence_identity.lua"
+  ],
+  "fixtures": [
+   "muc/presence-identity/"
+  ]
+ },
  "previd": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts"
@@ -2914,6 +4234,7 @@
  },
  "promotion-response@jitsi:visitors": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt"
   ],
   "fixtures": [
@@ -3046,12 +4367,29 @@
    "xmpp/conference-iq.xml"
   ]
  },
+ "reservation-error error child with error-code": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_reservations.lua"
+  ],
+  "fixtures": [
+   "http/reservations/",
+   "xmpp/reservation-error.xml"
+  ]
+ },
  "reservation-error@http://jitsi.org/protocol/focus": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ReservationErrorPacketExt.java"
   ],
   "fixtures": [
    "xmpp/reservation-error.xml"
+  ]
+ },
+ "resource-bind event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jiconop.lua"
+  ],
+  "fixtures": [
+   "disco/jiconop/"
   ]
  },
  "resume/resumed/failed": {
@@ -3076,6 +4414,14 @@
   ],
   "fixtures": [
    "muc/"
+  ]
+ },
+ "room metadata permissions (groupChatRestricted, privateChatRestricted)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_messages.lua"
+  ],
+  "fixtures": [
+   "muc/filters/"
   ]
  },
  "room-info form fields (muc#roominfo_*)": {
@@ -3105,12 +4451,52 @@
    "room-metadata/"
   ]
  },
+ "room_has_host / room_host_arrived events": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_wait_for_host.lua"
+  ],
+  "fixtures": [
+   "muc/wait-for-host/"
+  ]
+ },
+ "room_metadata message (http://jitsi.org/jitmeet)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua"
+  ],
+  "fixtures": [
+   "muc/room-metadata/"
+  ]
+ },
  "room_metadata@jitsi": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/RoomMetadata.ts"
   ],
   "fixtures": [
    "muc/"
+  ]
+ },
+ "roster subscription state": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/conditions.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "route/remote chain": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/mod_firewall.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "route/remote routing event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua"
+  ],
+  "fixtures": [
+   "xmpp/s2s/"
   ]
  },
  "rtcp-fb@urn:xmpp:jingle:apps:rtp:rtcp-fb:0": {
@@ -3157,12 +4543,36 @@
    "jingle/transport-info.xml"
   ]
  },
+ "s2s federation": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors.lua"
+  ],
+  "fixtures": [
+   "visitors/"
+  ]
+ },
  "s2s-check-certificate event": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_certs_s2soutinjection.lua"
   ],
   "fixtures": [
    "s2s/"
+  ]
+ },
+ "s2s-stream-features event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua"
+  ],
+  "fixtures": [
+   "xmpp/s2s/"
+  ]
+ },
+ "s2sout-pre-connect event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_s2sout_override.lua"
+  ],
+  "fixtures": [
+   "xmpp/s2s/"
   ]
  },
  "s2sout_override config": {
@@ -3190,6 +4600,14 @@
   "fixtures": [
    "colibri2/",
    "jingle/session-initiate.xml"
+  ]
+ },
+ "server identity shard/region/release": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jiconop.lua"
+  ],
+  "fixtures": [
+   "disco/jiconop/"
   ]
  },
  "session-id/identity attributes": {
@@ -3338,9 +4756,11 @@
  },
  "speakerstats message@http://jitsi.org/jitmeet": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_speakerstats_component.lua",
    "lib-jitsi-meet:modules/xmpp/xmpp.ts"
   ],
   "fixtures": [
+   "muc/speakerstats/",
    "xmpp/"
   ]
  },
@@ -3397,6 +4817,50 @@
    "jingle/source-add.xml"
   ]
  },
+ "stanza error replies (RFC 6120 defined-conditions)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/actions.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "stanza filters": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_domain_mapper.lua"
+  ],
+  "fixtures": [
+   "xmpp/multitenancy/"
+  ]
+ },
+ "stanza size limit": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_limits_exception.lua"
+  ],
+  "fixtures": []
+ },
+ "stanza to/from/type/name attributes": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/conditions.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
+ "stanzas in/out counters": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_measure_stanza_counts.lua"
+  ],
+  "fixtures": []
+ },
+ "startmuted presence child (http://jitsi.org/jitmeet/start-muted)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua"
+  ],
+  "fixtures": [
+   "muc/room-metadata/"
+  ]
+ },
  "startmuted@http://jitsi.org/jitmeet/start-muted": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.java",
@@ -3428,6 +4892,38 @@
    "xmpp/presence-stats-id.xml"
   ]
  },
+ "stats-update event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_census.lua"
+  ],
+  "fixtures": [
+   "muc/census/"
+  ]
+ },
+ "stream error policy-violation": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua"
+  ],
+  "fixtures": [
+   "xmpp/s2s/"
+  ]
+ },
+ "stream-features event": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_secure_interfaces.lua"
+  ],
+  "fixtures": [
+   "xmpp/tls/"
+  ]
+ },
+ "tcp:// and tls:// override URLs": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_s2sout_override.lua"
+  ],
+  "fixtures": [
+   "xmpp/s2s/"
+  ]
+ },
  "traceparent": {
   "records": [
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt"
@@ -3437,6 +4933,15 @@
    "jingle/source-add.xml",
    "jingle/transport-info.xml",
    "jingle/transport-replace.xml"
+  ]
+ },
+ "traceparent (W3C trace context)": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_trace.lua",
+   "jitsi-meet:resources/prosody-plugins/otel.lib.lua"
+  ],
+  "fixtures": [
+   "otlp/"
   ]
  },
  "traceparent XMPP extension (jicofo \u2194 jigasi)": {
@@ -3640,6 +5145,79 @@
    "jingle/session-info-mute.xml"
   ]
  },
+ "update@jitsi:visitors": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors.lua"
+  ],
+  "fixtures": [
+   "visitors/"
+  ]
+ },
+ "urn:xmpp:extdisco:1/2 IQ gets": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua"
+  ],
+  "fixtures": [
+   "muc/room-metadata/"
+  ]
+ },
+ "urn:xmpp:fasten:0 apply-to": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
+  ],
+  "fixtures": [
+   "muc/message-moderation/"
+  ]
+ },
+ "urn:xmpp:hints no-store": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
+  ],
+  "fixtures": [
+   "muc/message-moderation/"
+  ]
+ },
+ "urn:xmpp:message-correct:0 replace": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
+  ],
+  "fixtures": [
+   "muc/message-moderation/"
+  ]
+ },
+ "urn:xmpp:message-moderate:1 moderated": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
+  ],
+  "fixtures": [
+   "muc/message-moderation/"
+  ]
+ },
+ "urn:xmpp:message-retract:1 retract": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
+  ],
+  "fixtures": [
+   "muc/message-moderation/"
+  ]
+ },
+ "urn:xmpp:rayo:1 dial IQ": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_muc_jigasi_invite.lua"
+  ],
+  "fixtures": [
+   "jwt/system-token/",
+   "sip/rayo-dial/"
+  ]
+ },
+ "user roles and admins": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_firewall/conditions.lib.lua"
+  ],
+  "fixtures": [
+   "firewall/rules/"
+  ]
+ },
  "userinfo@http://jitsi.org/jitmeet/userinfo": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.java"
@@ -3686,6 +5264,14 @@
    "muc/"
   ]
  },
+ "visitors iq (jitsi:visitors): connect, update, disconnect, promotion-request, promotion-response, transcription-languages, recording-metadata, metadata, moderators, files, polls": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_fmuc.lua"
+  ],
+  "fixtures": [
+   "muc/visitors/"
+  ]
+ },
  "visitors iq@jitsi:visitors": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/strophe.emuc.ts"
@@ -3716,6 +5302,8 @@
  },
  "visitors@jitsi:visitors": {
   "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_visitors.lua",
+   "jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt"
   ],
   "fixtures": [
@@ -3728,6 +5316,14 @@
   ],
   "fixtures": [
    "sip/vosk-ws/"
+  ]
+ },
+ "wait/policy-violation error": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua"
+  ],
+  "fixtures": [
+   "muc/filters/jibri/"
   ]
  },
  "web-socket@http://jitsi.org/protocol/colibri": {
@@ -3746,6 +5342,14 @@
   ],
   "fixtures": [
    "sip/whisper-ws/"
+  ]
+ },
+ "x_proxy_region header": {
+  "records": [
+   "jitsi-meet:resources/prosody-plugins/mod_jitsi_session.lua"
+  ],
+  "fixtures": [
+   "sasl/session-query/"
   ]
  },
  "zrtp-hash@urn:xmpp:jingle:apps:rtp:zrtp:1": {

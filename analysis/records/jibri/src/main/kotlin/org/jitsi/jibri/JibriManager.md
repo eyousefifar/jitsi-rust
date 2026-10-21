@@ -37,6 +37,7 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/health/JibriHealth.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua]]"
 ---
 
 ## Purpose

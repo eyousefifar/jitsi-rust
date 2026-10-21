@@ -35,6 +35,12 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_speakerstats_component.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_end_conference.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_features_identity.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_filesharing_component.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_jiconop.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
 ---
 
 ## Purpose

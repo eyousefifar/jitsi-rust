@@ -25,6 +25,7 @@ links:
   - "[[lib-jitsi-meet:JitsiConferenceErrors.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
 ---
 
 ## Purpose

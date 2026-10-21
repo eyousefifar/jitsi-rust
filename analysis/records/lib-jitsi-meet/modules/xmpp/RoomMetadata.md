@@ -23,6 +23,8 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_visitors.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
 
 ---
 

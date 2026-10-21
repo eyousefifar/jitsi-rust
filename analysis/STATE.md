@@ -1,12 +1,12 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T18:05:01+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T19:06:50+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **760** / doing: **0** / todo: **908** / skipped: **0**
-- Complete: **45.6%**
+- done: **833** / doing: **0** / todo: **835** / skipped: **0**
+- Complete: **49.9%**
 
 ### By rust target
 
@@ -17,7 +17,7 @@ Updated 2026-10-21T18:05:01+00:00 by tools/build_worklist.py.
 - `recorder`: 88/124 records done
 - `shared`: 0/59 records done
 - `sip`: 93/118 records done
-- `xmpp`: 10/84 records done
+- `xmpp`: 83/84 records done
 
 ## Crate-level research notes (no per-file records)
 
@@ -122,3 +122,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 75 (wave 19) | 12 in | 12 done | jigasi util/visitor/xmpp tail (CallControlMucActivator 818 + notes); review PASS after fixes
 2026-10-21 | batch 76 (wave 19) | 10 in | 10 done | prosody plugins part 1 (JWT auth chain, av-moderation + audio-translation components); review PASS after fixes
 2026-10-21 | note | - | - | jigasi P1 COMPLETE (93/93)
+2026-10-21 | batch 77 (wave 20) | 19 in | 19 done | prosody filters + firewall DSL (33 conditions/23 actions vocab; 2 vendored bugs) + mod_fmuc 989; review PASS after fixes
+2026-10-21 | batch 78 (wave 20) | 19 in | 19 done | prosody MUC family part 1 (breakout_rooms 813, lobby_rooms 754); review PASS after fixes
+2026-10-21 | batch 79 (wave 20) | 19 in | 19 done | prosody MUC family part 2 (message_moderation, reservations, room_metadata, polls); review PASS
+2026-10-21 | batch 80 (wave 20) | 16 in | 16 done | prosody token/visitors/libs (visitors_component precedence bug; util.lib global-leak gotcha); review PASS after fixes
+2026-10-21 | note | - | - | jitsi-meet P1 COMPLETE (93/93 incl. wave-19 prosody part 1). New vendored bug: firewall DAY condition compares weekday names against day-of-month

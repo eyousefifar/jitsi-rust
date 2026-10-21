@@ -54,6 +54,18 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.kt]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_conference_duration.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_speakerstats_component.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_time_restricted.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_short_lived_token.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_end_conference.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_filter_direct_messages.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_fmuc.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_jitsi_permissions.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_presence_identity.lua]]"
 
 ---
 
