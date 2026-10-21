@@ -26,6 +26,7 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/MockClasses.ts]]"
   - "[[lib-jitsi-meet:service/RTC/SignalingLayer.ts]]"
   - "[[lib-jitsi-meet:modules/flags/FeatureFlags.ts]]"
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java]]"
 ---
 
 ## Purpose

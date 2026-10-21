@@ -21,6 +21,7 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/health/JibriHealth.kt]]"
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriBusyStatusPacketExt.java]]"
 ---
 
 ## Purpose

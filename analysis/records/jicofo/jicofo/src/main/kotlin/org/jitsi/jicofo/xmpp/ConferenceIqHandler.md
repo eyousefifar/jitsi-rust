@@ -26,6 +26,7 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.java]]"
 ---
 
 ## Purpose

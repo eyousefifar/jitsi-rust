@@ -18,6 +18,7 @@ perf_items: 1
 tests_to_port: []
 fixtures_needed: ["xmpp/jingle-session-initiate.xml", "xmpp/extdisco.xml"]
 links:
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleHelperFunctions.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/StropheErrorHandler.ts]]"

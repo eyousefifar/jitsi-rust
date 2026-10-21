@@ -22,6 +22,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/XmppConnection.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/Caps.ts]]"
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIq.java]]"
 ---
 
 ## Purpose

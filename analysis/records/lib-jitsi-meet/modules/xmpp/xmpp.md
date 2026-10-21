@@ -33,6 +33,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/Caps.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
+  - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
 ---
 
 ## Purpose

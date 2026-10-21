@@ -30,6 +30,7 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/BadRequestPacketExt.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.java]]"
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.java]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/config/JibriConfig.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/error/BadRequest.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/JibriService.kt]]"

@@ -1,19 +1,19 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T13:39:21+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T14:38:35+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **516** / doing: **0** / todo: **1152** / skipped: **0**
-- Complete: **30.9%**
+- done: **573** / doing: **0** / todo: **1095** / skipped: **0**
+- Complete: **34.4%**
 
 ### By rust target
 
 - `bridge`: 286/574 records done
-- `client`: 46/248 records done
+- `client`: 58/248 records done
 - `focus`: 29/228 records done
-- `protocol`: 67/233 records done
+- `protocol`: 112/233 records done
 - `recorder`: 88/124 records done
 - `shared`: 0/59 records done
 - `sip`: 0/118 records done
@@ -99,3 +99,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 55 (wave 14) | 10 in | 10 done | jibri process utils (ProcessWrapper SIGINT:49 verified; Tail EOF-null, Tee mangling quirks recorded); review PASS after fixes
 2026-10-21 | batch 56 (wave 14) | 10 in | 10 done | jibri util tail + webhooks (autoscaler JSON parity gate); review PASS after fixes
 2026-10-21 | note | - | - | jibri complete (88/88). docs/04 gap: RTMP/SIP touchpoints have no docs/04 elements — add at doc-update pass
+2026-10-21 | batch 57 (wave 15) | 12 in | 12 done | jxe health + jibri wire models (JibriIq 781 loc risk-high); review PASS after fixes
+2026-10-21 | batch 58 (wave 15) | 15 in | 15 done | jxe jitsimeet wire part 1 (ConferenceProperties, ConferenceIqProvider); review PASS after fixes
+2026-10-21 | batch 59 (wave 15) | 18 in | 18 done | jxe jitsimeet wire part 2 (LoginUrl namespace-is-ConferenceIq correction; legacy extensions marked); review PASS after fixes
+2026-10-21 | batch 60 (wave 15) | 12 in | 12 done | lib-jitsi-meet e2ee (OlmAdapter 1362 + notes; olm-over-MUC protocol extracted; utils drop); review PASS after fixes
+2026-10-21 | note | - | - | docs/04 gap: jitsi-participant-metadata presence + jitsi_participant_e2ee dotted children not in docs/04 tables

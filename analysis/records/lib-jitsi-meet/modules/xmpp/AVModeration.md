@@ -23,6 +23,7 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:JitsiConferenceEventManager.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua]]"
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java]]"
 ---
 
 ## Purpose

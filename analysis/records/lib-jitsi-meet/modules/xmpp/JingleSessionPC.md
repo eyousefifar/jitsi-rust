@@ -37,6 +37,8 @@ links:
   - "[[lib-jitsi-meet:modules/sdp/SDP.ts]]"
   - "[[lib-jitsi-meet:modules/sdp/SDPDiffer.ts]]"
   - "[[lib-jitsi-meet:modules/util/AsyncQueue.ts]]"
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.java]]"
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.java]]"
 ---
 
 ## Purpose

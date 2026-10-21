@@ -20,6 +20,8 @@ fixtures_needed: []
 links:
   - "[[lib-jitsi-meet:JitsiConferenceEventManager.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
+  - "[[lib-jitsi-meet:modules/e2ee/KeyHandler.js]]"
+  - "[[lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js]]"
 ---
 
 ## Purpose

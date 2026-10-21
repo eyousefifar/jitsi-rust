@@ -18,6 +18,7 @@ perf_items: 2
 tests_to_port: []
 fixtures_needed: ["colibri2/", "muc/"]
 links:
+  - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.java]]"
   - "[[lib-jitsi-meet:JitsiConferenceEventManager.ts]]"
   - "[[lib-jitsi-meet:JitsiConferenceErrors.ts]]"
   - "[[lib-jitsi-meet:JitsiConferenceEvents.ts]]"
@@ -39,6 +40,10 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/MediaSessionEvents.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/Polls.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/RoomMetadata.ts]]"
+  - "[[lib-jitsi-meet:modules/e2ee/E2EEncryption.js]]"
+  - "[[lib-jitsi-meet:modules/e2ee/KeyHandler.js]]"
+  - "[[lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js]]"
+  - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
 ---
 
 ## Purpose

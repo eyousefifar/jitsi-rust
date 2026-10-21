@@ -8,7 +8,7 @@
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt` — recorder.statusport/lowlinks 8
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt` — recorder.service.implport/highlinks 12
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt` — recorder.apiport/mediumlinks 12
-- [x] `jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt` — recorder.apiport/highlinks 17
+- [x] `jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt` — recorder.apiport/highlinks 18
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt` — recorder.statusport/mediumlinks 13
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/Main.kt` — recorder.bootstrapport/mediumlinks 11
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessStatePublisher.kt` — recorder.subprocessport/mediumlinks 12
@@ -43,7 +43,7 @@
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt` — recorder.webhooksport/mediumlinks 5
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/service/impl/JibriServiceFinalizeCommandRunner.kt` — service.lifecycleport/lowlinks 4
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/sink/Sink.kt` — sinkport/lowlinks 4
-- [x] `jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt` — recorder.apiport/lowlinks 6
+- [x] `jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt` — recorder.apiport/lowlinks 7
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/Errors.kt` — recorder.captureport/lowlinks 4
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/config/Config.kt` — recorder.configadapt/lowlinks 3
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/config/JibriConfig.kt` — recorder.configport/mediumlinks 4
@@ -61,8 +61,8 @@
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/selenium/Errors.kt` — recorder.seleniumport/lowlinks 3
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AbstractPageObject.kt` — recorder.seleniumdrop/lowlinks 4
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/service/Errors.kt` — recorder.serviceport/lowlinks 4
-- [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentBusyStatus.kt` — recorder.statusport/lowlinks 3
-- [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentHealthStatus.kt` — recorder.statusport/lowlinks 3
+- [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentBusyStatus.kt` — recorder.statusport/lowlinks 4
+- [x] `jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentHealthStatus.kt` — recorder.statusport/lowlinks 4
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessFactory.kt` — recorder.subprocessdrop/lowlinks 3
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/util/Tee.kt` — recorder.utilport/mediumlinks 3
 - [x] `jibri:src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt` — sinkport/lowlinks 3
