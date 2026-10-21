@@ -25,6 +25,8 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionListener.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionAlternative.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionService.java]]"
 ---
 
 ## Purpose

@@ -43,6 +43,7 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/E2EEncryption.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/KeyHandler.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua]]"
   - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
 ---
 

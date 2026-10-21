@@ -21,6 +21,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceCaptureDevice.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscribingAudioMixerMediaDevice.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/WhisperTranscriptionService.java]]"
 ---
 
 ## Purpose

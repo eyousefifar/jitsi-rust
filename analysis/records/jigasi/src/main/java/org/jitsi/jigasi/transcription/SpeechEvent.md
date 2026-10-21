@@ -21,6 +21,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptEvent.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcript.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java]]"
 ---
 
 ## Purpose

@@ -1,12 +1,12 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T17:20:59+00:00 by tools/build_worklist.py.
+Updated 2026-10-21T18:03:46+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **712** / doing: **0** / todo: **956** / skipped: **0**
-- Complete: **42.7%**
+- done: **750** / doing: **0** / todo: **918** / skipped: **0**
+- Complete: **45.0%**
 
 ### By rust target
 
@@ -16,7 +16,7 @@ Updated 2026-10-21T17:20:59+00:00 by tools/build_worklist.py.
 - `protocol`: 122/233 records done
 - `recorder`: 88/124 records done
 - `shared`: 0/59 records done
-- `sip`: 55/118 records done
+- `sip`: 93/118 records done
 - `xmpp`: 0/84 records done
 
 ## Crate-level research notes (no per-file records)
@@ -117,3 +117,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 71 (wave 18) | 9 in | 9 done | jigasi SIP JSON protocol + sounds + stats (Statistics metric names parity); review PASS
 2026-10-21 | batch 72 (wave 18) | 13 in | 12 done + 1 invalid-entry skip | jigasi transcription engine (5 upstream bugs recorded incl. Google addSpeechContexts no-op); review PASS after fixes
 2026-10-21 | note | - | - | docs gap: no transcription requirement IDs in docs 02-07 registries (4 records carry empty requirements + comment); invented R-fa-* IDs rejected at lint
+2026-10-21 | batch 73 (wave 19) | 13 in | 13 done | jigasi transcription data model + publishers (LocalJsonTranscriptHandler risk-high); review PASS after fixes
+2026-10-21 | batch 74 (wave 19) | 13 in | 13 done | jigasi transcription services tail (WhisperWebsocket NPE bug; ActionServicesHandler resolves Transcriber open question); review PASS after fixes
+2026-10-21 | batch 75 (wave 19) | 12 in | 12 done | jigasi util/visitor/xmpp tail (CallControlMucActivator 818 + notes); review PASS after fixes
+2026-10-21 | batch 76 (wave 19) | 10 in | 10 done | prosody plugins part 1 (JWT auth chain, av-moderation + audio-translation components); review PASS after fixes
+2026-10-21 | note | - | - | jigasi P1 COMPLETE (93/93)

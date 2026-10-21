@@ -21,6 +21,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationManager.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LibreTranslateTranslationService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationService.java]]"
 ---
 
 ## Purpose

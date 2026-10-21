@@ -31,6 +31,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sip/SipInfoJsonProtocol.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/util/TracingUtil.java]]"
 ---
 
 ## Purpose

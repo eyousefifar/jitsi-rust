@@ -2,9 +2,9 @@
 
 58 record(s), dependency order (linked-as-dependency first).
 
-- [x] `lib-jitsi-meet:JitsiConference.ts` — client.conferenceadapt/highlinks 26
-- [x] `lib-jitsi-meet:modules/xmpp/ChatRoom.ts` — client.xmpp.mucadapt/highlinks 34
-- [x] `lib-jitsi-meet:modules/xmpp/xmpp.ts` — client.xmppadapt/highlinks 16
+- [x] `lib-jitsi-meet:JitsiConference.ts` — client.conferenceadapt/highlinks 27
+- [x] `lib-jitsi-meet:modules/xmpp/ChatRoom.ts` — client.xmpp.mucadapt/highlinks 36
+- [x] `lib-jitsi-meet:modules/xmpp/xmpp.ts` — client.xmppadapt/highlinks 17
 - [x] `lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts` — client.jingleadapt/highlinks 22
 - [x] `lib-jitsi-meet:modules/xmpp/XmppConnection.ts` — client.xmppadapt/mediumlinks 10
 - [x] `lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts` — client.rtcadapt/highlinks 10
@@ -22,7 +22,7 @@
 - [x] `lib-jitsi-meet:modules/xmpp/Lobby.js` — client.mucadapt/mediumlinks 7
 - [x] `lib-jitsi-meet:modules/RTC/RTCUtils.js` — client.rtcadapt/lowlinks 5
 - [x] `lib-jitsi-meet:modules/xmpp/StropheErrorHandler.ts` — client.xmppadapt/lowlinks 7
-- [x] `lib-jitsi-meet:modules/xmpp/moderator.js` — client.xmppadapt/highlinks 11
+- [x] `lib-jitsi-meet:modules/xmpp/moderator.js` — client.xmppadapt/highlinks 12
 - [x] `lib-jitsi-meet:modules/xmpp/strophe.rayo.ts` — client.xmppadapt/lowlinks 4
 - [x] `lib-jitsi-meet:modules/xmpp/Caps.ts` — client.xmpp.capsadapt/lowlinks 7
 - [x] `lib-jitsi-meet:JitsiConferenceEvents.ts` — client.conferenceadapt/lowlinks 4
@@ -36,11 +36,11 @@
 - [x] `lib-jitsi-meet:modules/RTC/RemoteAudioWedgeDetector.ts` — client.rtcadapt/mediumlinks 4
 - [x] `lib-jitsi-meet:modules/RTC/JitsiTrack.ts` — client.tracksadapt/lowlinks 4
 - [x] `lib-jitsi-meet:modules/xmpp/strophe.disco.js` — client.xmppadapt/mediumlinks 3
-- [x] `lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts` — client.xmppadapt/highlinks 3
+- [x] `lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts` — client.xmppadapt/highlinks 4
 - [x] `lib-jitsi-meet:modules/xmpp/BreakoutRooms.js` — client.xmpp.breakoutadapt/lowlinks 4
 - [x] `lib-jitsi-meet:modules/xmpp/FileSharing.ts` — client.xmpp.filesharingadapt/lowlinks 4
 - [x] `lib-jitsi-meet:modules/RTC/BridgeChannel.ts` — client.colibriadapt/highlinks 5
-- [x] `lib-jitsi-meet:modules/xmpp/ResumeTask.ts` — client.connectivityadapt/mediumlinks 4
+- [x] `lib-jitsi-meet:modules/xmpp/ResumeTask.ts` — client.connectivityadapt/mediumlinks 5
 - [x] `lib-jitsi-meet:modules/e2ee/ExternallyManagedKeyHandler.js` — client.e2eeadapt/lowlinks 2
 - [x] `lib-jitsi-meet:modules/e2ee/Worker.ts` — client.e2eeadapt/lowlinks 2
 - [x] `lib-jitsi-meet:modules/e2ee/crypto-utils.ts` — client.e2eeadapt/mediumlinks 2

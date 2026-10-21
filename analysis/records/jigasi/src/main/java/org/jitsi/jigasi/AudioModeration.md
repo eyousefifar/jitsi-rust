@@ -24,6 +24,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sip/SipInfoJsonProtocol.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/RaiseHandExtension.java]]"
 ---
 
 ## Purpose

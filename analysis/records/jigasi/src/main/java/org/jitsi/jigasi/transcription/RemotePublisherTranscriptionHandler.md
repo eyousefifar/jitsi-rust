@@ -23,6 +23,10 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptEvent.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Util.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptHandler.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionEventListener.java]]"
 ---
 
 ## Purpose

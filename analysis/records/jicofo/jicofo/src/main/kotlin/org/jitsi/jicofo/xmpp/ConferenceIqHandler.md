@@ -34,6 +34,7 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua]]"
 
 ---
 

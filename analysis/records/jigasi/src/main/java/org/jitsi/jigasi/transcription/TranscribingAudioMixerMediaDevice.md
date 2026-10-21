@@ -21,6 +21,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptionService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/WhisperTranscriptionService.java]]"
 ---
 
 ## Purpose

@@ -18,6 +18,8 @@ perf_items: 2
 tests_to_port: []
 fixtures_needed: ["transcription/"]
 links:
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptHandler.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionEventListener.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/AbstractGatewaySession.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/AbstractGateway.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/CallContext.java]]"
@@ -26,6 +28,8 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGateway.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResult.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResultListener.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.java]]"
 ---
 

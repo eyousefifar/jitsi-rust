@@ -18,11 +18,15 @@ perf_items: 1
 tests_to_port: []
 fixtures_needed: ["transcription/"]
 links:
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/AbstractGateway.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/CallContext.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
 
 ## Purpose

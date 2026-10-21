@@ -22,7 +22,9 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/SpeechEvent.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Participant.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionEventListener.java]]"
 ---
 
 ## Purpose

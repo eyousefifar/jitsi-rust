@@ -27,6 +27,8 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
 
 ## Purpose

@@ -21,6 +21,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/XmppConnection.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/ResumeTask.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/StropheLastSuccess.ts]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-anonymous.lua]]"
 ---
 
 ## Purpose

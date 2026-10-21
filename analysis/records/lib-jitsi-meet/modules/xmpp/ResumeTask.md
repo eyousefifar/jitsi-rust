@@ -22,6 +22,7 @@ links:
   - "[[lib-jitsi-meet:modules/connectivity/NetworkInfo.ts]]"
   - "[[lib-jitsi-meet:modules/util/Retry.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-anonymous.lua]]"
 ---
 
 ## Purpose

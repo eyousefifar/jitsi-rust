@@ -52,6 +52,8 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranslationLanguageExtension.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.kt]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua]]"
+  - "[[jitsi-meet:resources/prosody-plugins/mod_conference_duration.lua]]"
 
 ---
 

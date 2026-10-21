@@ -29,6 +29,9 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranscriptionService.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/version/AbstractVersionActivator.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/version/CurrentVersionImpl.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
 
 ## Purpose

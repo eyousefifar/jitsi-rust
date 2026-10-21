@@ -25,6 +25,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/PlaybackQueue.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundRateLimiter.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
 ---
 
 ## Purpose

@@ -20,6 +20,7 @@ fixtures_needed: ["sip/transcripts/"]
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java]]"
 ---
 
 ## Purpose

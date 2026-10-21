@@ -23,6 +23,9 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcript.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/SpeechEvent.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptHandler.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptPublisher.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java]]"
 ---
 
 ## Purpose

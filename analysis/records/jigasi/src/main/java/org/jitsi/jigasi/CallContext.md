@@ -29,6 +29,9 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/WhisperTranscriptionService.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/visitor/WebsocketClient.java]]"
 ---
 
 ## Purpose

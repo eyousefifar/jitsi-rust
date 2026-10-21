@@ -21,6 +21,7 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/MetricsHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.java]]"
+  - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.java]]"
 ---
 
 ## Purpose
