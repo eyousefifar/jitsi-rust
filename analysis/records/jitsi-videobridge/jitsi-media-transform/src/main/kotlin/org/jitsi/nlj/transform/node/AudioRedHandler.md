@@ -15,7 +15,7 @@ requirements: [R-mx-002, R-mx-006]
 touchpoints: [RTP]
 rust_crates: [bytes]
 perf_items: 3
-tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/AudioRedHandlerTest.kt"]
+tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/AudioRedHandlerTest.kt", "jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt"]
 fixtures_needed: ["rtp/audio-red/"]
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/AudioRtpPacket.kt]]"

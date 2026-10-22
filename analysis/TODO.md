@@ -1,13 +1,13 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-22T22:14:50+00:00.
+Generated 2026-10-22T22:37:31+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |
 |---|---|---|---|---|---|
 | P0 core-hot-path | 427 | 0 | 0 | 427 | 0 |
 | P1 control-correctness | 479 | 0 | 0 | 479 | 0 |
-| P2 ops-tests | 762 | 668 | 0 | 94 | 0 |
+| P2 ops-tests | 762 | 588 | 0 | 174 | 0 |
 | P3 reference | 0 | 0 | 0 | 0 | 0 |
 
 ---
@@ -1200,35 +1200,35 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P2** `config.js` (2129 loc, js)
 ## jitsi-videobridge
 
-- [ ] **P2** `jitsi-media-transform/src/test/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264Test.java` (170 loc, java) -> tests `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264.java`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/KotestProjectConfig.kt` (28 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/MediaSourceDescTest.kt` (259 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/MediaSourcesTest.kt` (94 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PacketInfoTest.kt` (45 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt` (152 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/RtpLayerDescTest.kt` (152 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/codec/vpx/VpxUtilsTest.kt` (80 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vpx/VpxUtils.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsConfigTest.kt` (122 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsConfig.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsStackRoleTest.kt` (79 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsTest.kt` (126 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/format/PayloadTypeEncodingTest.kt` (46 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/AbstractPacketProducer.kt` (88 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/EndToEndHarness.kt` (109 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/PacketProducer.kt` (24 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/ReceiverFactory.kt` (76 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpReceiverHarness.kt` (77 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpReceiverNoNewBufferTest.kt` (88 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpSenderHarness.kt` (67 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SenderFactory.kt` (77 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SrtpTransformerFactory.kt` (35 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/PacketLossTest.kt` (54 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/Utils.kt` (38 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/logging/StdoutLogger.kt` (143 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/node/NodeTestExtensions.kt` (31 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/srtp_samples/SrtpSample.kt` (162 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/CompoundRtcpParserTest.kt` (116 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/KeyframeRequesterTest.kt` (397 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/StreamPacketRequesterTest.kt` (147 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264Test.java` (170 loc, java) -> tests `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264.java`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/KotestProjectConfig.kt` (28 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/MediaSourceDescTest.kt` (259 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/MediaSourcesTest.kt` (94 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PacketInfoTest.kt` (45 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt` (152 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/RtpLayerDescTest.kt` (152 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/codec/vpx/VpxUtilsTest.kt` (80 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vpx/VpxUtils.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsConfigTest.kt` (122 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsConfig.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsStackRoleTest.kt` (79 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsTest.kt` (126 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/format/PayloadTypeEncodingTest.kt` (46 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/AbstractPacketProducer.kt` (88 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/EndToEndHarness.kt` (109 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/PacketProducer.kt` (24 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/ReceiverFactory.kt` (76 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpReceiverHarness.kt` (77 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpReceiverNoNewBufferTest.kt` (88 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpSenderHarness.kt` (67 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SenderFactory.kt` (77 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SrtpTransformerFactory.kt` (35 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/PacketLossTest.kt` (54 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/Utils.kt` (38 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/logging/StdoutLogger.kt` (143 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/node/NodeTestExtensions.kt` (31 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/srtp_samples/SrtpSample.kt` (162 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/CompoundRtcpParserTest.kt` (116 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/KeyframeRequesterTest.kt` (397 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/StreamPacketRequesterTest.kt` (147 loc, kt)
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/AudioRedHandlerTest.kt` (272 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/AudioRedHandler.kt`
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/PaddingVideoPacketTest.kt` (57 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/PaddingVideoPacket.kt`
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/RtpExtensionTypeTest.kt` (32 loc, kt)
@@ -1237,59 +1237,59 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/Utils.kt` (36 loc, kt)
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/BandwidthEstimationTest.kt` (247 loc, kt)
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/chart-bwe-output.js` (61 loc, js)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AcknowledgedBitrateEstimatorTest.kt` (125 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AcknowledgedBitrateEstimator.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControlTest.kt` (194 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControl.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AlrDetectorTest.kt` (164 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AlrDetector.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProberTest.kt` (509 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProber.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/CongestionWindowPushbackControllerTest.kt` (78 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/CongestionWindowPushbackController.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBweTest.kt` (254 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBwe.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBweUnittestHelper.kt` (538 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkControllerTest.kt` (291 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/IntervalBudgetTest.kt` (119 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/IntervalBudget.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2Test.kt` (1609 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeBitrateEstimatorTest.kt` (261 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeBitrateEstimator.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeControllerTest.kt` (1007 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeController.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/RobustThroughputEstimatorTest.kt` (524 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/RobustThroughputEstimator.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimationTest.kt` (194 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimation.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapterTest.kt` (692 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TrendlineEstimatorTest.kt` (138 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TrendlineEstimator.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AcknowledgedBitrateEstimatorTest.kt` (125 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AcknowledgedBitrateEstimator.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControlTest.kt` (194 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControl.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AlrDetectorTest.kt` (164 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AlrDetector.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProberTest.kt` (509 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProber.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/CongestionWindowPushbackControllerTest.kt` (78 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/CongestionWindowPushbackController.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBweTest.kt` (254 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBwe.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBweUnittestHelper.kt` (538 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkControllerTest.kt` (291 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/IntervalBudgetTest.kt` (119 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/IntervalBudget.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2Test.kt` (1609 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeBitrateEstimatorTest.kt` (261 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeBitrateEstimator.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeControllerTest.kt` (1007 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeController.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/RobustThroughputEstimatorTest.kt` (524 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/RobustThroughputEstimator.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimationTest.kt` (194 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimation.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapterTest.kt` (692 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TrendlineEstimatorTest.kt` (138 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TrendlineEstimator.kt`
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacketTest.kt` (242 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacket.kt`
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9PacketTest.kt` (862 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/DelayStatsTest.kt` (89 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/DelayStats.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/EndpointConnectionStatsTest.kt` (158 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/JitterStatsTest.kt` (94 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/JitterStats.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/PacketIOActivityTest.kt` (81 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/RtpPacketGenerator.kt` (132 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/TimelineTest.kt` (43 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteArray.kt` (42 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteArrayBuffer/ByteArrayBuffer.kt` (43 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteBuffer.kt` (31 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeTeardownVisitorTest.kt` (80 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeVisitorTest.kt` (115 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/NodeVisitor.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/ExclusivePathDemuxerTest.kt` (91 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/IncomingSsrcStatsTest.kt` (166 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTrackerTest.kt` (223 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTracker.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimatorTest.kt` (105 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimator.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTerminationTest.kt` (144 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/SrtpDecryptTest.kt` (120 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNodeTest.kt` (346 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNode.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/VideoBitrateCalculatorTest.kt` (295 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookupTest.kt` (70 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookup.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamperTest.kt` (92 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamper.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/RetransmissionSenderTest.kt` (99 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/RetransmissionSender.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/SrtpEncryptTest.kt` (90 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/ArrayCacheTest.kt` (159 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ArrayCache.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/BandwidthTest.kt` (119 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Bandwidth.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/BitrateTrackerTest.kt` (57 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/BitrateTracker.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/DataSizeTest.kt` (57 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/DataSize.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/ExecutorUtilsKtTest.kt` (64 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/IndexTrackerTest.kt` (293 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/IndexTracker.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/PacketInfoQueueTest.kt` (53 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/PacketInfoQueue.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RateUtilsKtTest.kt` (43 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/ResumableStreamRewriterTest.kt` (277 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RtpPacketExtensionsKtTest.kt` (76 loc, kt)
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TimeExpiringCacheTest.kt` (141 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TimeExpiringCache.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TreeCacheTest.kt` (100 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TreeCache.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/DelayStatsTest.kt` (89 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/DelayStats.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/EndpointConnectionStatsTest.kt` (158 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/JitterStatsTest.kt` (94 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/JitterStats.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/PacketIOActivityTest.kt` (81 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/RtpPacketGenerator.kt` (132 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/TimelineTest.kt` (43 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteArray.kt` (42 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteArrayBuffer/ByteArrayBuffer.kt` (43 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteBuffer.kt` (31 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeTeardownVisitorTest.kt` (80 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeVisitorTest.kt` (115 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/NodeVisitor.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/ExclusivePathDemuxerTest.kt` (91 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/IncomingSsrcStatsTest.kt` (166 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTrackerTest.kt` (223 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTracker.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimatorTest.kt` (105 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimator.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTerminationTest.kt` (144 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/SrtpDecryptTest.kt` (120 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNodeTest.kt` (346 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNode.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/VideoBitrateCalculatorTest.kt` (295 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookupTest.kt` (70 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookup.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamperTest.kt` (92 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamper.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/RetransmissionSenderTest.kt` (99 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/RetransmissionSender.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/SrtpEncryptTest.kt` (90 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/ArrayCacheTest.kt` (159 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ArrayCache.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/BandwidthTest.kt` (119 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Bandwidth.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/BitrateTrackerTest.kt` (57 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/BitrateTracker.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/DataSizeTest.kt` (57 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/DataSize.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/ExecutorUtilsKtTest.kt` (64 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/IndexTrackerTest.kt` (293 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/IndexTracker.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/PacketInfoQueueTest.kt` (53 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/PacketInfoQueue.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RateUtilsKtTest.kt` (43 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/ResumableStreamRewriterTest.kt` (277 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RtpPacketExtensionsKtTest.kt` (76 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TimeExpiringCacheTest.kt` (141 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TimeExpiringCache.kt`
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TreeCacheTest.kt` (100 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TreeCache.kt`
 - [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/test_utils/Pcap.kt` (188 loc, kt)
 - [ ] **P2** `jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannel.java` (155 loc, java)
 - [ ] **P2** `jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.java` (181 loc, java)

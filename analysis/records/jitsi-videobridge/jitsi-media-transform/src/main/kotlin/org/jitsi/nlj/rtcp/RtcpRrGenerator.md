@@ -15,7 +15,7 @@ requirements: [R-mx-006]
 touchpoints: [RTCP, REMB]
 rust_crates: [tokio]
 perf_items: 2
-tests_to_port: []
+tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt"]
 fixtures_needed: ["rtcp/"]
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"

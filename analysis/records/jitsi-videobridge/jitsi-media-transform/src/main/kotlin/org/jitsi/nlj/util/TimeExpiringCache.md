@@ -15,7 +15,7 @@ requirements: []
 touchpoints: []
 rust_crates: []
 perf_items: 0
-tests_to_port: []
+tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TimeExpiringCacheTest.kt"]
 fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TimeExpiringCacheTest.kt]]"

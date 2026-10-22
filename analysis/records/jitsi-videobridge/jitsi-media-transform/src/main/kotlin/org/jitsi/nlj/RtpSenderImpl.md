@@ -15,7 +15,7 @@ requirements: [R-mx-003, R-mx-006]
 touchpoints: [RTP, RTCP, SRTP, transport-cc, RTX, NACK, RED, PLI]
 rust_crates: [tokio, bytes]
 perf_items: 3
-tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/EndToEndHarness.kt", "jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpSenderHarness.kt"]
+tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/EndToEndHarness.kt", "jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpSenderHarness.kt", "jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SenderFactory.kt"]
 fixtures_needed: ["rtp/"]
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSender.kt]]"

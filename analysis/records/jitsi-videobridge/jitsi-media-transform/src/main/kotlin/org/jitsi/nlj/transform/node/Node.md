@@ -15,7 +15,7 @@ requirements: [R-mx-006, R-mx-010]
 touchpoints: [RTP, RTCP, SRTP, transport-cc]
 rust_crates: [bytes, tracing, metrics]
 perf_items: 4
-tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeVisitorTest.kt", "jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/PacketLossTest.kt"]
+tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeVisitorTest.kt", "jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/PacketLossTest.kt", "jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/ExclusivePathDemuxerTest.kt"]
 fixtures_needed: ["rtp/"]
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketHandler.kt]]"

@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-22T22:14:50+00:00 by tools/build_worklist.py.
+Updated 2026-10-22T22:37:31+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **1000** / doing: **0** / todo: **668** / skipped: **0**
-- Complete: **60.0%**
+- done: **1080** / doing: **0** / todo: **588** / skipped: **0**
+- Complete: **64.7%**
 
 ### By rust target
 
-- `bridge`: 359/574 records done
+- `bridge`: 439/574 records done
 - `client`: 58/248 records done
 - `focus`: 150/228 records done
 - `protocol`: 122/233 records done
@@ -144,3 +144,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-22 | batch 91 (wave 23) | 15 in | 15 done | jicofo P2 sources 1 (FocusManager 400, ConferenceConfig); review PASS after fixes
 2026-10-22 | batch 92 (wave 23) | 16 in | 16 done | jicofo P2 sources 2 (JicofoServices 265, LoadRedistributor, ktor) + docker/jitsi-meet leftovers; review PASS after fixes
 2026-10-22 | note | - | - | upstream defect recorded: ktor Exceptions NotFound falls to else -> HTTP 500 (parity-first)
+2026-10-22 | batch 93 (wave 24) | 12 in | 12 done | jmt tests Q1 (h264/layer-desc/dtls/vpx vectors); review PASS (single reviewer)
+2026-10-22 | batch 94 (wave 24) | 17 in | 17 done | jmt module_tests + rtcp tests (SrtpSample golden bytes risk-high; KeyframeRequester suppression ladder); review PASS
+2026-10-22 | batch 95 (wave 24) | 16 in | 16 done | jmt bwe2 tests (LossBasedBweV2 60+ scenarios; TCC/CCFB adapter); review PASS
+2026-10-22 | batch 96 (wave 24) | 35 in | 35 done | jmt stats/test_utils/transform/util tests (jitter table, SRTP golden bytes gap flagged); review PASS
+2026-10-22 | note | - | - | fixture gap: resources/srtp_samples/SrtpSample has no analysis/fixtures/ equivalent (srtp/ fixture needed)

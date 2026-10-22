@@ -15,7 +15,7 @@ requirements: [R-mx-001, R-mx-006]
 touchpoints: [RTCP, NACK, RTP]
 rust_crates: [tokio]
 perf_items: 3
-tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/StreamPacketRequesterTest.kt"]
+tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/StreamPacketRequesterTest.kt", "jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt"]
 fixtures_needed: ["rtcp/"]
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RetransmissionRequesterNode.kt]]"

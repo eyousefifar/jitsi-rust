@@ -15,7 +15,7 @@ requirements: [R-mx-007]
 touchpoints: [RTP]
 rust_crates: []
 perf_items: 1
-tests_to_port: []
+tests_to_port: ["jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt"]
 fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt]]"
