@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-21T19:06:50+00:00 by tools/build_worklist.py.
+Updated 2026-10-22T20:41:28+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **833** / doing: **0** / todo: **835** / skipped: **0**
-- Complete: **49.9%**
+- done: **906** / doing: **0** / todo: **762** / skipped: **0**
+- Complete: **54.3%**
 
 ### By rust target
 
-- `bridge`: 286/574 records done
+- `bridge`: 359/574 records done
 - `client`: 58/248 records done
 - `focus`: 103/228 records done
 - `protocol`: 122/233 records done
@@ -127,3 +127,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-21 | batch 79 (wave 20) | 19 in | 19 done | prosody MUC family part 2 (message_moderation, reservations, room_metadata, polls); review PASS
 2026-10-21 | batch 80 (wave 20) | 16 in | 16 done | prosody token/visitors/libs (visitors_component precedence bug; util.lib global-leak gotcha); review PASS after fixes
 2026-10-21 | note | - | - | jitsi-meet P1 COMPLETE (93/93 incl. wave-19 prosody part 1). New vendored bug: firewall DAY condition compares weekday names against day-of-month
+2026-10-22 | batch 81 (wave 21) | 19 in | 19 done | jvb control plane (Conference 2017 + notes, Videobridge, EMT 601); review PASS after fixes
+2026-10-22 | batch 82 (wave 21) | 19 in | 19 done | jvb rest + endpoint cluster (Endpoint 1322 + notes, MediaSourceFactory 840); review PASS after fixes
+2026-10-22 | batch 83 (wave 21) | 19 in | 19 done | jvb ssrc/export/config (SsrcCache 786, BridgeChannelMessage 609, Exporter 558); review PASS after fixes
+2026-10-22 | batch 84 (wave 21) | 16 in | 16 done | jvb relay + stats (Relay 1256, RelayMessageTransport 523); review PASS after fixes
+2026-10-22 | note | - | - | ALL P0+P1 DONE (906/906). 2 real content errors caught in review: ColibriQueue failfast=true (was recorded off), RestConfig RTCSTATS not in isEnabled() OR; 1 design inversion fixed: RelayConfig legacy-octo precedence; new vendored bug: firewall DAY weekday-vs-day-of-month; P2 (762 files) begins next

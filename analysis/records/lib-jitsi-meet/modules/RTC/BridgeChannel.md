@@ -22,6 +22,8 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/qualitycontrol/ReceiveVideoController.ts]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.java]]"
+  - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java]]"
+  - "[[lib-jitsi-meet:modules/RTC/BridgeChannel.ts]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
 ---
 

@@ -5,7 +5,7 @@
 - [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java` — control.conferenceport/highlinks 44
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt` — control.colibri2port/mediumlinks 16
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt` — control.bridge-selectionport/mediumlinks 8
-- [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt` — control.colibri2port/mediumlinks 28
+- [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt` — control.colibri2port/mediumlinks 31
 - [x] `jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.kt` — control.xmppport/highlinks 13
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt` — control.conferenceport/highlinks 11
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt` — control.xmpp-stackadapt/mediumlinks 14
@@ -36,9 +36,9 @@
 - [x] `jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/XMPPDomainAuthAuthority.java` — control.authport/mediumlinks 7
 - [x] `jicofo:jicofo-common/src/main/java/org/jitsi/jicofo/xmpp/BaseBrewery.java` — control.breweryport/mediumlinks 7
 - [x] `jicofo:jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java` — control.bridge-selectionport/mediumlinks 6
-- [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt` — control.bridge-selectionport/mediumlinks 4
+- [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt` — control.bridge-selectionport/mediumlinks 5
 - [x] `jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.kt` — control.colibri2port/lowlinks 7
-- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt` — control.conferenceport/mediumlinks 6
+- [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt` — control.conferenceport/mediumlinks 7
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt` — control.iqport/mediumlinks 6
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.kt` — control.iqport/mediumlinks 4
 - [x] `jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.kt` — control.iqport/highlinks 7

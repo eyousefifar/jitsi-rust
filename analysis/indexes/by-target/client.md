@@ -30,6 +30,7 @@
 - [x] `lib-jitsi-meet:modules/RTC/ScreenObtainer.ts` — client.rtcadapt/lowlinks 4
 - [x] `lib-jitsi-meet:modules/xmpp/strophe.ping.ts` — client.xmppadapt/mediumlinks 4
 - [x] `lib-jitsi-meet:modules/xmpp/AVModeration.ts` — client.xmpp.moderationadapt/lowlinks 6
+- [x] `lib-jitsi-meet:modules/RTC/BridgeChannel.ts` — client.colibriadapt/highlinks 7
 - [x] `lib-jitsi-meet:JitsiConferenceErrors.ts` — client.conferenceadapt/mediumlinks 5
 - [x] `lib-jitsi-meet:modules/xmpp/StropheLastSuccess.ts` — client.connectivityadapt/lowlinks 4
 - [x] `lib-jitsi-meet:modules/e2ee/E2EEContext.js` — client.e2eeadapt/lowlinks 3
@@ -39,7 +40,6 @@
 - [x] `lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts` — client.xmppadapt/highlinks 4
 - [x] `lib-jitsi-meet:modules/xmpp/BreakoutRooms.js` — client.xmpp.breakoutadapt/lowlinks 4
 - [x] `lib-jitsi-meet:modules/xmpp/FileSharing.ts` — client.xmpp.filesharingadapt/lowlinks 4
-- [x] `lib-jitsi-meet:modules/RTC/BridgeChannel.ts` — client.colibriadapt/highlinks 5
 - [x] `lib-jitsi-meet:modules/xmpp/ResumeTask.ts` — client.connectivityadapt/mediumlinks 5
 - [x] `lib-jitsi-meet:modules/e2ee/ExternallyManagedKeyHandler.js` — client.e2eeadapt/lowlinks 2
 - [x] `lib-jitsi-meet:modules/e2ee/Worker.ts` — client.e2eeadapt/lowlinks 2
