@@ -21,6 +21,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/token/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

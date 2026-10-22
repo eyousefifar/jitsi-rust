@@ -24,6 +24,7 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

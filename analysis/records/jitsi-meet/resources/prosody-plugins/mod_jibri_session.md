@@ -22,6 +22,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_jitsi_permissions.lua]]"
   - "[[lib-jitsi-meet:modules/recording/JibriSession.ts]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

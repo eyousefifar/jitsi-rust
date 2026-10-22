@@ -20,6 +20,9 @@ fixtures_needed: ["muc/policy/"]
 links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_domain_mapper.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/brewery.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

@@ -22,6 +22,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

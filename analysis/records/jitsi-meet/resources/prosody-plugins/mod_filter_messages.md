@@ -22,6 +22,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_filter_direct_messages.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

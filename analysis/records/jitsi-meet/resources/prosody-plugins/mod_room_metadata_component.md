@@ -25,6 +25,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_fmuc.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

@@ -21,6 +21,8 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_s2sout_override.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_rate_limit.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
 
 ## Purpose

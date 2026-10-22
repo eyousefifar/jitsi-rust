@@ -28,6 +28,8 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_limit_messages.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_rate_limit.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_resource_validate.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
 
 ## Purpose

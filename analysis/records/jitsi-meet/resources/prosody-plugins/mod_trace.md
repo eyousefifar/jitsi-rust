@@ -20,6 +20,8 @@ fixtures_needed: ["otlp/"]
 links:
   - "[[jitsi-meet:resources/prosody-plugins/otel.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_test_observer_http.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/brewery.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
 
 ## Purpose

@@ -25,6 +25,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

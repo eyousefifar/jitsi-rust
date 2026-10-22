@@ -19,6 +19,7 @@ tests_to_port: []
 fixtures_needed: []
 links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_domain_mapper.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
 
 ## Purpose

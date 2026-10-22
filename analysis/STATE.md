@@ -1,21 +1,21 @@
 # STATE — Analysis Run
 
-Updated 2026-10-22T20:41:28+00:00 by tools/build_worklist.py.
+Updated 2026-10-22T21:29:55+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **906** / doing: **0** / todo: **762** / skipped: **0**
-- Complete: **54.3%**
+- done: **960** / doing: **0** / todo: **708** / skipped: **0**
+- Complete: **57.6%**
 
 ### By rust target
 
 - `bridge`: 359/574 records done
 - `client`: 58/248 records done
-- `focus`: 103/228 records done
+- `focus`: 112/228 records done
 - `protocol`: 122/233 records done
-- `recorder`: 88/124 records done
-- `shared`: 0/59 records done
+- `recorder`: 124/124 records done
+- `shared`: 9/59 records done
 - `sip`: 93/118 records done
 - `xmpp`: 83/84 records done
 
@@ -132,3 +132,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-22 | batch 83 (wave 21) | 19 in | 19 done | jvb ssrc/export/config (SsrcCache 786, BridgeChannelMessage 609, Exporter 558); review PASS after fixes
 2026-10-22 | batch 84 (wave 21) | 16 in | 16 done | jvb relay + stats (Relay 1256, RelayMessageTransport 523); review PASS after fixes
 2026-10-22 | note | - | - | ALL P0+P1 DONE (906/906). 2 real content errors caught in review: ColibriQueue failfast=true (was recorded off), RestConfig RTCSTATS not in isEnabled() OR; 1 design inversion fixed: RelayConfig legacy-octo precedence; new vendored bug: firewall DAY weekday-vs-day-of-month; P2 (762 files) begins next
+2026-10-22 | batch 85 (wave 22) | 9 in | 9 done | docker-jitsi-meet configs (deployment topology: prosody.cfg, jitsi-meet.cfg, visitors shard); review PASS
+2026-10-22 | batch 86 (wave 22) | 15 in | 15 done | jibri tests 1 (ffmpeg output vectors, HttpApi JSON shapes); review PASS
+2026-10-22 | batch 87 (wave 22) | 15 in | 15 done | jibri tests 2 (service/sink/util test vectors); review PASS
+2026-10-22 | batch 88 (wave 22) | 15 in | 15 done | jibri tests 3 + jicofo-common P2 (CodecUtil RED-before-Opus, pt=0-disabled, legacy-config-wins); review PASS after XrandrTest budget trim
+2026-10-22 | note | - | - | P2 phase running; lighter records (60-line budget); docker-jitsi-meet COMPLETE (10/10)

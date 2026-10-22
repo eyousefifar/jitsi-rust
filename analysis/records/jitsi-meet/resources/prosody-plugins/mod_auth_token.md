@@ -34,6 +34,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_jitsi_permissions.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_limits_exception.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_presence_identity.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

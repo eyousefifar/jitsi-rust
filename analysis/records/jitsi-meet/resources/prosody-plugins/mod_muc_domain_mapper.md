@@ -23,6 +23,8 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_filter_access.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
 
 ## Purpose

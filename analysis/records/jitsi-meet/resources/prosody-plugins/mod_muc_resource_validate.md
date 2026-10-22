@@ -21,6 +21,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_rate_limit.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

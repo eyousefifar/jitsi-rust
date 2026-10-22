@@ -20,6 +20,7 @@ fixtures_needed: ["muc/password-whitelist/"]
 links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_flip.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

@@ -1,13 +1,13 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-22T20:41:28+00:00.
+Generated 2026-10-22T21:29:55+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |
 |---|---|---|---|---|---|
 | P0 core-hot-path | 427 | 0 | 0 | 427 | 0 |
 | P1 control-correctness | 479 | 0 | 0 | 479 | 0 |
-| P2 ops-tests | 762 | 762 | 0 | 0 | 0 |
+| P2 ops-tests | 762 | 708 | 0 | 54 | 0 |
 | P3 reference | 0 | 0 | 0 | 0 | 0 |
 
 ---
@@ -942,65 +942,65 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P1** `modules/e2ee/utils.ts` (16 loc, ts)
 ## docker-jitsi-meet
 
-- [ ] **P2** `prosody/rootfs/defaults/conf.d/brewery.cfg.lua` (37 loc, lua)
-- [ ] **P2** `prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua` (519 loc, lua)
-- [ ] **P2** `prosody/rootfs/defaults/conf.d/visitors.cfg.lua` (202 loc, lua)
-- [ ] **P2** `prosody/rootfs/defaults/prosody.cfg.lua` (451 loc, lua)
-- [ ] **P2** `prosody/rootfs/prosody-plugins/mod_auth_cyrus.lua` (85 loc, lua)
-- [ ] **P2** `prosody/rootfs/prosody-plugins/mod_http_health.lua` (39 loc, lua)
-- [ ] **P2** `prosody/rootfs/prosody-plugins/mod_muc_moderation.lua` (242 loc, lua)
-- [ ] **P2** `prosody/rootfs/prosody-plugins/sasl_cyrus.lua` (169 loc, lua)
-- [ ] **P2** `web/rootfs/defaults/settings-config.js` (706 loc, js)
+- [x] **P2** `prosody/rootfs/defaults/conf.d/brewery.cfg.lua` (37 loc, lua)
+- [x] **P2** `prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua` (519 loc, lua)
+- [x] **P2** `prosody/rootfs/defaults/conf.d/visitors.cfg.lua` (202 loc, lua)
+- [x] **P2** `prosody/rootfs/defaults/prosody.cfg.lua` (451 loc, lua)
+- [x] **P2** `prosody/rootfs/prosody-plugins/mod_auth_cyrus.lua` (85 loc, lua)
+- [x] **P2** `prosody/rootfs/prosody-plugins/mod_http_health.lua` (39 loc, lua)
+- [x] **P2** `prosody/rootfs/prosody-plugins/mod_muc_moderation.lua` (242 loc, lua)
+- [x] **P2** `prosody/rootfs/prosody-plugins/sasl_cyrus.lua` (169 loc, lua)
+- [x] **P2** `web/rootfs/defaults/settings-config.js` (706 loc, js)
 - [ ] **P2** `web/rootfs/defaults/system-config.js` (70 loc, js)
 ## jibri
 
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/CallUrlInfoTest.kt` (97 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/JibriManagerTest.kt` (140 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/JibriManager.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/KotestProjectConfig.kt` (37 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/api/http/HttpApiTest.kt` (232 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApiTest.kt` (83 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApi.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt` (290 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturerTest.kt` (203 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt` (110 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/helpers/FinalizeMockHelper.kt` (51 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/helpers/Helpers.kt` (93 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/helpers/SeleniumMockHelper.kt` (33 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachineTest.kt` (71 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPageTest.kt` (126 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheckTest.kt` (107 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheckTest.kt` (65 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheck.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheckTest.kt` (38 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheck.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheckTest.kt` (112 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheckTest.kt` (103 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/service/AppDataTest.kt` (90 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/service/RecordingProfilesTest.kt` (127 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/service/ScreenTest.kt` (93 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/Screen.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/service/StartRequestValidatorTest.kt` (108 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriServiceTest.kt` (300 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidatorTest.kt` (131 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriServiceTest.kt` (207 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/service/impl/StreamingJibriServiceTest.kt` (101 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/sink/impl/FileSinkTest.kt` (58 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/util/FileUtilsKtTest.kt` (86 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/util/JibriSubprocessTest.kt` (118 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/util/LoggingUtilsKtTest.kt` (88 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/util/ProcessWrapperTest.kt` (205 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/util/TailLogicTest.kt` (67 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/util/TeeLogicTest.kt` (114 loc, kt)
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/util/XmppUtilsTest.kt` (76 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/util/XmppUtils.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/util/XrandrTest.kt` (106 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt`
-- [ ] **P2** `src/test/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClientTest.kt` (164 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/CallUrlInfoTest.kt` (97 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/JibriManagerTest.kt` (140 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/JibriManager.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/KotestProjectConfig.kt` (37 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/api/http/HttpApiTest.kt` (232 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApiTest.kt` (83 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApi.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt` (290 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturerTest.kt` (203 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt` (110 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/helpers/FinalizeMockHelper.kt` (51 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/helpers/Helpers.kt` (93 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/helpers/SeleniumMockHelper.kt` (33 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachineTest.kt` (71 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPageTest.kt` (126 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheckTest.kt` (107 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheckTest.kt` (65 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheck.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheckTest.kt` (38 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheck.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheckTest.kt` (112 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheckTest.kt` (103 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/service/AppDataTest.kt` (90 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/service/RecordingProfilesTest.kt` (127 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/service/ScreenTest.kt` (93 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/Screen.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/service/StartRequestValidatorTest.kt` (108 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriServiceTest.kt` (300 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidatorTest.kt` (131 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriServiceTest.kt` (207 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/service/impl/StreamingJibriServiceTest.kt` (101 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/sink/impl/FileSinkTest.kt` (58 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/util/FileUtilsKtTest.kt` (86 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/util/JibriSubprocessTest.kt` (118 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/util/LoggingUtilsKtTest.kt` (88 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/util/ProcessWrapperTest.kt` (205 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/util/TailLogicTest.kt` (67 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/util/TeeLogicTest.kt` (114 loc, kt)
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/util/XmppUtilsTest.kt` (76 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/util/XmppUtils.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/util/XrandrTest.kt` (106 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt`
+- [x] **P2** `src/test/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClientTest.kt` (164 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt`
 ## jicofo
 
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/JicofoConfig.kt` (52 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/MediaType.kt` (24 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/OctoConfig.kt` (40 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/TaskPools.kt` (57 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.kt` (183 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt` (326 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.kt` (31 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/GlobalMetrics.kt` (40 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/IceRestartMetrics.kt` (67 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/JicofoConfig.kt` (52 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/MediaType.kt` (24 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/OctoConfig.kt` (40 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/TaskPools.kt` (57 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.kt` (183 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt` (326 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.kt` (31 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/GlobalMetrics.kt` (40 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/IceRestartMetrics.kt` (67 loc, kt)
 - [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/JicofoMetricsContainer.kt` (38 loc, kt)
 - [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/PendingCount.kt` (58 loc, kt)
 - [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/SynchronizedDelegate.kt` (33 loc, kt)

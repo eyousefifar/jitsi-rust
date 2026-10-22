@@ -1,11 +1,11 @@
 {
- "generated": "2026-10-22T20:41:28+00:00",
+ "generated": "2026-10-22T21:29:55+00:00",
  "schema": 1,
  "counts": {
   "total": 1668,
   "by_status": {
-   "done": 906,
-   "todo": 762
+   "done": 960,
+   "todo": 708
   }
  },
  "crate_level_notes": [
@@ -11858,8 +11858,8 @@
    "kind": "config",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/prosody/rootfs/defaults/conf.d/brewery.cfg.md",
    "test_of": null
   },
   {
@@ -11871,8 +11871,8 @@
    "kind": "config",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.md",
    "test_of": null
   },
   {
@@ -11884,8 +11884,8 @@
    "kind": "config",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/prosody/rootfs/defaults/conf.d/visitors.cfg.md",
    "test_of": null
   },
   {
@@ -11897,8 +11897,8 @@
    "kind": "config",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/prosody/rootfs/defaults/prosody.cfg.md",
    "test_of": null
   },
   {
@@ -11910,8 +11910,8 @@
    "kind": "source",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/prosody/rootfs/prosody-plugins/mod_auth_cyrus.md",
    "test_of": null
   },
   {
@@ -11923,8 +11923,8 @@
    "kind": "source",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/prosody/rootfs/prosody-plugins/mod_http_health.md",
    "test_of": null
   },
   {
@@ -11936,8 +11936,8 @@
    "kind": "source",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/prosody/rootfs/prosody-plugins/mod_muc_moderation.md",
    "test_of": null
   },
   {
@@ -11949,8 +11949,8 @@
    "kind": "source",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/prosody/rootfs/prosody-plugins/sasl_cyrus.md",
    "test_of": null
   },
   {
@@ -11962,8 +11962,8 @@
    "kind": "source",
    "priority": 2,
    "target": "shared",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/docker-jitsi-meet/web/rootfs/defaults/settings-config.md",
    "test_of": null
   },
   {
@@ -11988,7 +11988,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt"
   },
@@ -12001,7 +12001,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/JibriManager.kt"
   },
@@ -12014,7 +12014,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": null
   },
@@ -12027,7 +12027,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt"
   },
@@ -12040,7 +12040,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApi.kt"
   },
@@ -12053,7 +12053,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt"
   },
@@ -12066,7 +12066,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt"
   },
@@ -12079,7 +12079,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": null
   },
@@ -12092,7 +12092,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": null
   },
@@ -12105,7 +12105,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": null
   },
@@ -12118,7 +12118,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": null
   },
@@ -12131,7 +12131,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt"
   },
@@ -12144,7 +12144,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt"
   },
@@ -12157,7 +12157,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt"
   },
@@ -12170,7 +12170,7 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
+   "status": "done",
    "record": null,
    "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheck.kt"
   },
@@ -12183,8 +12183,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheckTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheck.kt"
   },
   {
@@ -12196,8 +12196,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheckTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt"
   },
   {
@@ -12209,8 +12209,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheckTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt"
   },
   {
@@ -12222,8 +12222,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/service/AppDataTest.md",
    "test_of": null
   },
   {
@@ -12235,8 +12235,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/service/RecordingProfilesTest.md",
    "test_of": null
   },
   {
@@ -12248,8 +12248,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/service/ScreenTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/service/Screen.kt"
   },
   {
@@ -12261,8 +12261,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/service/StartRequestValidatorTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt"
   },
   {
@@ -12274,8 +12274,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriServiceTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt"
   },
   {
@@ -12287,8 +12287,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidatorTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt"
   },
   {
@@ -12300,8 +12300,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriServiceTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt"
   },
   {
@@ -12313,8 +12313,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/service/impl/StreamingJibriServiceTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt"
   },
   {
@@ -12326,8 +12326,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/sink/impl/FileSinkTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt"
   },
   {
@@ -12339,8 +12339,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/FileUtilsKtTest.md",
    "test_of": null
   },
   {
@@ -12352,8 +12352,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/JibriSubprocessTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt"
   },
   {
@@ -12365,8 +12365,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/LoggingUtilsKtTest.md",
    "test_of": null
   },
   {
@@ -12378,8 +12378,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/ProcessWrapperTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt"
   },
   {
@@ -12391,8 +12391,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/TailLogicTest.md",
    "test_of": null
   },
   {
@@ -12404,8 +12404,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/TeeLogicTest.md",
    "test_of": null
   },
   {
@@ -12417,8 +12417,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/XmppUtilsTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/util/XmppUtils.kt"
   },
   {
@@ -12430,8 +12430,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/XrandrTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt"
   },
   {
@@ -12443,8 +12443,8 @@
    "kind": "test",
    "priority": 2,
    "target": "recorder",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClientTest.md",
    "test_of": "src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt"
   },
   {
@@ -12456,8 +12456,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/JicofoConfig.md",
    "test_of": null
   },
   {
@@ -12469,8 +12469,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/MediaType.md",
    "test_of": null
   },
   {
@@ -12482,8 +12482,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/OctoConfig.md",
    "test_of": null
   },
   {
@@ -12495,8 +12495,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/TaskPools.md",
    "test_of": null
   },
   {
@@ -12508,8 +12508,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.md",
    "test_of": null
   },
   {
@@ -12521,8 +12521,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.md",
    "test_of": null
   },
   {
@@ -12534,8 +12534,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.md",
    "test_of": null
   },
   {
@@ -12547,8 +12547,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/GlobalMetrics.md",
    "test_of": null
   },
   {
@@ -12560,8 +12560,8 @@
    "kind": "source",
    "priority": 2,
    "target": "focus",
-   "status": "todo",
-   "record": null,
+   "status": "done",
+   "record": "analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/IceRestartMetrics.md",
    "test_of": null
   },
   {

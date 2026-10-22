@@ -17,7 +17,8 @@ rust_crates: [tokio]
 perf_items: 0
 tests_to_port: []
 fixtures_needed: ["xmpp/tls/"]
-links: []
+links:
+  - "[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]"
 ---
 
 ## Purpose

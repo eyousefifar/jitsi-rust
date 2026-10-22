@@ -28,6 +28,8 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_filter_access.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
 
 ## Purpose

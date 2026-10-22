@@ -24,6 +24,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_persistent_lobby.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

@@ -22,6 +22,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_roster_command.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

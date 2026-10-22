@@ -139,9 +139,13 @@
  },
  "BOSH (XEP-0124)": {
   "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua",
    "lib-jitsi-meet:modules/xmpp/strophe.util.ts"
   ],
-  "fixtures": []
+  "fixtures": [
+   "colibri2/",
+   "sasl/"
+  ]
  },
  "BOSH session init (XEP-0124)": {
   "records": [
@@ -330,6 +334,14 @@
    "rtp/"
   ]
  },
+ "FMUC": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua"
+  ],
+  "fixtures": [
+   "s2s/"
+  ]
+ },
  "FeaturesExtension": {
   "records": [
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt"
@@ -510,6 +522,10 @@
  },
  "Jingle (XEP-0166)": {
   "records": [
+   "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.kt",
+   "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt",
+   "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.kt",
+   "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/IceRestartMetrics.kt",
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleStats.kt",
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java",
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java",
@@ -949,6 +965,12 @@
    "rtp/"
   ]
  },
+ "REMBitrate": {
+  "records": [
+   "docker-jitsi-meet:web/rootfs/defaults/settings-config.js"
+  ],
+  "fixtures": []
+ },
  "RTCP": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/SipCallTransformer.java",
@@ -1318,6 +1340,8 @@
  },
  "RTP over Jingle (XEP-0167)": {
   "records": [
+   "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.kt",
+   "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt",
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java",
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java",
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java",
@@ -1425,10 +1449,12 @@
  },
  "SASL ANONYMOUS mechanism": {
   "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua",
    "jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-anonymous.lua",
    "jitsi-meet:resources/prosody-plugins/mod_auth_token.lua"
   ],
   "fixtures": [
+   "colibri2/",
    "jwt/",
    "sasl/"
   ]
@@ -1448,6 +1474,18 @@
   "fixtures": [
    "xmpp/"
   ]
+ },
+ "SASL mechanisms (GSSAPI/PLAIN via Cyrus)": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_auth_cyrus.lua"
+  ],
+  "fixtures": []
+ },
+ "SASL mechanisms (server-side exchange)": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/prosody-plugins/sasl_cyrus.lua"
+  ],
+  "fixtures": []
  },
  "SCTP datachannel": {
   "records": [
@@ -1791,10 +1829,17 @@
  },
  "XEP-0198 stream management": {
   "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/brewery.cfg.lua",
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua",
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua",
+   "docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua",
    "lib-jitsi-meet:modules/xmpp/ResumeTask.ts",
    "lib-jitsi-meet:modules/xmpp/XmppConnection.ts"
   ],
   "fixtures": [
+   "colibri2/",
+   "s2s/",
+   "sasl/",
    "xmpp/"
   ]
  },
@@ -1869,13 +1914,22 @@
  },
  "XEP-0215 external services": {
   "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua",
+   "docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua",
    "jitsi-meet:resources/prosody-plugins/mod_short_lived_token.lua",
    "jitsi-meet:resources/prosody-plugins/mod_turncredentials_http.lua"
   ],
   "fixtures": [
    "jwt/",
+   "s2s/",
    "xep-0215/"
   ]
+ },
+ "XEP-0215 external services (TURN via server)": {
+  "records": [
+   "docker-jitsi-meet:web/rootfs/defaults/settings-config.js"
+  ],
+  "fixtures": []
  },
  "XMPP BOSH/WebSocket raw input": {
   "records": [
@@ -1888,6 +1942,15 @@
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/mucclient/MucClient.java"
   ],
   "fixtures": []
+ },
+ "XMPP WebSocket (RFC 7395)": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua"
+  ],
+  "fixtures": [
+   "colibri2/",
+   "sasl/"
+  ]
  },
  "XMPP connection lifecycle": {
   "records": [
@@ -2533,6 +2596,15 @@
    "xmpp/health-check-iq.xml"
   ]
  },
+ "conference-modify@jitsi:colibri2 (focus link)": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua"
+  ],
+  "fixtures": [
+   "colibri2/",
+   "sasl/"
+  ]
+ },
  "conference-properties presence": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/ChatRoom.ts"
@@ -2744,10 +2816,13 @@
  },
  "disco#info (XEP-0030)": {
   "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua",
    "lib-jitsi-meet:modules/xmpp/Caps.ts"
   ],
   "fixtures": [
-   "muc/caps/"
+   "colibri2/",
+   "muc/caps/",
+   "sasl/"
   ]
  },
  "disco#info component identities": {
@@ -3403,6 +3478,7 @@
    "jibri:src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt",
    "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt",
    "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt",
+   "jibri:src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.java"
   ],
@@ -4923,9 +4999,12 @@
  },
  "s2s federation": {
   "records": [
+   "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua",
+   "docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua",
    "jitsi-meet:resources/prosody-plugins/mod_visitors.lua"
   ],
   "fixtures": [
+   "s2s/",
    "visitors/"
   ]
  },
@@ -5041,6 +5120,12 @@
    "xmpp/logout.xml"
   ]
  },
+ "simulcast": {
+  "records": [
+   "docker-jitsi-meet:web/rootfs/defaults/settings-config.js"
+  ],
+  "fixtures": []
+ },
  "simulcast rid/simulcast_03 SDP": {
   "records": [
    "lib-jitsi-meet:modules/RTC/TPCUtils.ts"
@@ -5110,6 +5195,7 @@
  },
  "source-name signaling": {
   "records": [
+   "docker-jitsi-meet:web/rootfs/defaults/settings-config.js",
    "lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts"
   ],
   "fixtures": [
@@ -5440,6 +5526,7 @@
  },
  "transport-cc": {
   "records": [
+   "docker-jitsi-meet:web/rootfs/defaults/settings-config.js",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSender.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt",
@@ -5575,6 +5662,14 @@
    "muc/room-metadata/"
   ]
  },
+ "urn:xmpp:fasten:0": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_muc_moderation.lua"
+  ],
+  "fixtures": [
+   "xep0425/"
+  ]
+ },
  "urn:xmpp:fasten:0 apply-to": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
@@ -5599,6 +5694,22 @@
    "muc/message-moderation/"
   ]
  },
+ "urn:xmpp:message-moderate:0": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_muc_moderation.lua"
+  ],
+  "fixtures": [
+   "xep0425/"
+  ]
+ },
+ "urn:xmpp:message-moderate:1": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_muc_moderation.lua"
+  ],
+  "fixtures": [
+   "xep0425/"
+  ]
+ },
  "urn:xmpp:message-moderate:1 moderated": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
@@ -5607,12 +5718,36 @@
    "muc/message-moderation/"
   ]
  },
+ "urn:xmpp:message-retract:0": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_muc_moderation.lua"
+  ],
+  "fixtures": [
+   "xep0425/"
+  ]
+ },
+ "urn:xmpp:message-retract:1": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_muc_moderation.lua"
+  ],
+  "fixtures": [
+   "xep0425/"
+  ]
+ },
  "urn:xmpp:message-retract:1 retract": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua"
   ],
   "fixtures": [
    "muc/message-moderation/"
+  ]
+ },
+ "urn:xmpp:occupant-id:0": {
+  "records": [
+   "docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_muc_moderation.lua"
+  ],
+  "fixtures": [
+   "xep0425/"
   ]
  },
  "urn:xmpp:rayo:1 dial IQ": {

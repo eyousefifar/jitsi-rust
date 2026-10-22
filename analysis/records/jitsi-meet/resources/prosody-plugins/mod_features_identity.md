@@ -24,6 +24,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_end_conference.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua]]"
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

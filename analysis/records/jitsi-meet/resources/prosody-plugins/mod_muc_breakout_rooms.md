@@ -25,6 +25,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose

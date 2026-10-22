@@ -28,6 +28,8 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_s2sout_override.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
 
 ## Purpose

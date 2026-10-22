@@ -19,6 +19,8 @@ tests_to_port: []
 fixtures_needed: []
 links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
 
 ## Purpose

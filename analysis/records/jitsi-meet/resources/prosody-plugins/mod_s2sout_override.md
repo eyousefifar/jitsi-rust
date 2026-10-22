@@ -20,6 +20,8 @@ fixtures_needed: ["xmpp/s2s/"]
 links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
 
 ## Purpose

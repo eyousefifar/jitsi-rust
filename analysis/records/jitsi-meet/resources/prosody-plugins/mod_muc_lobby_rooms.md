@@ -35,6 +35,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_reservations.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_destroy.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
+  - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
 
 ## Purpose
