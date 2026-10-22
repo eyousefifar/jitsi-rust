@@ -15,7 +15,7 @@ requirements: [R-mx-004, R-mx-006]
 touchpoints: ["ReceiverVideoConstraintsMessage"]
 rust_crates: [tokio, tracing]
 perf_items: 2
-tests_to_port:
+tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTest.kt", "jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTraceTest.kt", "jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerPerfTest.kt"]
   - "jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTest.kt"
   - "jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerPerfTest.kt"
   - "jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTraceTest.kt"

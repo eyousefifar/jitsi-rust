@@ -15,7 +15,7 @@ requirements: [R-mx-006, R-mx-007]
 touchpoints: [RTP, AV1 dependency descriptor]
 rust_crates: []
 perf_items: 1
-tests_to_port:
+tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilterTest.kt"]
   - "jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilterTest.kt"
   - "jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionTest.kt"
 fixtures_needed: []

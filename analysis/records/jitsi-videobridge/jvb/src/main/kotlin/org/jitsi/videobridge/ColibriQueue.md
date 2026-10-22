@@ -15,7 +15,7 @@ requirements: [R-fc-005, R-xs-002]
 touchpoints: ["conference-modify@jitsi:colibri2", "colibri2-error"]
 rust_crates: [tokio]
 perf_items: 1
-tests_to_port: []
+tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/ConferenceColibriQueueTest.kt"]
 fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"

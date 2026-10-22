@@ -1,16 +1,16 @@
 # STATE — Analysis Run
 
-Updated 2026-10-22T22:37:31+00:00 by tools/build_worklist.py.
+Updated 2026-10-22T23:00:45+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **1080** / doing: **0** / todo: **588** / skipped: **0**
-- Complete: **64.7%**
+- done: **1161** / doing: **0** / todo: **507** / skipped: **0**
+- Complete: **69.6%**
 
 ### By rust target
 
-- `bridge`: 439/574 records done
+- `bridge`: 520/574 records done
 - `client`: 58/248 records done
 - `focus`: 150/228 records done
 - `protocol`: 122/233 records done
@@ -149,3 +149,9 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-22 | batch 95 (wave 24) | 16 in | 16 done | jmt bwe2 tests (LossBasedBweV2 60+ scenarios; TCC/CCFB adapter); review PASS
 2026-10-22 | batch 96 (wave 24) | 35 in | 35 done | jmt stats/test_utils/transform/util tests (jitter table, SRTP golden bytes gap flagged); review PASS
 2026-10-22 | note | - | - | fixture gap: resources/srtp_samples/SrtpSample has no analysis/fixtures/ equivalent (srtp/ fixture needed)
+2026-10-22 | batch 97 (wave 24) | 6 in | 6 done | jvb P2 sources: metrics/ (JvmMetrics, Metrics, QueueMetrics, VideobridgeMetrics, VideobridgeMetricsContainer, VideobridgePeriodicMetrics); metric-name parity surface enumerated; backlinks added to 8 collaborator records
+2026-10-22 | batch 97 (wave 24) | 13 in | 13 done | jvb datachannel P2 sources (DCEP wire records: Open/Ack layout RFC8832+colibri string, parser null-flow fact, OpenChannel charset asymmetry + no bounds checks, Transport.java dead -> drop, stack max-channels gate corrects SctpConfig unused claim; backlinks added to Endpoint/Relay/EMT/RMT/SctpConfig)
+2026-10-22 | batch 97 (wave 25) | 10 in | 10 done | jmt rtp tests (RED matrix, RTX OSN, Av1DD hex vectors); review PASS
+2026-10-22 | batch 98 (wave 25) | 13 in | 13 done | jvb datachannel (DCEP RFC 8832 wire surface; 2 upstream defects: charset asymmetry, no bounds checks); review PASS
+2026-10-22 | batch 99 (wave 25) | 6 in | 6 done | jvb metrics (~90 metric names = parity surface); review PASS
+2026-10-22 | batch 100 (wave 25) | 52 in | 52 done | jvb jvb/src/test suite (BitrateControllerTest 1722 loc risk-high; fixture vectors: LastN table, colibriClass JSON, VP8 rewrite tuples); review PASS

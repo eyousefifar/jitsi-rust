@@ -15,7 +15,7 @@ requirements: [R-mx-009]
 touchpoints: ["conference-modify@jitsi:colibri2", "conference-modified@jitsi:colibri2"]
 rust_crates: [tokio, quick-xml, tracing]
 perf_items: 2
-tests_to_port:
+tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt"]
   - "jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt"
   - "jvb/src/test/kotlin/org/jitsi/videobridge/ConferenceColibriQueueTest.kt"
 fixtures_needed: ["colibri2/"]

@@ -15,7 +15,7 @@ requirements: [R-mx-004]
 touchpoints: []
 rust_crates: [tracing]
 perf_items: 2
-tests_to_port:
+tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocationTest.kt"]
   - "jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocationTest.kt"
   - "jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerPerfTest.kt"
 fixtures_needed: []

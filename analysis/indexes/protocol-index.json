@@ -89,11 +89,11 @@
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacket.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDParser.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacketTest.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrame.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameProjection.kt",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilter.kt",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/BitReader.kt",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/BitWriter.kt"
@@ -294,6 +294,12 @@
    "colibri-ws/"
   ]
  },
+ "EndpointConnectionStatus@jitsi:colibri2": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/EndpointConnectionStatusMonitorTest.kt"
+  ],
+  "fixtures": []
+ },
  "EndpointConnectionStatusMessage": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/EndpointConnectionStatusMonitor.kt"
@@ -446,7 +452,8 @@
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.kt",
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/ice/TransportUtils.java",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/Harvesters.kt",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/IceConfig.kt"
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/IceConfig.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/transport/ice/IceTransportRestartTest.kt"
   ],
   "fixtures": [
    "config/ice.yaml"
@@ -897,6 +904,12 @@
   ],
   "fixtures": []
  },
+ "Opus": {
+  "records": [
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/Utils.kt"
+  ],
+  "fixtures": []
+ },
  "PLI": {
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt",
@@ -950,7 +963,9 @@
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/RtpParser.kt",
-   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt"
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/AudioRedHandlerTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/Utils.kt"
   ],
   "fixtures": [
    "rtp/"
@@ -1133,6 +1148,8 @@
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/CompoundRtcpParserTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/KeyframeRequesterTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/StreamPacketRequesterTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/TransportCcEngineTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/BandwidthEstimationTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkControllerTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapterTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/EndpointConnectionStatsTest.kt",
@@ -1381,7 +1398,14 @@
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/PacketLossTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/Utils.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/StreamPacketRequesterTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/AudioRedHandlerTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/PaddingVideoPacketTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/RtpExtensionTypeTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/RtxPacketTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/Utils.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProberTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacketTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9PacketTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/PacketIOActivityTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/RtpPacketGenerator.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeTeardownVisitorTest.kt",
@@ -1423,7 +1447,6 @@
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrame.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameProjection.kt",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilter.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9FrameProjection.kt",
@@ -1433,6 +1456,12 @@
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/MediaJsonSerializer.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayedEndpoint.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/PacketTransitStats.kt",
+   "jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.java",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/SsrcCacheTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilterTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilterTest.kt",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/ByteArrayBufferImpl.java",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/Packet.kt",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/UnparsedPacket.kt",
@@ -1470,11 +1499,15 @@
    "rtcp/",
    "rtp/",
    "rtp/audio-red/",
+   "rtp/av1/",
    "rtp/pcaps/",
    "rtp/red-audio-packet.bin",
    "rtp/rtx-packet.bin",
    "rtp/vp8-packet-with-ext.bin",
    "rtp/vp8-simulcast/",
+   "rtp/vp8/",
+   "rtp/vp9-packets.hex",
+   "rtp/vp9/",
    "stats/transit-stats.json"
   ]
  },
@@ -1516,6 +1549,7 @@
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/DuplicateTermination.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/IncomingStatisticsTracker.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/RtpPacketExtensions.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/RtxPacketTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/RetransmissionSenderTest.kt"
   ],
   "fixtures": [
@@ -1561,7 +1595,9 @@
  "ReceiverAudioSubscription@bridge-channel": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AudioSubscription.kt",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AudioSubscriptionManager.kt"
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AudioSubscriptionManager.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/AudioSubscriptionManagerTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/AudioSubscriptionTest.kt"
   ],
   "fixtures": []
  },
@@ -1569,6 +1605,8 @@
   "records": [
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/AllocationSettingsTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/ReceiverConstraintsMapTest.kt",
    "lib-jitsi-meet:modules/RTC/BridgeChannel.ts",
    "lib-jitsi-meet:modules/RTC/RTC.js"
   ],
@@ -1580,7 +1618,6 @@
  "ReceiverVideoConstraintsMessage": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/AllocationSettings.kt",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BitrateController.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/VideoConstraints.kt"
   ],
   "fixtures": []
@@ -1657,12 +1694,26 @@
   "records": [
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsStack.kt",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannel.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/RemotelyOpenedDataChannel.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/Transport.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelBinaryMessage.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelMessage.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelPacket.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelProtocolConstants.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelProtocolMessage.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelProtocolMessageParser.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelStringMessage.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/OpenChannelAckMessage.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/OpenChannelMessage.java",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpHandler.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpTransport.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/sctp/SctpConfig.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/dtls/DtlsTransport.kt"
   ],
   "fixtures": [
+   "colibri-ws/",
    "dtls/",
    "jingle/session-initiate.xml"
   ]
@@ -1744,6 +1795,12 @@
    "rtp/srtp/",
    "srtp/"
   ]
+ },
+ "SSRC": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/MediaSourceFactoryTest.kt"
+  ],
+  "fixtures": []
  },
  "SSRC groups FID/SIM": {
   "records": [
@@ -1902,10 +1959,12 @@
  },
  "VP9 payload descriptor": {
   "records": [
-   "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.kt"
+   "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9PacketTest.kt"
   ],
   "fixtures": [
-   "rtp/"
+   "rtp/",
+   "rtp/vp9-packets.hex"
   ]
  },
  "VideoMutedExtension": {
@@ -2281,6 +2340,32 @@
    "firewall/rules/"
   ]
  },
+ "accept": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilterTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilterTest.kt"
+  ],
+  "fixtures": [
+   "rtp/av1/",
+   "rtp/vp9/"
+  ]
+ },
+ "active-speaker": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/RecentSpeakersListTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/SpeechActivityTest.kt"
+  ],
+  "fixtures": []
+ },
+ "allocation-changed": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerPerfTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTraceTest.kt"
+  ],
+  "fixtures": [
+   "traces/bitrate-controller/"
+  ]
+ },
  "allowner_issuers config": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_muc_allowners.lua"
@@ -2299,6 +2384,15 @@
   "records": [
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/AudioLevelListener.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/AudioLevelReader.kt"
+  ],
+  "fixtures": [
+   "rtp/"
+  ]
+ },
+ "audio-sources-map": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/AudioSubscriptionManagerTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/SsrcCacheTest.kt"
   ],
   "fixtures": [
    "rtp/"
@@ -2344,6 +2438,15 @@
   ],
   "fixtures": [
    "av-moderation/"
+  ]
+ },
+ "av1-dd": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilterTest.kt"
+  ],
+  "fixtures": [
+   "rtp/av1/"
   ]
  },
  "av_moderation message element": {
@@ -2403,6 +2506,14 @@
    "muc/breakout/"
   ]
  },
+ "bridge-channel JSON": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/message/BridgeChannelMessageTest.kt"
+  ],
+  "fixtures": [
+   "colibri-ws/"
+  ]
+ },
  "bridge-channel-json": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpointMessageTransport.kt"
@@ -2455,6 +2566,14 @@
   "fixtures": [
    "jibri/status-presence.xml"
   ]
+ },
+ "bwe": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerPerfTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocationTest.kt"
+  ],
+  "fixtures": []
  },
  "cancel/item-not-found error": {
   "records": [
@@ -2568,7 +2687,12 @@
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestConfig.kt",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/binders/ServiceBinder.kt"
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/binders/ServiceBinder.kt",
+   "jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/rest/root/colibri/ColibriResourceTest.java",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/rest/RestConfigTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/colibri/mucclient/MucClientTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/colibri/stats/StatsTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/debug/DebugTest.kt"
   ],
   "fixtures": []
  },
@@ -2594,6 +2718,7 @@
   "records": [
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java",
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java",
+   "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelStringMessage.java",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt",
    "lib-jitsi-meet:JitsiConference.ts",
    "lib-jitsi-meet:modules/RTC/BridgeChannel.ts",
@@ -2627,6 +2752,17 @@
    "rtcp/"
   ]
  },
+ "colibri-stats": {
+  "records": [
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/Metrics.kt",
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetrics.kt",
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt"
+  ],
+  "fixtures": [
+   "metrics/colibri-stats-snapshot.json",
+   "metrics/periodic-update-golden.json"
+  ]
+ },
  "colibri-stats@http://jitsi.org/protocol/colibri": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java"
@@ -2651,11 +2787,18 @@
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketPassword.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketServiceSupplier.kt",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfig.kt"
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfig.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfigTest.kt"
   ],
   "fixtures": [
    "colibri2/"
   ]
+ },
+ "colibri2": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/ConferenceTest.kt"
+  ],
+  "fixtures": []
  },
  "colibri2 ICE restart": {
   "records": [
@@ -2673,9 +2816,20 @@
  },
  "colibri2-error": {
   "records": [
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.kt"
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/ConferenceColibriQueueTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2UtilTest.kt"
   ],
   "fixtures": []
+ },
+ "colibriClass": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/message/BridgeChannelMessageTest.kt"
+  ],
+  "fixtures": [
+   "colibri-ws/"
+  ]
  },
  "conference IQ (http://jitsi.org/protocol/focus)": {
   "records": [
@@ -2716,7 +2870,6 @@
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java",
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Videobridge.java",
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.java",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java",
@@ -2758,13 +2911,14 @@
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Videobridge.java",
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.java",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.kt",
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/IqProcessingException.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayConfig.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/Smack.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/ConferenceColibriQueueTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceEntity.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java",
@@ -2942,6 +3096,12 @@
    "muc/flip/"
   ]
  },
+ "cpu-steal": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/StealDetectionTest.kt"
+  ],
+  "fixtures": []
+ },
  "create-lobby-room / destroy-lobby-room events": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua"
@@ -2983,6 +3143,21 @@
    "jingle/session-initiate.xml"
   ]
  },
+ "debug-features": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/debug/DebugTest.kt"
+  ],
+  "fixtures": []
+ },
+ "debug-state": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/VideobridgeTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTraceTest.kt"
+  ],
+  "fixtures": [
+   "traces/bitrate-controller/"
+  ]
+ },
  "delay (urn:xmpp:delay)": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_fmuc.lua"
@@ -3012,6 +3187,12 @@
  "dial iq@urn:xmpp:rayo:1": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_test_observer.lua"
+  ],
+  "fixtures": []
+ },
+ "diarize": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/export/MediaJsonSerializerTest.kt"
   ],
   "fixtures": []
  },
@@ -3184,9 +3365,21 @@
    "visitors/"
   ]
  },
+ "dtls": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/transport/ice/IceTransportRestartTest.kt"
+  ],
+  "fixtures": []
+ },
  "dtls fingerprint": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/Smack.kt"
+  ],
+  "fixtures": []
+ },
+ "effective-constraints": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/EffectiveConstraintsTest.kt"
   ],
   "fixtures": []
  },
@@ -3261,6 +3454,12 @@
   "fixtures": [
    "muc/"
   ]
+ },
+ "export requests": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/export/ExporterWrapperTest.kt"
+  ],
+  "fixtures": []
  },
  "extmap-allow-mixed": {
   "records": [
@@ -3402,6 +3601,12 @@
    "xmpp/health-check-iq.xml"
   ]
  },
+ "graceful-shutdown": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/VideobridgeTest.kt"
+  ],
+  "fixtures": []
+ },
  "group@urn:xmpp:jingle:apps:grouping:0": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/GroupPacketExtension.java"
@@ -3419,6 +3624,12 @@
    "jingle/session-initiate.xml",
    "jingle/transport-info.xml"
   ]
+ },
+ "health-check": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/health/config/HealthConfigTest.kt"
+  ],
+  "fixtures": []
  },
  "health-check IQ": {
   "records": [
@@ -3544,6 +3755,12 @@
    "e2ee/"
   ]
  },
+ "ice-restart": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/transport/ice/IceTransportRestartTest.kt"
+  ],
+  "fixtures": []
+ },
  "ice-state": {
   "records": [
    "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt"
@@ -3614,6 +3831,12 @@
   "fixtures": [
    "muc/"
   ]
+ },
+ "jabber:iq:version": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/version/JvbVersionServiceTest.kt"
+  ],
+  "fixtures": []
  },
  "jibri IQ (http://jitsi.org/protocol/jibri)": {
   "records": [
@@ -4115,6 +4338,13 @@
    "xmpp/presence-transcription.xml"
   ]
  },
+ "json events": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/export/ExporterTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/export/MediaJsonSerializerTest.kt"
+  ],
+  "fixtures": []
+ },
  "json-message": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/Lobby.js",
@@ -4250,6 +4480,28 @@
    "transcription/",
    "visitors/"
   ]
+ },
+ "last-n": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/JvbLastNKtTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/SpeechActivityTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/AllocationSettingsTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/EffectiveConstraintsTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/ReceiverConstraintsMapTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/ConferenceSizeLastNLimitsTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/JvbLoadManagerTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/LastNReducerTest.kt"
+  ],
+  "fixtures": []
+ },
+ "load-management": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/ConferenceSizeLastNLimitsTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/JvbLoadManagerTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/StealDetectionTest.kt"
+  ],
+  "fixtures": []
  },
  "login-url IQ": {
   "records": [
@@ -4607,6 +4859,12 @@
    "muc/flip/"
   ]
  },
+ "muc-client": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/colibri/mucclient/MucClientTest.kt"
+  ],
+  "fixtures": []
+ },
  "muc-occupant-joined": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua",
@@ -4794,6 +5052,12 @@
    "sip/oracle-ws/"
   ]
  },
+ "packet-rate": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/PacketRateMeasurementTest.kt"
+  ],
+  "fixtures": []
+ },
  "parameter@urn:ietf:params:xml:ns:source": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/ParameterPacketExtension.java"
@@ -4894,11 +5158,37 @@
   ],
   "fixtures": []
  },
+ "projection": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.java",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionTest.kt"
+  ],
+  "fixtures": [
+   "rtp/av1/",
+   "rtp/vp8/",
+   "rtp/vp9/"
+  ]
+ },
  "prometheus /metrics": {
   "records": [
    "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt"
   ],
   "fixtures": []
+ },
+ "prometheus-metrics": {
+  "records": [
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/JvmMetrics.kt",
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/Metrics.kt",
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/QueueMetrics.kt",
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetrics.kt",
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetricsContainer.kt",
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt"
+  ],
+  "fixtures": [
+   "metrics/colibri-stats-snapshot.json",
+   "metrics/periodic-update-golden.json"
+  ]
  },
  "promotion-response child of VisitorsIq (`jitsi:visitors`)": {
   "records": [
@@ -4985,6 +5275,13 @@
    "debug/endpoint-debug-state.json"
   ]
  },
+ "recording start/stop": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/export/ExporterTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/export/ExporterWrapperTest.kt"
+  ],
+  "fixtures": []
+ },
  "recording-params@http://jitsi.org/protocol/jibri": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.java"
@@ -5007,6 +5304,18 @@
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectPacketExtension.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectProvider.java"
+  ],
+  "fixtures": []
+ },
+ "relay": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt"
+  ],
+  "fixtures": []
+ },
+ "relay config": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/relay/RelayConfigTest.kt"
   ],
   "fixtures": []
  },
@@ -5228,6 +5537,12 @@
    "jingle/transport-info.xml"
   ]
  },
+ "rtx": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/xmpp/MediaSourceFactoryTest.java"
+  ],
+  "fixtures": []
+ },
  "s2s federation": {
   "records": [
    "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua",
@@ -5289,6 +5604,12 @@
    "colibri2/",
    "jingle/session-initiate.xml"
   ]
+ },
+ "selected-sources": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTest.kt"
+  ],
+  "fixtures": []
  },
  "server identity shard/region/release": {
   "records": [
@@ -5353,7 +5674,8 @@
  },
  "simulcast": {
   "records": [
-   "docker-jitsi-meet:web/rootfs/defaults/settings-config.js"
+   "docker-jitsi-meet:web/rootfs/defaults/settings-config.js",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocationTest.kt"
   ],
   "fixtures": []
  },
@@ -5423,6 +5745,13 @@
   "fixtures": [
    "jingle/source-simulcast-rtx.xml"
   ]
+ },
+ "source-name": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/xmpp/MediaSourceFactoryTest.java",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/MediaSourceFactoryTest.kt"
+  ],
+  "fixtures": []
  },
  "source-name signaling": {
   "records": [
@@ -5551,6 +5880,18 @@
    "jingle/source-simulcast-rtx.xml"
   ]
  },
+ "ssrc-simulcast-group": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/xmpp/MediaSourceFactoryTest.java"
+  ],
+  "fixtures": []
+ },
+ "stage-view": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTest.kt"
+  ],
+  "fixtures": []
+ },
  "stanza error replies (RFC 6120 defined-conditions)": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_firewall/actions.lib.lua"
@@ -5604,6 +5945,12 @@
    "xmpp/startmuted.xml"
   ]
  },
+ "stats": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/colibri/stats/StatsTest.kt"
+  ],
+  "fixtures": []
+ },
  "stats JSON": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt"
@@ -5655,6 +6002,12 @@
   "fixtures": [
    "xmpp/tls/"
   ]
+ },
+ "svc-layers": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocationTest.kt"
+  ],
+  "fixtures": []
  },
  "tcp:// and tls:// override URLs": {
   "records": [
@@ -5815,6 +6168,10 @@
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/DataSize.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/IndexTracker.kt",
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/RtpExtensionTypeTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/TransportCcEngineTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/BandwidthEstimationTest.kt",
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/chart-bwe-output.js",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AcknowledgedBitrateEstimatorTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControlTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AlrDetectorTest.kt",
@@ -5834,6 +6191,7 @@
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNodeTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/BandwidthTest.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.kt",
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.kt",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/TransportLayerRtcpFbPacket.kt",
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/LastChunk.kt",
@@ -5843,6 +6201,7 @@
    "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.kt"
   ],
   "fixtures": [
+   "metrics/periodic-update-golden.json",
    "rtcp/",
    "rtcp/transport-cc-feedback",
    "rtcp/transport-cc-feedback.bin",
@@ -6082,6 +6441,12 @@
    "muc/"
   ]
  },
+ "visitor": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/EndpointConnectionStatusMonitorTest.kt"
+  ],
+  "fixtures": []
+ },
  "visitors IQ (http://jitsi.org/protocol/visitors)": {
   "records": [
    "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt",
@@ -6143,6 +6508,31 @@
    "sip/vosk-ws/"
   ]
  },
+ "vp8-picture-id": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.java"
+  ],
+  "fixtures": [
+   "rtp/vp8/"
+  ]
+ },
+ "vp8-tl0picidx": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.java"
+  ],
+  "fixtures": [
+   "rtp/vp8/"
+  ]
+ },
+ "vp9-svc": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionTest.kt",
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilterTest.kt"
+  ],
+  "fixtures": [
+   "rtp/vp9/"
+  ]
+ },
  "wait/policy-violation error": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua"
@@ -6176,6 +6566,12 @@
   "fixtures": [
    "sasl/session-query/"
   ]
+ },
+ "xmpp client connection": {
+  "records": [
+   "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfigTest.kt"
+  ],
+  "fixtures": []
  },
  "zrtp-hash@urn:xmpp:jingle:apps:rtp:zrtp:1": {
   "records": [

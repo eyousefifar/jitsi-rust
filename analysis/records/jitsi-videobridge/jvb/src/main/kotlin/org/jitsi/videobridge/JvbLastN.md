@@ -15,7 +15,7 @@ requirements: [R-mx-004]
 touchpoints: []
 rust_crates: []
 perf_items: 0
-tests_to_port: []
+tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/JvbLastNKtTest.kt"]
 fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/Prioritize.kt]]"
