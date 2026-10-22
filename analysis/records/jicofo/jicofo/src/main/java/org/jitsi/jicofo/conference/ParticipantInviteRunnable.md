@@ -29,6 +29,8 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtension.java]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/Offer.kt]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.kt]]"
 ---
 
 ## Purpose

@@ -26,6 +26,7 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
+  - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt]]"
 ---
 
 ## Purpose

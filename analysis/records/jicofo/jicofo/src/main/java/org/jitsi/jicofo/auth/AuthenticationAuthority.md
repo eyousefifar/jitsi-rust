@@ -24,6 +24,7 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/ExternalJWTAuthority.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
 
 ## Purpose

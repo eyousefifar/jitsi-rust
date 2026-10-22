@@ -21,6 +21,7 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ClientRequirementsConfig.kt]]"
 ---
 
 ## Purpose

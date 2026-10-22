@@ -15,7 +15,7 @@ requirements: [R-fc-004]
 touchpoints: ["Jingle (XEP-0166)", "RTP over Jingle (XEP-0167)"]
 rust_crates: [config, serde]
 perf_items: 0
-tests_to_port: ["jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecUtilTest.kt"]
+tests_to_port: ["jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecConfigTest.kt", "jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecUtilTest.kt"]
 fixtures_needed: []
 links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt]]"

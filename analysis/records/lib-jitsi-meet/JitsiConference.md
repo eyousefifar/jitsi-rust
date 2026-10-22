@@ -45,6 +45,7 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua]]"
   - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
+  - "[[docker-jitsi-meet:web/rootfs/defaults/system-config.js]]"
 ---
 
 ## Purpose

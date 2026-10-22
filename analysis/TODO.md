@@ -1,13 +1,13 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-22T21:29:55+00:00.
+Generated 2026-10-22T22:14:50+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |
 |---|---|---|---|---|---|
 | P0 core-hot-path | 427 | 0 | 0 | 427 | 0 |
 | P1 control-correctness | 479 | 0 | 0 | 479 | 0 |
-| P2 ops-tests | 762 | 708 | 0 | 54 | 0 |
+| P2 ops-tests | 762 | 668 | 0 | 94 | 0 |
 | P3 reference | 0 | 0 | 0 | 0 | 0 |
 
 ---
@@ -951,7 +951,7 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P2** `prosody/rootfs/prosody-plugins/mod_muc_moderation.lua` (242 loc, lua)
 - [x] **P2** `prosody/rootfs/prosody-plugins/sasl_cyrus.lua` (169 loc, lua)
 - [x] **P2** `web/rootfs/defaults/settings-config.js` (706 loc, js)
-- [ ] **P2** `web/rootfs/defaults/system-config.js` (70 loc, js)
+- [x] **P2** `web/rootfs/defaults/system-config.js` (70 loc, js)
 ## jibri
 
 - [x] **P2** `src/test/kotlin/org/jitsi/jibri/CallUrlInfoTest.kt` (97 loc, kt) -> tests `src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt`
@@ -1001,11 +1001,11 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.kt` (31 loc, kt)
 - [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/GlobalMetrics.kt` (40 loc, kt)
 - [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/IceRestartMetrics.kt` (67 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/JicofoMetricsContainer.kt` (38 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/PendingCount.kt` (58 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/SynchronizedDelegate.kt` (33 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/TracingUtil.kt` (25 loc, kt)
-- [ ] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/WeakValueMap.kt` (51 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/JicofoMetricsContainer.kt` (38 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/PendingCount.kt` (58 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/SynchronizedDelegate.kt` (33 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/TracingUtil.kt` (25 loc, kt)
+- [x] **P2** `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/WeakValueMap.kt` (51 loc, kt)
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/impl/protocol/xmpp/log/PacketDebuggerTest.kt` (42 loc, kt)
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/JicofoCommonKotestProjectConfig.kt` (33 loc, kt)
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/JicofoConfigTest.kt` (60 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/JicofoConfig.kt`
@@ -1015,7 +1015,7 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMapTest.kt` (261 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSetTest.kt` (164 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceTest.kt` (79 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt`
-- [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupTest.kt` (77 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt`
+- [x] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupTest.kt` (77 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SsrcValidationPerfTest.kt` (129 loc, kt)
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMapTest.kt` (417 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMap.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/InPlaceExecutors.kt` (44 loc, kt)
@@ -1028,7 +1028,7 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/PendingCountTest.kt` (100 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/PendingCount.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/WeakValueMapTest.kt` (86 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/WeakValueMap.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandlerTest.kt` (117 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandler.kt`
-- [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/FeaturesTest.kt` (30 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt`
+- [x] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/FeaturesTest.kt` (30 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/JsonMessageTest.kt` (385 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/MucTest.kt` (94 loc, kt)
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/XmppConfigTest.kt` (189 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConfig.kt`
@@ -1036,14 +1036,14 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImplTest.kt` (187 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRoleTest.kt` (77 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.kt`
 - [ ] **P2** `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfoTest.kt` (89 loc, kt) -> tests `jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.kt`
-- [ ] **P2** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranscriptionConfig.kt` (106 loc, kt)
-- [ ] **P2** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt` (127 loc, kt)
+- [x] **P2** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranscriptionConfig.kt` (106 loc, kt)
+- [x] **P2** `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt` (127 loc, kt)
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/JicofoSelectorKotestProjectConfig.kt` (33 loc, kt)
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/TranscriptionConfigTest.kt` (257 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranscriptionConfig.kt`
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/TranslationConfigTest.kt` (93 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt`
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeConfigTest.kt` (128 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt`
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeReleaseTest.kt` (218 loc, kt)
-- [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategyTest.kt` (176 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt`
+- [x] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategyTest.kt` (176 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt`
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeSelectorTest.kt` (289 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt`
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeTest.kt` (147 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt`
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/CascadeTest.kt` (414 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt`
@@ -1057,38 +1057,38 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpecTest.kt` (87 loc, kt) -> tests `jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.kt`
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/PerSourceTranslatorSpecsTest.kt` (101 loc, kt)
 - [ ] **P2** `jicofo-selector/src/test/kotlin/org/jitsi/jicofo/mock/TestColibri2Server.kt` (326 loc, kt)
-- [ ] **P2** `jicofo/src/main/java/org/jitsi/jicofo/Main.java` (147 loc, java)
-- [ ] **P2** `jicofo/src/main/java/org/jitsi/jicofo/util/ErrorResponse.java` (41 loc, java)
-- [ ] **P2** `jicofo/src/main/java/org/jitsi/jicofo/version/CurrentVersionImpl.java` (101 loc, java)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ClientRequirementsConfig.kt` (152 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt` (161 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceRequest.kt` (94 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceStore.kt` (47 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt` (400 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt` (265 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/Offer.kt` (27 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ReinviteMethod.kt` (20 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt` (273 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/health/HealthConfig.kt` (51 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/health/JicofoHealthChecker.kt` (187 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt` (354 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/RestConfig.kt` (62 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/exception/Exceptions.kt` (48 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/util/Cancelable.kt` (22 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.kt` (31 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/util/PreferenceAggregator.kt` (151 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/util/RateLimitedStat.kt` (107 loc, kt)
-- [ ] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt` (55 loc, kt)
-- [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceConfigTest.kt` (58 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt`
-- [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceIqHandlerTest.kt` (177 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt`
+- [x] **P2** `jicofo/src/main/java/org/jitsi/jicofo/Main.java` (147 loc, java)
+- [x] **P2** `jicofo/src/main/java/org/jitsi/jicofo/util/ErrorResponse.java` (41 loc, java)
+- [x] **P2** `jicofo/src/main/java/org/jitsi/jicofo/version/CurrentVersionImpl.java` (101 loc, java)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ClientRequirementsConfig.kt` (152 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt` (161 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceRequest.kt` (94 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceStore.kt` (47 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt` (400 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt` (265 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/Offer.kt` (27 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ReinviteMethod.kt` (20 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt` (273 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/health/HealthConfig.kt` (51 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/health/JicofoHealthChecker.kt` (187 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt` (354 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/RestConfig.kt` (62 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/exception/Exceptions.kt` (48 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/util/Cancelable.kt` (22 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.kt` (31 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/util/PreferenceAggregator.kt` (151 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/util/RateLimitedStat.kt` (107 loc, kt)
+- [x] **P2** `jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt` (55 loc, kt)
+- [x] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceConfigTest.kt` (58 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt`
+- [x] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceIqHandlerTest.kt` (177 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceRequestTest.kt` (89 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceRequest.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/DebugStateTest.kt` (102 loc, kt)
-- [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/FocusManagerTest.kt` (59 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt`
+- [x] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/FocusManagerTest.kt` (59 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/KotestProjectConfig.kt` (29 loc, kt)
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/auth/AuthConfigTest.kt` (86 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/auth/AuthConfig.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/auth/XMPPDomainAuthAuthorityTest.kt` (224 loc, kt)
-- [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/bridge/BridgePinTest.kt` (114 loc, kt)
-- [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributorTest.kt` (140 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt`
+- [x] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/bridge/BridgePinTest.kt` (114 loc, kt)
+- [x] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributorTest.kt` (140 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/codec/JingleOfferFactoryTest.kt` (62 loc, kt)
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandlerTest.kt` (252 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ConferenceTest.kt` (391 loc, kt)
@@ -1105,7 +1105,7 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/mock/ColibriAndJingleXmppConnection.kt` (138 loc, kt)
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/mock/ConferenceHarness.kt` (138 loc, kt)
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/util/ListConferenceStore.kt` (32 loc, kt)
-- [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/util/PreferenceAggregatorTest.kt` (109 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/util/PreferenceAggregator.kt`
+- [x] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/util/PreferenceAggregatorTest.kt` (109 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/util/PreferenceAggregator.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/util/RateLimitedStatTest.kt` (102 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/util/RateLimitedStat.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandlerTest.kt` (114 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.kt`
 - [ ] **P2** `jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilterTest.kt` (130 loc, kt) -> tests `jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilter.kt`
@@ -1197,7 +1197,7 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [ ] **P2** `src/main/java/org/jitsi/videobridge/AudioSilenceMediaDevice.java` (58 loc, java)
 ## jitsi-meet
 
-- [ ] **P2** `config.js` (2129 loc, js)
+- [x] **P2** `config.js` (2129 loc, js)
 ## jitsi-videobridge
 
 - [ ] **P2** `jitsi-media-transform/src/test/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264Test.java` (170 loc, java) -> tests `jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264.java`

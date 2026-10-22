@@ -22,6 +22,7 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.kt]]"
+  - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/util/ErrorResponse.java]]"
 ---
 
 ## Purpose

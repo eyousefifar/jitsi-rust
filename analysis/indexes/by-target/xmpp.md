@@ -1,6 +1,6 @@
 # Target: xmpp
 
-83 record(s), dependency order (linked-as-dependency first).
+84 record(s), dependency order (linked-as-dependency first).
 
 - [x] `jitsi-meet:resources/prosody-plugins/util.lib.lua` — xmpp.prosodyport/highlinks 39
 - [x] `jitsi-meet:resources/prosody-plugins/mod_auth_token.lua` — xmpp.auth.jwtport/highlinks 15
@@ -79,6 +79,7 @@
 - [x] `jitsi-meet:resources/prosody-plugins/mod_turncredentials_http.lua` — xmpp.prosodyport/lowlinks 1
 - [x] `jitsi-meet:resources/prosody-plugins/otel.lib.lua` — xmpp.prosodyreplace/lowlinks 2
 - [x] `jitsi-meet:resources/prosody-plugins/mod_roster_command.lua` — xmpp.provisioning.rosterport/lowlinks 0
+- [x] `jitsi-meet:config.js` — client.configreference/lowlinks 5
 - [x] `jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-shared-secret.lua` — xmpp.auth.shared-secretport/lowlinks 2
 - [x] `jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua` — xmpp.component.focus-proxyport/mediumlinks 5
 - [x] `jitsi-meet:resources/prosody-plugins/mod_conference_duration.lua` — xmpp.muc.discoport/lowlinks 4

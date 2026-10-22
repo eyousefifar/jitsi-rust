@@ -15,7 +15,7 @@ requirements: [R-fc-001]
 touchpoints: ["XMPP stream (RFC 6120)"]
 rust_crates: [tracing]
 perf_items: 1
-tests_to_port: []
+tests_to_port: ["jicofo-common/src/test/kotlin/org/jitsi/impl/protocol/xmpp/log/PacketDebuggerTest.kt"]
 fixtures_needed: ["xmpp-debug/"]
 links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.kt]]"

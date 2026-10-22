@@ -28,6 +28,7 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/strophe.ping.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.rayo.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.disco.js]]"
+  - "[[jitsi-meet:config.js]]"
 ---
 
 ## Purpose

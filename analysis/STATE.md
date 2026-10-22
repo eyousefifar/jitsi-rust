@@ -1,23 +1,23 @@
 # STATE — Analysis Run
 
-Updated 2026-10-22T21:29:55+00:00 by tools/build_worklist.py.
+Updated 2026-10-22T22:14:50+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **960** / doing: **0** / todo: **708** / skipped: **0**
-- Complete: **57.6%**
+- done: **1000** / doing: **0** / todo: **668** / skipped: **0**
+- Complete: **60.0%**
 
 ### By rust target
 
 - `bridge`: 359/574 records done
 - `client`: 58/248 records done
-- `focus`: 112/228 records done
+- `focus`: 150/228 records done
 - `protocol`: 122/233 records done
 - `recorder`: 124/124 records done
-- `shared`: 9/59 records done
+- `shared`: 10/59 records done
 - `sip`: 93/118 records done
-- `xmpp`: 83/84 records done
+- `xmpp`: 84/84 records done
 
 ## Crate-level research notes (no per-file records)
 
@@ -137,3 +137,10 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-22 | batch 87 (wave 22) | 15 in | 15 done | jibri tests 2 (service/sink/util test vectors); review PASS
 2026-10-22 | batch 88 (wave 22) | 15 in | 15 done | jibri tests 3 + jicofo-common P2 (CodecUtil RED-before-Opus, pt=0-disabled, legacy-config-wins); review PASS after XrandrTest budget trim
 2026-10-22 | note | - | - | P2 phase running; lighter records (60-line budget); docker-jitsi-meet COMPLETE (10/10)
+2026-10-22 | batch 89 (wave 22) | 11 in | 7 done + 4 not-in-worklist skips | jicofo tests (bridge selection vectors 0.1/0.3/0.8 + 0.25/0.3/0.8, pin expiry ladder, ConferenceIq error map, source-signaling floor table, LoadRedistributor 10/5/1 ladder, PreferenceAggregator intersection); batch ids for 4 files (EventTest, ClientRequirementsConfigTest, ConferenceStoreTest, JicofoServicesTest) and 3 stale .java paths not in worklist — processed under exact worklist .kt ids
+2026-10-22 | batch 90 (wave 22) | 15 in | 15 done | jicofo P2 source: FocusManager 400 (registry actor, pin lazy-expiry, meeting-ID uniqueness; links JitsiMeetConferenceImpl sidecar, no timeout re-derivation) + ConferenceConfig (delay floor table, legacy-key map, 5 backlinks) + ConferenceRequest/Store, Main, ClientRequirements/Transcription/TranslationConfig, metrics+util tail (SynchronizedDelegate: dead code upstream, decision drop)
+2026-10-22 | batch 89 (wave 23) | 14 in | 13 done + 1 skipped | jicofo-common tests (PT tables, source-set JSON vectors); IceRestartMetricsTest file absent upstream -> skipped; review PASS after fixes
+2026-10-22 | batch 90 (wave 23) | 11 in | 11 done | jicofo tests part 2 (4 stale .java ids processed under worklist .kt ids; 4 ids not in worklist skipped); review PASS
+2026-10-22 | batch 91 (wave 23) | 15 in | 15 done | jicofo P2 sources 1 (FocusManager 400, ConferenceConfig); review PASS after fixes
+2026-10-22 | batch 92 (wave 23) | 16 in | 16 done | jicofo P2 sources 2 (JicofoServices 265, LoadRedistributor, ktor) + docker/jitsi-meet leftovers; review PASS after fixes
+2026-10-22 | note | - | - | upstream defect recorded: ktor Exceptions NotFound falls to else -> HTTP 500 (parity-first)

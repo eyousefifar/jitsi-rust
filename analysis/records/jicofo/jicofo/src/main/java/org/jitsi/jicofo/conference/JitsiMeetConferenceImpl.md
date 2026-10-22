@@ -33,6 +33,11 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt]]"
+  - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranscriptionConfig.kt]]"
+  - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt]]"
+  - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/TracingUtil.kt]]"
+  - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/version/CurrentVersionImpl.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/Reason.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeNotAvailablePacketExt.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ComponentVersionsExtension.java]]"
@@ -66,6 +71,9 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorConnectionMonitor.kt]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/RateLimitedStat.kt]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/PreferenceAggregator.kt]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ReinviteMethod.kt]]"
 
 ---
 

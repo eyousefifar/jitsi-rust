@@ -13,6 +13,8 @@
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/ErrorFactory.java",
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/ExternalJWTAuthority.java",
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/XMPPDomainAuthAuthority.java",
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceRequest.kt",
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt",
    "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/JitsiMeetConfig.kt",
    "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt"
   ],
@@ -146,6 +148,13 @@
    "colibri2/",
    "sasl/"
   ]
+ },
+ "BOSH (http://jabber.org/protocol/httpbind)": {
+  "records": [
+   "docker-jitsi-meet:web/rootfs/defaults/system-config.js",
+   "jitsi-meet:config.js"
+  ],
+  "fixtures": []
  },
  "BOSH session init (XEP-0124)": {
   "records": [
@@ -970,6 +979,82 @@
    "docker-jitsi-meet:web/rootfs/defaults/settings-config.js"
   ],
   "fixtures": []
+ },
+ "REST /about/health": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/health/JicofoHealthChecker.kt",
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
+ },
+ "REST /about/version": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
+ },
+ "REST /conference-request/v1": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
+ },
+ "REST /debug": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt",
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
+ },
+ "REST /metrics": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
+ },
+ "REST /move-endpoints": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt",
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
+ },
+ "REST /pin": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
+ },
+ "REST /rtcstats": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
+ },
+ "REST /stats": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt",
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt"
+  ],
+  "fixtures": [
+   "focus-iq/"
+  ]
  },
  "RTCP": {
   "records": [
@@ -1870,6 +1955,8 @@
  },
  "XEP-0199 ping": {
   "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/health/JicofoHealthChecker.kt",
+   "jitsi-meet:config.js",
    "lib-jitsi-meet:modules/xmpp/XmppConnection.ts"
   ],
   "fixtures": [
@@ -1978,6 +2065,8 @@
  },
  "XMPP over WebSocket (RFC 7395)": {
   "records": [
+   "docker-jitsi-meet:web/rootfs/defaults/system-config.js",
+   "jitsi-meet:config.js",
    "lib-jitsi-meet:modules/xmpp/XmppConnection.ts"
   ],
   "fixtures": [
@@ -1992,7 +2081,10 @@
  },
  "XMPP stream (RFC 6120)": {
   "records": [
-   "jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/PacketDebugger.java"
+   "jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/PacketDebugger.java",
+   "jicofo:jicofo-common/src/test/kotlin/org/jitsi/impl/protocol/xmpp/log/PacketDebuggerTest.kt",
+   "jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandlerTest.kt",
+   "jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/FeaturesTest.kt"
   ],
   "fixtures": [
    "xmpp-debug/"
@@ -2460,6 +2552,12 @@
    "colibri2/"
   ]
  },
+ "colibri2 ICE restart": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ReinviteMethod.kt"
+  ],
+  "fixtures": []
+ },
  "colibri2 media payloads": {
   "records": [
    "lib-jitsi-meet:modules/RTC/TPCUtils.ts"
@@ -2668,6 +2766,12 @@
   "fixtures": [
    "jingle/"
   ]
+ },
+ "conference@jitsi:colibri2": {
+  "records": [
+   "jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceIqHandlerTest.kt"
+  ],
+  "fixtures": []
  },
  "connect-vnode@jitsi:visitors": {
   "records": [
@@ -3540,6 +3644,15 @@
    "jingle/"
   ]
  },
+ "jingle contents (urn:xmpp:jingle:1)": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/Offer.kt",
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.kt"
+  ],
+  "fixtures": [
+   "jingle/"
+  ]
+ },
  "jingle session-accept": {
   "records": [
    "lib-jitsi-meet:modules/RTC/TPCUtils.ts",
@@ -3591,6 +3704,12 @@
   "fixtures": [
    "jingle/"
   ]
+ },
+ "jingle session-terminate (urn:xmpp:jingle:1)": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ReinviteMethod.kt"
+  ],
+  "fixtures": []
  },
  "jingle source-add": {
   "records": [
@@ -4670,6 +4789,12 @@
   ],
   "fixtures": []
  },
+ "prometheus /metrics": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt"
+  ],
+  "fixtures": []
+ },
  "promotion-response child of VisitorsIq (`jitsi:visitors`)": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java"
@@ -5201,6 +5326,15 @@
   "fixtures": [
    "muc/"
   ]
+ },
+ "source-signaling (jitsi:source-json)": {
+  "records": [
+   "jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMapTest.kt",
+   "jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSetTest.kt",
+   "jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceTest.kt",
+   "jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupTest.kt"
+  ],
+  "fixtures": []
  },
  "source/ssrc-group (urn:xmpp:jingle:apps:rtp:ssma:0)": {
   "records": [
@@ -5823,6 +5957,13 @@
   "fixtures": [
    "muc/"
   ]
+ },
+ "visitors IQ (http://jitsi.org/protocol/visitors)": {
+  "records": [
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt",
+   "jitsi-meet:config.js"
+  ],
+  "fixtures": []
  },
  "visitors iq (jitsi:visitors): connect, update, disconnect, promotion-request, promotion-response, transcription-languages, recording-metadata, metadata, moderators, files, polls": {
   "records": [

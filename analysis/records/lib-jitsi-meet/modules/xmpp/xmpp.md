@@ -41,6 +41,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_filesharing_component.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_jiconop.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
+  - "[[jitsi-meet:config.js]]"
 ---
 
 ## Purpose

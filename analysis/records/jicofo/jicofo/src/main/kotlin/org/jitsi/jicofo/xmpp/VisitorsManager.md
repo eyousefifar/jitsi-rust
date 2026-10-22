@@ -29,6 +29,7 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_fmuc.lua]]"
+  - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt]]"
 ---
 
 ## Purpose

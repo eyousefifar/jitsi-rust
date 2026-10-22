@@ -2,11 +2,11 @@
 
 58 record(s), dependency order (linked-as-dependency first).
 
-- [x] `lib-jitsi-meet:JitsiConference.ts` — client.conferenceadapt/highlinks 27
+- [x] `lib-jitsi-meet:JitsiConference.ts` — client.conferenceadapt/highlinks 28
 - [x] `lib-jitsi-meet:modules/xmpp/ChatRoom.ts` — client.xmpp.mucadapt/highlinks 48
-- [x] `lib-jitsi-meet:modules/xmpp/xmpp.ts` — client.xmppadapt/highlinks 23
+- [x] `lib-jitsi-meet:modules/xmpp/xmpp.ts` — client.xmppadapt/highlinks 24
 - [x] `lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts` — client.jingleadapt/highlinks 22
-- [x] `lib-jitsi-meet:modules/xmpp/XmppConnection.ts` — client.xmppadapt/mediumlinks 10
+- [x] `lib-jitsi-meet:modules/xmpp/XmppConnection.ts` — client.xmppadapt/mediumlinks 11
 - [x] `lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts` — client.rtcadapt/highlinks 10
 - [x] `lib-jitsi-meet:modules/e2ee/OlmAdapter.js` — client.e2eeadapt/highlinks 7
 - [x] `lib-jitsi-meet:modules/RTC/RTC.js` — client.rtcadapt/mediumlinks 6
