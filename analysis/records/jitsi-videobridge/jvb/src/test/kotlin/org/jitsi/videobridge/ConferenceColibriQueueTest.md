@@ -18,7 +18,7 @@ perf_items: 0
 tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/ConferenceColibriQueueTest.kt"]
 fixtures_needed: []
 links:
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.md]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
 ---
 

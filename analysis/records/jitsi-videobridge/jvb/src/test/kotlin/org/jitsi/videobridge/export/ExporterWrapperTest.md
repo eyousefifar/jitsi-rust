@@ -34,7 +34,7 @@ Wraps a mock `Exporter`; tests compare requested export sets across updates. Thi
 1. Connect creates/starts the exporter with the requested sources (context "Creating connects", lines 79-112).
 2. Updates are applied as deltas: only changed sources start/stop between updates, and same-id combinations inside one delta are de-duplicated (contexts at lines 114-209).
 3. `stop()` tears down cleanly and later updates are rejected; non-updatable changes (e.g. changing an export's format) are rejected in place (contexts at lines 211-319).
-4. Debug state exposes the current exports/requests (lines 321+).
+4. Debug state exposes the current exports/requests (ExporterWrapperTest.kt:321+).
 
 ## Rust design
 

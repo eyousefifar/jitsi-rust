@@ -18,7 +18,7 @@ perf_items: 0
 tests_to_port: ["jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/rest/root/colibri/ColibriResourceTest.java"]
 fixtures_needed: []
 links:
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.md]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt]]"
 ---
 
 ## Purpose

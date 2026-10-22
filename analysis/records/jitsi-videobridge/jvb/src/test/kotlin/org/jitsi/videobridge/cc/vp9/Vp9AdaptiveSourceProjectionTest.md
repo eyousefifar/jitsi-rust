@@ -18,8 +18,8 @@ perf_items: 0
 tests_to_port: ["jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionTest.kt"]
 fixtures_needed: ["rtp/vp9/"]
 links:
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9FrameProjection.md]]"
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.md]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9FrameProjection.kt]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.kt]]"
 ---
 
 ## Purpose
@@ -34,7 +34,7 @@ VP9 projection conformance: single-packet, in-order, and out-of-order projection
 
 1. A single accepted packet is rewritten (first case at lines 54-74) with the generator's expected sequence number and timestamp.
 2. In-order runs assert accept/rewrite per frame for each target layer (`simpleNonScalableTest` through `largerKsvcTest`, lines 304+).
-3. Out-of-order runs assert that reordered packets are accepted only when their frame is still valid, with `initialOrderedCount` controlling the warm-up (lines 173-302).
+3. Out-of-order runs assert that reordered packets are accepted only when their frame is still valid, with `initialOrderedCount` controlling the warm-up (Vp9AdaptiveSourceProjectionTest.kt:173-302).
 
 ## Rust design
 

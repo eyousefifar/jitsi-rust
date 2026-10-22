@@ -18,8 +18,8 @@ perf_items: 0
 tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/SpeechActivityTest.kt"]
 fixtures_needed: []
 links:
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ConferenceSpeechActivityConfig.md]]"
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.md]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ConferenceSpeechActivityConfig.kt]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
 
 ## Purpose

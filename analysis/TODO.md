@@ -1,6 +1,6 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-22T23:00:45+00:00.
+Generated 2026-10-22T23:04:02+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |

@@ -18,7 +18,7 @@ perf_items: 0
 tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/VideobridgeTest.kt"]
 fixtures_needed: []
 links:
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Main.md]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Main.kt]]"
 ---
 
 ## Purpose

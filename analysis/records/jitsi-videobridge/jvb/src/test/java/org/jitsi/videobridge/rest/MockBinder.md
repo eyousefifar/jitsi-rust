@@ -18,7 +18,7 @@ perf_items: 0
 tests_to_port: []
 fixtures_needed: []
 links:
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestConfig.md]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestConfig.kt]]"
 ---
 
 ## Purpose

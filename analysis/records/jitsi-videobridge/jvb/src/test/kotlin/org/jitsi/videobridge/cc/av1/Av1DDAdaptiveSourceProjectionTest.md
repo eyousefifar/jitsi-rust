@@ -18,8 +18,8 @@ perf_items: 0
 tests_to_port: ["jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionTest.kt"]
 fixtures_needed: ["rtp/av1/"]
 links:
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.md]]"
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.md]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.kt]]"
 ---
 
 ## Purpose
@@ -32,10 +32,10 @@ AV1 DD projection conformance: accept/rewrite decisions for temporal and SVC str
 
 ## Behavior notes
 
-1. `singlePacketProjectionTest` pins the base rewrite of one accepted packet (lines 49-70).
-2. `runInOrderTest` takes an `expectAccept: (FrameInfo) -> Boolean` predicate, so accept logic lives next to each scenario (lines 72-111).
-3. Filtered scenarios (`filteredTemporalProjectionTest`, `filteredSvcTest`, ...) assert that frames excluded by the quality filter are neither accepted nor rewritten (lines 129-209).
-4. `hugeFrameTest` covers a frame spanning many packets (lines 153-159).
+1. `singlePacketProjectionTest` pins the base rewrite of one accepted packet (Av1DDAdaptiveSourceProjectionTest.kt:49-70).
+2. `runInOrderTest` takes an `expectAccept: (FrameInfo) -> Boolean` predicate, so accept logic lives next to each scenario (Av1DDAdaptiveSourceProjectionTest.kt:72-111).
+3. Filtered scenarios (`filteredTemporalProjectionTest`, `filteredSvcTest`, ...) assert that frames excluded by the quality filter are neither accepted nor rewritten (Av1DDAdaptiveSourceProjectionTest.kt:129-209).
+4. `hugeFrameTest` covers a frame spanning many packets (Av1DDAdaptiveSourceProjectionTest.kt:153-159).
 
 ## Rust design
 

@@ -16,8 +16,6 @@ touchpoints: ["conference-modify@jitsi:colibri2", "conference-modified@jitsi:col
 rust_crates: [tokio, quick-xml, tracing]
 perf_items: 2
 tests_to_port: ["jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt"]
-  - "jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt"
-  - "jvb/src/test/kotlin/org/jitsi/videobridge/ConferenceColibriQueueTest.kt"
 fixtures_needed: ["colibri2/"]
 links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Endpoints.java]]"

@@ -18,8 +18,8 @@ perf_items: 0
 tests_to_port: ["jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/transport/ice/IceTransportRestartTest.kt"]
 fixtures_needed: []
 links:
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/Harvesters.md]]"
-  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/IceConfig.md]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/Harvesters.kt]]"
+  - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/IceConfig.kt]]"
 ---
 
 ## Purpose
