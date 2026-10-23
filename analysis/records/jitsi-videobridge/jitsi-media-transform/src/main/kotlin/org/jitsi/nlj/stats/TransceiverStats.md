@@ -30,7 +30,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
 ---
-
 ## Purpose
 
 Two data classes that bundle the per-transceiver statistics snapshots into one object: `TransceiverStats` for the whole transceiver, `RtpReceiverStats` for the receive side. Each field knows its JSON key, so the bundle serializes directly into the endpoint stats output (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/TransceiverStats.kt:27-54).

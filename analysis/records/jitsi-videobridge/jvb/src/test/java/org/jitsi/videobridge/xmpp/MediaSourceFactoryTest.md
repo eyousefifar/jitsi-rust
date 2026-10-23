@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/MediaSourceFactoryTest.kt]]"
 ---
-
 ## Purpose
 
 The main `MediaSourceFactory` suite: builds `MediaSourceDesc` trees from `SourcePacketExtension`s and FID/simulcast groups, and pins SSRC/layer accounting.

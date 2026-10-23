@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/XmppPacketsFileHandler.java]]"
   - "[[jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/ExcludeXmppPackets.java]]"
 ---
-
 ## Purpose
 
 A `java.util.logging` filter. It accepts only log records from the `PacketDebugger` logger (jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/IncludeXmppPackets.java:29-32). It restricts the XMPP packet log file to stanza dumps.

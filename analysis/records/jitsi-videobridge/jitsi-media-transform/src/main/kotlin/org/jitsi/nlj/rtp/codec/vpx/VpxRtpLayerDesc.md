@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Parser.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/BitrateCalculator.kt]]"
 ---
-
 ## Purpose
 
 `RtpLayerDesc` for VP8/VP9 scalability: a layer with explicit dependency edges. Hard `dependencyLayers` are always priced in; `softDependencyLayers` model K-SVC spatial dependencies and can be switched off per stream. Its bitrate is the de-duplicated sum over itself and all reachable dependencies.

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TimeExpiringCache.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `TimeExpiringCache<K,V>(timeout 1 s, max 20, FakeClock)`: lazy expiry on insert, out-of-order insertion pruning, and the max-size eviction rule.

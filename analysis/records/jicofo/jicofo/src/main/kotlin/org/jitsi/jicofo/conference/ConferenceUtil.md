@@ -22,8 +22,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ConferenceUtilTest.kt]]"
 ---
-
 ## Purpose
 
 Free functions shared by the conference invite path: Jingle content to Colibri2 `Media` conversion, transport extraction with forced `rtcp-mux`, visitor-node selection, and tenant-aware visitor MUC JID derivation (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceUtil.kt:33-97).

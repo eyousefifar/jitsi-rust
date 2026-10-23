@@ -37,7 +37,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RefIq.java]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua]]"
 ---
-
 ## Purpose
 
 `CallControlMucActivator` is jigasi's brewery-mode call control. Every jigasi XMPP account with a `BREWERY` room property joins that MUC, advertises the jigasi disco feature, and publishes stats presence so the focus can find and load-balance instances. It registers Rayo `dial`/`hangup` IQ handlers on each connection and runs the dial-to-session flow, including the MUC-join wait and the response URI rewrite (CallControlMucActivator.java:46-55). Deep walkthrough: [CallControlMucActivator-notes.md](CallControlMucActivator-notes.md).

@@ -36,7 +36,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.kt]]"
 ---
-
 ## Purpose
 
 Helper layer between the manager/session and the wire: response parsing (`parseTransport`, `parseSources`), endpoint and source serialization (`toEndpoint`, `toColibriMediaSources`), and the async IQ send helper `sendIqAndHandleResponseAsync`. Cited as a collaborator by [[jicofo:.../Colibri2Session.kt]].

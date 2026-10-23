@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Tail.kt]]"
 ---
-
 ## Purpose
 
 `Tee` mirrors one process's stdout to any number of independent readers created after the mirror started. `TeeLogic` holds the read loop; `Tee` wraps it with a pump task (jibri:src/main/kotlin/org/jitsi/jibri/util/Tee.kt:33-42).

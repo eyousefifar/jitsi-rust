@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TrendlineEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BweDefines.kt]]"
 ---
-
 ## Purpose
 
 Unit tests of `TrendlineEstimator`, the delay-gradient detector at the core of the delay-based BWE. Port of WebRTC `trendline_estimator_unittest.cc` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TrendlineEstimatorTest.kt:25-30). Four scenarios pin the three `BandwidthUsage` states plus small-packet handling.

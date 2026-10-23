@@ -26,7 +26,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
-
 ## Purpose
 
 `GatewayListener` is the observer interface for gateway lifecycle: session added, removed, failed to establish, and gateway ready. All four methods have empty defaults, so consumers implement only what they need.

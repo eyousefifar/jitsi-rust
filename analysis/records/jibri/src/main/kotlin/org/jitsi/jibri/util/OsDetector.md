@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
 ---
-
 ## Purpose
 
 Maps the JVM `os.name` property to one of three values: `MAC`, `LINUX`, or `UNSUPPORTED`. It is the switch that picks the per-OS ffmpeg command.

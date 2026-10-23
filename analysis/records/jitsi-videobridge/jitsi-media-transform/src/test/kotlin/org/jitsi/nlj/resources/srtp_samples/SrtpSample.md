@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpTransformer.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SrtpTransformerFactory.kt]]"
 ---
-
 ## Purpose
 
 Self-contained SRTP/SRTCP golden-vector set: one keying material, one profile, and exact before/after bytes for all four directions (decrypt RTP/RTCP, encrypt RTP/RTCP). The doc comment states this intent (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/srtp_samples/SrtpSample.kt:26-34).

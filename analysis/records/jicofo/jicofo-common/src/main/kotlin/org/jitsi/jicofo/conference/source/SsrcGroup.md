@@ -25,7 +25,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SourceGroupPacketExtension.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt]]"
 ---
-
 ## Purpose
 
 `SsrcGroup` is the focus-side description of one SSRC grouping, the equivalent of an `a=ssrc-group` SDP line (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt:26-31). Clients signal it in Jingle; the focus forwards it to the bridge, where it becomes the simulcast and RTX group structure of `MediaSources`.

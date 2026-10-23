@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_filter_access.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_trace.lua]]"
 ---
-
 ## Purpose
 
 Site config for Prosody "brewery" mode: the small XMPP server that only the JVB brewery clients log into. It declares one auth VirtualHost and one internal MUC component (`muc.jvb.meet.jitsi`) where JVB instances publish presence (docker-jitsi-meet:prosody/rootfs/defaults/conf.d/brewery.cfg.lua:1-37).

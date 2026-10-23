@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/load_management/JvbLoadManager.kt]]"
   - "[[jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/LastNReducerTest.kt]]"
 ---
-
 ## Purpose
 
 State machine for load updates: when an overloaded update triggers "reduce load", impact-time debouncing, and recovery-threshold hysteresis.

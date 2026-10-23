@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt]]"
 ---
-
 ## Purpose
 
 Tests `ConferenceConfig.getSourceSignalingDelayMs`, the per-conference-size source-signaling delay ladder configured through `jicofo.conference.source-signaling-delays`.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_persistent_lobby.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
 ---
-
 ## Purpose
 
 Turns a `maybe-destroy-room` request into an actual MUC room destruction, in a way other lifecycle modules can suppress first. It is the execution end of the room-destroy negotiation that `mod_persistent_lobby` starts (jitsi-meet:resources/prosody-plugins/mod_room_destroy.lua:1-2).

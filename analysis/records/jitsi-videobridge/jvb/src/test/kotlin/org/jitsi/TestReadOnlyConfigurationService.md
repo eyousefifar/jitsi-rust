@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/ConfigTest.kt]]"
 ---
-
 ## Purpose
 
 Minimal in-memory `ConfigurationService` used by `withNewConfig` in bridge tests. Holds a `Properties` object and never reloads.

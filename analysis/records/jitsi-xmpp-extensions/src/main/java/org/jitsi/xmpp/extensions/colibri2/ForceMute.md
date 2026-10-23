@@ -25,7 +25,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The `<force-mute>` element (namespace `jitsi:colibri2`). It tells the bridge not to accept audio and/or video from one endpoint, via the boolean `audio` and `video` attributes (jitsi-xmpp-extensions:.../ForceMute.java:23-25, 47-57).

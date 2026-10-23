@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LinkCapacityEstimator.kt]]"
 ---
-
 ## Purpose
 
 Unit tests of `AimdRateControl`. Port of WebRTC `aimd_rate_control_unittest.cc` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControlTest.kt:32-36). It pins the increase rate, back-off fraction, and bandwidth-period bounds of the AIMD controller.

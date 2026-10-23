@@ -25,8 +25,8 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/XmppConnection.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.jingle.js]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.rayo.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/StropheErrorHandler.spec.ts]]"
 ---
-
 ## Purpose
 
 One function, `handleStropheError(errResponse, context)`: the centralized XMPP error-stanza decoder for logging and analytics. It normalizes error elements, string errors, timeouts, and unknown shapes into one `{code, reason, msg, raw, ...context}` object (lib-jitsi-meet:modules/xmpp/StropheErrorHandler.ts:1-4, 20-70).

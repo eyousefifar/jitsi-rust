@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/TransceiverStats.kt]]"
 ---
-
 ## Purpose
 
 The abstract facade of the legacy (pre-GoogCC2) bandwidth estimation family. It fixes the input contract (packet arrival, packet loss, feedback batch completion, RTT), the query surface (current estimate, statistics, reset), and the listener machinery that publishes estimate changes. All estimation math lives in subclasses and their helpers; this class only defines the protocol and the reporting.

@@ -26,7 +26,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/FileSharing.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
 ---
-
 ## Purpose
 
 Component service for shared conference files. Clients send `file-sharing` message commands of type `add` or `remove`. The component stores the file list on the room and broadcasts add, remove, and full-list updates as `json-message` payloads (jitsi-meet:resources/prosody-plugins/mod_filesharing_component.lua:1-31, 34-157).

@@ -20,8 +20,8 @@ fixtures_needed: []
 links:
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/MediaSessionEvents.spec.ts]]"
 ---
-
 ## Purpose
 
 Two-value event enum emitted by a media session: `REMOTE_SOURCE_CONSTRAINTS_CHANGED` and `VIDEO_CODEC_CHANGED` (lib-jitsi-meet:modules/xmpp/MediaSessionEvents.ts:1-12).

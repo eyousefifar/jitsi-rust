@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BitrateController.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/AdaptiveSourceProjection.java]]"
 ---
-
 ## Purpose
 
 `BitrateController` is the per-receiving-endpoint coordinator for bandwidth control. It keeps the shim API that used to hold all the logic: it owns a `BandwidthAllocator` (the decision) and a `PacketHandler` (the application), plus the `AllocationSettingsWrapper` and the trust-BWE gate. It also computes the status snapshot used for probing.

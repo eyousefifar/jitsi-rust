@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/test/kotlin/org/jitsi/jibri/helpers/SeleniumMockHelper.kt]]"
   - "[[jibri:src/test/kotlin/org/jitsi/jibri/helpers/Helpers.kt]]"
 ---
-
 ## Purpose
 
 Lifecycle test for `FileRecordingJibriService` on an in-memory filesystem. It pins the start chain (directory, join, capturer, status), the stop chain (finalize, cleanup), tiled recordings, and sessionId sanitization.

@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/health/JibriHealth.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/health/HealthStatusPacketExt.java]]"
 ---
-
 ## Purpose
 
 Two-value health model: `HEALTHY` or `UNHEALTHY`, used at every level of jibri (sub-components and the whole instance) (jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentHealthStatus.kt:20-26).

@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/JibriServiceFinalizeCommandRunner.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt]]"
 ---
-
 ## Purpose
 
 Test double for a `ProcessWrapper` running the upload/finalize script: controllable exit code and an instantly-closing stdout pipe. Used by the finalize-path tests of `FileRecordingJibriServiceTest`.

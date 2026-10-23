@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_trace.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_test_observer_http.lua]]"
 ---
-
 ## Purpose
 
 A minimal OpenTelemetry tracing library adapted to Prosody. It provides Span, Processor, Exporter, and Tracer objects that emit one OTLP/HTTP JSON `ExportTraceServiceRequest` per span (jitsi-meet:resources/prosody-plugins/otel.lib.lua:1-10).

@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/AbsSendTime.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimator.kt]]"
 ---
-
 ## Purpose
 
 Codec for the `abs-send-time` RTP header extension (webrtc.org experiment spec): a 3-byte field holding seconds (6 bits) plus 1/64-second fraction (18 bits). Static setters and getters only; no instances.

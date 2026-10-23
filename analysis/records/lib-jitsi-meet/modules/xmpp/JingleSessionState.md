@@ -22,7 +22,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionState.spec.ts]]"
 ---
-
 ## Purpose
 
 Three-value enum for the XEP-0166 session state: `PENDING`, `ACTIVE`, `ENDED` (lib-jitsi-meet:modules/xmpp/JingleSessionState.ts:1-20).

@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Resolution.kt]]"
 ---
-
 ## Purpose
 
 Unit test for `Xrandr` (jibri:src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt). It pins query parsing, the mode-change command line, the already-set no-op, and the verify-after-change failure with its Modeline remediation message.
@@ -55,6 +54,7 @@ none applies. Test-only file; no data path.
 ## Tests and fixtures
 
 `tests_to_port` is empty because this file is the test; decision: port means porting this file. Rust test target: `crates/recorder::capture::xrandr` unit tests. No fixtures: the xrandr output template is rebuilt in code.
+
 ## Open questions
 
 none.

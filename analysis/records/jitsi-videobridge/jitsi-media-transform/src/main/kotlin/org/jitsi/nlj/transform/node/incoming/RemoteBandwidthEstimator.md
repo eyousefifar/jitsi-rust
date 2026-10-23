@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/AbsSendTimeHeaderExtension.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacket.kt]]"
 ---
-
 ## Purpose
 
 Receive-side bandwidth estimation for legacy senders. When the remote endpoint signals REMB support but not transport-cc, this node reads the abs-send-time header extension of every received RTP packet, feeds a delay-based Google-CC estimator, and produces REMB packets telling the sender the estimated bandwidth (docs/02-media-plane.md#5 items 1-4).

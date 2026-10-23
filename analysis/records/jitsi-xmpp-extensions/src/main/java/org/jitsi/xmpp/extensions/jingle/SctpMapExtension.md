@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
 ---
-
 ## Purpose
 
 The `sctpmap` element of the jingle SCTP datachannel transport (XEP-0343, draft): the SCTP port, protocol, and stream count for the data content of a jingle session (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtension.java:21-40).

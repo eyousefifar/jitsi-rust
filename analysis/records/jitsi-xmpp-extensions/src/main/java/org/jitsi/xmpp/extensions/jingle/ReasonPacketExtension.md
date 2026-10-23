@@ -24,7 +24,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `reason` child of the `jingle` IQ (XEP-0166). It says what prompted the IQ's action, with an optional human-readable text and an optional foreign-namespace child (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/ReasonPacketExtension.java:22-42).

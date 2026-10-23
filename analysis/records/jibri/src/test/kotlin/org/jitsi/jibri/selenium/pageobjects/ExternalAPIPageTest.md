@@ -20,7 +20,6 @@ fixtures_needed: ["recorder/recorder-page/"]
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt]]"
 ---
-
 ## Purpose
 
 Pins `ExternalAPIPage` against a mocked WebDriver: the visit/join result, room and tenant extraction from the call URL, apiError short-circuiting, and the participant-count scripts.

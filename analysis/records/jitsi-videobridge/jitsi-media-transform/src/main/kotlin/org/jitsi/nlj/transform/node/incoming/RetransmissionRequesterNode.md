@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RetransmissionRequester.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/DuplicateTermination.kt]]"
 ---
-
 ## Purpose
 
 Pipeline adapter that feeds every received video RTP packet's (SSRC, sequence number) into the NACK-generating `RetransmissionRequester`. All logic — gap detection, request rate limits, scheduled NACK sending — lives in `RetransmissionRequester.kt`; this node only forwards observations and lifecycle.

@@ -20,7 +20,6 @@ fixtures_needed: ["config/health.yaml"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/health/JvbHealthChecker.kt]]"
 ---
-
 ## Purpose
 
 Config holder for the health checker: interval, timeout, max-check-duration, sticky-failures, require-stun, require-valid-address (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/health/config/HealthConfig.kt:24-51). Pure `metaconfig` delegation, one singleton.

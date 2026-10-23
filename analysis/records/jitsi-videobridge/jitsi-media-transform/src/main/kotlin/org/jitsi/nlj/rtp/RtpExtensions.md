@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoParser.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/HeaderExtStripper.kt]]"
 ---
-
 ## Purpose
 
 Defines the RTP header-extension vocabulary of the bridge: the `RtpExtension` pair (signalled id plus type) and the `RtpExtensionType` enum of the 13 extension URIs the bridge recognizes. `createFromUri` maps a signalled URI to a type or returns null.

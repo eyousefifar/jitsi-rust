@@ -29,7 +29,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameMap.java]]"
 ---
-
 ## Purpose
 
 Rollover arithmetic for VP8/VP9 picture identifiers: shortest-path delta and delta application for 15-bit extended picture IDs and 8-bit TL0PICIDX (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vpx/VpxUtils.kt:19-89).

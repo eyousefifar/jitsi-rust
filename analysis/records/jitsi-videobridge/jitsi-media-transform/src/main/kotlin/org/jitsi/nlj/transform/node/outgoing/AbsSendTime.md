@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/AbsSendTimeHeaderExtension.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
 ---
-
 ## Purpose
 
 Stamps the `abs-send-time` RTP header extension on every outgoing RTP packet. This is the legacy send-time signal that receivers use for delay-based bandwidth estimation when transport-cc is not negotiated. When the receiver supports transport-cc, the node does nothing.

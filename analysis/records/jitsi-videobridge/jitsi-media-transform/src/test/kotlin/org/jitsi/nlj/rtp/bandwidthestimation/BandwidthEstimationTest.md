@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/GoogleCcEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/BandwidthEstimator.kt]]"
 ---
-
 ## Purpose
 
 Closed-loop simulation test for `GoogleCcEstimator` through the `BandwidthEstimator` interface: a fixed-rate sender pushes packets through a rate-limited bottleneck plus 200 ms delay, and the estimator must converge on the bottleneck rate.

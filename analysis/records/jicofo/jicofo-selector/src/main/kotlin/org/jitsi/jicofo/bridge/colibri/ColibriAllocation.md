@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/IceUdpTransportPacketExtension.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
 ---
-
 ## Purpose
 
 The value type returned by a successful Colibri2 allocation: what the focus learned about one endpoint's resources on one bridge (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriAllocation.kt:21-35). It is the output half of `ColibriSessionManager.allocate` (ColibriSessionManager.kt:49-50).

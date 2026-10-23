@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
 ---
-
 ## Purpose
 
 Defines one shared session-scoped error value: `ErrorSettingPresenceFields` (jibri:.../service/Errors.kt:26).

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/InstantUtils.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt]]"
 ---
-
 ## Purpose
 
 Three monotonic timestamps that record the last RTP/RTCP packet received, the last sent, and the last ICE consent refresh. Derived getters fold them into "last RTP activity", "last incoming activity", and "last activity" (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.kt:25-64). This is the input to endpoint expiry.

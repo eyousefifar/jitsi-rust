@@ -23,7 +23,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/strophe.ping.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts]]"
 ---
-
 ## Purpose
 
 `LastRequestTracker` wraps `Strophe.Connection.rawInput` to record the time of the last stanza received while connected and the last raw message containing `failure` (lib-jitsi-meet:modules/xmpp/StropheLastSuccess.ts:1-4).

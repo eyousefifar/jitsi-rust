@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/CryptexConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpHandler.kt]]"
 ---
-
 ## Purpose
 
 Config gates for Cryptex (E2EE key encapsulation over the media transport): `videobridge.cryptex.endpoint` and `videobridge.cryptex.relay` (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/CryptexConfig.kt:23-28).

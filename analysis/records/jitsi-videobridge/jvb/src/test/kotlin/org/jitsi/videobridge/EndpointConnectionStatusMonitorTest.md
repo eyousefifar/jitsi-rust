@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/EndpointConnectionStatusMonitor.kt]]"
 ---
-
 ## Purpose
 
 Pins `EndpointConnectionStatusMonitor`: activity-driven status transitions and the `EndpointConnectionStatusMessage` broadcasts, including visitor-endpoint suppression.

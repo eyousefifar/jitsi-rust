@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/Metrics.kt]]"
 ---
-
 ## Purpose
 
 A 501-bucket histogram of bridge traffic by conference size. Each periodic update adds the conference's packet rate and bitrate into the bucket indexed by participant count, plus grand totals (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/ConferencePacketStats.kt:24-53). It answers "how much traffic do conferences of size N carry", the input for capacity planning.

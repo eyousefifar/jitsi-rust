@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
 ---
-
 ## Purpose
 
 PLI (Picture Loss Indication, RFC 4585 section 6.3.1) packet: PT 206, FMT 1, no FCI, 12 bytes total. It is the bridge's preferred keyframe-request wire format (docs/02-media-plane.md:141: "KeyframeRequester sends a PLI (FIR is the fallback)").

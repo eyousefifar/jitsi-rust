@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/IncomingStatisticsTracker.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats/JitterStatsTest.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `IncomingSsrcStats`: extended-highest-sequence math, loss counts, and the change-gated snapshot.

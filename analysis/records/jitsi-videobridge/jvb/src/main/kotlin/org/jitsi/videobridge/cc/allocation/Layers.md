@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BandwidthAllocation.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt]]"
 ---
-
 ## Purpose
 
 `LayerSnapshot` freezes one `RtpLayerDesc` with the bitrate the allocator will use for it, plus the raw measured bitrate and the sender-signaled VLA target bitrate. `Layers` is the immutable ordered list of snapshots an allocation considers, with the indices of the "preferred" and "oversend" layers.

@@ -30,8 +30,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoom.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/BaseJibriRateLimitTest.kt]]"
 ---
-
 ## Purpose
 
 Base class shared by [jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.kt] (one session at a time) and [jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriSipGateway.kt] (many SIP sessions). It accepts or rejects conference `<jibri>` IQs, enforces the per-conference start rate limit, and dispatches START/STOP to [jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java] (docs/03-control-plane.md#2.1 row "Jibri", R-fc-009).

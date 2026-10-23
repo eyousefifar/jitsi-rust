@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/RtcpFbNackPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.kt]]"
 ---
-
 ## Purpose
 
 Generates NACKs on the receive side. One `StreamPacketRequester` per incoming SSRC tracks the highest sequence number, detects gaps, and sends RTCP NACKs for missing packets, retrying on a fixed interval until the packet arrives or a request cap is hit (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RetransmissionRequester.kt:39-57).

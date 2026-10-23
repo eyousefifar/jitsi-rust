@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt]]"
 ---
-
 ## Purpose
 
 A two-method observer interface for RTCP events: packet received (with receive time) and packet sent. Both methods have default no-op bodies so implementors override only what they need (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpListener.java:30-33).

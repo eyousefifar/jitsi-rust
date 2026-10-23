@@ -25,7 +25,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/RemotePublisherTranscriptionHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionResultPublisher` is the interface for sending a live `TranscriptionResult` or `TranslationResult` to a conference room. It is the live-message twin of `TranscriptPublisher`, which handles the final transcript file.

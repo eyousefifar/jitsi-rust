@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.java]]"
 ---
-
 ## Purpose
 
 `JigasiMetricsContainer` is the one Prometheus registry for the whole jigasi process. It is a 30-line singleton over the upstream `jitsi-metrics` `MetricsContainer` library class (jigasi:src/main/java/org/jitsi/jigasi/metrics/JigasiMetricsContainer.java:23-31).

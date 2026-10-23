@@ -23,7 +23,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 MUC-side gate that enforces the JWT room claim at join and room-create time. For every join or create it calls `token_util:verify_room()`; admins, allow-listed domains/JIDs, s2s senders, and anonymous users pass through. It also records the verified room on the session and answers `jitsi-verify-session-rooms`, and can block room-config IQs from unauthenticated users (jitsi-meet:resources/prosody-plugins/mod_token_verification.lua:1-12).

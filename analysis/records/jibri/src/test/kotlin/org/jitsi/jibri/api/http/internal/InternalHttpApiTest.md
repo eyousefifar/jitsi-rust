@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApi.kt]]"
 ---
-
 ## Purpose
 
 HTTP-level tests of the internal API: each of the three POST endpoints returns 200 and invokes exactly its own handler.

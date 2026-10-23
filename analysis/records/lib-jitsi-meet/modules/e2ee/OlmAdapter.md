@@ -25,8 +25,8 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/E2EEErrors.ts]]"
   - "[[lib-jitsi-meet:modules/e2ee/SAS.ts]]"
+  - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.spec.js]]"
 ---
-
 ## Purpose
 
 `OlmAdapter` builds one libolm-encrypted channel between every pair of participants and runs the media-key exchange and SAS verification over it. It implements a JSON request-response protocol with nine message types, carried in MUC private messages (lib-jitsi-meet:modules/e2ee/OlmAdapter.js:47-66). Deep material and full wire shapes live in [OlmAdapter-notes.md](OlmAdapter-notes.md).

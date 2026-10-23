@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt]]"
 ---
-
 ## Purpose
 
 The `logout` IQ. A client sends it to the focus to destroy its authentication session; the result may carry a `logout-url` the user must visit to finish external logout (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.java:24-29). Namespace is the `conference` namespace (LogoutIq.java:41).

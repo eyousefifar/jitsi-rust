@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/MucPublisher.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java]]"
 ---
-
 ## Purpose
 
 Periodically publishes bridge statistics into the brewery MUC as presence. On a fixed interval it builds a `ColibriStatsExtension` from the statistics shim — filtered by the configured whitelist when enabled — and sets it on the XMPP connection's presence (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/MucPublisher.kt:50-59). This is how the focus's `BridgeSelector` sees bridge load.

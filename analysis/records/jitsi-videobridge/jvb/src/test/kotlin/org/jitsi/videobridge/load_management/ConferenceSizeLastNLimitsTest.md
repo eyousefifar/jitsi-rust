@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/load_management/ConferenceSizeLastNLimits.kt]]"
 ---
-
 ## Purpose
 
 Pins the conference-size to Last-N limit lookup table semantics (threshold with lower-bound match, out-of-order config tolerated).

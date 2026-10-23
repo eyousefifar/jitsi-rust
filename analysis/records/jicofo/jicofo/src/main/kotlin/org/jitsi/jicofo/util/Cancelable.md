@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
 ---
-
 ## Purpose
 
 One-method interface `fun cancel()` (Cancelable.kt:20-22). It lets the conference cancel a pending invite without knowing the runnable type.

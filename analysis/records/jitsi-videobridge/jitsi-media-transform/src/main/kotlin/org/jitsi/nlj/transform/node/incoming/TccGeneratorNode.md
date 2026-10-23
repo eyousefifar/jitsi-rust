@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/TccHeaderExtension.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/LastChunk.kt]]"
 ---
-
 ## Purpose
 
 Generates transport-cc feedback (RFC 8888 predecessor, `RTCP TransportFeedback` FCI) for every RTP packet this endpoint receives that carries the transport-cc sequence number header extension. It records arrival times in a sequence-keyed window and emits `RtcpFbTccPacket`s to the sender roughly every 100 ms. It also derives receive-side loss from sequence gaps and notifies `LossListener`s. This is the receive-side half of R-mx-003; the sender-side consumer is [[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ClassicTransportCcEngine.kt]].

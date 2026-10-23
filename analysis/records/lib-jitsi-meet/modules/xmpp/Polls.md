@@ -23,7 +23,6 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
 ---
-
 ## Purpose
 
 Client half of the polls feature. It sends poll create/answer commands as `json-message` MUC private messages to a dedicated polls XMPP component and re-emits received poll payloads on the room emitter (lib-jitsi-meet:modules/xmpp/Polls.ts:10-24, 50-107).

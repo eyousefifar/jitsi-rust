@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/BitReader.kt]]"
 ---
-
 ## Purpose
 
 Writes single bits and unaligned bit fields into one `ByteArray` with an incrementing bit cursor. It is the encode side that mirrors `BitReader`: the AV1 dependency-descriptor writer builds every outgoing descriptor with it.

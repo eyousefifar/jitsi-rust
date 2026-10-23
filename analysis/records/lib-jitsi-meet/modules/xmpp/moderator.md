@@ -32,8 +32,8 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_reservations.lua]]"
 
+  - "[[lib-jitsi-meet:modules/xmpp/moderator.spec.js]]"
 ---
-
 ## Purpose
 
 `Moderator` is the client half of the focus-allocation round trip. It builds the conference request, sends it as a `conference` IQ set to the focus JID (or as an HTTP POST to `conferenceRequestUrl`), parses the reply into `ready`/`focusJid`/`sessionId`/properties, and retries with exponential backoff until jicofo admits the room. It also owns the session-id lifecycle (`authenticate`, `logout`) (lib-jitsi-meet:modules/xmpp/moderator.js:57-92, 301-379).

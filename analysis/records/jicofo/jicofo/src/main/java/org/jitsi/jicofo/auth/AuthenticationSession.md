@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt]]"
 ---
-
 ## Purpose
 
 One authenticated user session: immutable `machineUID`/`sessionId`/`userIdentity`, mutable activity timestamp and bound JID, optional room binding (jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationSession.java:30-85). It is the value stored in the authority's session map.

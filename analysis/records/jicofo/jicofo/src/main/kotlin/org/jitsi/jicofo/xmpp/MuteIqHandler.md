@@ -24,9 +24,9 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/MuteResult.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIq.java]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandlerTest.kt]]"
 
 ---
-
 ## Purpose
 
 Three handlers (`AudioMuteIqHandler`, `VideoMuteIqHandler`, `DesktopMuteIqHandler`) serve the three mute namespaces on the client connection. They resolve the conference, run the policy check in `handleMuteRequest`, and on success notify the muted participant with a mute IQ from the actor (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.kt:36-103, 107-168).

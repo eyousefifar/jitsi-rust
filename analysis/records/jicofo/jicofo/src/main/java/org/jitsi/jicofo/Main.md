@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/TaskPools.kt]]"
 ---
-
 ## Purpose
 
 The focus process entry point: config bootstrap, service construction, POSIX signal handling, and the ordered shutdown sequence (jicofo:jicofo/src/main/java/org/jitsi/jicofo/Main.java:38-121).

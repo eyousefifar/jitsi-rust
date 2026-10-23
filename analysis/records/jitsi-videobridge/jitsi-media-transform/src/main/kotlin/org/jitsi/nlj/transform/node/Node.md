@@ -41,7 +41,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Util.kt]]"
 ---
-
 ## Purpose
 
 The whole pipeline engine. `Node` links stages into a chain and forwards packets with `next()`; `StatsKeepingNode` wraps every stage with counters and timing; the leaf classes (`TransformerNode`, `NeverDiscardNode`, `ModifierNode`, `FilterNode`, `ObserverNode`, `ConsumerNode`, `MultipleOutputTransformerNode`, `DemuxerNode`, `ExclusivePathDemuxer`) fix each stage's forwarding contract. Every other file in `transform/node/` is a subclass of something in this file.

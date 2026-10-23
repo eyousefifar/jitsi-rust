@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayedEndpoint.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 An immutable value type describing one audio source: `ssrc`, optional `owner` (endpoint id), optional `sourceName`, and a `synthetic` flag for bridge-generated audio such as translated tracks (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/AudioSourceDesc.kt:22-28). It is the audio counterpart of the video-only `MediaSourceDesc`; the upstream TODO at line 20 wants a common base class.

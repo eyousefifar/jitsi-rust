@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeController.kt]]"
 ---
-
 ## Purpose
 
 Application-limited-region (ALR) detector: from bytes sent and elapsed time it tracks a send budget against 80% of the estimated bandwidth, and reports when the sender is application-limited (not able to fill the link). The signal gates probing and rate adaptation inside GoogCC2. Port of WebRTC `alr_detector.{h,cc}` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AlrDetector.kt:18-25).

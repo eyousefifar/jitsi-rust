@@ -27,7 +27,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 Base class of both Colibri2 IQs, `conference-modify` (request) and `conference-modified` (result). It fixes the namespace `jitsi:colibri2` and carries the ordered list of conference entities (`<endpoint>`, `<relay>`) as child extensions. This is the wire frame of docs/04-protocol-reference.md#4.

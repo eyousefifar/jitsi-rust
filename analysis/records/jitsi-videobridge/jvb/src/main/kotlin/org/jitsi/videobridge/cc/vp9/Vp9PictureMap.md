@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vpx/VpxUtils.kt]]"
 ---
-
 ## Purpose
 
 A bounded history of the last 500 pictures of one incoming VP9 SSRC, indexed by extended picture ID. It inserts packets, detects stream jumps that require a reset, and answers neighbor queries ("previous/next frame", "previous/next accepted frame", "next base-TL0 frame") that the projection context needs to compute sequence gaps (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9PictureMap.kt:28-43, 121-139).

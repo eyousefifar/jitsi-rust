@@ -76,7 +76,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ReinviteMethod.kt]]"
 
 ---
-
 ## Purpose
 
 The conference core of jicofo (docs/03-control-plane.md#2.1 row "Core"). One instance per MUC room. It owns the participant map, the Jingle invite pipeline, the Colibri2 session manager, conference presence properties, the owner role manager, mute/AV-moderation enforcement, visitors redirection, transcription/translation wiring, and all conference timeouts. Deeper state-machine detail lives in [JitsiMeetConferenceImpl-notes.md](JitsiMeetConferenceImpl-notes.md).

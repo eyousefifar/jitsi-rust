@@ -23,7 +23,6 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_filesharing_component.lua]]"
 ---
-
 ## Purpose
 
 Thin client helper for the file-sharing component. It sends `add`/`remove` notifications with file metadata as JSON text inside a `<file-sharing/>` message element, and re-emits component events (`add`, `remove`, `list`) as XMPP events on the room emitter (modules/xmpp/FileSharing.ts:63-168). Behavior reference; port target is the server component [mod_filesharing_component.lua (`reference/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.lua`, no record yet).

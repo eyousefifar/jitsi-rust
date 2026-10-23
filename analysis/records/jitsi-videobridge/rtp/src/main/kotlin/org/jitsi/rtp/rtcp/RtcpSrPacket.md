@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
 ---
-
 ## Purpose
 
 Parses and builds the RTCP sender report (PT 200, RFC 3550 section 6.4.1): 8-byte header block, a 20-byte sender-info block (NTP MSW/LSW, RTP timestamp, packet count, octet count), then `reportCount` report blocks. The bridge receives endpoint SRs, mutates sender-info counters on its own outbound SRs, and derives LSR/RTT from them (docs/02-media-plane.md:67, 120-122).

@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The `jitsi_participant_codecList` presence extension: the ordered video codec preference list one participant publishes in presence. Namespace `jabber:client`, comma-separated codec names in the element text (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecList.kt:20-30). It feeds the focus's per-participant codec selection.

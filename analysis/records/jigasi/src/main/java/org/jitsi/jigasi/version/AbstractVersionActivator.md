@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/version/VersionActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
 ---
-
 ## Purpose
 
 `AbstractVersionActivator` is the OSGi entry point for jigasi's `VersionService`. It asks the subclass for the current version and registers a `VersionServiceImpl` on the OSGi bus, including a version-string parser (AbstractVersionActivator.java:26-40).

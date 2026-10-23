@@ -30,7 +30,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RefIq.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/HangUp.java]]"
 ---
-
 ## Purpose
 
 `CallControl` is jigasi's Rayo call-control brain: it authorizes a `dial` IQ, extracts headers into the call context, starts the dial tracing span, and creates the outgoing session on the SIP or transcription gateway, answering with a `ref` URI (CallControl.java:34-40, 158-257).

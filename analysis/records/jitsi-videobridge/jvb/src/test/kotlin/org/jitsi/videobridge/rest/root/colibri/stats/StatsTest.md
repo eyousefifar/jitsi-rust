@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.kt]]"
 ---
-
 ## Purpose
 
 Checks `GET /colibri/stats` returns 200 with an `application/json` media type.

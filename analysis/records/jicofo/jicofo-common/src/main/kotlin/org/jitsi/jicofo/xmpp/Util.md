@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt]]"
   - "[[jicofo:jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java]]"
 ---
-
 ## Purpose
 
 Three XMPP helpers: client-proxy JID unwrapping, fire-and-forget stanza send, and a blocking request/response IQ send (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt:33-76).

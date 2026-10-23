@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/Packet.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/RtpParser.kt]]"
 ---
-
 ## Purpose
 
 Debug `NodePlugin` that detects unintended payload modification. It compares the payload-verification string snapshotted on `PacketInfo` with a freshly computed hash of the packet's bytes at every node boundary, and warns when a node changed the payload without declaring it.

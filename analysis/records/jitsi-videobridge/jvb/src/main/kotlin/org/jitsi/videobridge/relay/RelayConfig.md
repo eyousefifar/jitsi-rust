@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/Exporter.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetrics.kt]]"
 ---
-
 ## Purpose
 
 Config holder for the Octo/relay subsystem. Three values: whether relays are enabled, this bridge's region, and this bridge's relay id. Each value accepts legacy `videobridge.octo.*` names plus new `videobridge.relay.*` names (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayConfig.kt:23-40).

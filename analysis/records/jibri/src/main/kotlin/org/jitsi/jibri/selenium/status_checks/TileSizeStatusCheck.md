@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/CallPage.kt]]"
 ---
-
 ## Purpose
 
 One-shot verification that the client gave the recorded tiles the resolution the request asked for. It fires a callback on mismatch and increments a metric there. It never returns a `SeleniumEvent`: a recording of the wrong size is still better than no recording, so a mismatch must not stop the session (jibri:.../selenium/status_checks/TileSizeStatusCheck.kt:24-37).

@@ -21,8 +21,8 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/TaskPools.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/util/RateLimitedStatTest.kt]]"
 ---
-
 ## Purpose
 
 An int statistic whose change callback fires at most once per `changeInterval` (RateLimitedStat.kt:27-35). Used for the visitor-count notification per conference.

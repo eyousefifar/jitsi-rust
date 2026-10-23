@@ -39,7 +39,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/GlobalMetrics.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 Bootstrap and teardown of every jicofo service. One instance wires FocusManager, the XMPP services, bridge selection, breweries, health checking, the load redistributor, and the REST interface, and owns the shutdown order (JicofoServices.kt:55-183).

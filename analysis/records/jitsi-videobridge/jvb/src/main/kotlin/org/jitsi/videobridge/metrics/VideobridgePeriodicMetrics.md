@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Videobridge.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.kt]]"
 ---
-
 ## Purpose
 
 Holds the gauge metrics that a periodic task recomputes from live state: loss fractions, bitrates, packet rates, RTT, endpoint and conference classifications, and three conference-size histograms. `update()` is the whole file.

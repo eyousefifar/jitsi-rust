@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
 ---
-
 ## Purpose
 
 Constants for the StatsD wire names: event aspects and service tags (jibri:src/main/kotlin/org/jitsi/jibri/metrics/StatsDEvents.kt:19-38). These strings are what the StatsD backend sees, so they are parity-critical.

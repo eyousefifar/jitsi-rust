@@ -32,7 +32,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/Offer.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.kt]]"
 ---
-
 ## Purpose
 
 The invite pipeline: one task that takes a `Participant` from MUC member to media session. It builds the Jingle offer, allocates Colibri2 channels on a bridge, splices the bridge transport into the offer, and sends `session-initiate` (or `transport-replace` on re-invite) to the client. It runs on the shared IO pool and is cancelable between stages.

@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
 ---
-
 ## Purpose
 
 Hand-written Smack parser for [[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.java]]. It reads the `audio` and `video` attributes of the `startmuted` element (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.java:44-96).

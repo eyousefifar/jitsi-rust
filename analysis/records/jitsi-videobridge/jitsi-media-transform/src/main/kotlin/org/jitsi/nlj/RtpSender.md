@@ -30,7 +30,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/PacketStreamStatsNode.kt]]"
 ---
-
 ## Purpose
 
 Abstract API of the send half of a transceiver, in the webrtc `RTCRTPSender` sense: it handles outgoing RTP and its control (RTCP, probing, keyframe requests), not RTP only. Declares the control surface: probing, SRTP keys, bandwidth listeners, keyframe requests with a cost budget, stats, retained extensions, and an optional per-packet pre-processor.

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/RemotelyOpenedDataChannel.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannel.java]]"
 ---
-
 ## Purpose
 
 The DCEP ACK: a one-byte message (type 0x2) that completes the open/ack handshake. The bridge sends it to accept a remote open and waits for it to mark a locally opened channel ready.

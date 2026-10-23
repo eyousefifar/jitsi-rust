@@ -27,8 +27,10 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourceSignaling.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourcesToAddOrRemove.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMapTest.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ParticipantInviteRunnableTest.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceSignalingTest.kt]]"
 ---
-
 ## Purpose
 
 `ConferenceSourceMap` holds sources from multiple endpoints, keyed by endpoint ID (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.kt:27-43). It is the whole-conference (or per-subset) view that the focus diffs, filters, and serializes: the initial offer, the `JsonMessage` sources blob, and the per-endpoint Colibri2 updates all read from it. Reads are lock-free; mutations take one lock (ConferenceSourceMap.kt:31-57).

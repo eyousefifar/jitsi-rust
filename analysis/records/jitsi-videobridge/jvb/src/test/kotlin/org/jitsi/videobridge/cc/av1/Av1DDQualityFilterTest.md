@@ -20,7 +20,6 @@ fixtures_needed: ["rtp/av1/"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilter.kt]]"
 ---
-
 ## Purpose
 
 AV1 dependency-descriptor quality filter conformance: frame acceptance for non-scalable, temporal, spatial, K-SVC (with temporal shift), and single/multi-encoding simulcast streams.

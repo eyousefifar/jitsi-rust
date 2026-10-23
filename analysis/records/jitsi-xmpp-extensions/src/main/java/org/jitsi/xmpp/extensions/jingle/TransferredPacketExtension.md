@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/TransferPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `transferred` element of XEP-0251: an empty container that wraps the side-initiated transfer notification (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/TransferredPacketExtension.java:21-37).

@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.java]]"
 ---
-
 ## Purpose
 
 A read-time snapshot of every named packet queue on the bridge: queue statistics from `QueueStatistics` plus the drop/exception counters of each queue's error handler (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/QueueStats.kt:30-58). It is the debugging view that answers "which queue is dropping".

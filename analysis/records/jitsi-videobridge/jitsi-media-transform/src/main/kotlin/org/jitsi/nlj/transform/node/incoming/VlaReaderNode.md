@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/VlaExtension.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
 ---
-
 ## Purpose
 
 Reads the Video Layers Allocation (VLA) RTP header extension from received video packets and writes the signaled per-layer target bitrates, heights, and frame rates into the endpoint's `MediaSourceDesc` layer descriptions. The allocator later uses those properties.

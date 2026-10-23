@@ -25,8 +25,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetectorMetrics.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/JibriDetectorTest.kt]]"
 ---
-
 ## Purpose
 
 The brewery consumer for jibri instances (docs/03-control-plane.md#2.1 row "Jibri brewery", R-fc-006). It joins the jibri brewery MUC, tracks each instance's availability from `jibri-status` presence, and selects an idle, healthy, not-recently-failed instance for new [jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java]s.

@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacket.kt]]"
 ---
-
 ## Purpose
 
 Consumes REMB packets received from an endpoint and forwards the bitrate estimate to bandwidth listeners. When the endpoint supports transport-cc, REMB is unexpected and ignored with a once-per-endpoint warning (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RembHandler.kt:30-45).

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp8/DePacketizer.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp8/Vp8Packet.kt]]"
 ---
-
 ## Purpose
 
 Thin VP8 helpers over the `jitsi_modified` DePacketizer primitives: keyframe detection, keyframe height, spatial (simulcast) layer index from that height, and temporal layer index from the payload descriptor (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vp8/Vp8Utils.kt:23-93).

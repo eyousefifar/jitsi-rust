@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/filters/ConfigFilter.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt]]"
 ---
-
 ## Purpose
 
 A runtime, inheritable, class-level annotation carrying one `RestApis` value (EnabledByConfig.java:28-34). It marks a REST resource as toggleable by configuration.

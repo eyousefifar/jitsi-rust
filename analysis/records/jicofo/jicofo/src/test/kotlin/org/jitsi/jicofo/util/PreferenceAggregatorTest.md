@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/PreferenceAggregator.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec for `PreferenceAggregator`, the codec-preference intersection used when participants agree on a codec list. It pins when the callback fires and what the aggregated output is.

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 Exercises the `/debug` REST routes: per-bridge, per-endpoint, and per-relay debug feature toggles (e.g. payload verification, PCAP dump), including invalid-feature and state-read paths.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AudioSubscription.kt]]"
   - "[[jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/AudioSubscriptionManagerTest.kt]]"
 ---
-
 ## Purpose
 
 Unit suite for one `AudioSubscription`: `isSsrcWanted` semantics per mode and incremental `onConferenceSourceAdded`/`onConferenceSourceRemoved` behavior.

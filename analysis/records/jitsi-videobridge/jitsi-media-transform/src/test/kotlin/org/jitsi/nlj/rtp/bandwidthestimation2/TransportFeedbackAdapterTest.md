@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SentPacketInfo.kt]]"
 ---
-
 ## Purpose
 
 Unit tests of `TransportFeedbackAdapter`, the bridge between RTCP transport-cc/CCFB feedback and the BWE `PacketResult` stream. Loosely ported from WebRTC `transport_feedback_adapter_unittest.cc` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapterTest.kt:49-54).

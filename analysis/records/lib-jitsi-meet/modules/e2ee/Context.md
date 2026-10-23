@@ -21,8 +21,9 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/Worker.ts]]"
   - "[[lib-jitsi-meet:modules/e2ee/E2EEContext.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/crypto-utils.ts]]"
+  - "[[lib-jitsi-meet:modules/e2ee/Context.spec.ts]]"
+  - "[[lib-jitsi-meet:modules/red/red.ts]]"
 ---
-
 ## Purpose
 
 `Context` is the per-participant frame cipher. It encrypts and decrypts one encoded media frame with AES-GCM. It owns a 16-slot key ring, a per-SSRC send counter, and the ratchet retry logic (lib-jitsi-meet:modules/e2ee/Context.ts:64-82).

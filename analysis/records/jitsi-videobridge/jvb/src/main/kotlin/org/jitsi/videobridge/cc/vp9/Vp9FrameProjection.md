@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.kt]]"
 ---
-
 ## Purpose
 
 The per-frame rewrite table of the VP9 projection. One instance holds the projected SSRC, timestamp, sequence-number delta, picture ID, and TL0PICIDX for one accepted frame, plus the marker policy, and applies them to packets in place (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9FrameProjection.kt:25-31, 121-157).

@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/EndpointConnectionStatusMonitor.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayedEndpoint.kt]]"
 ---
-
 ## Purpose
 
 Per-conference liveness watcher. A scheduled task polls every non-visitor local endpoint's `lastIncomingActivity` and broadcasts `EndpointConnectionStatusMessage(active/inactive)` when an endpoint crosses the inactivity limit or reconnects (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/EndpointConnectionStatusMonitor.kt:69-71, 121-138).

@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.kt]]"
 ---
-
 ## Purpose
 
 Two thin `PacketParser` nodes for the receive pipeline. `CompoundRtcpParser` turns the raw buffer into a `CompoundRtcpPacket` and forces evaluation so parse errors surface in-pipeline. `SingleRtcpParser` parses one non-compound RTCP packet (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpParsers.kt:24-45).

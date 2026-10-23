@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/GoogleCcEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Bandwidth.kt]]"
 ---
-
 ## Purpose
 
 Eight jitsi-metaconfig properties for the classic loss-based send-side bandwidth estimator: default low-loss, high-loss, and bitrate thresholds, plus a parallel set of "experiment" thresholds that activate per instance with a configurable probability (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi_modified/impl/neomedia/rtp/sendsidebandwidthestimation/config/SendSideBandwidthEstimationConfig.kt:25-124).

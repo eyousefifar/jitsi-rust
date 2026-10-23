@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
 ---
-
 ## Purpose
 
 The single metrics registry of jibri: one `MetricsContainer` with namespace `jitsi_jibri` (jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetricsContainer.kt:21). Every jibri counter and gauge registers here, which prefixes all Prometheus metric names.

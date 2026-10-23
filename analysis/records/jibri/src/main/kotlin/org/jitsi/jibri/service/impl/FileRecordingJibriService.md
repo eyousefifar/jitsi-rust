@@ -31,7 +31,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/StateUtils.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/FileUtils.kt]]"
 ---
-
 ## Purpose
 
 `FileRecordingJibriService` joins a web call as the hidden recorder, captures its audio and video with ffmpeg, writes them to a file, writes a metadata file, and runs the finalize script (jibri:.../service/impl/FileRecordingJibriService.kt:103-107). It is the recorder crate's central orchestration point: capture + browser + sink + finalize.

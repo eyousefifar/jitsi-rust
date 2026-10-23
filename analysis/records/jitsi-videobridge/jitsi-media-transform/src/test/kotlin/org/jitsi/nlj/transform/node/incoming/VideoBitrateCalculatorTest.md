@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/BitrateCalculator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTrackerTest.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `VideoBitrateCalculator`: keyframe-budget cost per source across K-SVC, simulcast, and unparsed-codec sources, gated by config and warm-up.

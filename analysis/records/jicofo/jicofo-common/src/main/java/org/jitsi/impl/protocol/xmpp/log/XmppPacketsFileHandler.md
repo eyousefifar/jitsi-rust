@@ -20,8 +20,8 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/IncludeXmppPackets.java]]"
   - "[[jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/PacketDebugger.java]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/impl/protocol/xmpp/log/PacketDebuggerTest.kt]]"
 ---
-
 ## Purpose
 
 A `java.util.logging` `FileHandler` that writes XMPP stanza dumps to a dedicated file (jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/XmppPacketsFileHandler.java:24-27). Its formatter prints `timestamp: message`.

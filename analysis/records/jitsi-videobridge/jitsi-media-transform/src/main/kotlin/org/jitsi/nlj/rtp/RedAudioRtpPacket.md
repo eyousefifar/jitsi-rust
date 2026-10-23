@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/AudioRedHandler.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.kt]]"
 ---
-
 ## Purpose
 
 The type tag for an audio RTP packet whose payload is RED-encapsulated (RFC 2198-style block layout, `http://jitsi.org/opus-red`). It owns the one-shot decapsulation API and the shared parser/builder objects the RED handler uses to strip or rebuild encapsulation.

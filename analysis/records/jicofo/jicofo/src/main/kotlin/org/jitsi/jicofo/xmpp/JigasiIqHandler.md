@@ -26,8 +26,8 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/DialIq.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/jigasi/JigasiIqHandlerTest.kt]]"
 ---
-
 ## Purpose
 
 `JigasiIqHandler` serves Rayo `dial` IQs from participants: it validates and authorizes the request, picks a Jigasi instance, forwards the dial to that instance, and relays the outcome back to the requester with retry (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.kt:40-58).

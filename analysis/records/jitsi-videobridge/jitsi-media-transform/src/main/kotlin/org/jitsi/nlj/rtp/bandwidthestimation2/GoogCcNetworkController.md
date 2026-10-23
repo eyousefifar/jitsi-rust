@@ -38,7 +38,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/sendsidebandwidthestimation/SendSideBandwidthEstimation.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BandwidthAllocator.kt]]"
 ---
-
 ## Purpose
 
 The GoogCC2 brain: it owns all sub-estimators, consumes the controller messages, and emits target-rate, pacer, and probe updates. It is the WebRTC `goog_cc_network_control` shape with field trials defaulted (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt:44-50). A detailed per-callback walkthrough lives in `GoogCcNetworkController-notes.md` next to this record.

@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt]]"
 ---
-
 ## Purpose
 
 Two pjsua (SIP client) error values. `RemoteSipClientBusy` is the busy signal from the remote SIP side. `PjsuaExitedPrematurely` carries the exit code of a pjsua process that died.

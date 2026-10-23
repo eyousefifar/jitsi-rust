@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocation.kt]]"
 ---
-
 ## Purpose
 
 Per-source allocation conformance: which layer of one source is selected at a given bandwidth, with simulcast and SVC encodings.

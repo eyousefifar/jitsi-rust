@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/cmd/CmdLine.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
 ---
-
 ## Purpose
 
 A checked exception thrown when command-line parsing hits a required argument that was not supplied (ParseException.java:23-34). It carries only a message.

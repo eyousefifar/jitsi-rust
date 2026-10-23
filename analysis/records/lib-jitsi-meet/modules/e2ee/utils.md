@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[lib-jitsi-meet:modules/e2ee/Context.ts]]"
 ---
-
 ## Purpose
 
 `utils.ts` exports one function, `isArrayEqual`, a constant-time-independent byte array comparison (lib-jitsi-meet:modules/e2ee/utils.ts:4-15).

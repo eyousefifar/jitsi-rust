@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
 ---
-
 ## Purpose
 
 Grants MUC affiliation from JWT claims before a join completes. Occupants whose `context.user` claims say owner/moderator/teacher or `moderator: true` become `owner` (and thus role `moderator`); every other authenticated occupant becomes `member`. The write happens in `muc-occupant-pre-join`, so the first presence broadcast already carries the right role (jitsi-meet:resources/prosody-plugins/mod_token_affiliation.lua:1-15, 51-86).

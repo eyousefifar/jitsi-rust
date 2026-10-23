@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
 ---
-
 ## Purpose
 
 Placeholder type for an RTCP feedback packet whose (PT, FMT) pair is valid per the spec but not implemented. It keeps the raw buffer so the packet can still be counted, logged, and dropped cleanly instead of throwing (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.kt:81, 90; UnsupportedRtcpFbPacket.kt:19-27).

@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt]]"
   - "[[jibri:src/test/kotlin/org/jitsi/jibri/helpers/SeleniumMockHelper.kt]]"
 ---
-
 ## Purpose
 
 Lifecycle test for `SipGatewayJibriService`. It pins the start chain (join with unmute, pjsua start, SIP presence metadata) and stop behavior (always leave the call, always run `finalize_sip.sh`).

@@ -26,7 +26,6 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/BridgeChannel.ts]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
 ---
-
 ## Purpose
 
 `BridgeChannel` is the client side of the Colibri control channel to the videobridge. It carries JSON messages tagged with `colibriClass` (docs/04-protocol-reference.md#99). It runs in one of two modes over one transport: an `RTCDataChannel` created with subprotocol `http://jitsi.org/protocols/colibri`, or a WebSocket (lib-jitsi-meet:modules/RTC/BridgeChannel.ts:88-104).

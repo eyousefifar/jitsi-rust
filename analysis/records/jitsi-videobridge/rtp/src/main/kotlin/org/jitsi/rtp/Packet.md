@@ -30,7 +30,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpTransformer.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/debug/PayloadVerificationPlugin.kt]]"
 ---
-
 ## Purpose
 
 Base class of the whole packet hierarchy. A `Packet` is a (buffer, offset, length) view with three powers: zero-copy retype to a sibling type (`toOtherType`), deep clone into a fresh pooled buffer with headroom (`clone`/`cloneBuffer`), and a payload fingerprint for debug verification (`payloadVerification`). Every RTP, RTCP, and unparsed packet in the media path inherits from it.

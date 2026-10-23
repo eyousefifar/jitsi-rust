@@ -15,7 +15,7 @@ requirements: [R-pr-001, R-pr-003]
 touchpoints: ["capability@jitsi:colibri2", "endpoint@jitsi:colibri2"]
 rust_crates: [quick-xml, serde]
 perf_items: 0
-tests_to_port: []
+tests_to_port: ["src/test/java/org/jitsi/xmpp/extensions/colibri2/CapabilityTest.java"]
 fixtures_needed: ["colibri2/"]
 links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java]]"
@@ -24,7 +24,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The `<capability name='...'/>` element: one advertised endpoint feature inside an `<endpoint>`. Its string constants are the Colibri2 feature negotiation vocabulary (docs/04-protocol-reference.md#4, `<capability>` row).

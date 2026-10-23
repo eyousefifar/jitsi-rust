@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BandwidthProbingConfig.kt]]"
 ---
-
 ## Purpose
 
 The per-endpoint padding loop. Every `videobridge.cc.padding-period` tick (default 15 ms) it compares what the allocator wants (`currentIdealBps`) with what it sends (`currentTargetBps`) and with the latest bandwidth estimate, and sends that much probing traffic through the transceiver. It exists so the bandwidth estimator sees enough traffic to discover headroom above the current allocation (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.kt:34-50, 68-134). This is the bwe1 "classic" padding path that the `ProbingDataSender` record deferred to this package.

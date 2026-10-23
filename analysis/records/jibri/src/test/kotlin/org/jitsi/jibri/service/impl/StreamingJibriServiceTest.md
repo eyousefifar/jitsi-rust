@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
   - "[[jibri:src/test/kotlin/org/jitsi/jibri/helpers/SeleniumMockHelper.kt]]"
 ---
-
 ## Purpose
 
 Pins how `StreamingJibriService` forwards a `RecordingProfile` to the joined client: the extra call-URL options, tile view, and capturer startup — and that a plain stream changes nothing.

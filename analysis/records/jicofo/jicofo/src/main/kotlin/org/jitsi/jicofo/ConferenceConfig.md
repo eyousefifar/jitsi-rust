@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilter.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt]]"
 ---
-
 ## Purpose
 
 All conference-behavior toggles in one config singleton: timeouts, owner election, sender and SSRC limits, source-signaling options, restart rate limits, and room-domain filtering (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt:29-160).

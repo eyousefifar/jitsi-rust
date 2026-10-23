@@ -24,7 +24,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Federation gate: XMPP server-to-server traffic is allowed only to and from domains on the `s2s_whitelist` option. Everything else is refused, which turns open federation into a closed deployment topology (jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua:1-4).

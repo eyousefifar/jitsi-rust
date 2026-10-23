@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
 ---
-
 ## Purpose
 
 Gives every participant the `owner` affiliation in non-moderated ("allowners") rooms, and protects that state. It advertises `jitsiMetadata.allownersEnabled`, promotes joiners to owner, suppresses the intermediate `participant` presence burst, and blocks affiliation revocation IQs (jitsi-meet:resources/prosody-plugins/mod_muc_allowners.lua:1-36, 152-179).

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 High-level smoke test for `Conference`: local endpoint creation, relay creation, and debug-state JSON validity. Uses a relaxed mock `Videobridge`.

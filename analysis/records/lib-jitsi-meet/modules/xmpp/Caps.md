@@ -27,7 +27,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
 
 ---
-
 ## Purpose
 
 XEP-0115 entity capabilities for the client (modules/xmpp/Caps.ts:84-287). It computes the `ver` hash from the local disco identities and features, injects a `<c/>` element into every MUC room presence, publishes externally-added features inline in presence to spare other clients a disco query, and wraps disco#info queries for other modules. Behavior reference: `crates/xmpp` must relay these elements untouched and `crates/focus` consumes them like the focus does.

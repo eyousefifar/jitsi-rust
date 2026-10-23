@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDRtpLayerDesc.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpEncodingDesc.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `Av1DDPacket`: parses five hex-captured AV1 dependency-descriptor packets and checks the decoded descriptor and scalability structure (SSRC, layer table with dt/height/frameRate).

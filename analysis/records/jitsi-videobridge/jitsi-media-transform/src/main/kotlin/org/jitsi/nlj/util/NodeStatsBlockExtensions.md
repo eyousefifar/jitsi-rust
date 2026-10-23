@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Util.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ArrayCache.kt]]"
 ---
-
 ## Purpose
 
 Two extension functions on `NodeStatsBlock` that register derived stats: `addMbps` computes megabits per second from a byte count and a duration, and `addRatio` computes the ratio of two named stats (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/NodeStatsBlockExtensions.kt:22-56).

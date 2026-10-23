@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/NackHandler.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RetransmissionRequester.kt]]"
 ---
-
 ## Purpose
 
 Generic NACK (RFC 4585 section 6.2.1) packet: PT 205, FMT 1, a list of 4-byte PID/BLP blocks. PID is one missing sequence number; each BLP bit is a following missing number up to 16 ahead. Inbound NACKs trigger retransmissions from the packet cache; the bridge also builds NACKs toward its own senders (docs/02-media-plane.md:66).

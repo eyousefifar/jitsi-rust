@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayMessageTransport.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.kt]]"
 ---
-
 ## Purpose
 
 Holds two version-visibility settings: `videobridge.version.announce` (whether to tell clients the bridge version in the `ServerHello` bridge-channel message) and the optional `videobridge.version.release` identifier appended to statistics.

@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/RemotePublisherTranscriptionHandler.java]]"
 ---
-
 ## Purpose
 
 `Util` is a one-method static helper for the transcription package: `postJSON(address, json)` POSTs a JSON object to an HTTP endpoint and logs a non-200 outcome.

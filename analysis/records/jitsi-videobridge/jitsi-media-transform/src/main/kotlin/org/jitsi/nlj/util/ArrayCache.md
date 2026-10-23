@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9PictureMap.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Util.kt]]"
 ---
-
 ## Purpose
 
 Fixed-size ring cache keyed by a monotonically increasing 64-bit index. The backing array is pre-allocated and every slot is reused. The class header names the outgoing RTP packet cache as the main use case (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ArrayCache.kt:27).

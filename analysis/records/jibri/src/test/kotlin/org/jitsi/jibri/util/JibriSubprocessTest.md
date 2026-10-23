@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessStatePublisher.kt]]"
 ---
-
 ## Purpose
 
 Pins `JibriSubprocess` state plumbing: it stays quiet until the child process reports, bubbles child states up verbatim, converts a failed spawn into `ProcessFailedToStart`, and escalates stop when a graceful shutdown refuses.

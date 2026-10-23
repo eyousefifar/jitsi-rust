@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/PaddingVideoPacket.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `PaddingVideoPacket.create`. Builds a padding packet of a given total length from a pooled buffer holding stale bytes, and checks the synthesized header.

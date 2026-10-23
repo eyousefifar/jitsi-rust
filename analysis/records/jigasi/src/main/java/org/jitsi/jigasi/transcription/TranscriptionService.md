@@ -25,7 +25,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Participant.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionService` is the speech-to-text provider interface. It declares two capability modes, audio-fragment and continuous-stream transcription, plus the streaming session that carries one participant's audio and delivers results.

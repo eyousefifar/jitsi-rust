@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayMessageTransport.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/Exporter.kt]]"
 ---
-
 ## Purpose
 
 Typed configuration for the colibri WebSocket service: enable flag, advertised domains (endpoint and relay), TLS choice, compression, server id, keepalive pings, and idle timeout. It merges legacy `org.jitsi.videobridge.rest.COLIBRI_WS_*` properties with new `videobridge.websockets.*` keys (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfig.kt:28-130).

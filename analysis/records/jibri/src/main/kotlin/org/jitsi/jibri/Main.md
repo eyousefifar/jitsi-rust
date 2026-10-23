@@ -30,7 +30,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/config/JibriConfig.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/config/Config.kt]]"
 ---
-
 ## Purpose
 
 `Main` is jibri's composition root. It builds `JibriStatusManager`, `JibriManager`, `WebhookClient`, `XmppApi`, and the two HTTP servers, wires the status flow between them, and owns shutdown exit codes (jibri:src/main/kotlin/org/jitsi/jibri/Main.kt:51-164).

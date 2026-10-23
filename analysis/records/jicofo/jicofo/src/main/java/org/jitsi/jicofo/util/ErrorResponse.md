@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/ErrorFactory.java]]"
 ---
-
 ## Purpose
 
 One static helper that builds an error response IQ from a request IQ, a `StanzaError.Condition`, and human-readable text (jicofo:jicofo/src/main/java/org/jitsi/jicofo/util/ErrorResponse.java:23-41).

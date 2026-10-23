@@ -40,7 +40,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt]]"
 
 ---
-
 ## Purpose
 
 Handles the client `conference` IQ set (`http://jitsi.org/protocol/focus`), the join entry point of docs/03-control-plane.md#3 steps 2 to 4. It validates the room, applies authentication, decides visitor-queue redirection, gets or creates the conference through `FocusManager` (blocking MUC join), and answers with `ready`, `focusJid`, properties, and optionally `vnode`.

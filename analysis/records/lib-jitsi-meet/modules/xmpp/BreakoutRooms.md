@@ -23,7 +23,6 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua]]"
 ---
-
 ## Purpose
 
 Client helper for the breakout-rooms component. It sends four moderator commands (`add`, `remove`, `rename`, `move-to-room`) as `<message><breakout_rooms/></message>` stanzas, tracks whether the current `ChatRoom` is a breakout room and its main-room jid, and re-emits component updates as XMPP events (modules/xmpp/BreakoutRooms.js:23-276). Behavior reference; the port target is the server plugin [mod_muc_breakout_rooms.lua (`reference/jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.lua`, no record yet).

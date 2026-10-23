@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp8/DePacketizer.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp9/DePacketizer.java]]"
 ---
-
 ## Purpose
 
 Bit-level helpers on a single `Byte`: read one bit, set or clear one bit or a masked bit group, write N bits, and read N bits. They exist because wire formats pack fields at sub-byte positions and Kotlin extensions cannot mutate `this`.

@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 The `jitsi_participant_translation_language` presence element: the target language into which a participant wants live translation (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranslationLanguageExtension.java:20-30). Namespace `jabber:client`; value is element text.

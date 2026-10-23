@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 Holds the focus's own version, parsed at class-init time from the jar manifest's Implementation-Version in the shape `major.minor-buildId` (jicofo:jicofo/src/main/java/org/jitsi/jicofo/version/CurrentVersionImpl.java:31-101).

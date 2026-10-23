@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamper.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `MidStamper`: stamps the negotiated `MID` header extension on outgoing RTP for SSRCs that have a mapping, and nothing otherwise.

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/SsrcAssociation.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/SsrcAssociationType.kt]]"
 ---
-
 ## Purpose
 
 Holds the SSRC associations of one endpoint and answers two lookup directions: secondary SSRC to primary, and primary SSRC plus type to secondary. It also runs a handler callback for every association, with register-and-replay semantics (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/SsrcAssociationStore.kt:24-78).

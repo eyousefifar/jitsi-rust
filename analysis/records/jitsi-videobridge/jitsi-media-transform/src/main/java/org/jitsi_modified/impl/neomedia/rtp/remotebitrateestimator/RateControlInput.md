@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RemoteBitrateEstimatorAbsSendTime.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BweDefines.kt]]"
 ---
-
 ## Purpose
 
 Mutable value object carrying one rate-control sample: the bandwidth-usage state, the incoming bitrate in bps, and the noise variance. Lineage: `webrtc/modules/remote_bitrate_estimator/include/bwe_defines.h` (jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RateControlInput.java:20-26).

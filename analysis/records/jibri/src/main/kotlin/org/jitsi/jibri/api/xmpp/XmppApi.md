@@ -39,7 +39,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.kt]]"
 ---
-
 ## Purpose
 
 `XmppApi` is jibri's primary control plane. It joins the `jibribrewery` MUC (and an optional SIP MUC) in each configured XMPP environment, answers `JibriIq` start/stop requests by calling `JibriManager`, replies with the PENDING/ON/OFF IQ protocol, publishes busy/health presence, and stops the service when the control connection dies (jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt:68-78). docs/03-control-plane.md#3 step 17 describes this flow from the focus side.

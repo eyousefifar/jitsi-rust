@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
 ---
-
 ## Purpose
 
 Destroys a conference room 20 seconds (config `services_empty_meeting_timeout`) after the last regular participant leaves and only Jibri recorders or transcribers remain (jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua:1-5, 28).

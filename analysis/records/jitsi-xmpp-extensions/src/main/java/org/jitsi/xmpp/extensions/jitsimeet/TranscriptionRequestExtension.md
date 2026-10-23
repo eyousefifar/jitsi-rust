@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 Marker presence element `jitsi_participant_requestingTranscription`: the sender wants a transcriber in the conference (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.java:20-25). Namespace `jabber:client`. No attributes, no text.

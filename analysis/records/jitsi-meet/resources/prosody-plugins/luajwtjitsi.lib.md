@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_short_lived_token.lua]]"
 ---
-
 ## Purpose
 
 Self-contained JWT library for the Jitsi Prosody plugins. It signs and verifies HS256/384/512 and RS256/384/512 tokens with base64url segments. Every login token in a Jitsi deployment passes through `verify` here, so this file defines the wire-visible token acceptance rules (jitsi-meet:resources/prosody-plugins/luajwtjitsi.lib.lua:1-271).

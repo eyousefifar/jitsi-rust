@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/IceUdpTransportPacketExtension.java]]"
 ---
-
 ## Purpose
 
 `IceTransport` owns the ICE layer of one endpoint or relay transport. It creates an ice4j `Agent` with its single stream and component, applies the peer's credentials and candidates, tracks connectivity state, and hands received datagrams to the layers above. It also runs the bridge's peer-requested ICE restart as a make-before-break second Agent. The Rust port replaces ice4j with str0m (docs/07-rust-port-architecture.md#3.1), so this record extracts the observable behaviors: harvest timing, state and consent events, restart semantics, and stats fields — not the ice4j API shape.

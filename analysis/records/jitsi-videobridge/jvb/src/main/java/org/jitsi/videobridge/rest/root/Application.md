@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/binders/ServiceBinder.kt]]"
 ---
-
 ## Purpose
 
 The JAX-RS application definition: it binds `Videobridge`, `XmppConnection`, and the health checker into the REST runtime, registers the config filter, scans the `org.jitsi.videobridge.rest.root` package for resources, and mounts the health, version, and prometheus endpoints by config flag (Application.java:33-66).

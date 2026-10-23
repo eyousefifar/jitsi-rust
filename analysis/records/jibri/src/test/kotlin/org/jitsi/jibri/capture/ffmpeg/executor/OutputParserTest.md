@@ -20,7 +20,6 @@ fixtures_needed: ["ffmpeg-output/"]
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/OutputParser.kt]]"
 ---
-
 ## Purpose
 
 Table of literal ffmpeg output lines and their classifications: the entire contract of `OutputParser.parse`. The worklist lists no `test_of` for this file, but it is the direct test of `OutputParser` (jibri:src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt:25-27).

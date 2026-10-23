@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
 ---
-
 ## Purpose
 
 `EmptyHidServiceActivator` registers a no-op `HIDService` in OSGi. Every method body is empty: key presses, mouse move, wheel (jigasi:src/main/java/org/jitsi/jigasi/osgi/EmptyHidServiceActivator.java:13-54). It exists so that sip-communicator service lookups for `net.java.sip.communicator.service.hid.HIDService` succeed on a headless server.

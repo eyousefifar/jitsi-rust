@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.kt]]"
 ---
-
 ## Purpose
 
 State-machine suite for `ExporterWrapper`: connect lifecycle, delta semantics between exporter updates, idempotent same-id combinations, stop, in-place updates, and rejected non-updatable changes, plus debug state.

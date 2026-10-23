@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
 ---
-
 ## Purpose
 
 Builds OpenTelemetry span attributes for chat-room members and rooms, so every conference lifecycle span carries the same attribute names (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/TracingUtil.kt:8-25).

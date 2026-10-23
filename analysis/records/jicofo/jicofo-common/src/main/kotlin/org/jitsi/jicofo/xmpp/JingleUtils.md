@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleAction.java]]"
 ---
-
 ## Purpose
 
 Two top-level builders for the IQs the focus sends as Jingle initiator: `session-initiate` and `transport-replace` (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JingleUtils.kt:27-43).

@@ -51,7 +51,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/AdaptiveSourceProjectionContext.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Util.kt]]"
 ---
-
 ## Purpose
 
 The per-packet metadata carrier that travels with one packet through the whole pipeline (docs/02-media-plane.md#4). It wraps a mutable `Packet` (which gets reparsed into more specific types as it moves), plus a fixed set of flags and measurements nodes read and write along the way. It also carries optional debug machinery: an event timeline and payload-verification strings.

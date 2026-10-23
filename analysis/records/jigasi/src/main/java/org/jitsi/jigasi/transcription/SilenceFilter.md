@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Participant.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
 ---
-
 ## Purpose
 
 `SilenceFilter` wraps a webrtc voice-activity detector. Per participant, it decides which 20 ms audio segments carry speech, drops silent ones, and exposes the merged 200 ms window when speech starts.

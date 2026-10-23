@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayConfig.kt]]"
 ---
-
 ## Purpose
 
 Config test for relays: default-disabled `enabled`, legacy/new property precedence, and `relayId` resolution.

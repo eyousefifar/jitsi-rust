@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/SrtpUtils.kt]]"
 ---
-
 ## Purpose
 
 Mutable (buffer, offset, length) view over a byte array. It is the storage base of every packet type: `Packet` extends it (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/Packet.kt:22-26), and RTP, RTCP, and unparsed packets all inherit from `Packet`. The public fields let hot-path code read `buffer.buffer`, `buffer.offset`, `buffer.length` with no accessor cost (ByteArrayBufferImpl.java:29-33).

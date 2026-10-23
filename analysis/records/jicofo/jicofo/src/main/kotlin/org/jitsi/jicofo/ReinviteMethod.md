@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
 ---
-
 ## Purpose
 
 Enum with two variants, `RestartJingle` and `ReplaceTransport` (ReinviteMethod.kt:20). It selects how the focus reacts when a bridge channel or conference must be re-established.

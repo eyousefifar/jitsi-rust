@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The `<sources>` element (namespace `jitsi:colibri2`): an ordered list of [[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java]] children. It is the advertised source set of one endpoint or relay, and also the envelope for bridge feedback sources in `conference-modified` responses.

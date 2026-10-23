@@ -24,8 +24,12 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/RTCUtils.js]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
+  - "[[lib-jitsi-meet:JitsiMediaDevices.ts]]"
+  - "[[lib-jitsi-meet:JitsiMeetJS.ts]]"
+  - "[[lib-jitsi-meet:modules/connectivity/TrackStreamingStatus.ts]]"
+  - "[[lib-jitsi-meet:modules/detection/ActiveDeviceDetector.ts]]"
+  - "[[lib-jitsi-meet:modules/qualitycontrol/ReceiveAudioController.ts]]"
 ---
-
 ## Purpose
 
 `RTC` is the client's media-layer hub. It owns the set of `TraceablePeerConnection`s, the list of local tracks, the single `BridgeChannel`, and the pending receiver state (`lastN`, receiver video constraints) that must survive until the channel opens. It also fronts `RTCUtils` for device operations (lib-jitsi-meet:modules/RTC/RTC.js:86-149).

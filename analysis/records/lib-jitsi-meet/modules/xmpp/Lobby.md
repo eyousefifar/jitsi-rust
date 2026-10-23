@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/lobby/Lobby.java]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
 ---
-
 ## Purpose
 
 `Lobby` is the client side of the members-only waiting room. It enables or disables members-only mode on the main room, joins the separate lobby MUC, and relays lobby membership events (join, leave, approve, deny, email update) onto the main room's event emitter (lib-jitsi-meet:modules/xmpp/Lobby.js:18-21).

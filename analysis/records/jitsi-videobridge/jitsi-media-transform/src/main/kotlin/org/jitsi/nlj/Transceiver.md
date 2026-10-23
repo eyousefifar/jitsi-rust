@@ -43,7 +43,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/PacketHandler.kt]]"
 ---
-
 ## Purpose
 
 `Transceiver` bundles the receive pipeline, the send pipeline, and the state they share for one remote endpoint. It owns the stream information store (SSRCs, payload types, extension maps), the RTCP event notifier, and the SRTP transformers. It is the API class the bridge uses for all packet handling (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt:47-59).

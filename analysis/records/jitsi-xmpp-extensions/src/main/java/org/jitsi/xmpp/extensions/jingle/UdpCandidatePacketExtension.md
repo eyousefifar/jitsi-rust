@@ -23,7 +23,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RawUdpTransportPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `candidate` element of the raw-UDP transport namespace (`urn:xmpp:jingle:transports:raw-udp:1`). A thin subclass of `CandidatePacketExtension` that pins the namespace; all fields are inherited ([jitsi-xmpp-extensions:.../CandidatePacketExtension.java] record).

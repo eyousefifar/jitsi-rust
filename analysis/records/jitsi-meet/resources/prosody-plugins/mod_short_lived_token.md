@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 Mints short-lived RS256 JWTs on demand and hands them to clients as XEP-0215 service credentials. When a client requests credentials for a service type `short-lived-token` (used for file sharing and similar auxiliary services), the module signs a per-request token whose claims carry the participant's identity and room (jitsi-meet:resources/prosody-plugins/mod_short_lived_token.lua:1-11, 97-129).

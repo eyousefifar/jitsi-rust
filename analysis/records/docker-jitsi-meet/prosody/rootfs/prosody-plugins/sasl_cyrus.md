@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_auth_cyrus.lua]]"
 ---
-
 ## Purpose
 
 Lua wrapper object around the `lua-cyrussasl` C binding. It builds the SASL server state machine (mechanism list, first step, subsequent steps) that `mod_auth_cyrus.lua` hands to Prosody. It is a plain Lua library, not a Prosody module (docker-jitsi-meet:prosody/rootfs/prosody-plugins/sasl_cyrus.lua:167-169).

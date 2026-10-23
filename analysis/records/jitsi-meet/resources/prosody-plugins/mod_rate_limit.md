@@ -24,7 +24,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Connection-level abuse control. It rate limits session creation per client IP and per-session presence, iq, and message rates. Offending sessions get their read bandwidth throttled for a timeout window; a session that keeps violating while throttled is closed with a `policy-violation` stream error (jitsi-meet:resources/prosody-plugins/mod_rate_limit.lua:1-3, 160-182).

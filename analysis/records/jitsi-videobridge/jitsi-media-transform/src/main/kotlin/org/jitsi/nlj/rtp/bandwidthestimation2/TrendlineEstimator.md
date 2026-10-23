@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/InterArrivalDelta.kt]]"
 ---
-
 ## Purpose
 
 The trendline delay-increase detector of `GoogleCc2`: it accumulates one-way delay gradients, smooths them, fits a least-squares slope over a 20-packet window, and classifies the path as overusing, underusing, or normal bandwidth (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TrendlineEstimator.kt:27-36). It is a Kotlin port of libwebrtc `trendline_estimator` (Chromium 138, branch-heads/7204). This is the "delay-based estimator" core named by R-mx-003.

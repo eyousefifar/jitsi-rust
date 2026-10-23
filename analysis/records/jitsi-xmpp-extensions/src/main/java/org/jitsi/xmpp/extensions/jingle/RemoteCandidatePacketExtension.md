@@ -23,7 +23,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/IceUdpTransportPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONSerializer.java]]"
 ---
-
 ## Purpose
 
 The `remote-candidate` element of the ICE-UDP transport namespace. A thin subclass of `CandidatePacketExtension` that pins a different element name; all fields are inherited ([jitsi-xmpp-extensions:.../CandidatePacketExtension.java] record).

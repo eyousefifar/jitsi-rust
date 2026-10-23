@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/PacketInfoQueue.kt]]"
 ---
-
 ## Purpose
 
 Tests one `PacketInfoQueue` behavior: after `close()`, `tryAdd` rejects the packet and its buffer goes back to the pool.

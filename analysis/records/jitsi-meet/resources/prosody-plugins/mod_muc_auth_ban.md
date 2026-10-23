@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 Answers the global `jitsi-access-ban-check` event. For sessions with a JWT on a vpaas tenant it asks an external access manager whether the user is banned, closes the session when yes, and caches banned tokens for five minutes (jitsi-meet:resources/prosody-plugins/mod_muc_auth_ban.lua:1-8, 21-25).

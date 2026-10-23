@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/health/Health.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
-
 ## Purpose
 
 `HandlerImpl` is jigasi's public JSON API, mounted at `/*` on the REST Jetty: `GET /about/health`, `GET /about/stats`, `POST /about/shutdown`, `GET /debug`, and the live call-control MUC configuration endpoints under `/configure/call-control-muc/` (jigasi:src/main/java/org/jitsi/jigasi/rest/HandlerImpl.java:44-115, 215-286). The class doc table is the API contract.

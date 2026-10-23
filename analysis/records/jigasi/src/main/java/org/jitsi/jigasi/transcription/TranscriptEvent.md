@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionEventListener.java]]"
 ---
-
 ## Purpose
 
 `TranscriptEvent` is a timestamped transcript event: conference start, end, will-end, or a named participant's join, leave, or raise-hand. `SpeechEvent` subclasses it to carry a `TranscriptionResult`.

@@ -33,7 +33,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/TracingUtil.java]]"
 ---
-
 ## Purpose
 
 `SipGatewaySession` manages one SIP call and its pairing with one `JvbConference`. For dial-out it dials the SIP destination once the MUC side is ready; for dial-in it extracts room, password, tenant, and auth headers from the INVITE and joins that room. It forwards JVB-leg DTMF to SIP, exchanges control JSON over SIP INFO, and runs three media-liveness guards. Deep walkthrough: [SipGatewaySession-notes.md](SipGatewaySession-notes.md).

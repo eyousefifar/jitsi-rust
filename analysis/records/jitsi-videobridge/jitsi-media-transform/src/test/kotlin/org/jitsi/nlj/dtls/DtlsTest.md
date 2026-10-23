@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsClient.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsServer.kt]]"
 ---
-
 ## Purpose
 
 End-to-end in-memory DTLS handshake test: a `DtlsStack` server and client wired to each other's send/receive handlers must complete the handshake with fingerprint verification, exchange application data both ways, and keep their negotiated roles afterward.

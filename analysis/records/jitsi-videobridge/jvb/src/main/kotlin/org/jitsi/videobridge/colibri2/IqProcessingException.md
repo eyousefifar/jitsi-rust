@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt]]"
 ---
-
 ## Purpose
 
 The internal exception taxonomy for Colibri2 IQ processing: a base `IqProcessingException` carrying a Smack stanza condition plus a message, and two subclasses, `UnknownEndpointException` (with the endpoint id) and `FeatureNotImplementedException`. These are the control-flow tokens `Colibri2ConferenceHandler` catches and converts to error IQs ([R-mx-009]).

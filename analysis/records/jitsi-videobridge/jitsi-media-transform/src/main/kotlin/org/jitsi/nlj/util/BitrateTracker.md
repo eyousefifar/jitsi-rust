@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTracker.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.kt]]"
 ---
-
 ## Purpose
 
 Measures a bit rate over a sliding window in `Bandwidth`/`DataSize` units. It composes jitsi-utils `RateTracker` and adds one upstream-specific variant: the rate over the full window without ramp-up.

@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
 ---
-
 ## Purpose
 
 The `login-url` IQ of the external-authentication flow. A client asks the focus for the URL of the external login system; the focus answers with a `login-url` result carrying the URL (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIq.java:25-30). The element shares the `conference` namespace `http://jitsi.org/protocol/focus` (LoginUrlIq.java:34).

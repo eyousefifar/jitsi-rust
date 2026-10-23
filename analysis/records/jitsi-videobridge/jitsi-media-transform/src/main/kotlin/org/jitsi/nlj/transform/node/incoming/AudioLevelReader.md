@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/AudioLevelHeaderExtension.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoMuteNode.kt]]"
 ---
-
 ## Purpose
 
 Reads the RFC 6464 ssrc-audio-level header extension from received audio packets and uses it for three discard decisions: drop silence, drop force-muted sources, drop packets the speech-activity ranking rejects. It also copies the sender-reported level and VAD flag onto `PacketInfo` for downstream consumers. It runs twice around the SRTP decrypt node so that non-encrypted silence can be dropped before paying for decryption.

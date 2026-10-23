@@ -24,7 +24,6 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java]]"
 ---
-
 ## Purpose
 
 The `startmuted` element: the audio and video muted state a participant should start with. Two boolean attributes `audio` and `video`, namespace `http://jitsi.org/jitmeet/start-muted` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.java:31-46).

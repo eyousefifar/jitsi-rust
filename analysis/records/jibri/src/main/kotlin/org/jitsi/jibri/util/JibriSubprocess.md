@@ -27,7 +27,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/OutputParser.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt]]"
 ---
-
 ## Purpose
 
 A supervised child process (ffmpeg and pjsua): launches it, republishes its `ProcessState` from a `ProcessStatePublisher`, optionally logs or forwards every stdout line, and stops it gracefully with an escalation ladder (jibri:src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt:29-110). The graceful stop is SIGINT-based (via `ProcessWrapper`'s default stopper, jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt:47-51).

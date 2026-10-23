@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Videobridge.java]]"
 ---
-
 ## Purpose
 
 The health check IQ: a `get` IQ with an empty `<healthcheck/>` child in namespace `http://jitsi.org/protocol/healthcheck` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQ.java:31-37). The focus pings bridges with it; the bridge answers with an empty result or a 500 error (jicofo:jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java:183-234).

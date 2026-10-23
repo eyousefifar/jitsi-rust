@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 The `features` presence extension wrapper: a list of `feature` children carrying a client's capability strings in a MUC presence (jitsi-xmpp-extensions:.../FeaturesExtension.java:22-25; docs/04-protocol-reference.md#5).

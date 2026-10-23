@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.kt]]"
 ---
-
 ## Purpose
 
 REMB (receiver estimated maximum bitrate, draft-alvestrand-rmcat-remb-03) packet: PT 206, FMT 15, a "REMB" magic word, a 6-bit-exponent/18-bit-mantissa bitrate, and a list of SSRCs the estimate applies to (RtcpFbPacket family, docs/02-media-plane.md:68). The bridge parses inbound REMB from senders and builds outbound REMB toward legacy senders.

@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 An empty flag element in the focus's MUC presence: `<bridgeNotAvailable>`. It tells clients that no JVB is usable right now (all allocations failed or none existed) (jitsi-xmpp-extensions:.../BridgeNotAvailablePacketExt.java:20-27). Element `bridgeNotAvailable`, namespace reused from `ConferenceIq.NAMESPACE` = `http://jitsi.org/protocol/focus` (jitsi-xmpp-extensions:.../BridgeNotAvailablePacketExt.java:30-32).

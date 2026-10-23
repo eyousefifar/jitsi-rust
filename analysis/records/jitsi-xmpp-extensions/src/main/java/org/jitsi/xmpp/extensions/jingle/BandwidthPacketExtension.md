@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 Model for the `bandwidth` child of an RTP `description` element (XEP-0167 SDP `b=` mapping). It carries one optional `type` attribute and one text value.

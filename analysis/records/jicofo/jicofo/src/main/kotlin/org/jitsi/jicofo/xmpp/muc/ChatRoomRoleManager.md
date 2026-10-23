@@ -27,9 +27,9 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManagerTest.kt]]"
 
 ---
-
 ## Purpose
 
 `ChatRoomRoleManager` grants MUC ownership in a room. Two modes: `AutoOwnerRoleManager` elects one owner among eligible members; `AuthenticationRoleManager` grants ownership to every authenticated user (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt:28-31, 58-62, 116-121).

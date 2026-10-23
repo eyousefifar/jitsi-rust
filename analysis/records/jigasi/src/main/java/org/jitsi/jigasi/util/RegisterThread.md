@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
-
 ## Purpose
 
 `RegisterThread` registers a `ProtocolProviderService` on its own thread, passing a `ServerSecurityAuthority` that carries an optional password so registration never blocks the caller (usually the OSGi start or XMPP event thread).

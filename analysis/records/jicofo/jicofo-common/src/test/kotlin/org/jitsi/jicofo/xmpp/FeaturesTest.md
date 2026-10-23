@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt]]"
 ---
-
 ## Purpose
 
 Pins `Features.parseString`: the AUDIO disco feature string parses back to the enum, unknown strings return null.

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/SafeParseIqProvider.java]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 The Smack IQ provider for all three mute namespaces. One generic parser parameterized by namespace; subclasses only supply the concrete IQ and its namespace (jitsi-xmpp-extensions:.../AbstractMuteIqProvider.java:25-36).

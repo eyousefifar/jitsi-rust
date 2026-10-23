@@ -27,7 +27,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt]]"
 ---
-
 ## Purpose
 
 Holds one transceiver's array of `MediaSourceDesc`. Its one job is merge-on-update: when new source descriptions arrive from signaling, keep the old `MediaSourceDesc` instances whose primary SSRC still matches, so their measured bitrate statistics survive re-signaling. The class comment says it should be obsolete once the statistics move out of the descriptors (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt:22-28).

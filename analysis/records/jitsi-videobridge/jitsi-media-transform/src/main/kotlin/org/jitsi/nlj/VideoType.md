@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/Prioritize.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/xmpp/MediaSourceFactory.java]]"
 ---
-
 ## Purpose
 
 Enum of what a video source shows: CAMERA, DESKTOP, DESKTOP_HIGH_FPS, DISABLED, and deprecated NONE. It carries the video-type signaled by clients and drives screenshare-specific allocation (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/VideoType.kt:18-37).

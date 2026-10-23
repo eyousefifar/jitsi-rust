@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/Main.kt]]"
 ---
-
 ## Purpose
 
 Two Kotlin extension functions that adapt `ScheduledExecutorService.scheduleAtFixedRate` and `schedule` to take a trailing lambda (jibri:src/main/kotlin/org/jitsi/jibri/util/extensions/SchedulerExecutorServiceExts.kt:24-44). Pure syntax glue over the JDK scheduler.

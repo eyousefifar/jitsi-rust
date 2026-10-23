@@ -21,7 +21,6 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/KeyHandler.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/E2EEncryption.js]]"
 ---
-
 ## Purpose
 
 `ExternallyManagedKeyHandler` is the `KeyHandler` subclass for externally supplied keys. It runs the E2EE context in shared-key mode and accepts an already-imported `CryptoKey` from the app (lib-jitsi-meet:modules/e2ee/ExternallyManagedKeyHandler.js:6-25).

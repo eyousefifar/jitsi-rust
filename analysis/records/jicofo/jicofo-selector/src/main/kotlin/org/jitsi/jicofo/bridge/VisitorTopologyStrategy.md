@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt]]"
 ---
-
 ## Purpose
 
 Cascade topology strategy for visitors mode. Participant bridges form one core mesh ("0"); visitor bridges attach as satellite trees, placed by region and load (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.kt:22). It also repairs the cascade after bridge failures. Selected via `jicofo.bridge.topology-strategy` (BridgeConfig.kt:95-98). Mesh ids label the Octo relays signalled in `conference-modify@jitsi:colibri2` (docs/06-topology.md#conformance rows 19-20).

@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/ServerSecurityAuthority.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
 ---
-
 ## Purpose
 
 `EmptyUiServiceActivator` registers a no-op `UIService` so the desktop-only sip-communicator GUI service exists on a headless server (jigasi:src/main/java/org/jitsi/jigasi/osgi/EmptyUiServiceActivator.java:21-304). 290 of its 312 lines are stub methods that return `null`, `false`, or nothing. One method is live and load-bearing.

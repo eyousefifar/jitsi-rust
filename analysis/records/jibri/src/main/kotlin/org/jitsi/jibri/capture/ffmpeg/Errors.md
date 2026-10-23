@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/OutputParser.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/error/JibriError.kt]]"
 ---
-
 ## Purpose
 
 The ffmpeg error taxonomy. Each type pairs an `ErrorScope` (SESSION vs SYSTEM) with the offending output line, and one type overrides retry behavior (jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/Errors.kt:22-29).

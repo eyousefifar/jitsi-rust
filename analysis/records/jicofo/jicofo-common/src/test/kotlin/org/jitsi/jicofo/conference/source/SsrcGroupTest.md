@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupSemantics.kt]]"
   - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSetTest.kt]]"
 ---
-
 ## Purpose
 
 Pins `SsrcGroupSemantics` parsing/printing, `SsrcGroup` XML round-trip, and the compact JSON encoding.

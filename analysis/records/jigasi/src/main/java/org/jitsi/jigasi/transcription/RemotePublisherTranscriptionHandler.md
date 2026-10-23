@@ -28,7 +28,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionEventListener.java]]"
 ---
-
 ## Purpose
 
 `RemotePublisherTranscriptionHandler` pushes transcription events and final results as JSON over HTTP POST to a configured list of remote services. It is the outbound webhook face of the transcription engine.

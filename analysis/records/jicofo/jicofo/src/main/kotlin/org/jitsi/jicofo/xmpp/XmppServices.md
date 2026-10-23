@@ -35,7 +35,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 
 ---
-
 ## Purpose
 
 `XmppServices` is the composition root of jicofo's XMPP plane: it starts the client, service, and visitor connections, then builds every IQ handler, the jigasi detector, and the visitors manager over them (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt:33-140). `JicofoServices` constructs it once (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt:69).

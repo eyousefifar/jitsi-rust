@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDParser.kt]]"
 ---
-
 ## Purpose
 
 A keyed history for sparse integer indices that answers "the most recent entry at or before this index" and keeps itself bounded: below a window of `minSize` behind the highest seen index, at most one entry survives (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TreeCache.kt:22-28).

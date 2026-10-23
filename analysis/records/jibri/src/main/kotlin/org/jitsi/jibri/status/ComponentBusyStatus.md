@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/health/JibriHealth.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriBusyStatusPacketExt.java]]"
 ---
-
 ## Purpose
 
 The three-value busy state of jibri: `BUSY` (running a session), `IDLE` (free), `EXPIRED` (used up its lifetime and needs a restart before reuse) (jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentBusyStatus.kt:19-28).

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.kt]]"
 ---
-
 ## Purpose
 
 One helper, `latest(vararg instants: Instant)`, that reduces a list of instants to the maximum (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/InstantUtils.kt:21).

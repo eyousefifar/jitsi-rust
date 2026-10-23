@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundRateLimiter.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
 ---
-
 ## Purpose
 
 `SoundNotificationManager` decides which IVR sound a SIP caller hears and when: recording and live-streaming notices, participant join/left, alone-in-conference, max-occupants refusal, and the four lobby states. It also owns the RTP injection path that turns an Opus file into real-time RTP on the SIP leg.

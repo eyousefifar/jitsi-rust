@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourceSignaling.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.kt]]"
 ---
-
 ## Purpose
 
 A value type pairing a `ConferenceSourceMap` with an add/remove action. It is the unit `SourceSignaling.update()` returns and `Participant.sendQueuedRemoteSources` sends to the peer.

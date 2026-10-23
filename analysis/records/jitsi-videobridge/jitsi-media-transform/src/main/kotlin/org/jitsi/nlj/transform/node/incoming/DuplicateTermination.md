@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RetransmissionRequester.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RetransmissionRequesterNode.kt]]"
 ---
-
 ## Purpose
 
 Drops RTP packets whose (SSRC, sequence number) pair was already seen on this receive pipeline. The main source of such duplicates is retransmissions: the preceding `RtxHandler` restores RTX packets to their original SSRC and sequence number, so a retransmission of an already-received packet looks identical to the original.

@@ -20,7 +20,6 @@ fixtures_needed: ["rtp/vp9/"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilter.kt]]"
 ---
-
 ## Purpose
 
 VP9 layer-acceptance conformance for `Vp9QualityFilter` across stream shapes: non-scalable, temporal, spatial, K-SVC, and multi-encoding simulcast.

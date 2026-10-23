@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The result IQ of the Colibri2 exchange: `<conference-modified>`. The bridge answers every `conference-modify` with it, echoing one entity per request entity and optionally adding the conference-level feedback `Sources` (docs/04-protocol-reference.md#4, item 7 of docs/02-media-plane.md#8).

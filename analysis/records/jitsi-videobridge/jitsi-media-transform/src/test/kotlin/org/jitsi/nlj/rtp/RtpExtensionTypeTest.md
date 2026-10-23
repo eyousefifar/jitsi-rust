@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/RtpExtensions.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `RtpExtensionType.createFromUri`. Pins that a known extension URI round-trips to its enum value.

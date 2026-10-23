@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/Harvesters.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Main.kt]]"
 ---
-
 ## Purpose
 
 Process-wide owner of the single-port UDP harvesters. It creates one `SinglePortUdpHarvester` per eligible local address on `videobridge.ice.udp.port` and exposes them as an immutable list (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/Harvesters.kt:21, 40-47). `healthy` is simply "at least one harvester exists" (lines 23-24).

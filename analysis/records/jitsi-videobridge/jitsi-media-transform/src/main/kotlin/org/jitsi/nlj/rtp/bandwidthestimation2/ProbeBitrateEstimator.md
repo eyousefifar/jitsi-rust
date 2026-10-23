@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/NetworkTypes.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProber.kt]]"
 ---
-
 ## Purpose
 
 Aggregates feedback for probe packets and computes one bitrate estimate per probe cluster. It is a Kotlin port of libwebrtc `probe_bitrate_estimator` (Chromium 138, branch-heads/7204) (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeBitrateEstimator.kt:35-40). A cluster is the packet burst that `BitrateProber` sent at a target rate; this class checks that the received subset is large enough and derives the achievable rate from send and receive intervals.

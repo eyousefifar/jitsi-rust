@@ -31,7 +31,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/JibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
 ---
-
 ## Purpose
 
 `HttpApi` serves jibri's external REST API under `/jibri/api/v1.0`: health query, start/stop service, and the optional Prometheus `/metrics` endpoint (jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt:90-151). It is the automation-facing API, mounted by `Main` alongside the internal API.

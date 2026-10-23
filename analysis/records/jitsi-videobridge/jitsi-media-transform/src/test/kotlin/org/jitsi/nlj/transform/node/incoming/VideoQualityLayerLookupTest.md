@@ -20,7 +20,6 @@ fixtures_needed: ["rtp/vp8-packet-with-ext.bin"]
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookup.kt]]"
 ---
-
 ## Purpose
 
 Negative-path test for `VideoQualityLayerLookup`: a VP8 packet arriving with no encoding signaled must not be forwarded.

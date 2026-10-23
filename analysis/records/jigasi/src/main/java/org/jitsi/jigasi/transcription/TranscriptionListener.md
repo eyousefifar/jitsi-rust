@@ -28,7 +28,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/VoskTranscriptionService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionListener` receives the output of a transcription: each new `TranscriptionResult`, plus the completed and failed terminal notifications. It is the fan-out edge of the `Transcriber`.

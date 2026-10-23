@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/oracle/OracleServiceDisruptionException.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `OracleRealtimeClient` is the websocket transport for one OCI realtime speech session. It builds the transcribe-stream URL with query parameters, signs and sends the authentication message on connect, forwards binary audio, and dispatches `RealtimeMessage` replies to the `OracleRealtimeClientListener`.

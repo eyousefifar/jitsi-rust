@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/sctp/SctpConfig.kt]]"
 ---
-
 ## Purpose
 
 A pipeline node that sits in front of the SCTP stack. It forwards demultiplexed DTLS application data (SCTP packets) to the `DcSctpTransport` when one exists, and caches up to 100 packets when it does not yet. The cache covers the window where DTLS is up but jicofo's `create` has not yet attached an SCTP connection.

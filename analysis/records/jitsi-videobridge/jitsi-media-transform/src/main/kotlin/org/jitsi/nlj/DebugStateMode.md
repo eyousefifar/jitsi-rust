@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpoint.kt]]"
 ---
-
 ## Purpose
 
 Three-value enum that selects how much detail `debugState` dumps produce: FULL for manual debugging, STATS for stats/metric collection such as rtcstats, SHORT for the most important information only (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/DebugStateMode.kt:18-27).

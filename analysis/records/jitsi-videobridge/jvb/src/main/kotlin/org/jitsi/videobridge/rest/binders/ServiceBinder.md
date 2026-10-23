@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.kt]]"
 ---
-
 ## Purpose
 
 HK2 dependency-injection binder for the Jersey REST application: it publishes `Videobridge`, `XmppConnection`, and `HealthCheckService` as injectable singletons (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/binders/ServiceBinder.kt:24-33).

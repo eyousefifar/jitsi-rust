@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleBridgeSelectionStrategy.kt]]"
 ---
-
 ## Purpose
 
 A selection strategy that spreads one conference across as many bridges as possible. It always picks a bridge not yet in the conference, or the conference bridge with the fewest participants. The KDoc marks it "For testing purposes only" (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SplitBridgeSelectionStrategy.kt:22-24). It is the load-sharing counterpart of [jicofo:.../SingleBridgeSelectionStrategy.kt].

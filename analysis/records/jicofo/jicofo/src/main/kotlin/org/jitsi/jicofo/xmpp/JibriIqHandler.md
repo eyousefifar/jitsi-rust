@@ -25,7 +25,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java]]"
 
 ---
-
 ## Purpose
 
 `JibriIqHandler` terminates `jibri` set IQs received on the client and service connections and hands each request to the conference that wants it (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt:32-48). It holds no jibri state.

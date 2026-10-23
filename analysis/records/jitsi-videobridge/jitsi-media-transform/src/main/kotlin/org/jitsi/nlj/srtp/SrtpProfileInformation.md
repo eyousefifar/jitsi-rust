@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsClientImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsServerImpl.kt]]"
 ---
-
 ## Purpose
 
 One data class with the key and tag lengths of one SRTP protection profile: cipher key length, cipher salt length, cipher and auth algorithm selectors, auth key length, and the RTCP and RTP auth tag lengths (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpProfileInformation.kt:18-26). It carries one row of the profile table from `SrtpUtil` to the DTLS and transformer layers.

@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
 ---
-
 ## Purpose
 
 The JSON body jibri answers on `GET /jibri/api/v1.0/health`: its overall `JibriStatus` plus, when busy, the environment it is working in (jibri:src/main/kotlin/org/jitsi/jibri/health/JibriHealth.kt:31-41). This is a wire-visible API surface; monitoring (jitsi-meet load balancers, jibri checkers) parses it.

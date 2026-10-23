@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/BitrateTracker.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ParsedVideoPacket.kt]]"
 ---
-
 ## Purpose
 
 Measures, for one RTP stream (one SSRC), what a keyframe costs relative to that stream: the mean keyframe size, the rate of keyframe bytes, and the total stream bitrate. It is codec-agnostic: a frame is all packets sharing an RTP timestamp, and it is a keyframe when any of those packets is marked as one (KeyframeCostTracker.kt:32-48). This feeds the keyframe-request budget of docs/02-media-plane.md#4.4 item 6 (docs/10 M5: PLI storms are a self-inflicted outage).

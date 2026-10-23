@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/version/AbstractVersionActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
 ---
-
 ## Purpose
 
 `CurrentVersionImpl` holds jigasi's version constants. The values are rewritten by the build system from the jar manifest, so the file and the build must stay in sync (CurrentVersionImpl.java:23-29).

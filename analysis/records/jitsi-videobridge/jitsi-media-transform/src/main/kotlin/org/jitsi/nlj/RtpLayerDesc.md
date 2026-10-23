@@ -42,7 +42,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilter.kt]]"
 ---
-
 ## Purpose
 
 Abstract description of one forwardable RTP layer: its encoding/temporal/spatial ids, height, frame rate, and the measured bitrate trackers allocation prices it with. Also defines the packed 6+3+... bit "index" that the whole projection and allocation machinery uses to name a layer, plus the smoothed (long-window) bitrate mode for bursty screenshare sources.

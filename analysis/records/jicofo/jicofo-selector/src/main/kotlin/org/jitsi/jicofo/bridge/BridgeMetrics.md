@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt]]"
 ---
-
 ## Purpose
 
 `BridgeMetrics` registers the Prometheus metrics for the bridge-selection subsystem on a shared companion object (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMetrics.kt:3-33). Every metric is labeled by the bridge resource string (`jvb`), except the rate-limit counter.

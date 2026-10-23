@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_flip.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Lets clients from whitelisted domains join password-protected MUC rooms without knowing the password. On a matching join it injects the room's current password into the join stanza, so Prosody's normal MUC password check passes transparently (jitsi-meet:resources/prosody-plugins/mod_muc_password_whitelist.lua:1-6).

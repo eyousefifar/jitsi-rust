@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt]]"
 ---
-
 ## Purpose
 
 The checked error type for "the projection failed to rewrite this RTP packet". It carries no state beyond an optional message (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/RewriteException.java:23-34).

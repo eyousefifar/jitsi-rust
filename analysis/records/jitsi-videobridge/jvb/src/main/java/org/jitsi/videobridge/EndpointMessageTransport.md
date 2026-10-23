@@ -31,7 +31,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java]]"
   - "[[lib-jitsi-meet:modules/RTC/BridgeChannel.ts]]"
 ---
-
 ## Purpose
 
 The per-endpoint colibri "bridge channel": it accepts `BridgeChannelMessage` JSON from a client over either a WebSocket or a WebRTC data channel, dispatches typed handlers, and sends bridge-to-client messages over whichever channel is currently active. It is the bridge end of the wire protocol documented in [[lib-jitsi-meet:modules/RTC/BridgeChannel.ts]].

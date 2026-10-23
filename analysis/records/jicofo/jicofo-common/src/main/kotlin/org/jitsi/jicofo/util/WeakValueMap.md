@@ -19,8 +19,8 @@ tests_to_port: ["jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/WeakValueMa
 fixtures_needed: []
 links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleIqRequestHandler.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/WeakValueMapTest.kt]]"
 ---
-
 ## Purpose
 
 A self-cleaning map with weakly referenced values: entries whose referent was garbage-collected disappear lazily (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/WeakValueMap.kt:23-30).

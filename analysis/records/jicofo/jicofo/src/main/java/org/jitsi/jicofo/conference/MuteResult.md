@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.kt]]"
 ---
-
 ## Purpose
 
 Three-value enum for the outcome of a mute or unmute request: `SUCCESS`, `NOT_ALLOWED`, `ERROR` (jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/MuteResult.java:20-26).

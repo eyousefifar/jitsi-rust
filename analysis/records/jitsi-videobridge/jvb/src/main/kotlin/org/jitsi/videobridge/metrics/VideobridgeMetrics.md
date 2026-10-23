@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayConfig.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java]]"
 ---
-
 ## Purpose
 
 The static registry of bridge-wide counters and gauges. These names are the `/metrics` (Prometheus) and `/colibri/stats` parity surface (R-mx-010); every dashboards-and-jicofo-visible number originates here.

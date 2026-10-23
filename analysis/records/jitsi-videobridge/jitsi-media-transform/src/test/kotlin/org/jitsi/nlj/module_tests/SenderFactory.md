@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SrtpTransformerFactory.kt]]"
 ---
-
 ## Purpose
 
 Constructs a fully configured `RtpSenderImpl` for the harnesses: SRTP transformers, payload types, extensions, and remote SSRC associations, plus fixed local SSRCs.

@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.kt]]"
 ---
-
 ## Purpose
 
 Bridge selection wrapper for visitors mode (large meetings, docs/03-control-plane.md#2.1 "Visitors" row). It keeps visitors and non-visitor participants on separate bridge sets when possible, delegating each category to its own configured sub-strategy (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorSelectionStrategy.kt:19-22).

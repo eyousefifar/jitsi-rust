@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/PaddingTermination.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoMuteNode.kt]]"
 ---
-
 ## Purpose
 
 Drops RTP packets that an upstream node marked `shouldDiscard`, and rewrites the RTP sequence numbers of the surviving packets so the receiver sees no gap. All rewriting logic lives in [[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt]]; this node is the per-SSRC holder and the drop point.

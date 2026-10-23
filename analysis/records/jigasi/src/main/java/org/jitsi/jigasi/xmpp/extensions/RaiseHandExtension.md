@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/AudioModeration.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt]]"
 ---
-
 ## Purpose
 
 `RaiseHandExtension` is the `<jitsi_participant_raisedHand/>` presence extension. Jigasi uses it to raise or lower the hand for the SIP participant, both for AV-moderation speak requests and for visitor promotion requests (RaiseHandExtension.java:23-27).

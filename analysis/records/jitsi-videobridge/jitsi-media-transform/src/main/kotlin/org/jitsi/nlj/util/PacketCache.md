@@ -31,7 +31,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameMap.java]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/Packet.kt]]"
 ---
-
 ## Purpose
 
 Two classes in one file. `PacketCache` keeps a per-SSRC sent-packet cache for one endpoint. `RtpPacketCache` is the per-SSRC ring that `ArrayCache` plus `RtpSequenceIndexTracker` implement. The pair backs NACK retransmission and RTP probing padding.

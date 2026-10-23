@@ -34,7 +34,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/JvmMetrics.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetricsContainer.kt]]"
 ---
-
 ## Purpose
 
 Translates the process-wide Prometheus metric containers into the two legacy stat surfaces: a JSON object (`getStatsJson`, for `/colibri/stats`) and a `ColibriStatsExtension` (for brewery MUC presence and the XMPP stats IQ) (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.kt:86-114). It defines the canonical stat-name table that the focus consumes.

@@ -56,7 +56,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua]]"
 ---
-
 ## Purpose
 
 The main deployment topology: one template that renders every VirtualHost, MUC component, and internal component the stock Docker stack runs. It is the authoritative list of what the Rust `xmpp` crate must host in "client" mode (docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua:1-519).

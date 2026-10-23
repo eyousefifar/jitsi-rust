@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/AudioModeration.java]]"
 
 ---
-
 ## Purpose
 
 The `audiomuted` presence extension: one client's audio mute state inside a MUC presence. Namespace `jabber:client`, element `audiomuted`, boolean in the element text (jitsi-xmpp-extensions:.../AudioMutedExtension.java:33-38; docs/04-protocol-reference.md#5).

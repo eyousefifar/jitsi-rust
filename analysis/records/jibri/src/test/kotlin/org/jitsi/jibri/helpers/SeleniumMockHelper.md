@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/StatusPublisher.kt]]"
 ---
-
 ## Purpose
 
 Fake `JibriSelenium` for the service tests: a relaxed mock that captures temporary handlers and replays `ComponentState` events on demand, mimicking `StatusPublisher#addStatusHandler` semantics.

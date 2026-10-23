@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.kt]]"
 ---
-
 ## Purpose
 
 Models one 24-byte RTCP report block (RFC 3550 sections 6.4.1/6.4.2): source SSRC, fraction lost, cumulative packets lost, extended highest sequence number, interarrival jitter, last SR timestamp, and delay since last SR (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpReportBlock.kt:27-50). It is a plain value object with static byte-level get/set helpers, shared by SR and RR.

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/NetworkTypes.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/ProbingDataSender.kt]]"
 ---
-
 ## Purpose
 
 Queues probe clusters (rate, byte count, packet count) and schedules when probe packets should leave, so the estimator can measure the path at rates above the current estimate. It never sends packets itself; it tells the engine when and how much to send, and consumes send confirmations. Port of WebRTC `bitrate_prober.{h,cc}` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BitrateProber.kt:36-39).

@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua]]"
 ---
-
 ## Purpose
 
 The `<disconnect-vnode vnode="..."/>` child of a visitors IQ. The focus sends it to detach a visitor node from a conference, telling the component to stop sending visitors to that node (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/DisconnectVnodePacketExtension.kt:26-34).

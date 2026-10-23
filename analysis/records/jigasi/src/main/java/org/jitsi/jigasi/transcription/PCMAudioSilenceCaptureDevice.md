@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceMediaDevice.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `PCMAudioSilenceCaptureDevice` is a push capture device that emits silence as audio media. The audio mixer needs a ticking clock source; this device provides it, optionally producing real zero-filled 20 ms frames in 16 kHz PCM.

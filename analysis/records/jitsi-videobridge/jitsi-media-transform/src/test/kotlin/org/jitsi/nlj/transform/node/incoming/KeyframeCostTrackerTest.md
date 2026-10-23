@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTracker.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/VideoBitrateCalculatorTest.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `KeyframeCostTracker`: frame folding after a 250 ms grace period, warm-up after 1 s, mean-keyframe EWMA (alpha 0.75), stream and keyframe bitrate windows, and timestamp-wrap handling.

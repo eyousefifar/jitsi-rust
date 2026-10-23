@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/token/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 An internal HTTP `POST /invite-jigasi` endpoint that makes a SIP gateway dial out into a conference. It picks the least-stressed SIP-capable Jigasi from the brewery room and sends it a Rayo `<dial>` IQ impersonating the focus (jitsi-meet:resources/prosody-plugins/mod_muc_jigasi_invite.lua:16-45).

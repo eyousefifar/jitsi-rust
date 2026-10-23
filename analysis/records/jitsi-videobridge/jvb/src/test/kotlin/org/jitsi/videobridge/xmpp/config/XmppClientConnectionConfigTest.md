@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfig.kt]]"
 ---
-
 ## Purpose
 
 Parses client XMPP connection configs from the legacy properties namespace, including multi-shard blocks and incomplete-entry rejection.

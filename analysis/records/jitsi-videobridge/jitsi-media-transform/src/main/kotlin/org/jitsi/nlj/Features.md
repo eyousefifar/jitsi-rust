@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/ToggleablePcapWriter.kt]]"
 ---
-
 ## Purpose
 
 Enumerates debug features toggleable on a transceiver at runtime. Exactly one feature exists today: `TRANSCEIVER_PCAP_DUMP`, which turns per-endpoint pcap capture of the receive and send pipelines on or off.

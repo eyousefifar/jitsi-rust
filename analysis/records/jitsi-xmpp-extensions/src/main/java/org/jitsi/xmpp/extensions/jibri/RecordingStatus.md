@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/StanzaErrorPE.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.kt]]"
 ---
-
 ## Purpose
 
 The conference-MUC presence extension that broadcasts recording state to all participants: `<jibri-recording-status xmlns='http://jitsi.org/protocol/jibri' status='...' session_id='...' recording_mode='...' failure_reason='...' initiator='...'/>` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.java:25-61). The class doc maps the statuses: `UNDEFINED` not available, `OFF` stopped, `PENDING` starting, `ON` in progress (lines 29-34). It reuses `JibriIq`'s enums and attribute names.

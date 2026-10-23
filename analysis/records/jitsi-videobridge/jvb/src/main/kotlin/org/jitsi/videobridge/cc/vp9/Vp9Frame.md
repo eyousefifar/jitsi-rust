@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vpx/VpxUtils.kt]]"
 ---
-
 ## Purpose
 
 The mutable record for one incoming VP9 frame: one spatial layer of one picture. It captures the frame's RTP identity (SSRC, timestamp, sequence-number range) and its VP9 descriptor fields (layers, reference flags, picture ID, TL0PICIDX), and grows as later packets of the frame arrive (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.kt:24-35).

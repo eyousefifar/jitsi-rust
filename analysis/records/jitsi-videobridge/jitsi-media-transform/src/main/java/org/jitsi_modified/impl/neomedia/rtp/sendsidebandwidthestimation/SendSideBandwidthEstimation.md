@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimation.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
 ---
-
 ## Purpose
 
 The loss-based half of the classic `GoogleCc` engine. It is a Java port of webrtc's `send_side_bandwidth_estimation.cc` (commit `7ad9e661`, 2018) implementing draft-ietf-rmcat-gcc-01: it accumulates per-packet loss reports, computes a fraction loss, and adjusts the current bitrate with fixed thresholds and intervals (jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/sendsidebandwidthestimation/SendSideBandwidthEstimation.java:27-35). It also holds the receiver-side estimate (`bwe_incoming_`) that caps everything.

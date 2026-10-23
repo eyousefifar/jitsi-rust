@@ -28,7 +28,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/Screen.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/StateUtils.kt]]"
 ---
-
 ## Purpose
 
 Joins a web call with Chrome and a SIP call with pjsua, then bridges audio and video between the two (jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt:57-61). It owns the two subcomponents, wires their states into the service state machine, and runs the SIP finalize script on stop.

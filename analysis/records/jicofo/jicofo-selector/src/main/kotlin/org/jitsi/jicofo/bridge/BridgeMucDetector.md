@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/java/org/jitsi/jicofo/xmpp/BaseBrewery.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 `BridgeMucDetector` discovers jitsi-videobridge instances in the brewery MUC and forwards their presence stats to the `BridgeSelector` (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMucDetector.kt:28-54). It is the bridge-side instance of the generic brewery pattern (R-fc-006; docs/03-control-plane.md#3 step 5).

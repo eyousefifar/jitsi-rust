@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/StartRequestValidator.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Resolution.kt]]"
 ---
-
 ## Purpose
 
 Pins `RecordingProfiles.resolve`: how client-requested tile layouts (`tileResolution`, `tileCount`, `maxFullResolutionParticipants` strings) map to a `RecordingProfile`, and which requests are refused with `BadRequestException`.

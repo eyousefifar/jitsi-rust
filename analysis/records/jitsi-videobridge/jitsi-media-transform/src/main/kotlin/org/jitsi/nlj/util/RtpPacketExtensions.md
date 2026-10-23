@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/RtxPacket.kt]]"
 ---
-
 ## Purpose
 
 One extension function on `RtpPacket`: `shiftPayloadRight(numBytes)` moves the RTP payload to the right inside the packet buffer, growing the buffer when needed, and increases the packet length. It makes room in front of the payload for a two-byte field (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/RtpPacketExtensions.kt:21-35).

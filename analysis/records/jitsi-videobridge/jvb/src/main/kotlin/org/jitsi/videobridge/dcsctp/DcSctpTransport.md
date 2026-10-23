@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpTransport.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
 ---
-
 ## Purpose
 
 Owns one dcsctp4j socket for an endpoint or relay: creates it, feeds incoming packets, sends messages, drives timers, and exposes SCTP metrics. `DcSctpBaseCallbacks` supplies the socket's clock, randomness, timers, and the "should not happen" event logging shared by all bridge SCTP sockets. Every method takes one lock; the socket is not thread-safe.

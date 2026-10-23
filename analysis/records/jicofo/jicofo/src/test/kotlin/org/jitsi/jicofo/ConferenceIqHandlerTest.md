@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilter.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec for `ConferenceIqHandler.handleConferenceIq`. It pins the room-domain filter, reserved brewery rooms, breakout-room component discovery, and the IQ error mapping. Wire behavior: which `conference` IQs get accepted versus which StanzaError condition they return.

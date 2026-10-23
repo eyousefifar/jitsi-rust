@@ -29,7 +29,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt]]"
 ---
-
 ## Purpose
 
 The `<media-source>` element (namespace `jitsi:colibri2`): one named source. Attributes `id` (the source name), `type` (media type), and `synthetic`; children are `<source>` SSRC elements and `<ssrc-group>` grouping elements (jitsi-xmpp-extensions:.../MediaSource.java:31-65). This is the wire identity of every forwarded stream in Colibri2.

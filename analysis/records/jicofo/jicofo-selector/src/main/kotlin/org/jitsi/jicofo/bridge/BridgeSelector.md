@@ -30,8 +30,10 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/health/JicofoHealthChecker.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeReleaseTest.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/BridgeSelectorTest.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/DebugStateTest.kt]]"
 ---
-
 ## Purpose
 
 `BridgeSelector` is the registry of live bridges and the entry point for bridge selection. It tracks bridges by JID, applies health-check results, orders and filters candidates, and delegates the final choice to the configured `BridgeSelectionStrategy` (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt:33-57).

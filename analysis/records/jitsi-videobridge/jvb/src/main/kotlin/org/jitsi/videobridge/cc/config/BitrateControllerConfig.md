@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/GoogleCcEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.kt]]"
 ---
-
 ## Purpose
 
 Holds every congestion-control allocation setting of the `BitrateController` stack: BWE change threshold, receiver-constraint defaults, on-stage preferences, oversend policy, BWE trust, re-allocation period, assumed bandwidth limit, VLA target-bitrate use, and the initial ignore-BWE period (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BitrateControllerConfig.kt:30-142). One metaconfig property per setting; singleton via a companion `config` field (:30, 138-141).

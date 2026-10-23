@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetrics.kt]]"
 ---
-
 ## Purpose
 
 Holds three bridge-wide switches: the initial drain mode, and two log-redaction flags for remote addresses and colibri HTTP headers.

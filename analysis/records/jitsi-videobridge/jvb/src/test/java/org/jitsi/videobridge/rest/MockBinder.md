@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestConfig.kt]]"
 ---
-
 ## Purpose
 
 Jersey/HK2 `AbstractBinder` that binds one concrete instance to one type for REST resource tests (`MockBinder(T, Class<U>)`).

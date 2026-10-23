@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_reservations.lua]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
 ---
-
 ## Purpose
 
 The `reservation-error` extension that reports a reservation-system rejection inside a conference IQ error. It carries one integer attribute `error-code` and uses the `conference` namespace (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ReservationErrorPacketExt.java:31-42).

@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt]]"
 ---
-
 ## Purpose
 
 Pins `RtmpUrlValidator`: scheme/host checks, the YouTube stream-key pattern, the allow list, configurable key patterns, and that error messages never leak the stream key.

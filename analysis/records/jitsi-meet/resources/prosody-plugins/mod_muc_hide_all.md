@@ -25,7 +25,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Hides every MUC room on the component from room enumeration. Rooms stay joinable by full JID but never appear in disco listings, so external clients cannot list the room set (jitsi-meet:resources/prosody-plugins/mod_muc_hide_all.lua:1-4).

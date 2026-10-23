@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoParser.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StateChangeLogger.kt]]"
 ---
-
 ## Purpose
 
 VP8 stream-level parser. It pushes keyframe-sniffed heights into the source's layer descriptions and logs packet-format variants the bridge cannot route (missing picture id, missing extended picture id, TID without TL0PICIDX). It never rewrites packets.

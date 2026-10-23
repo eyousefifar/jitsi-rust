@@ -15,14 +15,13 @@ requirements: [R-pr-001, R-pr-002, R-pr-003]
 touchpoints: ["error@jitsi:colibri2", "conference-modified@jitsi:colibri2"]
 rust_crates: [quick-xml, serde]
 perf_items: 0
-tests_to_port: []
+tests_to_port: ["src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2ErrorExtensionTest.java"]
 fixtures_needed: ["colibri2/"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
 ---
-
 ## Purpose
 
 The Colibri2 `<error reason='...'/>` extension. It carries the machine-readable failure reason inside a stanza error IQ and is the contract the focus switches on when a `conference-modify` fails (docs/02-media-plane.md#8 item 8, docs/04-protocol-reference.md#4 `<error>` row).

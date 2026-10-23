@@ -20,7 +20,6 @@ fixtures_needed: ["muc/"]
 links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AvatarUrl.java]]"
 ---
-
 ## Purpose
 
 The `email` presence extension: an email address string in a MUC presence. Namespace `jabber:client`, element `email`, value in the element text (jitsi-xmpp-extensions:.../Email.java:34-36; docs/04-protocol-reference.md#5).

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/TaskPools.kt]]"
 ---
-
 ## Purpose
 
 A `ThreadFactory` that names every thread it creates. It exists so executor threads show readable names in logs and thread dumps.

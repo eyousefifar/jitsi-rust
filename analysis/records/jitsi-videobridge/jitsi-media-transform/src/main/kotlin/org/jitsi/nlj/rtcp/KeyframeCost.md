@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/DataSize.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTracker.kt]]"
 ---
-
 ## Purpose
 
 An immutable value describing the measured cost of requesting one keyframe from a media source: mean keyframe size summed over the encodings currently sent, the total bitrate of those encodings, and the recent keyframe bitrate. Converts between cost, fraction of source bitrate, and request interval (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeCost.kt:27-36).

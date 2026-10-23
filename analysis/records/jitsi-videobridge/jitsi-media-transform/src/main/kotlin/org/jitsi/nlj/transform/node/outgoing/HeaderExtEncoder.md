@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/HeaderExtensionHelpers.kt]]"
 ---
-
 ## Purpose
 
 Serializes the parsed RTP header extensions of every outgoing packet back into the wire extension block. It is the last node that touches header extensions before SRTP encryption. It also warns when a two-byte extension profile would be sent to a receiver that did not negotiate `extmap-allow-mixed`.

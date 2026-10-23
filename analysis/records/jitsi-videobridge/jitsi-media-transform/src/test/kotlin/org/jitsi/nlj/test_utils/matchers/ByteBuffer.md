@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RtpPacketExtensionsKtTest.kt]]"
 ---
-
 ## Purpose
 
 Kotest matcher `haveSameContentAs(expected: ByteBuffer)` built on `compareToFromBeginning`: compares two byte buffers from index 0 regardless of their `position`, with hex-dump failure output.

@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheck.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/CallPage.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec for `LocalParticipantKickedStatusCheck`. It pins both outcomes of the check: a kick fires `SeleniumEvent.LocalParticipantKicked`; no kick fires nothing.

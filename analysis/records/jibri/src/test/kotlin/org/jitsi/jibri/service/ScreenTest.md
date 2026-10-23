@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/Screen.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt]]"
 ---
-
 ## Purpose
 
 Pins `Screen.prepare`/`Screen.restore`: which xrandr resolution is set and returned for a session, how failures propagate, and what the disabled-xrandr path does.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/ByteArrayBufferImpl.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.kt]]"
 ---
-
 ## Purpose
 
 One helper for SRTCP: `getSrtcpIndex(packet, authTagLen)` reads the 4-byte word that sits immediately before the authentication tag of an encrypted SRTCP packet (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/SrtpUtils.kt:24-25). That word carries the RFC 3711 E bit and the 31-bit SRTCP index used for replay protection.

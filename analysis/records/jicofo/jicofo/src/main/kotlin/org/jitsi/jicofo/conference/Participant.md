@@ -35,7 +35,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.kt]]"
 ---
-
 ## Purpose
 
 One per-conference-participant object (docs/03-control-plane.md#2.1 row "Core"). It binds one MUC occupant to its Colibri endpoint (`endpointId`) and its Jingle session, holds the per-endpoint feature capability queries, the delayed source-signaling state machine, the ICE-restart rate limiters, and the `JingleRequestHandler` that routes the participant's inbound Jingle IQs into the conference.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/PacketLossNode.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/Utils.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec pinning `PacketLossNode` burst-loss determinism under config `uniform-rate=0, burst-size=3, burst-interval=100`.

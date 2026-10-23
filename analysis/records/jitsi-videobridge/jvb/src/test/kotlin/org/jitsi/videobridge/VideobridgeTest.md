@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Main.kt]]"
 ---
-
 ## Purpose
 
 Tests `Videobridge` debug-state JSON validity and the full graceful-shutdown state machine against a fake scheduled executor.

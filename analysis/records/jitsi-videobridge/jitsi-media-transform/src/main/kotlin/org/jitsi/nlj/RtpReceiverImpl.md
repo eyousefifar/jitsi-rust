@@ -61,7 +61,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/PacketExtensions.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/QueueMetrics.kt]]"
 ---
-
 ## Purpose
 
 The concrete receive pipeline of a transceiver. It owns one ordered `PacketInfoQueue` serviced on the endpoint executor, and a demuxing node tree that decrypts, parses, terminates, and measures incoming RTP/RTCP, then hands survivors to the configured `packetHandler`. This tree is the reference for the inbound path in docs/02-media-plane.md#4.1 and for `bridge::pipeline` in docs/07-rust-port-architecture.md#4.

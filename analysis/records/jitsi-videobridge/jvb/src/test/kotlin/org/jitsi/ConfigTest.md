@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/TestReadOnlyConfigurationService.kt]]"
 ---
-
 ## Purpose
 
 Base spec class for all config-sensitive bridge tests. It only fixes Kotest isolation to InstancePerLeaf so each leaf sees fresh config and objects.

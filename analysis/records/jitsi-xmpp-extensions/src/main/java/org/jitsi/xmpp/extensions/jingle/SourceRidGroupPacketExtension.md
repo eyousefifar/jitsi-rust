@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SourceGroupPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `rid-group` element: same shape as `ssrc-group`, different element name, used to carry `a=simulcast` lines from unified-plan SDP (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SourceRidGroupPacketExtension.java:18-35).

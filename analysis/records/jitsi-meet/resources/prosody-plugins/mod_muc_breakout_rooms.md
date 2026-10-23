@@ -27,7 +27,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Server logic for breakout rooms. It lives on the main VirtualHost, manages a dedicated `breakout.` MUC component, creates, renames, and removes breakout rooms on moderator commands, broadcasts room lists as `json-message` updates, moves participants between rooms, and derives breakout affiliations and lobby state from the main room (jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua:1-18, 210-290).

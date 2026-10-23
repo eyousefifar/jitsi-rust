@@ -26,7 +26,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/NotifyingStateMachine.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
 ---
-
 ## Purpose
 
 Turns ffmpeg output lines and process aliveness into `ComponentState` transitions. It is jibri's failure detector for the ffmpeg child process. It classifies an event, picks the next state, and notifies listeners only on real state changes (jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegStatusStateMachine.kt:71-138).

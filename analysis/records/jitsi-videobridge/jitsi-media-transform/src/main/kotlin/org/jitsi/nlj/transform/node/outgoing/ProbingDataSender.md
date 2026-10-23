@@ -31,7 +31,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
 ---
-
 ## Purpose
 
 Sends probing traffic for bandwidth estimation by two methods: retransmitting recently sent packets over RTX, or, when RTX is unavailable or the cache is too small, generating dummy padding packets on the bridge's own video SSRC. It implements the probing half of R-mx-003 (docs/02-media-plane.md#5): the estimator decides when and how much; this class turns a byte quota into packets (ProbingDataSender.kt:43-49).

@@ -24,7 +24,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscribingAudioMixerMediaDevice.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/CallContext.java]]"
 ---
-
 ## Purpose
 
 `WhisperTranscriptionService` adapts jigasi's transcription interface to a custom Whisper streaming server. Its sessions are thin handles: the real websocket lifecycle lives in `WhisperWebsocket`, which is shared per room through the `CallContext`.

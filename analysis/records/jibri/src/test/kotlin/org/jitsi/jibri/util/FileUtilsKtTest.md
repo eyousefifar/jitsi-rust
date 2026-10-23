@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/FileUtils.kt]]"
 ---
-
 ## Purpose
 
 Pins `createIfDoesNotExist`: it creates single and nested directories, returns true when the directory already exists, and returns false instead of throwing when a parent denies write permission.

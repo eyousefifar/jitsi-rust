@@ -28,7 +28,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
 ---
-
 ## Purpose
 
 The metrics surface of jibri. It counts session lifecycle events, XMPP connection events, and publishes two health gauges. Counters register in the shared `JibriMetricsContainer` (Prometheus) and, when enabled, increment StatsD counters. Metric names are parity-critical: they are what `/metrics` and the StatsD backend see.

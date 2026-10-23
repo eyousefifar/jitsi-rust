@@ -21,8 +21,9 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecConfigTest.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecUtilTest.kt]]"
 ---
-
 ## Purpose
 
 Typed config for every codec, RTX pairing, and RTP header extension the focus offers, plus the enabled/pt gate each offer entry checks (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.kt). It is the source of every payload-type number and extension ID jicofo signals.

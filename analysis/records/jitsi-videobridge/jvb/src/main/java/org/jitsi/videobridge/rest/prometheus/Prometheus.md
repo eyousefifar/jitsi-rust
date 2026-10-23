@@ -20,7 +20,6 @@ fixtures_needed: ["metrics/"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/Application.java]]"
 ---
-
 ## Purpose
 
 The `GET /metrics` endpoint. It serves bridge metrics in Prometheus text format (`text/plain; version=0.0.4`), OpenMetrics, or JSON depending on the `Accept` header, delegating rendering to jicoco's `MetricsContainer` (Prometheus.java:28-37, 56-68).

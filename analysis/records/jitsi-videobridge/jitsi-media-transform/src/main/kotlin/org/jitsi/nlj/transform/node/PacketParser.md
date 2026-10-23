@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpParsers.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"
 ---
-
 ## Purpose
 
 A `TransformerNode` that re-types a raw `Packet` into a more specific one via a caller-supplied function: the parse step of the pipeline. A parse exception drops the packet with a warning instead of killing the pipeline.

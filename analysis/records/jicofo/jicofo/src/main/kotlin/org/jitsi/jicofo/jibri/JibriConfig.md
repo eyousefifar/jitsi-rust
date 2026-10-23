@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConnectionEnum.kt]]"
 ---
-
 ## Purpose
 
 Configuration for the jibri feature: the two brewery MUC JIDs (recording and SIP), the pending timeout, retry count, start-request rate limits, which XMPP client connection the brewery uses, and private-address connectivity.

@@ -32,7 +32,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
 ---
-
 ## Purpose
 
 `ConferenceIq` is the data model for the conference-request IQ. A stock client sends it to the focus to ask for conference allocation. It carries eight attributes (`room`, `ready`, `focusjid`, `session-id`, `machine-uid`, `identity`, `vnode`, `token`) and `<property name value>` children. Namespace: `http://jitsi.org/protocol/focus` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java:39-44). Docs place it as the first custom IQ of the lifecycle (docs/04-protocol-reference.md#3, docs/03-control-plane.md#3 steps 2 and 4).

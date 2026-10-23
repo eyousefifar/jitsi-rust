@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 The `etherpad` presence extension from the focus: the name of the shared Etherpad document for the conference (jitsi-xmpp-extensions:.../EtherpadPacketExt.java:20-37). Element `etherpad`, namespace `http://jitsi.org/jitmeet/etherpad`, document name in the element text.

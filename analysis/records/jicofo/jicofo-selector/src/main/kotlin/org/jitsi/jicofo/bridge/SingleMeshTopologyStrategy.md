@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.kt]]"
 ---
-
 ## Purpose
 
 Default cascade topology strategy. It places every bridge node of a conference into one fully-connected mesh, always named "0" (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleMeshTopologyStrategy.kt:22). The shipped default is `topology-strategy = SingleMeshTopologyStrategy` (jicofo-selector/src/main/resources/reference.conf:58). The mesh id labels the Octo relays created between bridges (`conference-modify@jitsi:colibri2`, relay elements; docs/06-topology.md#conformance row 20).

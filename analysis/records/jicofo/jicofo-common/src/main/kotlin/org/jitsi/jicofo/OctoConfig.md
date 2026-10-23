@@ -21,8 +21,8 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/OctoConfigTest.kt]]"
 ---
-
 ## Purpose
 
 Octo (inter-bridge relay) flags on the focus side: whether octo is enabled, whether mixed bridge versions are allowed, and whether SCTP datachannels are used over octo (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/OctoConfig.kt:23-34).

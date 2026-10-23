@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java]]"
 ---
-
 ## Purpose
 
 A child of a start request describing a non-default recording: `<recording-params xmlns='http://jitsi.org/protocol/jibri' tile-resolution='1280x720' tile-count='2' max-full-resolution-participants='3'/>` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.java:23-41). The class doc fixes the contract: parameters say what the recording must look like, never how; every parameter is optional; an absent extension means the default recording; jibri refuses what it cannot serve while still idle (lines 23-41).

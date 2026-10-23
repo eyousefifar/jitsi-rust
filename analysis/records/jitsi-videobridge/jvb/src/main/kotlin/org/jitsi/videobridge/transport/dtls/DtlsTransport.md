@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/dtls/DtlsTransport.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/IceUdpTransportPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The `jvb`-side owner of one DTLS stack per endpoint or relay. It queues incoming DTLS bytes from ICE, drives the handshake, applies the peer's fingerprint and `setup` role, describes our own fingerprint for signaling, and forwards decrypted application data (SCTP) and encrypted outgoing data between the `DtlsStack` and the handlers the caller installs. It also counts dropped packets when a handler is missing.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
 ---
-
 ## Purpose
 
 An unauthenticated HTTP GET `/room-census` endpoint that reports every room on the main MUC component with participant count, creation time, and a leaked flag (jitsi-meet:resources/prosody-plugins/mod_muc_census.lua:9-27).

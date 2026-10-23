@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/PipelineDsl.kt]]"
 ---
-
 ## Purpose
 
 Debug fault injection. Drops packets randomly (uniform rate) or in periodic bursts, so loss-dependent machinery (NACK, RTX, bandwidth estimation, RED recovery) can be exercised in tests without a lossy network. Pure test tooling; in production both pipelines gate it at construction time on a runtime config condition.

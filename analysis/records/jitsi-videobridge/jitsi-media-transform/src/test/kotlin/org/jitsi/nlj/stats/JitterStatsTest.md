@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/JitterStats.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `JitterStats`, the RFC 3550 inter-arrival jitter estimator. It pins the jitter recursion against a published reference series.

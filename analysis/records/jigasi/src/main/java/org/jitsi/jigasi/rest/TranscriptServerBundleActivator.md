@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java]]"
 ---
-
 ## Purpose
 
 `TranscriptServerBundleActivator` starts a second Jetty server that serves finished transcription files as static content. It is the HTTP file host for `LocalTxtTranscriptHandler` and `LocalJsonTranscriptHandler` output (jigasi:src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.java:26-31, 56-67).

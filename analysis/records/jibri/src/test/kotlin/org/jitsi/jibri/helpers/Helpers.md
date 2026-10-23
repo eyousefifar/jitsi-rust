@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/TaskPools.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/LoggingUtils.kt]]"
 ---
-
 ## Purpose
 
 Shared test utilities for the jibri suite: a `within` polling assertion, duration extensions, and seams that swap the IO/scheduled pools and the process-output logger for test versions.

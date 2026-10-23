@@ -25,7 +25,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONDeserializer.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `candidate` element of the ICE-UDP transport namespace (`urn:xmpp:jingle:transports:ice-udp:1`). It is a thin subclass that pins the namespace; all fields live in the base class ([jitsi-xmpp-extensions:.../CandidatePacketExtension.java]).

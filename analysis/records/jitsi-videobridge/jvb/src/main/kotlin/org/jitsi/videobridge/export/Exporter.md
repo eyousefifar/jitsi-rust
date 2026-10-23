@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayConfig.kt]]"
 ---
-
 ## Purpose
 
 One outbound WebSocket client to an external mediajson peer (a recorder, transcriber, or translator). It ships filtered outbound audio through `MediaJsonSerializer`, receives transcription, translation, and sending-change events back, and keeps the connection alive with a ping/pong loop and exponential-backoff reconnects.

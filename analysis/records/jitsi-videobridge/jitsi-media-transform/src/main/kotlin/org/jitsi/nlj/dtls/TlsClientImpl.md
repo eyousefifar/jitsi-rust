@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpConfig.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpProfileInformation.kt]]"
 ---
-
 ## Purpose
 
 The BouncyCastle DTLS client policy for the bridge: which protocol version, cipher suites, and extensions to offer, how to answer the server's certificate request, how to pick the SRTP protection profile, and how to export the SRTP keying material when the handshake completes.

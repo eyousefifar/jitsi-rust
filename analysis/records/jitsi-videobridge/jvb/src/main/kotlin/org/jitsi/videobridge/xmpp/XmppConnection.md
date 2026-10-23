@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/health/JvbHealthChecker.kt]]"
 ---
-
 ## Purpose
 
 The bridge's brewery XMPP client facade. It owns a `MucClientManager` (one XMPP user connection plus joined MUCs per configured client), registers the IQs the bridge answers, dispatches them to the `EventHandler` (the videobridge), and exposes presence-extension publication for stats (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.kt:44-105). The actual XMPP/MUC/reconnect machinery lives in the `jitsi-xmpp-muc-client` library, upstream of this tree.

@@ -33,7 +33,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionAlternative.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java]]"
 ---
-
 ## Purpose
 
 `LocalJsonTranscriptHandler` renders transcription output as JSON. Live results and translations go to the MUC room as `json-message` bodies; the final transcript is saved as one JSON file per conference. The message and file schemas are the contract that jitsi-meet's subtitles UI and transcript download rely on.

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/Main.kt]]"
 ---
-
 ## Purpose
 
 Kotest project configuration for the upstream test run. It registers one reporter; it contains no tests.

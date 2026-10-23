@@ -20,7 +20,6 @@ fixtures_needed: ["traces/bitrate-controller/"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BitrateController.kt]]"
 ---
-
 ## Purpose
 
 Replay test: feeds a recorded allocation trace (timestamped events) into a `BitrateController` and counts allocation changes to detect unintended re-allocation churn.

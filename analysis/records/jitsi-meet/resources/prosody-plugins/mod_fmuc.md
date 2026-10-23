@@ -31,7 +31,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Federated MUC (FMUC-style) peer room for visitor nodes. A visitor prosody (vnode) hosts a mirrored room where all local joiners have role `visitor`; main-room participants are proxied in over s2s from the main prosody. This module assigns roles, relays chat and presence between the vnode room, the main room, and jicofo, mirrors room state down (password, lobby, metadata, moderators, files, polls), and relays visitor requests up (promotion, transcription, recording metadata, poll answers) (jitsi-meet:resources/prosody-plugins/mod_fmuc.lua:1-12).

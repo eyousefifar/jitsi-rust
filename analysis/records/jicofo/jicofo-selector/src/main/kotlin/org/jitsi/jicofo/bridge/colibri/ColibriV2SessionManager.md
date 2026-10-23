@@ -40,8 +40,12 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranscriptionConfig.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriTextTranslationTest.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriTranscriptionTest.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriTranslationTest.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManagerTest.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/mock/TestColibri2Server.kt]]"
 ---
-
 ## Purpose
 
 `ColibriV2SessionManager` owns all Colibri2 state of one conference: its sessions (one per bridge), its participants, and the transcriber/translator connects. It runs bridge selection, the allocation and re-invite flows, force-mute, ICE restarts, Octo cascade links, and session failure recovery. It implements `ColibriSessionManager` for the conference layer (jicofo:.../ColibriV2SessionManager.kt:105-118). The session class it manages is covered by [[jicofo:.../Colibri2Session.kt]]; this record covers the manager only.

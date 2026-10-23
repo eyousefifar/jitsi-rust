@@ -35,7 +35,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacket.kt]]"
 ---
-
 ## Purpose
 
 The GoogCC2 engine: it adapts the `NetworkControllerInterface` state machine to the bridge's send pipeline. It feeds transport-cc feedback, RTCP loss reports, and sent-packet events into `GoogCcNetworkController`, fans rate updates out to bandwidth listeners, and drives bitrate probing. It is loosely based on WebRTC `rtp_transport_controller_send` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.kt:45-50).

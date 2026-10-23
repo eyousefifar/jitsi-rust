@@ -21,7 +21,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_log_ringbuffer.lua]]"
 ---
-
 ## Purpose
 
 Operations diagnostics module. On a signal (default `SIGUSR1`) it dumps the Lua stack tracebacks of the server's coroutines to a timestamped log file and fires an internal event (jitsi-meet:resources/prosody-plugins/mod_debug_traceback.lua:1-54). No client-visible wire behavior.

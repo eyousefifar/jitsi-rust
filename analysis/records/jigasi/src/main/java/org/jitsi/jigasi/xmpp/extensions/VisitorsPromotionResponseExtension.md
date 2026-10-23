@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt]]"
 ---
-
 ## Purpose
 
 `VisitorsPromotionResponseExtension` is the `<promotion-response/>` child of a `VisitorsIq`: the focus's answer to a visitor's raised-hand promotion request, carrying the target JID, username, and allow flag (VisitorsPromotionResponseExtension.java:23-27).

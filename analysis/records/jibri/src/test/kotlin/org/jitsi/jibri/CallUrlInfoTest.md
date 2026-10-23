@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt]]"
 ---
-
 ## Purpose
 
 Unit tests for `CallUrlInfo`: field assignment, `callUrl` formatting with and without url params, and the equality/hash table. Pure logic; no I/O.

@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/RtpState.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameProjection.java]]"
 ---
-
 ## Purpose
 
 The per-frame rewrite plan for one projected AV1 frame: a target SSRC, one timestamp, a sequence-number delta, a frame number, a template-id delta, an optional decode-target bitmask, and a marker decision. `rewriteRtp` applies it to packets in place. This is where R-mx-007's "switch is transparent to the receiver" rule becomes byte edits.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/token/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 HTTP read endpoints for external services: room occupancy count, occupant details, and total client sessions. The header says they target trusted internal services such as monitoring, over a controlled network path; without token verification they carry no authentication (jitsi-meet:resources/prosody-plugins/mod_muc_size.lua:1-9).

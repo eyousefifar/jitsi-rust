@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriBusyStatusPacketExt.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/health/HealthStatusPacketExt.java]]"
 ---
-
 ## Purpose
 
 Maps jibri's internal status (`JibriStatus`: busy status + health) into the XMPP presence extension `JibriStatusPacketExt` the control MUC consumes, and decides whether a status belongs in the MUC at all (jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt:44-71).

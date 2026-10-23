@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptPublisher.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java]]"
 ---
-
 ## Purpose
 
 `TranscriptHandler` is the publisher registry for one transcription gateway. It assembles the configured `TranscriptionResultPublisher`s and `TranscriptPublisher`s once and fans every result and final transcript out to them.

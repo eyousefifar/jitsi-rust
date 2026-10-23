@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/NackHandler.kt]]"
 ---
-
 ## Purpose
 
 The send-pipeline observer that records every forwarded video packet into a retransmission cache. When a NACK arrives, the handler reads the missing packets back out of this cache and resends them as RTX. The node itself is a thin `ObserverNode` wrapper around the util `PacketCache`.

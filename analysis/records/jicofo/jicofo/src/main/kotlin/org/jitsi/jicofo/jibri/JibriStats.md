@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/BaseJibri.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetectorMetrics.kt]]"
 ---
-
 ## Purpose
 
 Counters and gauges for jibri session outcomes: failures per session type, no-instance failures, rate-limited starts, and the current count of active sessions per type.

@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 Gauges for the jibri pools: total and available instance counts, separately for recording and SIP jibris, plus their export into the `/stats` JSON.

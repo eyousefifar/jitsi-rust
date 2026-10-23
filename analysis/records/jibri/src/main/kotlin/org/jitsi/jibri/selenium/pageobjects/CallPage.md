@@ -28,7 +28,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt]]"
 ---
-
 ## Purpose
 
 The `CallPage` interface: the full in-call capability set jibri needs from a browser page, independent of how the page is driven. It also picks the implementation from config.

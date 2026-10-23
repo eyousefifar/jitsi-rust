@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/CompoundRtcpPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/node/NodeTestExtensions.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec pinning compound RTCP parse-and-drop semantics: what happens to garbage and to unknown packet types inside a compound, and that nothing partial ever reaches the pipeline.

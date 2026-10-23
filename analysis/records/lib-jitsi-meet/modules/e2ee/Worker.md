@@ -20,8 +20,8 @@ fixtures_needed: []
 links:
   - "[[lib-jitsi-meet:modules/e2ee/E2EEContext.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/Context.ts]]"
+  - "[[lib-jitsi-meet:modules/e2ee/Worker.spec.ts]]"
 ---
-
 ## Purpose
 
 The E2EE worker script runs all `Context` instances off the main thread. It maps participant ids to contexts, pipes encoded-frame streams through the right transform, and applies global state such as the enabled flag (lib-jitsi-meet:modules/e2ee/Worker.ts:1-11).

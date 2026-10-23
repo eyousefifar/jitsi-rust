@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetrics.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.kt]]"
 ---
-
 ## Purpose
 
 The bridge's Prometheus registry. It fixes the metric namespace `jitsi_jvb` and serializes scrapes against metric updates with the shared metrics lock.

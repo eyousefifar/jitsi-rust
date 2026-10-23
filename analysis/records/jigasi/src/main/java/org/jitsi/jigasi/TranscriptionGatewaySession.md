@@ -32,7 +32,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResultListener.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionGatewaySession` joins a JVB conference as the invisible "Transcriber" participant and runs the transcription loop: it redirects the JVB call's audio device into the `Transcriber`, tracks who is speaking by MUC member identity, publishes results and translations back to the room, and decides when to leave (TranscriptionGatewaySession.java:42-53, 166-201).

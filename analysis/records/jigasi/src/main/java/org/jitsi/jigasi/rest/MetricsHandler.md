@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/metrics/JigasiMetricsContainer.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
 ---
-
 ## Purpose
 
 `MetricsHandler` serves `GET /metrics`: it refreshes the derived gauges, renders the Prometheus registry, and writes the text out (jigasi:src/main/java/org/jitsi/jigasi/rest/MetricsHandler.java:31-46). It is the Prometheus scrape endpoint mounted by `AbstractJettyBundleActivator` on every jigasi Jetty server (jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.java:299-301).

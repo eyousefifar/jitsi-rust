@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/RtcpFbNackPacket.kt]]"
 ---
-
 ## Purpose
 
 Serves incoming NACKs for media this endpoint sent: looks each missing sequence number up in the outgoing packet cache and re-sends the cached packet on the RTX pipeline. Skips re-sends that are too soon after the original send relative to RTT (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/NackHandler.kt:34-42).

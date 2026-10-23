@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
 ---
-
 ## Purpose
 
 `StatusPublisher<T>` is jibri's synchronous pub/sub base class. Components extend it and call `publishStatus`; subscribers register handlers that run in registration order (jibri:src/main/kotlin/org/jitsi/jibri/util/StatusPublisher.kt:22-28).

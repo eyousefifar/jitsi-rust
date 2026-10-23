@@ -24,8 +24,8 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/TopologySelectionStrategy.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleMeshTopologyStrategy.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/CascadeTest.kt]]"
 ---
-
 ## Purpose
 
 `Cascade.kt` defines a generic graph model for multi-bridge (Octo) topologies: bridges are nodes keyed by relay id, relay connections are links, and links belong to meshes (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Cascade.kt:23-46). It provides mesh construction, node removal with partition repair, traversal, and validation. It is bridge-agnostic; nothing here touches XMPP.

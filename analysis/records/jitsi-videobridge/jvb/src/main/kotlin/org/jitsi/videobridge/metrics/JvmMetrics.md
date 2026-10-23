@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetricsContainer.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.kt]]"
 ---
-
 ## Purpose
 
 JVM runtime gauges: thread count, GC count and time, heap usage of the GC-specific memory pool, and open file descriptors. Updated once per stats interval.

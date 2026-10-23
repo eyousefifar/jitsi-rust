@@ -19,7 +19,6 @@ tests_to_port: []
 fixtures_needed: []
 links: []
 ---
-
 ## Purpose
 
 A Kotlin property delegate that guards a backing field's reads and writes with `synchronized(syncRoot)` (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/SynchronizedDelegate.kt:23-32).

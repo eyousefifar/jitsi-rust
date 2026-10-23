@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/Main.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/StatsConfig.kt]]"
 ---
-
 ## Purpose
 
 Holds jibri's three configuration sources as global state: the new Typesafe/HOCON file, the legacy JSON file, and command-line arguments (jibri:src/main/kotlin/org/jitsi/jibri/config/Config.kt:24-46). Every `by config {}` property in jibri reads through one of these.

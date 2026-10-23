@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BitrateController.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BandwidthAllocator.kt]]"
 ---
-
 ## Purpose
 
 Benchmark-style scenario test: dominant-speaker switches under a bandwidth estimate, asserting the allocation sequence matches a golden expectation (not timing).

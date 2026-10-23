@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayMessageTransport.kt]]"
 ---
-
 ## Purpose
 
 One WebRTC data channel: its negotiated parameters (channel type, priority, reliability, sid, label) plus the ready/ack state machine. It sends the DCEP open, tracks the ack, and forwards inbound messages to a listener. There is no per-channel thread; all sends go through the stack's sender callback.

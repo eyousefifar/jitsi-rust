@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt]]"
 ---
-
 ## Purpose
 
 Authenticates conference-IQ senders whose JID domain equals one trusted domain (docs/03-control-plane.md#2.1 row "Auth"). It creates or reuses an `AuthenticationSession`, binds the sender JID to it, and returns the session id and identity in the conference IQ result.

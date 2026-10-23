@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
 ---
-
 ## Purpose
 
 `HealthCheckListener` is the three-method callback interface between `JvbDoctor` and the bridge registry: `healthCheckPassed`, `healthCheckFailed`, `healthCheckTimedOut`, each taking a bridge JID (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/HealthCheckListener.kt:22-26).

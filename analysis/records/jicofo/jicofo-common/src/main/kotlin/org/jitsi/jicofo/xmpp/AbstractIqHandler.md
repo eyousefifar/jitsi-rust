@@ -23,8 +23,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/util/ErrorResponse.java]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandlerTest.kt]]"
 ---
-
 ## Purpose
 
 Base class for Smack IQ handlers registered on a fixed set of connections. It hides the Smack `IQRequestHandler` API. Subclasses implement one typed `handleRequest` and receive the concrete IQ type plus the connection it arrived on (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/AbstractIqHandler.kt:30-35, 74).

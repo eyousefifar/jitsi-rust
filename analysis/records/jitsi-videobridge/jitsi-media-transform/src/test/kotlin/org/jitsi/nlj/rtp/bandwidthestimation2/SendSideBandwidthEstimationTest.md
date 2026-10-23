@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimation.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
 ---
-
 ## Purpose
 
 Unit tests of `SendSideBandwidthEstimation` (loss-based BWE v1 plus receiver/REMB handling). Port of WebRTC `send_side_bandwidth_estimation_unittest.cc` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimationTest.kt:30-36). RtcEventLog and field-trial tests are skipped upstream.

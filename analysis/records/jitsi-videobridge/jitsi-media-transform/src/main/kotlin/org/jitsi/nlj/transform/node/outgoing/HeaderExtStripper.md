@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/RtpExtensions.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
 ---
-
 ## Purpose
 
 Removes hop-by-hop RTP header extensions before forwarding media downstream. The bridge keeps only extensions the receiving endpoint needs: `ssrc-audio-level` and `video-orientation` always, plus the AV1 dependency descriptor for AV1 packets. This strips upstream senders' extensions that belong to the incoming leg, not the outgoing leg.

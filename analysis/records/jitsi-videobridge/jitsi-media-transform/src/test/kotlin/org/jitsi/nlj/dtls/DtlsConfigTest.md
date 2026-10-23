@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsConfig.kt]]"
 ---
-
 ## Purpose
 
 Config-validation tests for `DtlsConfig`: cipher-suite name resolution and the local/accepted fingerprint hash-function whitelists, including every invalid-input class that must fail startup.

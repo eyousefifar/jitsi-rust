@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.kt]]"
 ---
-
 ## Purpose
 
 One Kotlin extension on `ScheduledExecutorService`: `schedule(command: KFunction0<Unit>, delay: Duration)` delegates to the Java `schedule(Runnable, millis, MILLISECONDS)` overload (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ScheduleExecutorServiceExtensions.kt:24-25). It exists only so call sites can pass a method reference plus a `java.time.Duration`.

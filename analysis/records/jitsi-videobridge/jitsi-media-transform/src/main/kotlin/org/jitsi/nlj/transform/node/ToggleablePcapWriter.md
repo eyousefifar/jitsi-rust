@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
 ---
-
 ## Purpose
 
 Runtime on/off switch around one `PcapWriter` per pipeline direction. `enable()` opens a capture file, `disable()` closes it, and observer nodes attached in the pipelines call `observe` only while a writer exists. Gated by configuration so production deployments can forbid plaintext captures.

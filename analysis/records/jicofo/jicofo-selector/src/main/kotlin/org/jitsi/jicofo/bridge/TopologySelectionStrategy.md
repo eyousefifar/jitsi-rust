@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
 ---
-
 ## Purpose
 
 Abstract base for cascade topology strategies plus the `TopologySelectionResult` data class (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/TopologySelectionStrategy.kt:22-36). A strategy decides where a newly created bridge session attaches in the conference's bridge cascade, and how a cascade is repaired after a bridge failure. Implementations: [jicofo:.../SingleMeshTopologyStrategy.kt] (default) and [jicofo:.../VisitorTopologyStrategy.kt].

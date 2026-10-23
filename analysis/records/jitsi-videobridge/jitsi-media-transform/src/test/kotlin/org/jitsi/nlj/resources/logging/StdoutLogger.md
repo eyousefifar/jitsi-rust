@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/ReceiverFactory.kt]]"
 ---
-
 ## Purpose
 
 Test replacement for the `org.jitsi.utils.logging2.Logger` interface: prints to stdout behind a level gate so harness and Kotest runs stay quiet by default but can be made verbose.

@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/JibriServiceFinalizeCommandRunner.kt]]"
 ---
-
 ## Purpose
 
 The `JibriServiceFinalizer` interface: one method, `doFinalize()`, which a service calls after a session ends to run post-session work, in practice the finalize script (jibri:.../service/JibriServiceFinalizer.kt:19-22).

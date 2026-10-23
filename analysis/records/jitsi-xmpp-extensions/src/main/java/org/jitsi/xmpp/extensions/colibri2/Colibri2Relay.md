@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The `<relay>` element: one bridge-to-bridge (Octo/cascade) link inside `conference-modify` (docs/04-protocol-reference.md#4, `<relay>` row). It is an `AbstractConferenceEntity`, so it shares `id`/`create`/`expire` and the media/transport/sources slots, and adds `mesh-id` plus a remote `Endpoints` list.

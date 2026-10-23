@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/ConferenceColibriQueueTest.kt]]"
 ---
-
 ## Purpose
 
 Covers one colibri2 edge case: adding relay remote endpoints to a conference that expires mid-handling.

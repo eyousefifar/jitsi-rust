@@ -28,8 +28,16 @@ links:
   - "[[lib-jitsi-meet:modules/sdp/LocalSdpMunger.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
+  - "[[lib-jitsi-meet:modules/RTC/TraceablePeerConnection.spec.ts]]"
+  - "[[lib-jitsi-meet:modules/browser/BrowserCapabilities.ts]]"
+  - "[[lib-jitsi-meet:modules/connectivity/ConnectionQuality.ts]]"
+  - "[[lib-jitsi-meet:modules/litemode/LiteModeContext.ts]]"
+  - "[[lib-jitsi-meet:modules/proxyconnection/ProxyConnectionPC.js]]"
+  - "[[lib-jitsi-meet:modules/qualitycontrol/SendVideoController.ts]]"
+  - "[[lib-jitsi-meet:modules/sdp/SDPDiffer.ts]]"
+  - "[[lib-jitsi-meet:modules/sdp/SdpSimulcast.ts]]"
+  - "[[lib-jitsi-meet:modules/statistics/RTPStatsCollector.js]]"
 ---
-
 ## Purpose
 
 `TraceablePeerConnection` wraps one `RTCPeerConnection` and is the client's media-session core. It owns the local and remote track registries (both the legacy endpoint-keyed form and the SSRC-rewriting form), the source-signaling SSRC maps, the simulcast and codec sender configuration, the SDP munging pipeline for local and remote descriptions, DTMF, stats, and a full SDP trace log (lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts:232-235 admits it outgrew its debug purpose).

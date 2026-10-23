@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
 ---
-
 ## Purpose
 
 Unit tests of `LossBasedBweV2`, the largest test in the bwe2 directory (60+ scenarios). Port of WebRTC `loss_based_bwe_v2_test.cc` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2Test.kt:35-39). It pins config validation, the candidate search, the loss-driven state machine, and ALR/padding behavior.

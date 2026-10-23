@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/JvbLastN.kt]]"
 ---
-
 ## Purpose
 
 Table test for the top-level `calculateLastN` helper that merges endpoint, conference, and load-management Last-N values.

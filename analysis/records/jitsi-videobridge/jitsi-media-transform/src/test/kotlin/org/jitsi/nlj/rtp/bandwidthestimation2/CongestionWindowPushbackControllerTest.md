@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/CongestionWindowPushbackController.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
 ---
-
 ## Purpose
 
 Unit tests of `CongestionWindowPushbackController`. Port of WebRTC `congestion_window_pushback_controller_unittest.cc` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/CongestionWindowPushbackControllerTest.kt:21-26). Field-trial-dependent WebRTC tests are skipped (CongestionWindowPushbackControllerTest.kt:76).

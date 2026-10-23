@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQ.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 `JvbDoctor` runs periodic health checks against every known bridge (docs/03-control-plane.md#3, step 5: "Health pings run every 10 seconds by default"). It implements `BridgeSelector.EventHandler`, so it learns about bridges from the selector, and it reports results back through `HealthCheckListener`. Two check modes exist: an explicit IQ ping, or presence-based inference (jicofo:jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java:41-77).

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/debug/BufferTracePlugin.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
 ---
-
 ## Purpose
 
 Declares the observer interface that can watch a packet move between any two nodes of any pipeline: `observe(after: Node, packetInfo: PacketInfo)`. It exists for debugging cross-stage invariants, for example verifying that a packet's payload bytes do not change when they must not.

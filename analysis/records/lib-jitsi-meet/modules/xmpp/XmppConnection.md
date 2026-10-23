@@ -29,8 +29,9 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/strophe.rayo.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.disco.js]]"
   - "[[jitsi-meet:config.js]]"
+  - "[[lib-jitsi-meet:modules/xmpp/XmppConnection.spec.ts]]"
+  - "[[lib-jitsi-meet:modules/util/Retry.ts]]"
 ---
-
 ## Purpose
 
 `XmppConnection` is the lib-jitsi-meet wrapper around `Strophe.Connection`. It owns the WebSocket/BOSH transport lifecycle, the XEP-0198 resume ladder, the WebSocket keep-alive and shard check, deferred IQ queuing across reconnects, and the connection-plugin registry (`ping`, `jingle`, `rayo`, `emuc`) (lib-jitsi-meet:modules/xmpp/XmppConnection.ts:122-145, 233-239).

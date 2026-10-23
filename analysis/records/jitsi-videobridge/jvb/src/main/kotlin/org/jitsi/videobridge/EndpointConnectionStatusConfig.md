@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/EndpointConnectionStatusMonitor.kt]]"
 ---
-
 ## Purpose
 
 Config for the endpoint connection-status monitor: first-transfer timeout, max inactivity limit, and check interval (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/EndpointConnectionStatusConfig.kt:24-42). Notable: two keys still read the **legacy** config source first (`org.jitsi.videobridge.EndpointConnectionStatus.*`, milliseconds) before the new keys.

@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookup.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/PacketHandler.kt]]"
 ---
-
 ## Purpose
 
 Describes one RTP encoding: a primary SSRC, its secondary SSRCs (RTX, FEC), and the ordered set of `RtpLayerDesc` layers that make up the encoding. Its central rule is how a new layer array replaces the old one: statistics are inherited by layer id, and a remembered "nominal height" fills in heights when the new signaling omits them.

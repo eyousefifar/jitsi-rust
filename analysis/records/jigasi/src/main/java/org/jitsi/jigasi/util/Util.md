@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Participant.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGateway.java]]"
 ---
-
 ## Purpose
 
 `Util` is jigasi's grab-bag utility class: disco feature constants and builders, presence-based recognition of jigasi/jibri/transcriber members, MD5 ids, an RTP padding-packet builder, thread-pool factory, a reflection-based BOSH session-id reader, and ASAP (RS256 JWT) token generation (Util.java:47-52).

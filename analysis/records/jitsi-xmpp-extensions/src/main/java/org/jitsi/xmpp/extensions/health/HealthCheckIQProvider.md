@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 Smack `IqProvider` for `HealthCheckIQ` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQProvider.java:27-29). It is the parse half of the healthcheck IQ; the model class is its sibling.

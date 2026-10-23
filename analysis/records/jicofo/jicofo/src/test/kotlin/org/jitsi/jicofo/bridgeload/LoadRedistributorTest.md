@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec for the `LoadRedistributor` REST-style operations: `moveEndpoint`, `moveEndpoints`, and `moveFraction`. It pins argument validation, the MoveResult accounting, and largest-conference-first draining.

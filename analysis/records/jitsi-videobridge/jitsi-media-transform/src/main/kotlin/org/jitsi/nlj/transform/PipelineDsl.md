@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
 ---
-
 ## Purpose
 
 The little DSL both pipelines use at construction time. `pipeline { node(...); demux(...) { packetPath { ... } } }` builds a linked node chain and returns its head. Conditions let callers include or skip nodes from config without duplicating the pipeline definition.

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/PotentialPacketHandler.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.kt]]"
 ---
-
 ## Purpose
 
 The two-method interface (`wants(PacketInfo)`, `send(PacketInfo)`) that lets `Conference.sendOut` fan a packet out over heterogeneous receivers — local endpoints, relays, and exporter sinks — without knowing their types (PotentialPacketHandler.java:22-37).

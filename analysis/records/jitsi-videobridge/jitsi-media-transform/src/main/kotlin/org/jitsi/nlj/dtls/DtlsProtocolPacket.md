@@ -19,7 +19,6 @@ tests_to_port: []
 fixtures_needed: []
 links:
 ---
-
 ## Purpose
 
 A typed wrapper for a raw DTLS record: a `Packet` subclass that adds no parsing and no fields. It exists so DTLS bytes can flow through the jitsi-rtp `Packet` type system.

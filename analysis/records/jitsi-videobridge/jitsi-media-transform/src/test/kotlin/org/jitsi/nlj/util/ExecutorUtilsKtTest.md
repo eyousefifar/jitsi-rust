@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ExecutorUtils.kt]]"
 ---
-
 ## Purpose
 
 Tests `Executor.safeShutdown(timeout)`: a shutdown that interrupts a blocked task succeeds; a task that swallows interrupts makes shutdown throw `ExecutorShutdownTimeoutException`.

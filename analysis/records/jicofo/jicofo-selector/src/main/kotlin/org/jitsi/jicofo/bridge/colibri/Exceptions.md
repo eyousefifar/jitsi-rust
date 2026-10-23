@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
 ---
-
 ## Purpose
 
 The exception taxonomy for Colibri2 allocation. Each type tells the caller whether to retry elsewhere, re-invite participants, or give up. The taxonomy drives the failure-recovery flows of [[jicofo:.../ColibriV2SessionManager.kt]].

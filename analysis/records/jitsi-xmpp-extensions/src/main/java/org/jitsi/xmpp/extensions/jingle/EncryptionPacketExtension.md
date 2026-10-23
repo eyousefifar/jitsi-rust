@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `encryption` element inside an RTP `description` (XEP-0167 SDES container). It carries the `required` flag and a list of `crypto` children ([jitsi-xmpp-extensions:.../CryptoPacketExtension.java]).

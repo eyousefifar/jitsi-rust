@@ -24,7 +24,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/strophe.ping.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.rayo.ts]]"
 ---
-
 ## Purpose
 
 Tiny factory base class for strophe connection plugins (modules/xmpp/ConnectionPlugin.ts:10-32). It supplies one field, `connection`, and one method, `init(connection)`, which stores the live `XmppConnection`. A second export mixes in `Listenable` so a plugin can also emit events (ConnectionPlugin.ts:37-42). No protocol behavior lives here.

@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/Packet.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/UnparsedPacket.kt]]"
 ---
-
 ## Purpose
 
 The four per-packet SRTP transformers (RTP/SRTCP encrypt/decrypt) built on jitsi-srtp crypto contexts. The abstract base owns one crypto context per SSRC in a bounded LRU and runs the transform outside the map lock; the concrete classes add the RTP versus RTCP header handling and the decrypt-side optimizations (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpTransformer.kt:34-296). `SrtpTransformers` bundles the four for one session (SrtpTransformer.kt:284-296).

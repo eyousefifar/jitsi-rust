@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
 ---
-
 ## Purpose
 
 Four counters for the in-place ICE restart flow: requested, relayed, not_needed, failed (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/IceRestartMetrics.kt:32-65). The names deliberately match jitsi-videobridge's `ice_restarts_*` metrics, which cover the bridge half of the same flow (IceRestartMetrics.kt:22-28).

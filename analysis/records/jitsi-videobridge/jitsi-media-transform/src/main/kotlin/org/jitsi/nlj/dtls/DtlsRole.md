@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsClient.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsServer.kt]]"
 ---
-
 ## Purpose
 
 One-method interface that abstracts the DTLS role. `start()` runs the handshake for that role, blocks until it completes, and returns the negotiated transport. Client means connect; server means accept.

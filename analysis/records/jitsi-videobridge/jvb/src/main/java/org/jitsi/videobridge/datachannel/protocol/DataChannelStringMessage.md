@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayMessageTransport.kt]]"
 ---
-
 ## Purpose
 
 A PPID-51 string payload. This is the carrier of every bridge-channel JSON message that rides SCTP instead of the WebSocket: both message transports converge here.

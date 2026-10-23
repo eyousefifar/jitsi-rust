@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
 ---
-
 ## Purpose
 
 A three-value enum for media kind: `AUDIO`, `VIDEO`, `DESKTOP` (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/MediaType.kt:20-24). Note the file has no other code.

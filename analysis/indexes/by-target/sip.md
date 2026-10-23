@@ -1,22 +1,22 @@
 # Target: sip
 
-93 record(s), dependency order (linked-as-dependency first).
+118 record(s), dependency order (linked-as-dependency first).
 
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java` — sip.conferenceport/highlinks 28
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java` — sip.conferenceport/highlinks 30
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java` — sip.transcriptionport/lowlinks 15
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/CallContext.java` — sip.contextport/mediumlinks 14
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java` — sip.callcontrolport/highlinks 18
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/SipGateway.java` — sip.gatewayport/mediumlinks 15
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java` — sip.transcriptionport/highlinks 17
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java` — sip.sessionport/highlinks 14
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java` — sip.transcriptionport/highlinks 14
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java` — sip.bootstrapadapt/mediumlinks 16
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/AbstractGateway.java` — sip.gatewayport/mediumlinks 16
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java` — sip.transcriptionport/mediumlinks 13
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/Participant.java` — sip.transcriptionport/highlinks 13
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/AbstractGateway.java` — sip.gatewayport/mediumlinks 15
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/SipGateway.java` — sip.gatewayport/mediumlinks 12
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java` — sip.statsport/highlinks 14
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java` — sip.callcontrolport/highlinks 11
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/AbstractGatewaySession.java` — sip.sessionport/mediumlinks 11
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/AbstractGatewaySession.java` — sip.sessionport/mediumlinks 12
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java` — sip.statsport/highlinks 14
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationManager.java` — sip.transcriptionport/mediumlinks 11
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/Main.java` — sip.bootstrapadapt/lowlinks 9
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGateway.java` — sip.transcriptionport/mediumlinks 9
@@ -32,6 +32,7 @@
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java` — sip.transcriptionport/mediumlinks 7
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/health/Health.java` — healthport/lowlinks 5
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranscriptionService.java` — sip.transcriptionport/highlinks 9
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/CallsHandlingTest.java` — sip.callcontrolport/lowlinks 7
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/CallManager.java` — sip.callsport/mediumlinks 9
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptPublisher.java` — sip.transcriptionport/mediumlinks 9
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java` — sip.transcriptionport/lowlinks 6
@@ -51,6 +52,8 @@
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/ServerSecurityAuthority.java` — sip.registrationport/lowlinks 4
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/util/RegisterThread.java` — sip.registrationport/lowlinks 4
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.java` — sip.restreplace/mediumlinks 3
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMultiUserChat.java` — sip.testingdrop (test double)./lowlinks 4
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/util/TracingUtil.java` — sip.tracingport/mediumlinks 4
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/BingTranslationService.java` — sip.transcriptionport/mediumlinks 4
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceMediaDevice.java` — sip.transcriptionport/lowlinks 4
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionAlternative.java` — sip.transcriptionport/lowlinks 4
@@ -58,6 +61,7 @@
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResult.java` — sip.transcriptionport/lowlinks 4
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationService.java` — sip.transcriptionport/lowlinks 4
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/visitor/WebsocketClient.java` — sip.visitorport/mediumlinks 4
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/cmd/CmdLine.java` — cliport/lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.java` — healthport/mediumlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/version/AbstractVersionActivator.java` — sip.bootstrapadapt/lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/version/CurrentVersionImpl.java` — sip.bootstrapadapt/lowlinks 3
@@ -66,21 +70,26 @@
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/metrics/JigasiMetricsContainer.java` — sip.metricsport/lowlinks 4
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/rest/MetricsHandler.java` — sip.restport/lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/rest/RESTBundleActivator.java` — sip.restreplace/lowlinks 3
+- [x] `jigasi:src/main/java/org/jitsi/jigasi/rest/RESTUtil.java` — sip.restport/lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.java` — sip.restport/lowlinks 3
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/util/TracingUtil.java` — sip.tracingport/mediumlinks 3
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProvider.java` — sip.testingdrop (mock double)./lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranslationService.java` — sip.transcriptionadapt/lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/LibreTranslateTranslationService.java` — sip.transcriptionport/lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResultListener.java` — sip.transcriptionport/lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClient.java` — sip.transcriptionport/highlinks 3
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/cmd/CmdLine.java` — cliport/lowlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/osgi/EmptyUiServiceActivator.java` — sip.bootstrapdrop/lowlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/version/VersionActivator.java` — sip.bootstrapdrop/lowlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlAuthorizationException.java` — sip.callcontroladapt/lowlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/SsrcRewriter.java` — sip.mediaport/lowlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java` — sip.protocolport/lowlinks 3
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJSONHandler.java` — sip.restadapt/lowlinks 2
-- [x] `jigasi:src/main/java/org/jitsi/jigasi/rest/RESTUtil.java` — sip.restport/lowlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/GatewaySessionListener.java` — sip.sessionport/lowlinks 3
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockBasicTeleOpSet.java` — sip.testingport/lowlinks 2
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockCall.java` — sip.testingdrop (mock double)./lowlinks 2
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockCallPeer.java` — sip.testingdrop (mock double)./lowlinks 2
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProviderFactoriesActivator.java` — sip.testingdrop (OSGi plumbing)./lowlinks 1
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProviderFactory.java` — sip.testingdrop (mock double)./lowlinks 3
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/MockJvbConferenceFocus.java` — sip.testingport/lowlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/SilenceFilter.java` — sip.transcriptionport/mediumlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/Util.java` — sip.transcriptionport/lowlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClientListener.java` — sip.transcriptionport/lowlinks 2
@@ -92,6 +101,22 @@
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/sounds/PlaybackQueue.java` — sip.ivrport/lowlinks 1
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundRateLimiter.java` — sip.ivrport/lowlinks 1
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/RaiseHandExtension.java` — sip.protocolport/lowlinks 2
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockAccountID.java` — sip.testingport/lowlinks 0
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockJitsiMeetTools.java` — sip.testingdrop (mock double)./lowlinks 1
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockPeerMediaHandler.java` — sip.testingdrop (stub)./lowlinks 1
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMucShare.java` — sip.testingdrop (test double)./lowlinks 1
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMultiUserChatOpSet.java` — sip.testingdrop (test double)./lowlinks 1
+- [x] `jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockRoomMember.java` — sip.testingdrop (test double)./lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/CallPeerStateListener.java` — sip.testingdrop (test utility; async equivalents are idiomatic in Rust)./lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/CallStateListener.java` — sip.testingdrop (test utility)./lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/GatewaySessionAsserts.java` — sip.testingdrop (test utility)./lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/GatewaySessions.java` — sip.testingdrop (test utility)./lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/OSGiHandler.java` — sip.testingdrop (OSGi test plumbing)./lowlinks 2
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/OutCallListener.java` — sip.testingdrop (test utility)./lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/util/TracingUtilTest.java` — sip.tracingport/lowlinks 1
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceCaptureDevice.java` — sip.transcriptionadapt/mediumlinks 2
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionHandler.java` — sip.transcriptionport/lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/cmd/CmdLineArgsTest.java` — sip.utilport/lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/rest/RESTUtilTests.java` — sip.utilport/lowlinks 1
 - [x] `jigasi:src/main/java/org/jitsi/jigasi/visitor/StompUtils.java` — sip.visitorport/lowlinks 1
+- [x] `jigasi:src/test/java/org/jitsi/jigasi/CallListenerAdapter.java` — sip.testingdrop (test utility)./lowlinks 0

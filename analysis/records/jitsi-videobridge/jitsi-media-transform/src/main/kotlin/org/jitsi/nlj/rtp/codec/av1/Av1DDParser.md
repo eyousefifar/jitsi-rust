@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/IndexTracker.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt]]"
 ---
-
 ## Purpose
 
 AV1-DD stream-level parser. It keeps, per SSRC, a bounded history of template dependency structures so each packet parses against the structure in force at its sequence number. When the active decode targets change (or a structure change is noticed late), it rebuilds the encoding's layer graph from the packet's descriptor.

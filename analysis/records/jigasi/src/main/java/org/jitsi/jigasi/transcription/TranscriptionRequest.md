@@ -24,7 +24,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/VoskTranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionRequest` is the audio carrier passed from the transcriber into a speech-to-text service. It holds one audio fragment plus its sample format and spoken locale.

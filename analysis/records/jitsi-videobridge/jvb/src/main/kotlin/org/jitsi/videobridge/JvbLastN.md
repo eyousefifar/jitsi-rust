@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/load_management/LastNReducer.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/load_management/JvbLoadManager.kt]]"
 ---
-
 ## Purpose
 
 The bridge-wide last-N value and its merge helper. Config key `videobridge.cc.jvb-last-n`; -1 means no limit (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/JvbLastN.kt:24-34). `calculateLastN` takes the min of several last-N sources, treating -1 as "no constraint" (JvbLastN.kt:39-42).

@@ -37,7 +37,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.kt]]"
 ---
-
 ## Purpose
 
 The focus-side Jingle session with one client endpoint. It sends session-initiate, transport-replace, source-add/remove, transport-info, and session-terminate, and it processes the client's Jingle IQs through a per-session queue (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt:87-102). The client peer is lib-jitsi-meet `JingleSessionPC`; the colibri2 wire records cite this class as the focus-to-client media signaling surface (docs/03-control-plane.md, R-fc-004).

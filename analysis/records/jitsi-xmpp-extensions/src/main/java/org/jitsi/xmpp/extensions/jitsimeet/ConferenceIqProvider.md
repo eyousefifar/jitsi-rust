@@ -25,7 +25,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
 ---
-
 ## Purpose
 
 The Smack IQ provider for the `conference` element (`http://jitsi.org/protocol/focus`): the parse side of the join request that the jicofo `ConferenceIqHandler` handles (docs/03-control-plane.md#3 steps 2-4; docs/04-protocol-reference.md#9.1). It also hosts `getRoomJid`, the room-string-to-JID converter with its own validation quirks.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/xmpp/MediaSourceFactory.java]]"
   - "[[jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/xmpp/MediaSourceFactoryTest.java]]"
 ---
-
 ## Purpose
 
 Kotlin-side complement to the Java `MediaSourceFactoryTest`: pins the error thrown when a `SourcePacketExtension` has no source name.

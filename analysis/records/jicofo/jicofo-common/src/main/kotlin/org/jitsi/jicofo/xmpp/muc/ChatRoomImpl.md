@@ -31,8 +31,12 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/PendingCount.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/MockChatRoom.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/PendingCountTest.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/MucTest.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImplTest.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomTranslationLanguagesTest.kt]]"
 ---
-
 ## Purpose
 
 The focus-side MUC room implementation: it joins the room, parses every occupant presence into `ChatRoomMemberImpl` state, keeps mute and visitor counters, maintains the focus's own outbound presence for extension updates, applies room metadata, and fires `ChatRoomListener` events. Deep material: [ChatRoomImpl-notes.md](ChatRoomImpl-notes.md). This is the server-side counterpart of the client room in [lib-jitsi-meet:modules/xmpp/ChatRoom.ts].

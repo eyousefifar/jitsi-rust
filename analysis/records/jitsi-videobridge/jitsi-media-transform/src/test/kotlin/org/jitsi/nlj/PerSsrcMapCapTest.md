@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RetransmissionRequester.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.kt]]"
 ---
-
 ## Purpose
 
 Cross-cutting memory-safety test: drives 2000 distinct SSRCs through six per-SSRC structures and asserts each map stays capped at its `MAX_SSRCS`, so a stream of hostile or random SSRCs cannot grow bridge memory without bound.

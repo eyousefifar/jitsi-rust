@@ -33,7 +33,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connects.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/InitialLastN.kt]]"
 ---
-
 ## Purpose
 
 Two jobs. First, `parseExtensions`: the generic child-element loop that fills a Colibri2 IQ with parsed extensions. Second, `registerProviders`: the one-shot Smack `ProviderManager` registration table for every colibri2 element and IQ provider.

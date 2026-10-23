@@ -32,7 +32,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/BaseJibri.kt]]"
 ---
-
 ## Purpose
 
 The `jibri` IQ: the full recording and SIP control protocol element `<jibri xmlns='http://jitsi.org/protocol/jibri' .../>` with 14 attributes and four nested enums (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java:43-66, 49-143). The class doc states the wire protocol: start gets a result with `status=pending`, then an out-of-band `set` IQ with `status=on`; stop answers `off` immediately or by a later `set` IQ (JibriIq.java:26-38). This is the wire-visible core of docs/03-control-plane.md#3 step 17 (R-fc-009).

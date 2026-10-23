@@ -33,7 +33,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/Metrics.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt]]"
 ---
-
 ## Purpose
 
 The `main()` of the bridge binary. It runs startup in a fixed order: config and metrics setup, ICE port bind, buffer pool wiring, XMPP connect, then the Videobridge, expire thread, health checker, and the two HTTP servers. It blocks until shutdown and tears everything down in reverse order.

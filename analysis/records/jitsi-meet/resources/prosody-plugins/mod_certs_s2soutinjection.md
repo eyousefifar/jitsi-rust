@@ -23,7 +23,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Global module that skips X.509 certificate validation for server-to-server connections whose destination is pinned by configuration (`s2s_connect_overrides` or `s2sout_override`). It exists because injected s2s connections for visitor federation point at internal servers that present no certificate matching the remote domain (jitsi-meet:resources/prosody-plugins/mod_certs_s2soutinjection.lua:1-23).

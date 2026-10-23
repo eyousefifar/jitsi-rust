@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java]]"
 ---
-
 ## Purpose
 
 The XEP-0167-extension `rtp-hdrext` element: one RTP header extension mapping (`id`, `uri`, `senders`) with the SDP `extmap` attributes string carried as a single `parameter` child. Offers, answers, and colibri2 `media` all use it.

@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/VideoType.kt]]"
 ---
-
 ## Purpose
 
 Two pure functions. `prioritize` orders all conference media sources: selected sources first (in selection order), then enabled unselected sources, then sources with disabled video. `getEffectiveConstraints` maps sources to the constraints the allocator may use, zeroed for disabled sources and everything past the effective LastN.

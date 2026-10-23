@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SsrcRewriter.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
 ---
-
 ## Purpose
 
 Per-SIP-peer media transformer. It records seen SSRCs in both directions, strips outgoing RTCP BYEs for SSRCs the peer never sent, mutes the SIP-to-web direction by dropping 999 of every 1000 packets, and injects comfort-noise RTP to hold the NAT hole open when the web side goes quiet (SipCallTransformer.java:31-38, 118-140, 174-275).

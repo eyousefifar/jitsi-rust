@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/EndToEndHarness.kt]]"
 ---
-
 ## Purpose
 
 One extension function that shuts a Java `ExecutorService` down in two escalating stages, plus the exception it throws when both stages time out.

@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelStringMessage.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
 ---
-
 ## Purpose
 
 The bridge-channel client for one [[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]: sends and receives the JSON `BridgeChannelMessage` catalog over `colibri-relay-ws` WebSocket or a WebRTC data channel (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayMessageTransport.kt:50-59). It mirrors `EndpointMessageTransport` but for bridge-to-bridge traffic, and it is the WebSocket *client* side of the pair (the peer bridge serves the URL).

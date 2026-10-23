@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JingleUtils.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
 ---
-
 ## Purpose
 
 The enum of `action` attribute values of the `jingle` element (XEP-0166 plus four Jitsi extensions). It is the discriminator every Jingle IQ handler dispatches on.

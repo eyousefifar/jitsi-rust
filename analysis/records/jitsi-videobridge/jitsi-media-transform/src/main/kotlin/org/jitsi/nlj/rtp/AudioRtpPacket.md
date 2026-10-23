@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/VideoRtpPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/AudioLevelReader.kt]]"
 ---
-
 ## Purpose
 
 The type tag for "this RTP packet carries audio". It adds no fields and no behavior over `RtpPacket` except a typed `clone()`. Downstream nodes branch on the type to run audio-only logic (silence discarding, audio-level reading, RED handling).

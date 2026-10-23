@@ -28,7 +28,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/SafeParseIqProvider.java]]"
 ---
-
 ## Purpose
 
 The `<visitors>` IQ of namespace `jitsi:visitors`, the wire carrier of the visitors feature (docs/04-protocol-reference.md#3 row `<visitors>`). One required attribute `room` (an `EntityBareJid`), plus typed child extensions: `connect-vnode`, `disconnect-vnode`, `broadcast` (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt:32-54).

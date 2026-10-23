@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]"
 ---
-
 ## Purpose
 
 HTTP liveness endpoint for the Prosody container. A GET returns `200 OK` only when every loaded module on every host reports a non-error status; any module in error state flips the whole server to `500 HAS ERRORS` (docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_http_health.lua:27-36).

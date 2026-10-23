@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/SsrcLimitConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 Holds the per-endpoint SSRC remapping limits: `videobridge.ssrc-limit.video` and `videobridge.ssrc-limit.audio`. These size the `VideoSsrcCache` and `AudioSsrcCache` LRU maps of every endpoint.

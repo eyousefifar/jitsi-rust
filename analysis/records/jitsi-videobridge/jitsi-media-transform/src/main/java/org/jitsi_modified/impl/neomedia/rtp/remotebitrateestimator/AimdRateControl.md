@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LinkCapacityEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControl.kt]]"
 ---
-
 ## Purpose
 
 AIMD rate controller for the receive-side GCC estimator. It holds the current bitrate estimate. It raises the rate additively near an estimated maximum, multiplicatively when the maximum is unknown, and cuts the rate multiplicatively (factor `beta`) on over-use. This is a Java port of `webrtc/modules/remote_bitrate_estimator/aimd_rate_control.cc` (jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/AimdRateControl.java:22-32).

@@ -22,8 +22,8 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
   - "[[lib-jitsi-meet:modules/statistics/RTPStatsCollector.js]]"
+  - "[[lib-jitsi-meet:modules/RTC/RemoteAudioWedgeDetector.spec.ts]]"
 ---
-
 ## Purpose
 
 `RemoteAudioWedgeDetector` is a client-side watchdog for a Chrome demux bug against an SSRC-rewriting bridge. When the bridge forwards a rewritten audio SSRC before the client signals it, Chrome can latch the stream on the wrong audio m-section and never bind the signaled receiver; the user hears permanent silence while `getStats()` shows zero inbound RTP. The detector watches per-SSRC inbound packet counts and recovers by recycling the source (lib-jitsi-meet:modules/RTC/RemoteAudioWedgeDetector.ts:74-111).

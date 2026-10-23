@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/Application.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Videobridge.java]]"
 ---
-
 ## Purpose
 
 `POST /colibri/shutdown` with body `{"graceful-shutdown": bool}` to initiate graceful or immediate shutdown of the bridge (Shutdown.java:30-53, 62-77).

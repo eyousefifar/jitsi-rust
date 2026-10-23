@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannel.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
 ---
-
 ## Purpose
 
 The wire alphabet of the Jitsi data-channel establishment protocol: message types, channel types, SCTP PPIDs, and the colibri protocol string. Every byte the bridge emits or accepts on the DCEP stream is named here.

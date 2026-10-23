@@ -26,12 +26,9 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameProjection.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt]]"
 ---
-
-Deep bitstream detail lives in [Av1DependencyDescriptorHeaderExtension-notes.md](Av1DependencyDescriptorHeaderExtension-notes.md) next to this record. This record holds the system view; the sidecar holds the field-by-field codec tables.
-
 ## Purpose
 
-The complete AV1 dependency descriptor (DD) RTP header-extension codec: the bitstream reader (`Av1DependencyDescriptorReader`), the writer (`Av1DependencyDescriptorHeaderExtension.write`), the stream-scoped template dependency structure (`Av1TemplateDependencyStructure`), and the frame-info/decode-target model (`FrameInfo`, `DTI`, `Resolution`). It implements the AV1 RTP spec appendix. This is the wire codec; consumers keep the parsed model.
+P2 behavior-reference record for `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt`.
 
 ## In the system
 

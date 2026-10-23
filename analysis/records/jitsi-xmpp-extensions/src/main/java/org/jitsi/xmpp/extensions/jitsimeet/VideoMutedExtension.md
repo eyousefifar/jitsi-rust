@@ -24,7 +24,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 The `videomuted` presence extension: one client's video mute state in a MUC presence. Namespace `jabber:client`, element `videomuted`, boolean in the element text (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/VideoMutedExtension.java:32-37). It is the video twin of `AudioMutedExtension`.

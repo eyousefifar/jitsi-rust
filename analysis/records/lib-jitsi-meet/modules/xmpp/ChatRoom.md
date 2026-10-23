@@ -66,9 +66,14 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_presence_identity.lua]]"
+  - "[[lib-jitsi-meet:JitsiParticipant.ts]]"
+  - "[[lib-jitsi-meet:modules/recording/RecordingManager.ts]]"
+  - "[[lib-jitsi-meet:modules/util/AsyncQueue.ts]]"
+  - "[[lib-jitsi-meet:modules/videosipgw/VideoSIPGW.ts]]"
 
+  - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.spec.ts]]"
+  - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.clientRequirements.spec.ts]]"
 ---
-
 ## Purpose
 
 The MUC room client: it joins the room, owns the occupant roster, translates presence, message, and presence-error stanzas into XMPP events, and sends the room administration IQs (kick, affiliation, lock, members-only) and focus-directed mute IQs. It is also the composition root for the six room sub-components: Lobby, AVModeration, BreakoutRooms, FileSharing, Polls, RoomMetadata (modules/xmpp/ChatRoom.ts:394-401). Deep material lives in [ChatRoom-notes.md](ChatRoom-notes.md). Behavior reference for `crates/xmpp` (MUC semantics) and `crates/focus` (what the focus receives and must send).

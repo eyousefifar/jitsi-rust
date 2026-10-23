@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/HandlerImpl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/RESTUtil.java]]"
 ---
-
 ## Purpose
 
 `AbstractJSONHandler` is the base Jetty servlet for jigasi's JSON REST surface. It routes `/about/health` and `/about/version`, sets the JSON content type and a wide-open CORS header on every response, and maps a 404 fallback for unmatched targets (jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJSONHandler.java:233-293).

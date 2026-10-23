@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpParsers.kt]]"
 ---
-
 ## Purpose
 
 Abstract base of every RFC 4585 RTCP feedback packet. It reinterprets the RTCP report-count field as FMT and owns the "SSRC of media source" field. Its `parse` companion is the FMT-level dispatcher that turns PT 205/206 buffers into NACK, TCC, CCFB, FIR, PLI, REMB, or `UnsupportedRtcpFbPacket` (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.kt:72-96).

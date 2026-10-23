@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ArrayCache.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `ArrayCache`: ring-buffer keyed by sequence index, insert/get/replace rules, descending iteration, hit/miss/insert statistics, and flush.

@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt]]"
 ---
-
 ## Purpose
 
 RFC 8888 congestion control feedback packet: PT 205, FMT 11. Per media SSRC it carries begin_seq, num_reports, and 2-byte per-packet entries (received flag, 2-bit ECN, 13-bit arrival-time offset in 1/1024 s), ending with a 32-bit compact-NTP report timestamp (RtcpFbPacket family). It is a faithful port of Chrome's `CongestionControlFeedback` (RtcpFbCcfbPacket.kt:37-46).

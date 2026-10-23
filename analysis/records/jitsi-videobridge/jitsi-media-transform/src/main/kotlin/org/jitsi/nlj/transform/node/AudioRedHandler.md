@@ -29,7 +29,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RedPacketParser.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/AudioLevelHeaderExtension.kt]]"
 ---
-
 ## Purpose
 
 Applies or removes Opus RED (RFC 2198-style audio redundancy, docs/02-media-plane.md#3.4) per SSRC on the send path. For plain audio it can encapsulate the packet plus up to two earlier packets as redundancy. For incoming RED it can strip the wrapper and synthesize the redundancy blocks the next hop did not receive. It never decodes audio (R-mx-002): all work is RTP header and payload-block splicing.

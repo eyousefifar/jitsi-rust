@@ -22,7 +22,6 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/RTC.js]]"
   - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]]"
 ---
-
 ## Purpose
 
 `MockClasses.ts` holds the shared test doubles for the RTC layer: `MockRTCPeerConnection` with a hardcoded two-m-line SDP, `MockPeerConnection` standing in for `TraceablePeerConnection`, `MockRTC` standing in for the `RTC` service, `MockSignalingLayerImpl`, `MockTrack`, and `MockJitsiLocalTrack` (lib-jitsi-meet:modules/RTC/MockClasses.ts:14, 123, 308, 336, 380, 413).

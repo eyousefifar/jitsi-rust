@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/BitReader.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VlaReaderNode.kt]]"
 ---
-
 ## Purpose
 
 Parser for the Video Layers Allocation (VLA) RTP header extension (`video-layers-allocation00`, webrtc.org spec): per-stream spatial-layer bitmaps, per-(stream, spatial layer) target bitrate lists in LEB128, and optional resolution/framerate data. Read-only; the bridge never writes VLA.

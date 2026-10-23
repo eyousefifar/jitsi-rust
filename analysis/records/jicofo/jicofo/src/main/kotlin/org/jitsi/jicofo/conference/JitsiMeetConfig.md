@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt]]"
 ---
-
 ## Purpose
 
 Parses the per-conference properties carried in the client's `conference` IQ (`<property name value>` children, docs/04 section 3) into the three values the focus acts on: `rtcStatsEnabled`, `startAudioMuted`, `startVideoMuted` (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/JitsiMeetConfig.kt:26-31).

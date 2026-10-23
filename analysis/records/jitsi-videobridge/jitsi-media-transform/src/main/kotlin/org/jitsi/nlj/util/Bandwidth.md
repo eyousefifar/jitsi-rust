@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/RateUtils.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi_modified/impl/neomedia/rtp/sendsidebandwidthestimation/config/SendSideBandwidthEstimationConfig.kt]]"
 ---
-
 ## Purpose
 
 Value type for a bit rate in bits per second. It gives bandwidth arithmetic unit safety and fixed formatting. The whole bandwidth-estimation and allocation stack speaks this type.

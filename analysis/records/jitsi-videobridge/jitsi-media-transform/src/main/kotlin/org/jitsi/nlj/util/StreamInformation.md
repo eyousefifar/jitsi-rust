@@ -48,7 +48,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RTPHdrExtPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The per-endpoint configuration snapshot for one transceiver: negotiated RTP header extension mappings, RTP payload types, `extmap-allow-mixed`, SSRC associations, and receive SSRCs. It publishes this state through a read-only interface and notifies registered nodes whenever a mapping changes (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt:45-98).

@@ -25,9 +25,10 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/jigasi/JigasiSelectorTest.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/jigasi/JigasiIqHandlerTest.kt]]"
 
 ---
-
 ## Purpose
 
 `JigasiDetector` tracks the pool of Jigasi instances. It joins the jigasi brewery MUC through `BaseBrewery` and reads each instance's status from the `ColibriStatsExtension` presence payload (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.kt:38-48). It selects a SIP gateway or a transcriber for dial requests.

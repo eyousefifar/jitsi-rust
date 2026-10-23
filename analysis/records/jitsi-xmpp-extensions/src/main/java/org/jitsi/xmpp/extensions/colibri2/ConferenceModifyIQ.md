@@ -15,7 +15,7 @@ requirements: [R-pr-001, R-pr-002, R-pr-003]
 touchpoints: ["conference-modify@jitsi:colibri2", "connects@jitsi:colibri2", "endpoint@jitsi:colibri2", "relay@jitsi:colibri2"]
 rust_crates: [quick-xml, serde]
 perf_items: 1
-tests_to_port: ["src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQTest.kt"]
+tests_to_port: ["src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQTest.kt", "src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.java"]
 fixtures_needed: ["colibri2/"]
 links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.java]]"
@@ -28,7 +28,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The request IQ of Colibri2: `<conference-modify>`. One IQ per bridge exchange; it names the conference (`meeting-id`, optional `name`), declares create/expire intent, and carries endpoints, relays, and teleconnection `Connects` (docs/04-protocol-reference.md#3-4, docs/03-control-plane.md#2.1).

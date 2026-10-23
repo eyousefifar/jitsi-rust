@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RetransmissionRequester.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec for `RetransmissionRequester.StreamPacketRequester`: when a sequence gap triggers a NACK, what the NACK contains, how often it repeats, and when it gives up. Runs on a `FakeScheduledExecutorService`.

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `PacketIOActivity`, the last-activity timestamps used for endpoint timeout. It pins monotonicity and the two aggregate activity views.

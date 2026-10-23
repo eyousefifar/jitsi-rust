@@ -25,8 +25,10 @@ links:
   - "[[lib-jitsi-meet:modules/connectivity/TrackStreamingStatus.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
+  - "[[lib-jitsi-meet:JitsiParticipant.ts]]"
+  - "[[lib-jitsi-meet:JitsiTrackEvents.ts]]"
+  - "[[lib-jitsi-meet:modules/litemode/LiteModeContext.ts]]"
 ---
-
 ## Purpose
 
 `JitsiRemoteTrack` is the client-side view of one source received from the bridge or a P2P peer. It carries the receiver identity tuple (owner endpoint id, source name, SSRC), the signaled mute state, the P2P flag, and the lazy `TrackStreamingStatus` machine that reports active, interrupted, inactive, or restoring (lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts:34-54, 284-326).

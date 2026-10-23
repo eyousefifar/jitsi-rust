@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.kt]]"
 ---
-
 ## Purpose
 
 Static registry of all conference-level metrics: names, types, labels, and help strings (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceMetrics.kt:25-148). The metric names are the wire-facing stats surface exported over HTTP `/stats` and scraped by ops tooling, so the strings are the compatibility contract.

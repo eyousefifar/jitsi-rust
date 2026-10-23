@@ -24,7 +24,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.java]]"
 ---
-
 ## Purpose
 
 `TranscriptPublisher` is the interface for saving a final `Transcript` to a location of choice. Each publisher hands out a `Promise` that describes the destination, optionally records conference audio, and performs the save once.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectProvider.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java]]"
 ---
-
 ## Purpose
 
 A `redirect` extension in the legacy Google Talk session namespace (`http://www.google.com/session`) (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectPacketExtension.java:25-36). It carries one redirect string as element text.

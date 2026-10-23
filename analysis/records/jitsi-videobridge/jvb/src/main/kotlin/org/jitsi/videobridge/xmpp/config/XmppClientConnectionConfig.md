@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 Config for the bridge's XMPP client connections: the list of brewery MUC client configs, presence interval, stats filtering (enabled + whitelist), and the Smack JID cache size (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfig.kt:27-68).

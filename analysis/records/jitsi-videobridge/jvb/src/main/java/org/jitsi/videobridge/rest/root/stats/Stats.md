@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/DebugStateMode.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.java]]"
 ---
-
 ## Purpose
 
 The `GET /stats` REST handler, the RTC-stats surface (distinct from `/colibri/stats`). It returns the bridge debug state in `DebugStateMode.STATS` as JSON (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/stats/Stats.java:27-44).

@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vpx/VpxUtils.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Util.kt]]"
 ---
-
 ## Purpose
 
 Groups the frames of one incoming VP9 picture: the spatial layers that share an SSRC, timestamp, and picture ID (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Picture.kt:24-31). It owns the per-spatial-layer frame list and exposes picture-level fields derived from the first and last frames.

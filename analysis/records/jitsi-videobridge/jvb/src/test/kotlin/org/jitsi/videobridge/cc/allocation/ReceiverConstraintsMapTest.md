@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/ReceiverConstraintsMap.kt]]"
 ---
-
 ## Purpose
 
 Tests the max-height reduction over per-endpoint `VideoConstraints` with add/update/remove, including the `-1` (LastN disabled) sentinel.

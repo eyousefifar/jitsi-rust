@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/VideoConstraints.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/AllocationSettings.kt]]"
 ---
-
 ## Purpose
 
 `ReceiverConstraintsMap` aggregates, for one sending source, the `VideoConstraints` of every receiver that wants it. It maintains the maximum `maxHeight` over the live entries so the sender-side constraint signal is a single number.

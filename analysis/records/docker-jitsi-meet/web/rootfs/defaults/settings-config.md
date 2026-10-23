@@ -22,7 +22,6 @@ links:
   - "[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]"
   - "[[docker-jitsi-meet:web/rootfs/defaults/meet.conf]]"
 ---
-
 ## Purpose
 
 The env-to-`config.js` mapping for the stock Docker web frontend: every feature flag, codec order, bitrate ladder, analytics, and service URL the client sees by default. It is the deployment-side statement of client capabilities, which the Rust server stack must assume when talking to stock clients (docker-jitsi-meet:web/rootfs/defaults/settings-config.js:1-706).

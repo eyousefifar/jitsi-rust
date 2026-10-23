@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpPacket.kt]]"
 ---
-
 ## Purpose
 
 Counts outgoing RTCP packets by their concrete class name. The counts surface in node stats and the stats JSON as `num_<Type>_tx`. It is an observer only; it never modifies packets.

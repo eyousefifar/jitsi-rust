@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 An internal HTTP `POST /end-meeting` endpoint that destroys a MUC room after verifying an ASAP system token. With `silent-reconnect=true` the destroy carries an alternate-venue JID so clients reconnect silently instead of showing the meeting-ended screen (jitsi-meet:resources/prosody-plugins/mod_muc_end_meeting.lua:16-37).

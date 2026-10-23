@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/NodeStatsBlock.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/PacketCache.kt]]"
 ---
-
 ## Purpose
 
 Declares the one-method stats interface `getNodeStats(): NodeStatsBlock`. Any pipeline object that can report counters implements it, so debug state and the stats JSON can be collected uniformly from heterogeneous objects.

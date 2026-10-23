@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/FieldParsers.kt]]"
 ---
-
 ## Purpose
 
 Byte-level accessor layer for the fixed 8-byte RTCP header block of RFC 3550 section 6.1 (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpHeader.kt:29-49): version (2 bits), padding flag (1 bit), report/source count (5 bits), packet type (1 byte), length (2 bytes, 32-bit words minus one), and sender SSRC (4 bytes). All functions are static reads and writes into a caller buffer at a caller offset. No instances exist; `RtcpHeaderBuilder` is the write-side value object.

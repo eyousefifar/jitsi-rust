@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.kt]]"
 ---
-
 ## Purpose
 
 Holds the single congestion-control probing setting: how often the bridge checks whether to send padding. One metaconfig property, `paddingPeriodMs`, with a legacy and a new key (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BandwidthProbingConfig.kt:23-31).

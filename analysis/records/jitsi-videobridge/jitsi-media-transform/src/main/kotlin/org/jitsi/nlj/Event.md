@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/ProbingDataSender.kt]]"
 ---
-
 ## Purpose
 
 Defines the control events that flow into a transceiver's pipelines outside the packet path. Two events exist: `SetMediaSourcesEvent` (new source descriptions for a receiver) and `SetLocalSsrcEvent` (the bridge's own SSRC for audio or video). Events are the only way the outside world changes pipeline node state after construction.

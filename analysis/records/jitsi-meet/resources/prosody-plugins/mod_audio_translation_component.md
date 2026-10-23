@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Component that collects per-receiver live-translation subscriptions and exposes them two ways: an aggregate `senderId -> [languages]` map to jicofo through RoomMetadata, and a directed `translation-listeners` push to each sender telling it which receivers translate it (jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua:1-61).

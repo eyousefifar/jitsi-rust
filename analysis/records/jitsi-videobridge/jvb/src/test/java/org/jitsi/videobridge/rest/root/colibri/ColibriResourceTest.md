@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt]]"
 ---
-
 ## Purpose
 
 Single-behavior test: every COLIBRI REST resource is gated behind its config flag.

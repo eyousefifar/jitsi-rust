@@ -27,7 +27,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt]]"
 ---
-
 ## Purpose
 
 The interface for the periodic call health checks. A check reads the call page and returns either a `SeleniumEvent` (something notable: dead session) or null (all fine) (jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/CallStatusCheck.kt:10-16).

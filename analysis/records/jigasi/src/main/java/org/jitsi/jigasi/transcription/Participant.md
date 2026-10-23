@@ -32,7 +32,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
 ---
-
 ## Purpose
 
 `Participant` is one transcribed speaker. It binds a MUC identity to an audio SSRC, buffers that speaker's PCM locally, optionally filters silence, and pushes 500 ms chunks into a streaming recognition session. It also resolves the identity fields (name, email, avatar, id) that the JSON transcript publishers emit. Deep walkthrough: [Participant-notes.md](Participant-notes.md).

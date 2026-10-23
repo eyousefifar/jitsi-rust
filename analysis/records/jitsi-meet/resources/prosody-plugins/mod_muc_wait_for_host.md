@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 Holds unauthenticated guests in a persistent lobby until an authenticated host joins the room. A host is a session with a JWT `auth_token`, or a PLAIN-authenticated user whose JID domain equals `muc_mapper_domain_base`. Prosody admins such as jicofo bypass the gate and do not count as hosts (jitsi-meet:resources/prosody-plugins/mod_muc_wait_for_host.lua:1-13).

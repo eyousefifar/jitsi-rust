@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java]]"
 ---
-
 ## Purpose
 
 `PlaybackQueue` is the IVR sound player: one background thread that pulls sound-file names off a bounded queue and injects each file into the SIP call's audio stream, one at a time, in order.

@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 
 ---
-
 ## Purpose
 
 `Smack.kt` configures the Smack XMPP engine for jicofo and registers every protocol extension provider the focus parses (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt:59-81, 83-171). In the Rust port this role is split between the `xmpp` connection layer and `crates/protocol` type registry.

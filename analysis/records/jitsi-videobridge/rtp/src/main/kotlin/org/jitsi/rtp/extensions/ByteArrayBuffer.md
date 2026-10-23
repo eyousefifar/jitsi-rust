@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/bytearray/ByteArrayExtensions.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/Packet.kt]]"
 ---
-
 ## Purpose
 
 One function: `ByteArrayBuffer.toHex(maxBytes)` — debug hex rendering of the visible segment of any packet (it delegates to `ByteArray.toHex`).

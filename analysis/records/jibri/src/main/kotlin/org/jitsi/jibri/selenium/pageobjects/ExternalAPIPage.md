@@ -24,7 +24,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt]]"
   - "[[jibri:src/main/resources/recorder.html]]"
 ---
-
 ## Purpose
 
 The second `CallPage` implementation. Instead of driving the deployed jitsi-meet client, it loads jibri's own bundled `recorder.html` page, which joins the conference through the jitsi-meet external API (`external_api.js`) and exposes a `window.jibriRecorderApi` + `window.jibriPageState` surface. All page state flows through that API; the page object is a thin marshaller for it.

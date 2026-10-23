@@ -58,7 +58,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_reservations.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
 ---
-
 ## Purpose
 
 The shared helper library for every Jitsi Prosody plugin: JID rewriting between virtual and internal multidomain forms, room lookup, occupant classification (focus/jibri/jigasi/transcriber/admin), presence identity filtering, an async HTTP GET with retry, and small table/string utilities. 48 of the sibling plugins require it (jitsi-meet:resources/prosody-plugins/util.lib.lua:1-845; see the [notes sidecar](util.lib-notes.md) for the full consumer inventory).

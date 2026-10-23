@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.kt]]"
 ---
-
 ## Purpose
 
 Synthesizes an all-padding video RTP packet out of a pooled buffer: a 12-byte fixed header plus a zero payload flagged as padding. The bitrate prober sends these packets to probe capacity without carrying media (R-mx-003 probing support).

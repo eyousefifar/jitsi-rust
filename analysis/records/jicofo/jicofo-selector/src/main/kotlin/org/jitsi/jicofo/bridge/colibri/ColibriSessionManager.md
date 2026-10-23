@@ -29,7 +29,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt]]"
 ---
-
 ## Purpose
 
 The interface between conference state and the Colibri2 bridge sessions (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.kt:30-155). It defines the allocation, update, mute, ICE-restart, connects (transcriber/translator), and bridge-failure surface, plus the `Listener` event contract. It carries the input and output parameter types: `ParticipantAllocationParameters`, `TranslationRequest`, and the result type [jicofo:.../colibri/ColibriAllocation.kt].

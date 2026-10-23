@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/LoggingUtils.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt]]"
 ---
-
 ## Purpose
 
 Pins `LoggingUtils.logOutputOfProcess`: every line of a process stream reaches the logger, in order, and the returned task completes with `true` when the stream hits EOF.

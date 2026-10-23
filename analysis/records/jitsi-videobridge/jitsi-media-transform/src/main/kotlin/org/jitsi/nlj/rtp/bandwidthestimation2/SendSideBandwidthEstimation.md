@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BweDefines.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/sendsidebandwidthestimation/SendSideBandwidthEstimation.java]]"
 ---
-
 ## Purpose
 
 This is the bwe2 (GoogleCc2) variant of send-side bandwidth estimation: a Kotlin port of libwebrtc `send_side_bandwidth_estimation` (Chromium 138, branch-heads/7204) that merges four limits — loss-based (via the embedded `LossBasedBweV2`), delay-based, receiver (REMB), and configured min/max — into one target rate, and tracks link capacity. It also contains two helper classes, `LinkCapacityTracker` and `RttBasedBackoff` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimation.kt:43-117).

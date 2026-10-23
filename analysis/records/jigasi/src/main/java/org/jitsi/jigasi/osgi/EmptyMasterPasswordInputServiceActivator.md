@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
 ---
-
 ## Purpose
 
 `EmptyMasterPasswordInputServiceActivator` registers a `MasterPasswordInputService` that always answers `null` (jigasi:src/main/java/org/jitsi/jigasi/osgi/EmptyMasterPasswordInputServiceActivator.java:12-13). It is a 21-line headless stub so that the sip-communicator credentials-storage bundle finds the service on a server.

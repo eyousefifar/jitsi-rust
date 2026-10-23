@@ -26,7 +26,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 A Prosody-side port of Jicofo's reservation system. It intercepts the conference IQ that a client sends to the focus component, validates the room reservation against an external HTTP API, holds the IQ until the answer arrives, then either forwards it to the focus or rejects it with a `reservation-error` IQ error (jitsi-meet:resources/prosody-plugins/mod_reservations.lua:1-17).

@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsClientImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.kt]]"
 ---
-
 ## Purpose
 
 Static helpers for the DTLS stack: self-signed certificate generation, SRTP protection-profile selection, RFC 8122 fingerprint verification, fingerprint formatting, a custom DTLS keying-material exporter, and alert logging helpers.

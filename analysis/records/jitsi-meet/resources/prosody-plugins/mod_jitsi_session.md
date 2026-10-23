@@ -27,7 +27,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Session-init extractor for BOSH and WebSocket connects. It parses the HTTP request URL query and headers and stores Jitsi-specific fields on the session object with no validation: `previd`, `customusername`, `jitsi_web_query_room`, `jitsi_web_query_prefix`, `auth_token`, `user_region`, and `user_agent_header` (jitsi-meet:resources/prosody-plugins/mod_jitsi_session.lua:1-20).

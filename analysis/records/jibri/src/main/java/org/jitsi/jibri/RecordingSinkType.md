@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
 ---
-
 ## Purpose
 
 `RecordingSinkType` is the three-value classification of what this jibri instance does: `STREAM`, `FILE`, or `GATEWAY` (jibri:src/main/java/org/jitsi/jibri/RecordingSinkType.java:27-34). The XMPP/HTTP start requests carry it, `JibriManager` selects a service with it, and metrics use it as a tag.

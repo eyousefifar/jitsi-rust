@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilter.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilter.kt]]"
 ---
-
 ## Purpose
 
 Decides, per new VP8 frame, whether the bridge will project it, based on the target quality index and the simulcast layer the frame belongs to. It drives encoding switches through keyframe acceptance with a 300 ms keyframe-group window, and filters non-keyframes by temporal layer while a switch is pending. Package-private, thread-safe via `synchronized` (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8QualityFilter.java:36-116).

@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/SsrcCache.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.kt]]"
 ---
-
 ## Purpose
 
 The endpoint-side SSRC rewriting state machine. `SsrcCache` maps each remote source to a stable local send SSRC group, bounds the number of SSRCs one endpoint sees, and rewrites RTP and RTCP header fields in place so a remapped stream looks like a continuation of the SSRC the client already has. It also drives codec-level continuity (VP8/VP9 TL0PICIDX, AV1-DD frame numbers and template IDs) across SSRC switches.

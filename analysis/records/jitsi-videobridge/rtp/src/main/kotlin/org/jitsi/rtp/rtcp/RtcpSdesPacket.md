@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
 ---
-
 ## Purpose
 
 Parses the RTCP SDES packet (PT 202, RFC 3550 section 6.5): a list of chunks, each an SSRC/CSRC plus SDES items, terminated by a zero type byte. It models three item kinds: CNAME, unknown (any nonzero type), and the empty terminator. Parse-only; no builder exists.

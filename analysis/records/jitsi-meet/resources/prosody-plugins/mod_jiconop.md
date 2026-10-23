@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_breakout_rooms.lua]]"
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
 ---
-
 ## Purpose
 
 Jitsi connection optimization. Right after resource bind, the server pushes one message carrying a disco#info query to the client. The client learns server identities (shard, region, release) and the lobby and breakout-room features without four round trips (jitsi-meet:resources/prosody-plugins/mod_jiconop.lua:4-6).

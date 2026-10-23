@@ -22,8 +22,8 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/XmppConnection.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/StropheLastSuccess.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
+  - "[[lib-jitsi-meet:modules/connectivity/IceFailedHandling.ts]]"
 ---
-
 ## Purpose
 
 XEP-0199 client plugin. It pings a configurable JID on an interval, skips pings when other server traffic proves liveness, and escalates consecutive failures to a callback that `XmppConnection` turns into a forced WebSocket close and resume (lib-jitsi-meet:modules/xmpp/strophe.ping.ts:42-79; XmppConnection.ts:776-781).

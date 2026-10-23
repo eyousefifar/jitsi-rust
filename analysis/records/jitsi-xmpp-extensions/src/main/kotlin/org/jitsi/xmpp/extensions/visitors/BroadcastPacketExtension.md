@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt]]"
 ---
-
 ## Purpose
 
 The `<broadcast enabled="..."/>` child of a visitors IQ: a boolean flag on the focus-to-component channel, listed alongside connect-vnode/disconnect-vnode in the protocol inventory (docs/04-protocol-reference.md#3 row `<visitors>`; jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/BroadcastPacketExtension.kt:26-34).

@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Component service that lets a moderator destroy the conference room. The client sends a message stanza with an `end_conference` child to the `endconference.<domain>` component. The component finds the room from the sender's session fields, verifies moderator role, and destroys the room (jitsi-meet:resources/prosody-plugins/mod_end_conference.lua:1-7, 48-92).

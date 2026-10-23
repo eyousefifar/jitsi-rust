@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/NodeStatsProducer.kt]]"
 ---
-
 ## Purpose
 
 Defines the single-method packet-processing interface (`processPacket(PacketInfo)`) that every stage of the nlj pipelines implements or consumes. Also provides `StatsKeepingPacketHandler`, a template superclass that counts packets and bytes and timestamps first/last arrival before delegating to the subclass.

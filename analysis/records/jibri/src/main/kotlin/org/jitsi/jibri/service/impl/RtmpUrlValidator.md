@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/config/Config.kt]]"
 ---
-
 ## Purpose
 
 Rejects a streaming request's RTMP URL while the Jibri is still idle, so a request that can never succeed does not consume the instance (jibri:src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt:25-28). It throws `BadRequestException` with a client-facing message (line 34-35).

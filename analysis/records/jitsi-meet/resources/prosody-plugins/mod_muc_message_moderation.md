@@ -23,7 +23,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_fmuc.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Server side of chat message moderation (XEP-0425), correction (XEP-0308), and retraction (XEP-0424) for Jitsi MUC rooms. It applies each operation to the room history itself, so a joining client receives a correct room without any client-to-client replay (jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua:1-7, 59-65). It runs on the conference MUC component and, with `main_domain` set, on the visitor prosody MUC component (71-80).

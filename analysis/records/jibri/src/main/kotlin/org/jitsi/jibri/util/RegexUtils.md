@@ -20,7 +20,6 @@ fixtures_needed: ["ffmpeg-output/"]
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/OutputParser.kt]]"
 ---
-
 ## Purpose
 
 Shared regex fragment constants for parsing ffmpeg output lines. They are building blocks, not matchers: `OutputParser` composes them into its classification patterns.

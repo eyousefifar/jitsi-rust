@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameMap.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.kt]]"
 ---
-
 ## Purpose
 
 Maps a wrapped sequence number (RTP sequence, RTP timestamp, VP8/VP9 PictureID) to a monotonic 64-bit index, after RFC 3711 section 3.3.1 (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/IndexTracker.kt:19-20, 90). Callers use the unwrapped indexes to key retransmission caches, rewrite histories, and feedback trackers.

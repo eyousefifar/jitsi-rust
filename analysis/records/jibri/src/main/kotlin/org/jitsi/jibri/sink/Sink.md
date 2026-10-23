@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/Capturer.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
 ---
-
 ## Purpose
 
 Names the destination that a capturer writes to: a `path` string (jibri:src/main/kotlin/org/jitsi/jibri/sink/Sink.kt:27-32). The upstream TODO admits it is really an "FfmpegSink": the value is the final argument of an ffmpeg command (lines 24-26).

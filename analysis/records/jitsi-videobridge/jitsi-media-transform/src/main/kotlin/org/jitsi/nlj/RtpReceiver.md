@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Stoppable.kt]]"
 ---
-
 ## Purpose
 
 Abstract API of the receive half of a transceiver: an ordered packet queue in, a `packetHandler` callback out, plus the control surface (SRTP keys, features, force-mute, loss listeners, keyframe cost, stats). Defines `RtpReceiverEventHandler`, the callback interface by which the receiver reports audio levels and bandwidth-estimate changes to its owner.

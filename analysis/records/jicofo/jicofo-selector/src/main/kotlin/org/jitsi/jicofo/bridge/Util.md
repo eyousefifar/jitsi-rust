@@ -21,8 +21,8 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/UtilTest.kt]]"
 ---
-
 ## Purpose
 
 One helper: an extension function `ColibriStatsExtension.getDouble(name)` that reads a named statistic from a bridge's Colibri stats presence and parses it as a `Double`, returning null on any failure (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Util.kt:20-24). It bridges the stringly-typed stats payload into the numeric types selection uses.

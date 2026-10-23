@@ -30,8 +30,10 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/RegisterThread.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/CallsHandlingTest.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/GatewaySessions.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/OSGiHandler.java]]"
 ---
-
 ## Purpose
 
 `SipGateway` is the concrete gateway for the SIP leg. It owns the one registered SIP account, converts incoming SIP invites into `SipGatewaySession`s, and creates outgoing sessions when the focus dials out through `CallControl` (SipGateway.java:26-36, 183-225).

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/SrtpEncryptTest.kt]]"
 ---
-
 ## Purpose
 
 Kotest matcher `haveSameContentAs(expected: ByteArray)`: length-plus-byte equality with hex dump failure messages. Used by the SRTP encrypt/decrypt tests.

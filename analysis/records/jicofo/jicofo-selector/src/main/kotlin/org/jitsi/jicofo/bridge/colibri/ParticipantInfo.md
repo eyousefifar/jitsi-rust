@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Extensions.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.kt]]"
 ---
-
 ## Purpose
 
 Per-participant Colibri2 state: the endpoint parameters copied at allocation, the mutable mute/source state, and the ICE-restart generation bookkeeping. One instance exists per allocated endpoint. Cited as a collaborator by [[jicofo:.../Colibri2Session.kt]].

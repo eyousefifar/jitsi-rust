@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/Exporter.kt]]"
 ---
-
 ## Purpose
 
 Pins how raw `start`/`stop` source events become sending-change callbacks: only events carrying a talk timestamp count, and ping/pong keeps the export alive.

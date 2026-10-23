@@ -23,7 +23,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Outbound message filter on client sessions. It rejects any message a client addresses to the JID of an account, so client messages keep to routes that rooms and components control. Allowed: no `to`, no node part (host or component), a local component host, and a host with the MUC prefix such as a visitor node (jitsi-meet:resources/prosody-plugins/mod_filter_direct_messages.lua:1-23).

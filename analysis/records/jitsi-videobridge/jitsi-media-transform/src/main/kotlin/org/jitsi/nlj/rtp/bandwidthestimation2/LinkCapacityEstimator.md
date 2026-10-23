@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/AimdRateControl.java]]"
 ---
-
 ## Purpose
 
 Tracks an exponential moving average of the link capacity estimate and its normalized deviation. It answers "how far can the AIMD controller trust the current capacity estimate" with an upper and lower bound. It is the WebRTC `link_capacity_estimator` shape (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LinkCapacityEstimator.kt:23-26).

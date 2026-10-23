@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionContext.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt]]"
 ---
-
 ## Purpose
 
 The AV1 dependency-descriptor implementation of `AdaptiveSourceProjectionContext`. Per packet it places the packet in the per-SSRC frame map, asks the quality filter for an accept decision on new frames, creates a per-frame projection that keeps the receiver-visible stream continuous across encoding switches, DT switches, resumptions, and resets, and rewrites accepted packets and sender reports. It is the AV1 sibling of `VP8AdaptiveSourceProjectionContext` and `Vp9AdaptiveSourceProjectionContext`, and the main carrier of R-mx-007 for AV1.

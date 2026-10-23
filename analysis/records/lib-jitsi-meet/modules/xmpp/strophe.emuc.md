@@ -28,8 +28,8 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua]]"
+  - "[[lib-jitsi-meet:modules/version/ComponentsVersions.ts]]"
 ---
-
 ## Purpose
 
 `MucConnectionPlugin` (`emuc`, the old "edge MUC" name) is the connection-level dispatcher for MUC traffic. It owns the room-JID-to-`ChatRoom` map and fans every matching presence, message, and focus IQ out to the right room (lib-jitsi-meet:modules/xmpp/strophe.emuc.ts:18-65, 73-108).

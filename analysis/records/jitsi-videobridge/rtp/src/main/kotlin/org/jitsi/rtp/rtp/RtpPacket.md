@@ -29,7 +29,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/RedAudioRtpPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/HeaderExtEncoder.kt]]"
 ---
-
 ## Purpose
 
 The base RTP packet type of the `rtp` wire-model library. It is a zero-copy view over one byte array: parse reads header fields in place, and every setter writes the buffer directly. It also owns all RTP header-extension manipulation: read, add, remove, and re-encode into the buffer. Most of the bridge's packet classes subclass it and keep this machinery.

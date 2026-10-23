@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/RetransmissionSender.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `RetransmissionSender`: a retransmitted packet on a stream with an RTX association is rewritten to the RTX SSRC and payload type; without one it passes through untouched.

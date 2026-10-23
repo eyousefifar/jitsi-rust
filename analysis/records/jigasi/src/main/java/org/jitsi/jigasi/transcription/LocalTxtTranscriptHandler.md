@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptPublisher.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java]]"
 ---
-
 ## Purpose
 
 `LocalTxtTranscriptHandler` is the plain-text transcript publisher. Live, it posts each final result to the MUC room as `<name>: <text>`. At session end, its formatter renders the stored `Transcript` into an 80-column text file and saves it under the transcript directory.

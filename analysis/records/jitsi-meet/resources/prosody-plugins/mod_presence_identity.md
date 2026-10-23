@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 Copies the session's verified JWT context onto every outgoing presence. When the session carries `jitsi_meet_context_user` or `jitsi_meet_context_group`, each presence the session sends gains an `<identity>` child with those values, so other participants see who a peer is (jitsi-meet:resources/prosody-plugins/mod_presence_identity.lua:4-15).

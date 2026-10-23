@@ -24,7 +24,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 A `session-info` info message of RTP-over-Jingle (`urn:xmpp:jingle:apps:rtp:info:1`): active, hold, mute, ringing, unhold, unmute. The element name itself is the info type (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoPacketExtension.java:21-48).

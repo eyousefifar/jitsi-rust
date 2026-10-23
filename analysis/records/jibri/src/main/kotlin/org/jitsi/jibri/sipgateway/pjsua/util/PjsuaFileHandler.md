@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/util/FfmpegFileHandler.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/util/BrowserFileHandler.kt]]"
 ---
-
 ## Purpose
 
 An empty subclass of `java.util.logging.FileHandler` (jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/PjsuaFileHandler.kt:21). Its only job is to be a named handler class that the logging configuration can address, giving pjsua output its own rotating log file.

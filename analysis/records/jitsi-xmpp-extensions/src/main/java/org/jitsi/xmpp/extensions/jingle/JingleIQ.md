@@ -35,7 +35,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IceStatePacketExtension.java]]"
 ---
-
 ## Purpose
 
 The Smack `IQ` shell of the `jingle` element (XEP-0166, namespace `urn:xmpp:jingle:1`). It holds the action, session id, initiator/responder JIDs, a list of `content` elements, an optional `reason`, and an optional session-info payload. Every client-focus media negotiation IQ is one of these.

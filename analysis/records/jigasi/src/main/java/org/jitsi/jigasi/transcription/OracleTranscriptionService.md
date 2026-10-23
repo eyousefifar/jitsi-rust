@@ -29,7 +29,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClientListener.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/oracle/OracleServiceDisruptionException.java]]"
 ---
-
 ## Purpose
 
 `OracleTranscriptionService` sends participant audio to Oracle Cloud Infrastructure's realtime speech service over one websocket per recognition session and converts OCI result messages into `TranscriptionResult`s.

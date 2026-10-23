@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipCallTransformer.java]]"
 ---
-
 ## Purpose
 
 A per-stream transform engine that rewrites every outgoing RTP packet's SSRC, and every outgoing RTCP packet's sender SSRC, to one fixed value (SsrcRewriter.java:52-57, 92-97). It exists so the SIP leg and the XMPP/JVB leg can share one outgoing SSRC in translator mode.

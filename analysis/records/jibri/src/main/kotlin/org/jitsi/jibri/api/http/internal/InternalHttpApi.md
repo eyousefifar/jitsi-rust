@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/Main.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
 ---
-
 ## Purpose
 
 `InternalHttpApi` serves `/jibri/api/internal/v1.0` on a private port: `gracefulShutdown`, `notifyConfigChanged`, and `shutdown` (jibri:src/main/kotlin/org/jitsi/jibri/api/http/internal/InternalHttpApi.kt:49-75). The orchestrator (docker entrypoint, autoscaler) uses it to stop jibri.

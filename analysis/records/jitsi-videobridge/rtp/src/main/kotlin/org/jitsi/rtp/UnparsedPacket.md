@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpTransformer.kt]]"
 ---
-
 ## Purpose
 
 The "bytes arrived, nothing parsed yet" leaf of the packet hierarchy. It wraps a datagram as a `Packet` so the receive pipeline can carry it before anyone decides what it is. It adds exactly one behavior: clone with RTP-shaped headroom.

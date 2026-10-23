@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.kt]]"
 ---
-
 ## Purpose
 
 Collects the per-SSRC reception statistics an RTCP receiver report needs: extended highest sequence number, cumulative and fraction loss, interarrival jitter, and activity duration. It holds one `IncomingSsrcStats` per SSRC behind an observer node and exports consistent snapshots on demand.

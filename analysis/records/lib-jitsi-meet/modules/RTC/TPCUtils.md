@@ -22,8 +22,8 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/JitsiLocalTrack.ts]]"
   - "[[lib-jitsi-meet:modules/sdp/SDPUtil.ts]]"
   - "[[lib-jitsi-meet:service/RTC/StandardVideoQualitySettings.ts]]"
+  - "[[lib-jitsi-meet:modules/RTC/TPCUtils.spec.ts]]"
 ---
-
 ## Purpose
 
 `TPCUtils` holds every SDP munging and encoding-parameter calculation for one `TraceablePeerConnection` (lib-jitsi-meet:modules/RTC/TPCUtils.ts:47-51). It computes the sender encodings for simulcast and SVC, munges codec order, Opus fmtp, and bandwidth lines into local and remote SDP, and repairs the SDP shapes that browsers get wrong (`SIM` group injection, `rid` receive lines, SSRC order). The result defines the client answer SDP that jicofo parses and the bridge must accept (docs/03-control-plane.md#3 steps 11 and 12).

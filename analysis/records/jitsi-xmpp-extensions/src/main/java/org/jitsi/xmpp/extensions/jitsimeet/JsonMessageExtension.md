@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/RoomMetadata.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/AVModeration.ts]]"
 ---
-
 ## Purpose
 
 The `json-message` envelope for application JSON on message stanzas (docs/04-protocol-reference.md#5). The element is `json-message` in namespace `http://jitsi.org/jitmeet`; the payload is opaque text (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java:34, 55-69).

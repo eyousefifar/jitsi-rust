@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/Screen.kt]]"
 ---
-
 ## Purpose
 
 A width-height pair in pixels with a canonical `"WIDTHxHEIGHT"` string form. The class doc names the three places the string appears: the config file, an xrandr mode name, and an ffmpeg argument (jibri:src/main/kotlin/org/jitsi/jibri/util/Resolution.kt:18-21).

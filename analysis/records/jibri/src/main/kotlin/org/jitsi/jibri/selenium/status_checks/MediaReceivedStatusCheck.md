@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/CallPage.kt]]"
 ---
-
 ## Purpose
 
 `MediaReceivedStatusCheck` samples the jibri web client on each 15 s check tick. It detects two cases: media stopped flowing while other participants are unmuted (a safety net; the error `NoMediaReceived`), and all other participants stayed muted too long (an empty call; the graceful `CallEmpty`). It returns at most one `SeleniumEvent` per run (jibri:.../selenium/status_checks/MediaReceivedStatusCheck.kt:12-21).

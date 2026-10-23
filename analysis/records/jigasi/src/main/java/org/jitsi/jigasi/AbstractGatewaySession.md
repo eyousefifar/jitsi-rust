@@ -29,8 +29,8 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/GatewaySessionAsserts.java]]"
 ---
-
 ## Purpose
 
 `AbstractGatewaySession` is the base class for one bridged call: one SIP (or transcription) leg paired with one JVB conference leg. It owns the `CallContext`, owns the `JvbConference` instance, defines the callback surface `JvbConference` drives (invited, started, stopped), and tracks the cumulative participant count for stats.

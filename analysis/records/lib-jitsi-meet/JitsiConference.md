@@ -46,8 +46,22 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua]]"
   - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
   - "[[docker-jitsi-meet:web/rootfs/defaults/system-config.js]]"
+  - "[[lib-jitsi-meet:JitsiConference.spec.ts]]"
+  - "[[lib-jitsi-meet:JitsiConnection.ts]]"
+  - "[[lib-jitsi-meet:JitsiMeetJS.ts]]"
+  - "[[lib-jitsi-meet:modules/RTCStats/RTCStats.ts]]"
+  - "[[lib-jitsi-meet:modules/connectivity/ConnectionQuality.ts]]"
+  - "[[lib-jitsi-meet:modules/connectivity/IceFailedHandling.ts]]"
+  - "[[lib-jitsi-meet:modules/detection/P2PDominantSpeakerDetection.ts]]"
+  - "[[lib-jitsi-meet:modules/detection/VADAudioAnalyser.ts]]"
+  - "[[lib-jitsi-meet:modules/e2eping/e2eping.ts]]"
+  - "[[lib-jitsi-meet:modules/qualitycontrol/CodecSelection.ts]]"
+  - "[[lib-jitsi-meet:modules/statistics/AvgRTPStatsReporter.ts]]"
+  - "[[lib-jitsi-meet:modules/statistics/SpeakerStats.ts]]"
+  - "[[lib-jitsi-meet:modules/statistics/SpeakerStatsCollector.ts]]"
+  - "[[lib-jitsi-meet:modules/statistics/statistics.ts]]"
+  - "[[lib-jitsi-meet:modules/version/ComponentsVersions.ts]]"
 ---
-
 ## Purpose
 
 `JitsiConference` is the client conference core. It owns the participant roster, the two media sessions (JVB and P2P), the presence-driven signaling state, and the public `lib-jitsi-meet` API for join, leave, tracks, messages, moderation, and quality control. It is a coordinator: nearly every operation delegates to `ChatRoom`, `JingleSessionPC`, `RTC`, or `QualityController` (lib-jitsi-meet:JitsiConference.ts:296-603).

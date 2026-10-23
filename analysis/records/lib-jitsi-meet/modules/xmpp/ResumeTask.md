@@ -23,8 +23,8 @@ links:
   - "[[lib-jitsi-meet:modules/util/Retry.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-anonymous.lua]]"
+  - "[[lib-jitsi-meet:modules/xmpp/ResumeTask.spec.ts]]"
 ---
-
 ## Purpose
 
 Schedules and executes the XEP-0198 stream resumption attempt after an XMPP connection drop. It couples the retry backoff to network-online events and rewrites the `previd` resume token into the WebSocket service URL before resuming (lib-jitsi-meet:modules/xmpp/ResumeTask.ts:17-22).

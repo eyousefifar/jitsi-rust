@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8Frame.java]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt]]"
 ---
-
 ## Purpose
 
 Tracks the RTP-level and AV1-dependency-descriptor state of one incoming AV1 frame: sequence-number span, start/end/marker flags, frame info, template id, structure, frame number and its unwrapped index. The quality filter and the frame map read it; the projection writes accept state onto it. It is the AV1 analogue of the VP8 `VP8Frame`.

@@ -24,7 +24,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentBusyStatus.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt]]"
 ---
-
 ## Purpose
 
 The busy-status presence extension jibri publishes in the brewery MUC: `<busy-status xmlns='http://jitsi.org/protocol/jibri' status='idle|busy|undefined'/>` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriBusyStatusPacketExt.java:38-45). The class doc defines the meaning: `idle` means usable for recording, `busy` means recording or otherwise not to be disturbed (lines 23-31).

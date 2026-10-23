@@ -30,7 +30,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/StateUtils.kt]]"
 ---
-
 ## Purpose
 
 Joins a call with Chrome, captures its audio and video with ffmpeg, and pushes the stream to an RTMP URL (jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt:86-89). This is the YouTube-live and generic-RTMP live-stream path.

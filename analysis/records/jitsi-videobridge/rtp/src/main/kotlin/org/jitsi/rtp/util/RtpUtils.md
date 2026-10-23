@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RetransmissionRequester.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/SsrcCache.kt]]"
 ---
-
 ## Purpose
 
 Static arithmetic for RTP sequence numbers and timestamps: wraparound-correct deltas, serial-order comparisons, RTCP length and padding math, an in-between sequence iterator, and RTP-timestamp-to-wall-clock conversion. Every per-packet ordering decision in the bridge goes through these functions.

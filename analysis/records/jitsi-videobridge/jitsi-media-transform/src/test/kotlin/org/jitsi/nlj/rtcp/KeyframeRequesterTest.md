@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeCost.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/node/NodeTestExtensions.kt]]"
 ---
-
 ## Purpose
 
 The acceptance oracle for `KeyframeRequester`: PLI/FIR selection, the two-level (per-receiver, source-wide) suppression ladder, and the keyframe-budget interval math, all against a `FakeClock`.

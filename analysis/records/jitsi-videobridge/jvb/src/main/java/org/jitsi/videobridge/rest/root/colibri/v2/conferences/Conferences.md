@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
 ---
-
 ## Purpose
 
 The Colibri2 REST surface for conferences: `POST /colibri/v2/conferences` (create), `PATCH /{meetingId}` (modify), `GET /{meetingId}/dominant-speaker-identification` (debug). It maps JSON bodies to `ConferenceModifyIQ` and feeds the same handler as the XMPP path (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.java:87-163).

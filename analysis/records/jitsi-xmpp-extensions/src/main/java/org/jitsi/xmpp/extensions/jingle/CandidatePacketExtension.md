@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONSerializer.java]]"
 ---
-
 ## Purpose
 
 Abstract base for every Jingle `candidate` element (XEP-0176). It defines the thirteen ICE attributes, typed accessors, and a candidate-type preference order used for connectivity-check prioritization.

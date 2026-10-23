@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/WhisperTranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `PCMAudioSilenceMediaDevice` is the 16 kHz-PCM variant of the silence media device that transcription services feed into the audio mixer. It exists so jigasi can override the capture format without patching libjitsi.

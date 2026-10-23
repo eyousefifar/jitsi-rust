@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSources.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt]]"
 ---
-
 ## Purpose
 
 Tests the `MediaSources.setMediaSources` change-signaling contract: when a re-signaled source list counts as "changed" and when equal sources must keep the previously stored objects.

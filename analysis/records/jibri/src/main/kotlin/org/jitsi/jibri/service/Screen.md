@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt]]"
 
 ---
-
 ## Purpose
 
 Controls the resolution of the X screen which Chrome draws on and ffmpeg captures. `prepare` sets the resolution before a session starts; `restore` puts the default back after it ends (jibri:.../service/Screen.kt:27-38, 55-78).

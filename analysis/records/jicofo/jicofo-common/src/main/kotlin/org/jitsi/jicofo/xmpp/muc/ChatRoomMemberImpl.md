@@ -33,8 +33,10 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/Caps.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImplTest.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberDiarizeTest.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberTranslationLanguageTest.kt]]"
 ---
-
 ## Purpose
 
 Per-occupant state machine: it consumes each member's presence and updates identity, mute flags, service flags, role, region, stats id, diarize and translation-language, video codecs, and caps. It is the focus-side parser of exactly the presence fields the client publishes and the client `SignalingLayerImpl` reads (counterpart record: [lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]).

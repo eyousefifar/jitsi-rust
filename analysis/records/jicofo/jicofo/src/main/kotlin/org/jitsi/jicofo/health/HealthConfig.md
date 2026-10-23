@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/health/JicofoHealthChecker.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/JicofoConfig.kt]]"
 ---
-
 ## Purpose
 
 Config holder for the jicofo health subsystem: `enabled`, `interval`, `timeout`, `maxCheckDuration`, `roomNamePrefix` (HealthConfig.kt:25-45). Singleton `HealthConfig.config`.

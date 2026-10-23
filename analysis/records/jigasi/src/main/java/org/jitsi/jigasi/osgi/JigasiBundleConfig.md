@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
 ---
-
 ## Purpose
 
 `JigasiBundleConfig` installs the default system properties that turn libjitsi's media stack into a server stack: real audio output off, desktop audio systems off, video off, RTP pacing off, muted-audio dropping on (jigasi:src/main/java/org/jitsi/jigasi/osgi/JigasiBundleConfig.java:50-108). It runs before the OSGi framework starts.

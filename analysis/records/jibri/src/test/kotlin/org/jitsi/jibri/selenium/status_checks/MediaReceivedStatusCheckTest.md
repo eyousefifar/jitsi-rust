@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/CallPage.kt]]"
   - "[[jibri:src/test/kotlin/org/jitsi/jibri/helpers/Helpers.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec for `MediaReceivedStatusCheck`. It pins the timeout state machine that decides between `SeleniumEvent.CallEmpty` (all clients muted, no media) and `SeleniumEvent.NoMediaReceived` (media stopped, clients unmuted).

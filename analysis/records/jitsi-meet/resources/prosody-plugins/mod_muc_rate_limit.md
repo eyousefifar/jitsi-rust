@@ -26,7 +26,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Per-room join and leave throttling for MUC components. It prevents presence storms in large meetings by holding excess join and leave presences in bounded FIFO queues and replaying them at the configured rate with 1-second recurring timers (jitsi-meet:resources/prosody-plugins/mod_muc_rate_limit.lua:1-6).

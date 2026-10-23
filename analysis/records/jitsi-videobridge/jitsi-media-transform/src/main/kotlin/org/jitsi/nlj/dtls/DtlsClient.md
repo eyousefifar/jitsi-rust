@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/CertificateInfo.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.kt]]"
 ---
-
 ## Purpose
 
 The client half of the DTLS role. It runs BouncyCastle's `DTLSClientProtocol.connect` against a `TlsClientImpl` and the stack's datagram transport, blocks until the handshake finishes, then reports the negotiated SRTP profile, role, and keying material.

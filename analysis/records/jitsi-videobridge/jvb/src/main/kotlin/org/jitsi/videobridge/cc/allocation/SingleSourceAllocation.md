@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/VideoType.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/BitrateCalculator.kt]]"
 ---
-
 ## Purpose
 
 `SingleSourceAllocation` is the per-source working state of one allocation run. At construction it selects which layers of the source are considered and which are "preferred" and "oversend". Its `improve` method consumes bandwidth to raise the target layer, eager up to preferred, single-step above it, with an oversend exception. It also produces the suspension diagnostics.

@@ -23,7 +23,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JigasiBundleActivator.java]]"
 ---
-
 ## Purpose
 
 The `conference-properties` presence extension of the focus: an ordered key/value list describing conference-wide state (recording, creation time, octo, bridge count, visitor support, session restart) (jitsi-xmpp-extensions:.../ConferenceProperties.java:23-90; docs/04-protocol-reference.md#5). Element `conference-properties`, namespace `http://jitsi.org/protocol/focus`; children are `ConferenceProperty` elements named `property` with `key`/`value` attributes.

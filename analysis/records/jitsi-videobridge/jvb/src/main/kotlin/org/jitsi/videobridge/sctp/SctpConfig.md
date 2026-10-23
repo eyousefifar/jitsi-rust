@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.java]]"
 ---
-
 ## Purpose
 
 Two configuration flags for SCTP: `videobridge.sctp.enabled` (whether SCTP is signaled and used) and `videobridge.sctp.max-channels`. A singleton read through the jitsi metaconfig layer. `enabled` gates the SCTP half of the bridge-channel fallback behind the primary WebSocket channel ([R-mx-005], docs/02-media-plane.md#7).

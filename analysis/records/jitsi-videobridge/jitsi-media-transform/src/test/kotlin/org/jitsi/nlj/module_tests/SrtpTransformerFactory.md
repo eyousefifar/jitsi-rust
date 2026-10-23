@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/ReceiverFactory.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SenderFactory.kt]]"
 ---
-
 ## Purpose
 
 One-call SRTP setup for the harnesses: maps an `SrtpData` bundle onto `SrtpUtil.initializeTransformer` and returns the paired encrypt/decrypt transformers.

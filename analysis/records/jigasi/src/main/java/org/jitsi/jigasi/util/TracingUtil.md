@@ -21,8 +21,8 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/util/TracingUtilTest.java]]"
 ---
-
 ## Purpose
 
 `TracingUtil` holds jigasi's distributed-tracing helpers. It extracts remote span contexts from the `traceparent` XMPP extension on IQs and from W3C `traceparent` header values on SIP/HTTP, formats the header for outgoing legs, and attaches its own span context to outgoing stanzas (TracingUtil.java:26-33).

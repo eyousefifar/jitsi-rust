@@ -31,7 +31,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 The visitors component: the Prosody-side authority of the visitors (large-meeting split) feature. It receives vnode connect/disconnect decisions from jicofo, promotion requests from visitor nodes over s2s, relays approval to moderators as json-messages, gates visitor joins on the main MUC, aggregates per-vnode transcription data into room metadata, and calls the external visitors queue service on go-live (jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua:1-60).

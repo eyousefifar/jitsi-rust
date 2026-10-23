@@ -29,7 +29,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameProjection.java]]"
 ---
-
 ## Purpose
 
 Rewrites a retransmitted RTP packet into its RTX form when the receiver negotiated RTX: adds the 2-byte original sequence number, then overwrites SSRC, payload type, and sequence number with the RTX stream's values. Without an RTX payload type or SSRC association, the packet is retransmitted unchanged (plain retransmission).

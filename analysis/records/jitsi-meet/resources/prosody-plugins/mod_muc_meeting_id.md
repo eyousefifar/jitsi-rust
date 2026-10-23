@@ -31,7 +31,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 MUC component module with four jobs. It assigns a UUID `meetingId` to each room and exposes it in disco and config forms. It gates non-focus joins behind jicofo with a bounded pre-join queue. It stamps the proxy-region header into occupant presence. It decodes body-less `json-message` groupchat payloads once and re-fires them as typed events (jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua:29-37).

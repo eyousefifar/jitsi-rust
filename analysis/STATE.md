@@ -1,22 +1,22 @@
 # STATE — Analysis Run
 
-Updated 2026-10-22T23:04:02+00:00 by tools/build_worklist.py.
+Updated 2026-10-23T00:01:59+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **1161** / doing: **0** / todo: **507** / skipped: **0**
-- Complete: **69.6%**
+- done: **1612** / doing: **0** / todo: **56** / skipped: **0**
+- Complete: **96.6%**
 
 ### By rust target
 
 - `bridge`: 520/574 records done
-- `client`: 58/248 records done
-- `focus`: 150/228 records done
-- `protocol`: 122/233 records done
+- `client`: 246/248 records done
+- `focus`: 228/228 records done
+- `protocol`: 233/233 records done
 - `recorder`: 124/124 records done
-- `shared`: 10/59 records done
-- `sip`: 93/118 records done
+- `shared`: 59/59 records done
+- `sip`: 118/118 records done
 - `xmpp`: 84/84 records done
 
 ## Crate-level research notes (no per-file records)
@@ -155,3 +155,8 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-22 | batch 98 (wave 25) | 13 in | 13 done | jvb datachannel (DCEP RFC 8832 wire surface; 2 upstream defects: charset asymmetry, no bounds checks); review PASS
 2026-10-22 | batch 99 (wave 25) | 6 in | 6 done | jvb metrics (~90 metric names = parity surface); review PASS
 2026-10-22 | batch 100 (wave 25) | 52 in | 52 done | jvb jvb/src/test suite (BitrateControllerTest 1722 loc risk-high; fixture vectors: LastN table, colibriClass JSON, VP8 rewrite tuples); review PASS
+2026-10-22 | batch 101 (wave 26) | 93 in | 93 done | lib-jitsi-meet P2 sources (JitsiMeetJS entry, SDP/SDPUtil jingle translation, detection/connectivity/statistics); review PASS
+2026-10-22 | batch 102 (wave 26) | 95 in | 95 done | lib-jitsi-meet P2 specs + service/RTC (TPCUtils/SDP/JingleSessionPC spec vectors); review PASS
+2026-10-22 | batch 103 (wave 26) | 111 in | 111 done | jitsi-xmpp-extensions P2 complete (dead packages dropped: coin/condesc/inputevt/jingleinfo/thumbnail/vcardavatar; JitsiXmppStringprep risk-high; XmlStringBuilderPerfTest golden fixture flagged); review PASS after bulk normalization
+2026-10-22 | batch 104 (wave 26) | 152 in | 152 done | jicofo P2 tail (78) + jigasi P2 tail (25) + jitsi-hammer (49, decision: reference); review PASS after bulk normalization
+2026-10-22 | note | - | - | wave-26 bulk normalization pass: section order normalized across 1584 records, missing subsystem/sections filled, doubled target: prefix fixed; upstream defects: Thumbnail.toXML width/height, DCEP charset asymmetry, XMPPEvents.MUC_DENIED_ACCESS literal space

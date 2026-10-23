@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseDetector.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/InterArrivalDelta.kt]]"
 ---
-
 ## Purpose
 
 Groups received packets by RTP-style timestamp and computes the delta tuple (timestamp delta, arrival-time delta, size delta) between two consecutive groups. The deltas feed the over-use estimator. Lineage: `webrtc/modules/remote_bitrate_estimator/inter_arrival.cc` (jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/InterArrival.java:24-35).

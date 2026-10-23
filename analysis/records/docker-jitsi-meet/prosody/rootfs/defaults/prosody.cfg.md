@@ -29,7 +29,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_secure_interfaces.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_measure_stanza_counts.lua]]"
 ---
-
 ## Purpose
 
 The server-wide Prosody config: listeners, global module list, rate limits, GC and networking tuning, TURN/STUN advertisement, and the `conf.d/*.cfg.lua` include that pulls in the mode-specific site file (docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua:451).

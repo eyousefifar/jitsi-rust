@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt]]"
 ---
-
 ## Purpose
 
 Checks a start request before a session is created, and throws `BadRequestException` when the request can never succeed. This is where a check for a new request parameter belongs (jibri:.../service/StartRequestValidator.kt:24-26).

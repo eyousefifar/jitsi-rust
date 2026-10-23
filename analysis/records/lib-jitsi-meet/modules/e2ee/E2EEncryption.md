@@ -27,7 +27,6 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/ExternallyManagedKeyHandler.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
 ---
-
 ## Purpose
 
 `E2EEncryption` is the conference-facing facade over the key handlers. It picks `ExternallyManagedKeyHandler` or `ManagedKeyHandler` from config, exposes enable, key set, and SAS verification calls (lib-jitsi-meet:modules/e2ee/E2EEncryption.js:10-25).

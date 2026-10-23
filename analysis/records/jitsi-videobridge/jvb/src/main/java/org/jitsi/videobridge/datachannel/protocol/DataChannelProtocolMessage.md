@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/OpenChannelAckMessage.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelMessage.java]]"
 ---
-
 ## Purpose
 
 Base class for DCEP setup messages (draft-ietf-rtcweb-data-protocol-08 section 5). It fixes the one common wire element: a 1-byte message-type header, and bounds label and protocol lengths at 0xFFFF.

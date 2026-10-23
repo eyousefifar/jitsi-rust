@@ -25,7 +25,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Caps the number of participants per MUC room with `muc_max_occupants`. JIDs and domains in `muc_access_whitelist` join without consuming slots; gateway and recorder JIDs use this (jitsi-meet:resources/prosody-plugins/mod_muc_max_occupants.lua:1-6, 12-13).

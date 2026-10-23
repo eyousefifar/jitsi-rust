@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/SsrcCache.kt]]"
 ---
-
 ## Purpose
 
 The complete bridge-channel message dialect: 19 JSON message types tagged by the required `colibriClass` field, exchanged between client and bridge over the colibri WebSocket or SCTP data channel, and between two bridges over a relay (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt:39-45). Also defines `MessageHandler`, the exhaustive visitor over those types (lines 105-165). The client side of the same dialect is cataloged by [[lib-jitsi-meet:modules/RTC/BridgeChannel.ts]].

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
 ---
-
 ## Purpose
 
 A legacy libjitsi-style interface for packet transformation. Given a `Packet[]`, it can `transform` each packet, `reverseTransform` (restore) each packet, and `close` to release resources. Null elements must be ignored (jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/transform/PacketTransformer.java:28-53).

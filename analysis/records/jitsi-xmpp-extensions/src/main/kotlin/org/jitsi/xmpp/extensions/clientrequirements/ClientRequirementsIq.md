@@ -24,7 +24,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/SafeParseIqProvider.java]]"
 ---
-
 ## Purpose
 
 The `client-requirements` IQ the focus sends to a client that does not advertise every feature the deployment requires. Element `client-requirements`, namespace `jitsi:client-requirements`, one required attribute `action` (`reject` or `warn`), with `missing-feature` children (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.kt:34-64). IQ type is `set`, from the focus occupant JID to the client occupant JID (jitsi-xmpp-extensions:.../ClientRequirementsIq.kt:46-50).

@@ -21,8 +21,8 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/conference/translation/TranslationSourceManagerTest.kt]]"
 ---
-
 ## Purpose
 
 Pure computation layer for live translation: given the request map (sender endpoint id -> language codes), it computes one synthetic audio `Source` per `(sender, language)`, names each `<baseName>.<language>`, and mints collision-free SSRCs. It holds allocation state and performs no side effects.

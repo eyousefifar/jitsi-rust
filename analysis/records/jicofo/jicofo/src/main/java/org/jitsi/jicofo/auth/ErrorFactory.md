@@ -23,7 +23,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SessionInvalidPacketExtension.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/util/ErrorResponse.java]]"
 ---
-
 ## Purpose
 
 Static factory for the three XMPP error IQs the focus sends on the conference and login IQ paths. It centralizes the error shapes so the wire bytes stay identical to upstream jicofo.

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsServerImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpProfileInformation.kt]]"
 ---
-
 ## Purpose
 
 Holds the three SRTP settings read from config: the early-discard bound, the protection-profile preference list, and the crypto factory class. It is the single place that maps config names to the values the DTLS and SRTP layers use (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpConfig.kt:23-37).

@@ -20,8 +20,8 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConference.java]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/util/ListConferenceStore.kt]]"
 ---
-
 ## Purpose
 
 The read-side interface over the set of live conferences: lookup by room JID, list all, JVB-version pinning with expiry, and an ended-conference listener (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceStore.kt:24-47).

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java]]"
 ---
-
 ## Purpose
 
 `ActionHandler` is a value object for one voice command: a name (logging only), a phrase to detect, and the URL to POST the detected result to.

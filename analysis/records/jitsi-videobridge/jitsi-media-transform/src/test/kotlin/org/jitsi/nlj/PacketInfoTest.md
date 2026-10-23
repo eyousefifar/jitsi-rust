@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
 ---
-
 ## Purpose
 
 Tests `EventTimeline` (the per-packet debug timeline inside `PacketInfo`): cloning must produce an independent copy, and events added to either copy must not appear in the other.

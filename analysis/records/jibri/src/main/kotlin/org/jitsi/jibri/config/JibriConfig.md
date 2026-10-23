@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
 ---
-
 ## Purpose
 
 Defines the legacy JSON configuration schema and the XMPP environment model: `XmppCredentials`, `XmppMuc`, `XmppEnvironmentConfig`, and the root `JibriConfig` (jibri:src/main/kotlin/org/jitsi/jibri/config/JibriConfig.kt:32-186). Also maps the same environment from HOCON for the new config source.

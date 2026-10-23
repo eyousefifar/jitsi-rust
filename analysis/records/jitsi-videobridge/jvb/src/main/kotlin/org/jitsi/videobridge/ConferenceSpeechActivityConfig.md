@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/ConferenceSpeechActivity.java]]"
 ---
-
 ## Purpose
 
 Config for conference speech activity: `videobridge.speech-activity.recent-speakers-count`, `.enable-silence-detection`, `.silence-detection-timeout` (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ConferenceSpeechActivityConfig.kt:23-31). A singleton `config` instance backs them (lines 36-39).

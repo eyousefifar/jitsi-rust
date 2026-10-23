@@ -20,7 +20,6 @@ fixtures_needed: ["xep-0215/"]
 links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 Internal HTTP endpoint that dumps the configured XEP-0215 external services (TURN/STUN credentials) as one JSON document. It serves trusted backend services only; the file header forbids public exposure and there is no authentication (jitsi-meet:resources/prosody-plugins/mod_turncredentials_http.lua:1-9).

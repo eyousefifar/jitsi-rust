@@ -22,8 +22,9 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/JicofoConfigTest.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/ConfigHelpers.kt]]"
 ---
-
 ## Purpose
 
 Focus-wide config knobs that live in jicofo-common because jicofo-common code needs them: the local region, the SCTP datachannel flag, and the visitor vnode join latency (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/JicofoConfig.kt:26-45).

@@ -29,7 +29,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayedEndpoint.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 Handles media received from one remote endpoint over one relay link. It is an `AbstractEndpoint` with a receiver but no sender and no transport of its own: packets arrive through the relay's ICE socket and leave toward local receivers through the conference routing (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayedEndpoint.kt:51-60).

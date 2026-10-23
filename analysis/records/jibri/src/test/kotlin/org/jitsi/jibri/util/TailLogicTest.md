@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Tail.kt]]"
 ---
-
 ## Purpose
 
 Unit test for `TailLogic`, the reader loop that keeps the most recent line of a stream (jibri:src/main/kotlin/org/jitsi/jibri/util/Tail.kt:25-39). Three assertions cover the whole observable contract.

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.java]]"
 ---
-
 ## Purpose
 
 The `mute`/`unmute` session-info element (XEP-0167 info namespace `urn:xmpp:jingle:apps:rtp:info:1`). It is a `SessionInfoPacketExtension` plus one optional `name` attribute naming the muted media session.

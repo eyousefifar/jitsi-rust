@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
 ---
-
 ## Purpose
 
 A one-line packet printer for ad hoc debugging. As an `ObserverNode` it prints the SSRC and sequence number of every RTP packet passing a chosen pipeline point, tagged with a caller-supplied location string.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.kt]]"
 ---
-
 ## Purpose
 
 Two tiny data holders for the bwe2 send-side bookkeeping, "based loosely on" libwebrtc `sent_packet` stripped to the fields the Jitsi port needs (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SentPacketInfo.kt:21-37). `PacketInfo` says whether a packet counts for feedback or allocation and how big it is; `SentPacketInfo` adds the transport-wide packet id and send time. No logic.

@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Tee.kt]]"
 ---
-
 ## Purpose
 
 `Tail` keeps the most recent line of an infinite stream available to readers. `PublishingTail` additionally invokes a callback per line. Both wrap `TailLogic`, which owns the reader and the `mostRecentLine` field (jibri:src/main/kotlin/org/jitsi/jibri/util/Tail.kt:25-39).

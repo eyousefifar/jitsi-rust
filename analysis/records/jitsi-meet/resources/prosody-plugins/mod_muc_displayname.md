@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 Controls who sees display-name identity in a room. It strips identity elements from presence delivered to non-moderators when the room hides guest names, enforces the JWT name when the token marks the name read-only, keeps `<nick>` and `<display-name>` out of broadcast messages, and stamps `<display-name>` into history copies (jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua:1-29).

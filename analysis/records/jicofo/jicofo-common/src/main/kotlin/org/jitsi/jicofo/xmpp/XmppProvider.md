@@ -31,8 +31,9 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorConnectionMonitor.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/MockXmppProvider.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/MucTest.kt]]"
 ---
-
 ## Purpose
 
 The focus's one Smack connection wrapper per XMPP server role: it owns the TCP/TLS connection, the login and reconnect loop, registration state, component discovery, feature discovery, and the MUC room registry (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.kt:50-51, 339-374, 376-412). The wave-15 colibri2 wire records consume the connection this file provides.

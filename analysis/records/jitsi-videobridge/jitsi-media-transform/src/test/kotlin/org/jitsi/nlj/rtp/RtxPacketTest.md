@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/RtxPacket.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for the `RtxPacket` OSN (original sequence number) helpers: read, remove, and add the two-byte OSN at the start of an RTX payload.

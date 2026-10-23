@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpHeader.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpHeader.kt]]"
 ---
-
 ## Purpose
 
 Extension functions on `ByteArray` that read fixed-width big-endian wire fields as sign-clean unsigned values, plus one bit-field writer. They are the thin, named surface that RTP and RTCP header parsers call instead of touching raw indexes.

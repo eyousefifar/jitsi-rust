@@ -33,7 +33,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/visitor/WebsocketClient.java]]"
 ---
-
 ## Purpose
 
 `CallContext` is the per-call parameter object threaded through one dial-out or dial-in: room JID, tenant/domain split, room password, JWT token, BOSH URL pattern, SIP destination, Rayo extra headers, the generated call resource, and the call-setup tracing span. It also derives the room domain and meeting URL from the room JID.

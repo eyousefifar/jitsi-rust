@@ -36,7 +36,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/UnsupportedRtcpFbPacket.kt]]"
 ---
-
 ## Purpose
 
 Ends the received-RTCP path. It walks the parsed compound packet's sub-packets, notifies all RTCP listeners of each one, forwards at most one selected sub-packet toward the conference, and drops the rest. It also strips receiver report blocks from a forwarded SR.

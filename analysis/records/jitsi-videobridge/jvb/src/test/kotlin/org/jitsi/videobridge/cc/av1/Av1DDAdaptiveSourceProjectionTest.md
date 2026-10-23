@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.kt]]"
 ---
-
 ## Purpose
 
 AV1 DD projection conformance: accept/rewrite decisions for temporal and SVC streams including filtered (quality-dropped) frames and huge-frame fragmentation.

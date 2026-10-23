@@ -55,7 +55,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
 
 ---
-
 ## Purpose
 
 `Colibri2Session` is the focus-side client state for one Colibri2 conference on one bridge (docs/03-control-plane.md#2.1, row "Colibri2 client"). It builds and sends `conference-modify` IQs: conference create/expire, endpoint create/update/expire, force-mute, ICE restart, transcriber/translator connects, and Octo relays. It holds no XMPP connection of its own; it uses the manager's connection (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt:74).

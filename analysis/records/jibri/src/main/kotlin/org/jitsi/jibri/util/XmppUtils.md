@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
 ---
-
 ## Purpose
 
 `getCallUrlInfoFromJid` translates the room JID of a start `JibriIq` into the `CallUrlInfo` the browser will join: base URL, call name, and tenant (jibri:src/main/kotlin/org/jitsi/jibri/util/XmppUtils.kt:24-33).

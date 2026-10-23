@@ -20,7 +20,6 @@ fixtures_needed: ["xmpp/presence-userinfo.xml"]
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 The `userinfo` presence element with one `robot` boolean attribute. It marks a participant as a robot, such as a SIP gateway or recorder (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.java:22-44). Namespace `http://jitsi.org/jitmeet/userinfo`.

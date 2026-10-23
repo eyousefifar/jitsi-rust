@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/RemotePublisherTranscriptionHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionEventListener` receives every `TranscriptEvent` a `Transcriber` creates: start, end, will-end, speech, join, leave, and raise hand. It is the lifecycle tap that drives transcription status signaling.

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8QualityFilter.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt]]"
 ---
-
 ## Purpose
 
 Decides, per incoming VP9 frame, whether to forward it given the allocator's target quality index. It tracks the currently-forwarded encoding and spatial layer, switches encodings on keyframes and spatial layers in-encoding, applies K-SVC dependency rules (`isUpperLevelReference`, `usesInterLayerDependency`), and filters temporal layers — while raising `needsKeyframe` whenever it cannot reach the target (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilter.kt:34-39). It is the VP9 sibling of the VP8 `VP8QualityFilter` record; the shared target-index encoding (`RtpLayerDesc` eid/sid/tid packing) is not re-derived here.

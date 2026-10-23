@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
 ---
-
 ## Purpose
 
 Defines the SIP client contract plus the request parameter type, and two string helpers that split a SIP address into scheme and address parts (jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/SipClient.kt:23-84, 86-109).

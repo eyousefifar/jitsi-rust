@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/BandwidthUsage.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/config/OveruseDetectorConfig.kt]]"
 ---
-
 ## Purpose
 
 Classifies the delay offset from the over-use estimator as normal, under-using, or over-using, with a time-persistence rule for over-use. It also carries an adaptive-threshold routine inherited from WebRTC. Lineage: `webrtc/modules/remote_bitrate_estimator/overuse_detector.cc` (jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseDetector.java:25-34).

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BitrateController.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/VideoConstraints.kt]]"
 ---
-
 ## Purpose
 
 Pins `getEffectiveConstraints`: which per-source `VideoConstraints` actually apply given lastN, source ordering, default constraints, and video availability.

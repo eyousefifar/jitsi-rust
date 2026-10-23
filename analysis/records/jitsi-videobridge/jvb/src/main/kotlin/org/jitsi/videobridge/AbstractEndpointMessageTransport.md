@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpointMessageTransport.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.java]]"
 ---
-
 ## Purpose
 
 Base class for an endpoint's bridge-channel message transport. It parses incoming JSON into `BridgeChannelMessage`s, serializes incoming messages through a bounded per-endpoint queue, dispatches them to `MessageHandler`, and sends responses back over the concrete channel (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpointMessageTransport.kt:32-77).

@@ -23,8 +23,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceMetrics.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandlerTest.kt]]"
 ---
-
 ## Purpose
 
 Per-conference gate for minimum client capabilities (docs/03-control-plane.md#3 step 8). It checks each MUC member's discovered features against `ClientRequirementsConfig`, notifies members that miss a requirement (IQ or chat message), and reports whether the member may be invited. Members missing a `HARD` requirement stay in the MUC but are never invited.

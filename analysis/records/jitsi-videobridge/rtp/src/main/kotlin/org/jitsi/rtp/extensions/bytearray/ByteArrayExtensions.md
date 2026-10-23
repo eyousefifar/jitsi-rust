@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/FieldParsers.kt]]"
 ---
-
 ## Purpose
 
 The workhorse byte-array helpers for wire parsing and writing: fixed-width big-endian field access (16/24/32-bit), bit-level read-modify-write, span shifting, pooled clone and concatenation, hex rendering, and a segment hash. Nearly every wire-format class in the rtp library touches this file.

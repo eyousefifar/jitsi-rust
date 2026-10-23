@@ -27,7 +27,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.kt]]"
 ---
-
 ## Purpose
 
 Region-aware bridge selection strategy. It prefers bridges in the participant's region, then the region's group, then falls back by increasing distance from that preference (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.kt:22-57). It requires Octo: selecting bridges in different regions implies a multi-bridge conference. This file implements docs/03-control-plane.md#3 step 6 ("Bridge allocation") for regionally deployed fleets.

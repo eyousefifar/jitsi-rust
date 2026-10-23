@@ -20,8 +20,8 @@ fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/cmd/ParseException.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/cmd/CmdLineArgsTest.java]]"
 ---
-
 ## Purpose
 
 Parses jigasi's `key=value` command-line style into a string map, tracks required arguments, and offers typed getters (CmdLine.java:23-37). Used once by `Main.main` to seed JVM system properties for media port ranges (Main.java:166-198).

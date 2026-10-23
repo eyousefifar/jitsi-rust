@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceMetrics.kt]]"
 ---
-
 ## Purpose
 
 Tests one failure path of `FocusManager.conferenceRequest`: a conference whose MUC `ChatRoom.join()` throws. It pins error propagation, cleanup, and metrics.

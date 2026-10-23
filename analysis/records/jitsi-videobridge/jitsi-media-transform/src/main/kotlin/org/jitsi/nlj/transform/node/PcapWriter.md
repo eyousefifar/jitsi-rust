@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsTest.kt]]"
 ---
-
 ## Purpose
 
 Debug sink that appends media packets to a pcap file. Each RTP/RTCP payload is wrapped in synthetic Ethernet/IPv4/UDP headers so standard tools (Wireshark, tcpdump) can read the dump. Disabled in production by default; only `ToggleablePcapWriter` constructs it in the main tree.

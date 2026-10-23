@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp9/DePacketizer.java]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/Byte.kt]]"
 ---
-
 ## Purpose
 
 Static bit-level parser for the VP8 RTP payload descriptor and payload header (RFC 7741). It reads and writes the descriptor fields in place: picture ID, TL0PICIDX, temporal layer index, start-of-partition bit. It also detects keyframes and reads the frame height out of a keyframe payload header. It is the parse-only codec knowledge the bridge needs for VP8 simulcast routing and rewriting (R-mx-002, R-mx-007; docs/02-media-plane.md#3.5).

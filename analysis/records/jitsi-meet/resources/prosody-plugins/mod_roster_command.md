@@ -19,7 +19,6 @@ tests_to_port: []
 fixtures_needed: []
 links: []
 ---
-
 ## Purpose
 
 A `prosodyctl` command plugin, not a runtime module. It provisions roster subscriptions from the command line: one-way and mutual subscribe and unsubscribe, contact removal, and rename. The deployment note says Ansible uses `prosodyctl mod_roster_command subscribe focus.<domain> focus@auth.<domain>` so the focus component and the focus user see each other's presence; it is only needed for Prosody versions before 13 (jitsi-meet:resources/prosody-plugins/mod_roster_command.lua:12-19).

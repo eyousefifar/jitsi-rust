@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/BitrateTracker.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
 ---
-
 ## Purpose
 
 Observes every outgoing RTP packet and keeps per-SSRC send counters: packet count, octet count, and the most recent RTP timestamp. `RtcpSrUpdater` reads these to fill sender reports; stats and timeseries logging read the snapshots. Audio and video packet totals are tracked for aggregation.

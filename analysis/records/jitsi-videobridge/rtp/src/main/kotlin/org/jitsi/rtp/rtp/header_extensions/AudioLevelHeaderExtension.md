@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/AudioLevelReader.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/AudioRedHandler.kt]]"
 ---
-
 ## Purpose
 
 Codec for the RFC 6464 `ssrc-audio-level` extension: one data byte holding the VAD bit plus a 7-bit level in -dBov. Static helpers to read, write, and add-to-packet.

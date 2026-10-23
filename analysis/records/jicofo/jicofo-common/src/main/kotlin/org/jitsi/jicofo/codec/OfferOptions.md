@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.kt]]"
 ---
-
 ## Purpose
 
 The per-offer flag set: which media, SCTP, transport-cc, REMB, RTX, and Opus-RED the focus includes for one participant or octo link (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.kt:23-31).

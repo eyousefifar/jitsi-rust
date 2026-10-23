@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiver.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/Node.kt]]"
 ---
-
 ## Purpose
 
 One-method lifecycle marker interface: `stop()` signals an object to stop accepting and processing work (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Stoppable.kt:18-20).

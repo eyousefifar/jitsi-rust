@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/IceConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt]]"
 ---
-
 ## Purpose
 
 Config holder for the ICE layer: single UDP port, ufrag prefix, keep-alive and nomination strategies, remote-candidate resolution, private-candidate advertisement, and the three ICE-restart knobs (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/IceConfig.kt:27-101). Pure `metaconfig` delegation, one singleton.

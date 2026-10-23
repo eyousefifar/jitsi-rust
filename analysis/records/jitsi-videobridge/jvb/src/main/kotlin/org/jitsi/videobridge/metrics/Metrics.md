@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Main.kt]]"
 ---
-
 ## Purpose
 
 The metrics lifecycle hub. It reads the stats interval from config, owns the single-thread scheduler that runs metric update tasks, and exposes one global lock shared by updaters and readers.

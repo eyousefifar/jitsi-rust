@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannel.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.java]]"
 ---
-
 ## Purpose
 
 The DCEP DATA_CHANNEL_OPEN message: the richest wire message in the package. The bridge parses it for remote opens (endpoint channel) and serializes it for local opens (relay client role). Its layout is RFC 8832 section 5.1 with Jitsi's colibri protocol string.

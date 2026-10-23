@@ -27,7 +27,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Server state and fanout for the polls feature. It stores every poll and its voters per room, broadcasts poll events as `json-message` payloads, replays the full poll state to joining occupants, and relays visitor-node poll updates back into the visitor topology (jitsi-meet:resources/prosody-plugins/mod_polls_component.lua:1-3, 114-117).

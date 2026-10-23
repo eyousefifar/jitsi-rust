@@ -20,7 +20,6 @@ fixtures_needed: ["xmpp/tls/"]
 links:
   - "[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]"
 ---
-
 ## Purpose
 
 Marks inbound client connections that arrive on trusted local interfaces (by default loopback `127.0.0.1` and `::1`) as already secure, and disables the STARTTLS offer for them. This serves the reverse-proxy layout where the client-facing TLS ends at the web server and the hop to Prosody runs over loopback (jitsi-meet:resources/prosody-plugins/mod_secure_interfaces.lua:1-2, 13-16).

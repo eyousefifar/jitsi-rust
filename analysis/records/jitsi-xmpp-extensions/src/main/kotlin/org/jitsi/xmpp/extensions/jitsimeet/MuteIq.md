@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/strophe.emuc.ts]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 The three concrete mute IQ classes and their providers. Each subclass adds only a namespace constant to `AbstractMuteIq`: `MuteIq` (`http://jitsi.org/jitmeet/audio`), `MuteVideoIq` (`http://jitsi.org/jitmeet/video`), `MuteDesktopIq` (`http://jitsi.org/jitmeet/desktop`) (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIq.kt:18-43). All share element name `mute`.

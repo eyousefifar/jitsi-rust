@@ -20,7 +20,6 @@ fixtures_needed: ["jibri/recording-status-error.xml"]
 links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.java]]"
 ---
-
 ## Purpose
 
 An adapter, not a protocol element: it wraps a Smack `StanzaError` object in the `ExtensionElement` interface so it can sit in `RecordingStatus`'s child list (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/StanzaErrorPE.java:22-26). On the wire it contributes a standard `<error/>` child whose serialization is entirely delegated to Smack (lines 65-90).

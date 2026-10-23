@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrame.kt]]"
 ---
-
 ## Purpose
 
 Aggregates the RTP/VP8 facts of one incoming VP8 frame: SSRC, timestamp, the sequence-number range seen so far, start/end-of-frame flags, temporal layer, picture ID, TL0PICIDX, keyframe status, and the frame's acceptance and projection records (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8Frame.java:24-36). It is the unit the VP8 frame map stores and the quality filter and projection code reason over.

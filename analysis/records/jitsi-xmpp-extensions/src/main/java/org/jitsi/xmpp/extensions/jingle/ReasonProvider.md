@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/Reason.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 Parses the `reason` element into a `ReasonPacketExtension` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/ReasonProvider.java:27-32).

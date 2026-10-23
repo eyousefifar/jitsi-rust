@@ -36,7 +36,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/JibriServiceStateMachine.kt]]"
 ---
-
 ## Purpose
 
 `FfmpegCapturer` launches ffmpeg to capture the configured audio and video devices and write to a `Sink` (a file path or an RTMP URL) (jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt:43-56). It translates ffmpeg's output lines and process state into `ComponentState` updates for the service above it.

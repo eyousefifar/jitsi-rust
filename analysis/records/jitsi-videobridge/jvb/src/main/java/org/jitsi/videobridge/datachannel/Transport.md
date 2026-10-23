@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.java]]"
 ---
-
 ## Purpose
 
 An abstraction interface for a data-channel-capable transport: a data callback, connect/disconnect events, and a `send(data, ordered, sid, ppid)` method. Its own Javadoc says "This needs documentation".

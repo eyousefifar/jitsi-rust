@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/Application.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt]]"
 ---
-
 ## Purpose
 
 A JAX-RS container request filter that answers 404 for any resource class carrying `@EnabledByConfig` whose configured `RestApis` flag is false (ConfigFilter.java:27-48).

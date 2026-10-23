@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/visitor/StompUtils.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
 ---
-
 ## Purpose
 
 `WebsocketClient` is the STOMP-over-WebSocket client that jigasi uses while it waits for a not-yet-live conference: it connects to the visitors-queue service, authenticates with an ASAP JWT, subscribes to the conference topic, and on the `status=live` message triggers the visitor join with a random delay (WebsocketClient.java:38-44, 358-408).

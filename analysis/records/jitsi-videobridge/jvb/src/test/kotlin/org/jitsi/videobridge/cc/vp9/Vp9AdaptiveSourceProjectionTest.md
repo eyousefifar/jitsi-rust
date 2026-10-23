@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9FrameProjection.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.kt]]"
 ---
-
 ## Purpose
 
 VP9 projection conformance: single-packet, in-order, and out-of-order projection of scalable streams, asserting seq/timestamp rewriting and accept/drop per packet.

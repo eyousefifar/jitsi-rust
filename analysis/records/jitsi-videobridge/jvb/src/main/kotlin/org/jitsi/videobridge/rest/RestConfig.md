@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Main.kt]]"
 ---
-
 ## Purpose
 
 Per-API enable flags for the bridge's REST surface plus the "is anything enabled" check that decides whether the public HTTP server starts at all (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestConfig.kt:94-99). Covers COLIBRI, DEBUG, HEALTH, SHUTDOWN, DRAIN, RTCSTATS, VERSION, PROMETHEUS.

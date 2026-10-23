@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt]]"
 ---
-
 ## Purpose
 
 A `NodePlugin` that prints, for every packet leaving every node, the identity hash code of the backing array plus its offset and length. It exists to find nodes that silently swap or resize a packet's buffer during debugging sessions.

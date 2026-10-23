@@ -35,7 +35,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookup.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264.java]]"
 ---
-
 ## Purpose
 
 The codec dispatch hub of the video receive path. For each video packet it picks a codec-specific parser and packet type — VP8, VP9, or AV1-by-dependency-descriptor — re-types the packet, runs the codec parser, and maintains one parser instance per source SSRC. Packets it cannot dispatch pass through unparsed. This is where R-mx-002's parse-only rule meets R-mx-007's VP8/VP9/AV1 layer knowledge.

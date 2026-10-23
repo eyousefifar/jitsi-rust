@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/CompoundRtcpParserTest.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/KeyframeRequesterTest.kt]]"
 ---
-
 ## Purpose
 
 One test extension: `Node.onOutput(func)` attaches a verifier `ConsumerNode` that runs `func` on every output, letting specs assert inside the pipeline.

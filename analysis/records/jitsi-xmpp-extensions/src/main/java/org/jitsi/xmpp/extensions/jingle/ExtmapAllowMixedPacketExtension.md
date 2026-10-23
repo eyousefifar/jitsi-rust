@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceUtil.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `extmap-allow-mixed` flag element inside an RTP `description` (RFC 8285 section 7 signaling for one RTCP packet carrying mixed extensions). Pure presence marker.

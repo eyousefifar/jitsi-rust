@@ -26,7 +26,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/Error.kt]]"
 ---
-
 ## Purpose
 
 The base error type of jibri: a `scope` (SESSION or SYSTEM), a `detail` string, and a `shouldRetry` policy that defaults to true (jibri:src/main/kotlin/org/jitsi/jibri/error/JibriError.kt:21-27). The scope decides whether the whole instance becomes unhealthy; `shouldRetry` decides whether the requester may try again.

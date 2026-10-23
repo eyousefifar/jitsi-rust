@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.kt]]"
 ---
-
 ## Purpose
 
 `IntraRegionBridgeSelectionStrategy` keeps a conference in one region and adds a second bridge only for load balancing, not geography (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/IntraRegionBridgeSelectionStrategy.kt:18-22).

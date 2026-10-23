@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsClientImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsServerImpl.kt]]"
 ---
-
 ## Purpose
 
 Immutable value holder for the bridge's DTLS certificate. It bundles the key pair, the BouncyCastle TLS certificate, the fingerprint hash function, the computed fingerprint, and the creation time. The creation time drives certificate rotation.

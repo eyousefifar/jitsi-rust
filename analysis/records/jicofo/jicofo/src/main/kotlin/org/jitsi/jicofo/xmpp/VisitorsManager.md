@@ -31,7 +31,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_fmuc.lua]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt]]"
 ---
-
 ## Purpose
 
 `VisitorsManager` is the focus-side client for the Prosody visitors component. It sends `visitors` IQs to the component (connect/disconnect vnode, broadcast) and receives `visitors` IQs from endpoints (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt:35-43). docs/03-control-plane.md#2 lists it as the visitors surface of the focus.

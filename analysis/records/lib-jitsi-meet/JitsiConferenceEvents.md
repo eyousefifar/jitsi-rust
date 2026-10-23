@@ -22,8 +22,8 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/e2ee/KeyHandler.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js]]"
+  - "[[lib-jitsi-meet:JitsiConferenceEvents.spec.ts]]"
 ---
-
 ## Purpose
 
 `JitsiConferenceEvents` is the string enum of the public conference event names. The `jitsi-meet` app subscribes to these on the `JitsiConference` emitter. It is the contract between the client library and the UI.

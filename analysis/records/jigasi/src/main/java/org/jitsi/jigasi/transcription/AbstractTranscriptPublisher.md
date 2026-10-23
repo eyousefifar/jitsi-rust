@@ -28,7 +28,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptPublisher.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.java]]"
 ---
-
 ## Purpose
 
 `AbstractTranscriptPublisher` is the template for turning a finished `Transcript` into a published artifact: a formatted file in a per-session directory, an optional WAV recording next to it, and optional post-publish scripts. It owns all storage, config, and lifecycle plumbing so subclasses only format events.

@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Bandwidth.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/DataSize.kt]]"
 ---
-
 ## Purpose
 
 Four infix helpers that convert between `DataSize`, `Bandwidth`, and `Duration`: how long a payload takes to send at a rate, and how much can be sent in a time span. They exist for call-site readability (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/RateUtils.kt:21-29).

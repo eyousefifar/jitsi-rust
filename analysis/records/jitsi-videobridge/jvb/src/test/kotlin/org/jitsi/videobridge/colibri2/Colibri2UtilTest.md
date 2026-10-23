@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt]]"
 ---
-
 ## Purpose
 
 Checks the two colibri2 error-IQ factories: conference-already-exists and conference-not-found.

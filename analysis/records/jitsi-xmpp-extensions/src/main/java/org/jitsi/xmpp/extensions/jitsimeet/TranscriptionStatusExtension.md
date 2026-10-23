@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 The `transcription-status` MUC-presence element: the transcriber broadcasts whether transcription is `ON` or `OFF` to all participants (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java:20-27). Namespace `jabber:client`; one `status` attribute.

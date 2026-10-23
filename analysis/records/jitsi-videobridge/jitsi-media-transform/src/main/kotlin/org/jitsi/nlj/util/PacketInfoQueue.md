@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
 ---
-
 ## Purpose
 
 The queue that hands packets from the I/O thread to the receiver's and sender's processing executor. It extends the jitsi-utils `PacketQueue` with one rule: the queue owns every packet passed to it, so a rejected packet's buffer still returns to the pool (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/PacketInfoQueue.kt:23-27).

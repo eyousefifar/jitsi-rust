@@ -22,7 +22,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
 ---
-
 ## Purpose
 
 Enforces a per-conference time limit on the main MUC component. Every room gets a destroy timer of `conference_max_minutes` (plus an optional grace period); on expiry the room is destroyed and its name is blocked from re-creation. Every occupant receives a `time_restricted` json-message with the limit and elapsed seconds so clients render a countdown (jitsi-meet:resources/prosody-plugins/mod_time_restricted.lua:1-21, 62-86).

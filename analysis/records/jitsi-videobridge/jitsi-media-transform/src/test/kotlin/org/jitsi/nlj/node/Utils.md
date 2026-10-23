@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/Node.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/PacketLossTest.kt]]"
 ---
-
 ## Purpose
 
 Test doubles for pipeline nodes: a `CollectorNode` that records outputs, and a `processPackets` helper that drives a node over a list and returns what came out.

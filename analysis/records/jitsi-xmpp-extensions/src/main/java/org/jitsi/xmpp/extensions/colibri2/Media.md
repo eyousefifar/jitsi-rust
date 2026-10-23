@@ -27,7 +27,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The `<media>` element (namespace `jitsi:colibri2`): one media direction's RTP negotiation for an endpoint or relay. It carries a `type` attribute (audio/video) and child `payload-type`, `rtp-hdrext`, and `extmap-allow-mixed` elements from the Jingle XEPs (jitsi-xmpp-extensions:.../Media.java:33-46, 141-157).

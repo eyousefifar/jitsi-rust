@@ -20,7 +20,6 @@ fixtures_needed: ["rtp/vp8/"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Frame.kt]]"
 ---
-
 ## Purpose
 
 The VP8 adaptive projection conformance suite: in-order and out-of-order acceptance/rewriting of temporal-layer streams, with exact sequence number, timestamp, picture-id, and TL0PICIDX deltas.

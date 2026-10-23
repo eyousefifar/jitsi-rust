@@ -27,8 +27,8 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RTPHdrExtPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtcpFbPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/ParameterPacketExtension.java]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecUtilTest.kt]]"
 ---
-
 ## Purpose
 
 Builds the payload-type, RTCP-feedback, and RTP header-extension lists that the focus signals in two places: the Jingle offer to each participant and the colibri2 channel description to the bridge (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt:30-282). Everything it emits is wire-visible to stock clients.

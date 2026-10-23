@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelProtocolMessageParser.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannel.java]]"
 ---
-
 ## Purpose
 
 A PPID-53 binary payload. The bridge accepts it, logs it, and forwards it to the message listener; it never originates one.

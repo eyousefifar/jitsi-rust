@@ -23,7 +23,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Validates the resourcepart of the MUC JID (the occupant nickname) at join time and rejects MUC nick changes. A valid nickname matches `^[a-zA-Z0-9][a-zA-Z0-9_]*$`; an optional strict mode pins anonymous-domain users to a nickname derived from their server-assigned username (jitsi-meet:resources/prosody-plugins/mod_muc_resource_validate.lua:1-19).

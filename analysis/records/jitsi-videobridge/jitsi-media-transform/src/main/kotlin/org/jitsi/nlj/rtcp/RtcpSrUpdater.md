@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacket.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/PacketHandler.kt]]"
 ---
-
 ## Purpose
 
 Fills in the sender-info octet and packet counters of outgoing RTCP Sender Reports from the sender's real per-SSRC statistics. SRs synthesized by the bitrate controller carry placeholder counts; this node makes them truthful before SRTCP encryption. It also drops SRs for SSRCs the endpoint never sent RTP for.

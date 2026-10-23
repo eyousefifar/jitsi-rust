@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketPassword.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocketServlet.java]]"
 ---
-
 ## Purpose
 
 Builds and owns the colibri WebSocket surface: the advertised URL lists for endpoints and relays, and the servlet registration for both path trees. It is the single source of the `/colibri-ws/...` and `/colibri-relay-ws/...` URL shapes that clients and peer bridges dial (docs/04-protocol-reference.md#6; jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.kt:67-80, 104-121).

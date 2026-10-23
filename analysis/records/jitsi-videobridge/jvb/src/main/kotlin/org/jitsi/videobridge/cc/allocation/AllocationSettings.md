@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BitrateControllerConfig.kt]]"
 ---
-
 ## Purpose
 
 `AllocationSettings` is the immutable snapshot of all receiver-controlled allocation inputs: on-stage and selected sources, per-source `VideoConstraints`, `lastN`, default constraints, and an optional assumed bandwidth. `AllocationSettingsWrapper` applies `ReceiverVideoConstraintsMessage` fields one by one and reports whether the snapshot changed.

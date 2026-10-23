@@ -23,7 +23,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/mod_firewall.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/conditions.lib.lua]]"
 ---
-
 ## Purpose
 
 Action handler table for the firewall DSL. Each handler turns one `ACTION = arg` line into Lua code plus dependencies. This file defines the action vocabulary: pass, drop, bounce, redirect, copy, reply, forward, strip, inject, log, marks, list writes, and chain jumps (jitsi-meet:resources/prosody-plugins/mod_firewall/actions.lib.lua:1-280).

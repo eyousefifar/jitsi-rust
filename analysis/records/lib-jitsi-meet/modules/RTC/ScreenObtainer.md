@@ -23,7 +23,6 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
 ---
-
 ## Purpose
 
 `ScreenObtainer` obtains desktop capture streams across browsers. It picks one `obtainStream` implementation at construction (`getDisplayMedia`, a React Native variant, or none), builds the `getDisplayMedia` constraints with per-engine-version options, maps capture errors to `JitsiTrackError`s, and sets the track `contentHint` (lib-jitsi-meet:modules/RTC/ScreenObtainer.ts:130-451). It also exports `SS_DEFAULT_FRAME_RATE = 5`, the threshold that splits low-fps from high-fps desktop sharing across the whole library.

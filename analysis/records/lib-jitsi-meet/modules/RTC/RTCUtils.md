@@ -23,8 +23,9 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/JitsiLocalTrack.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/ScreenObtainer.ts]]"
+  - "[[lib-jitsi-meet:modules/RTC/RTCUtils.spec.ts]]"
+  - "[[lib-jitsi-meet:JitsiTrackError.ts]]"
 ---
-
 ## Purpose
 
 `RTCUtils` is the client's browser media-device facade. It wraps `getUserMedia`, `enumerateDevices`, `setSinkId`, and `MediaStream` teardown behind one singleton API (lib-jitsi-meet:modules/RTC/RTCUtils.js:274-949). It also builds the capture constraints and splits every acquired stream into separate audio and video `MediaStream` objects that become `JitsiLocalTrack`s. It has no wire-facing code; the desktop track it produces later reaches the server only as a `desktop` source in Jingle source signaling (docs/03-control-plane.md#3 step 14).

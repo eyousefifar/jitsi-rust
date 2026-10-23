@@ -36,7 +36,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionListener.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionEventListener.java]]"
 ---
-
 ## Purpose
 
 `Transcriber` coordinates one transcription session. It tracks participants by identifier, routes each incoming audio packet to the owning participant by SSRC, owns the audio-worker thread, and fans results and lifecycle events out to listeners. Deep walkthrough: [Transcriber-notes.md](Transcriber-notes.md).

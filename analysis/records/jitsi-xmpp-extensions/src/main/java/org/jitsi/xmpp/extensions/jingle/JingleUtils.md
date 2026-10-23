@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
 ---
-
 ## Purpose
 
 Two static helpers over a Jingle `content`: get its `RtpDescriptionPacketExtension`, and derive the `MediaType` from the description, falling back to the content name.

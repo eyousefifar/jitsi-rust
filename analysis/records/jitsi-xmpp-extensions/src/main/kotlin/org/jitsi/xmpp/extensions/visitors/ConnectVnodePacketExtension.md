@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua]]"
 ---
-
 ## Purpose
 
 The `<connect-vnode vnode="..."/>` child of a visitors IQ. The focus sends it to the visitors component to attach one visitor node (an XMPP domain shard) to a conference (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/ConnectVnodePacketExtension.kt:26-34).

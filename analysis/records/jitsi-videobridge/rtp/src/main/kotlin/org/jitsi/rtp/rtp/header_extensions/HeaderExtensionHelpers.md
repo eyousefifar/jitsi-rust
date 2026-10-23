@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/HeaderExtEncoder.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/HeaderExtStripper.kt]]"
 ---
-
 ## Purpose
 
 Defines the two RTP header-extension block formats the bridge understands — RFC 8285 one-byte (0xBEDE) and two-byte (0x1000) — as parser objects (`OneByteHeaderExtensionParser`, `TwoByteHeaderExtensionParser`) plus a helper companion for block-level reads. `RtpPacket`'s entire extension layer selects between these two implementations.

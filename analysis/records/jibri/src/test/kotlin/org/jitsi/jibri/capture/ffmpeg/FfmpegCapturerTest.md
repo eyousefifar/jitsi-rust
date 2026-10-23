@@ -20,7 +20,6 @@ fixtures_needed: ["ffmpeg/"]
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
 ---
-
 ## Purpose
 
 Drives `FfmpegCapturer` with a mocked `JibriSubprocess` to pin the process-state-to-ComponentState mapping and the per-OS ffmpeg argv shape.

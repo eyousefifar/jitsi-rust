@@ -23,7 +23,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.java]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
 ---
-
 ## Purpose
 
 Marker extension for the application error `session-invalid`: the `session-id` a client presented is not valid (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SessionInvalidPacketExtension.java:20-25). Element `session-invalid`, namespace `http://jitsi.org/protocol/focus` (:33-38). No attributes, no text.

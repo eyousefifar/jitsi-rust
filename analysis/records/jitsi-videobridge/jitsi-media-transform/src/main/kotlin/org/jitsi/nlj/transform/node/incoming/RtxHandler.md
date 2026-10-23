@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt]]"
 ---
-
 ## Purpose
 
 Unwraps incoming RTX retransmissions (RFC 4588) so the pipeline sees the original media packet. It reads the original sequence number (OSN), shifts the RTP header over it, and rewrites SSRC, payload type, and sequence number to the primary values. Non-RTX packets pass through untouched.

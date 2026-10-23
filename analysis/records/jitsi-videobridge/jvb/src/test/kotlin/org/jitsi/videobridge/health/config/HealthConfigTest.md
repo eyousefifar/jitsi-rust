@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/health/config/HealthConfig.kt]]"
 ---
-
 ## Purpose
 
 Config precedence test for the health-check interval between the legacy and new configuration namespaces.

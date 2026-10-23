@@ -21,7 +21,6 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/Context.ts]]"
   - "[[lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js]]"
 ---
-
 ## Purpose
 
 Three WebCrypto helpers define the SFrame-style key schedule: `deriveKeys` derives the AES-128-GCM frame key from master material with HKDF-SHA256, `ratchet` derives the next 256-bit master material, and `importKey` imports raw bytes as HKDF material (lib-jitsi-meet:modules/e2ee/crypto-utils.ts:1-57).

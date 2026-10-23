@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/Email.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AvatarIdPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The `avatar-url` presence extension: a URL string in a MUC presence. Namespace `jabber:client`, element `avatar-url` (jitsi-xmpp-extensions:.../AvatarUrl.java:35-37; docs/04-protocol-reference.md#5).

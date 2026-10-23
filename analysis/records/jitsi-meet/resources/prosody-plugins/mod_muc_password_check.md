@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
 ---
-
 ## Purpose
 
 HTTP endpoint pair at `/room-info` for the Jigasi dial-in IVR. GET reports whether a room is passcode protected and whether a lobby is attached. PUT validates a caller-entered passcode against the room password. The dialplan runs outside the shard, so nginx routes the request to the shard hosting the room (jitsi-meet:resources/prosody-plugins/mod_muc_password_check.lua:1-7, 22-51).

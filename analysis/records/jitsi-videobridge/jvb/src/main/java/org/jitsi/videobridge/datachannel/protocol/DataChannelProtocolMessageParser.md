@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelMessage.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.java]]"
 ---
-
 ## Purpose
 
 The single entry point that turns an inbound SCTP user message (payload + PPID) into a typed `DataChannelMessage`. This dispatch is the wire-visible contract: PPID chooses payload class, first byte chooses DCEP message.

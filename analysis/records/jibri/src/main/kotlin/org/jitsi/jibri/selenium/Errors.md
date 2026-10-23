@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/error/JibriError.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
 ---
-
 ## Purpose
 
 Defines the four session-scoped Selenium error values: `FailedToJoinCall`, `ChromeHung`, `NoMediaReceived`, `IceFailed`. Each is a `JibriError` with `ErrorScope.SESSION` and a human-readable detail string (jibri:src/main/kotlin/org/jitsi/jibri/selenium/Errors.kt:22-25).

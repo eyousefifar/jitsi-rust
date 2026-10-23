@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
 ---
-
 ## Purpose
 
 One helper: `randomAlphaNum(len)` produces a random lowercase-alphanumeric string. It randomizes the XMPP username jibri's browser uses, so several jibris can join one call.

@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationManager.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionAlternative` is one candidate transcription of a piece of audio: the recognized text plus a confidence value. A `TranscriptionResult` holds a list of these.

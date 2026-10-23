@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
 ---
-
 ## Purpose
 
 One extension function, `OfferOptions.applyConstraints(participant)`, that ANDs every offer capability flag with the participant's advertised support (OfferOptionsUtil.kt:23-31).

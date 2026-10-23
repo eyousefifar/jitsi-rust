@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt]]"
 ---
-
 ## Purpose
 
 Single-callback listener interface for "this real JID is now authenticated as this identity with this session" events (jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationListener.java:28-40). It is the push side of authentication; `getSessionForJid` is the pull side.

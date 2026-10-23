@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpoint.kt]]"
 ---
-
 ## Purpose
 
 A periodic task that expires idle conferences and endpoints. Every interval it walks all conferences and runs `expireConference` or `endpoint.expire` on a separate executor when `shouldExpire` says so (VideobridgeExpireThread.java:138-163).

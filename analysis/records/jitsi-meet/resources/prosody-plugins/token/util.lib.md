@@ -31,7 +31,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_password_check.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_size.lua]]"
 ---
-
 ## Purpose
 
 The token verification engine of the Jitsi Prosody plugins. `Util.new` reads the deployment's key configuration; `process_and_verify_token` verifies a JWT and copies its claims onto the session; `verify_room` checks the token's room and domain claims against a target room JID, including wildcard and Lua-pattern room claims; `generateAsapToken` mints outbound ASAP tokens for server-to-server calls (jitsi-meet:resources/prosody-plugins/token/util.lib.lua:1-665). Deeper verification flow and key-renewal timeline live in the [notes sidecar](token/util.lib-notes.md).

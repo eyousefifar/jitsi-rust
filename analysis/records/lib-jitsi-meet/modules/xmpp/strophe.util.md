@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
 ---
-
 ## Purpose
 
 `initStropheUtil` replaces `Strophe.log` with a jitsi logger adapter and installs two Strophe helpers: `Strophe.getLastErrorStatus()` (the HTTP status of the last failed BOSH request, cleared on the next 200) and `Strophe.getStatusString()` (status enum to name) (lib-jitsi-meet:modules/xmpp/strophe.util.ts:47-128).

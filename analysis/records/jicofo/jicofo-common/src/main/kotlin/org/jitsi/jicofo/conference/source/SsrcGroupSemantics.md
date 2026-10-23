@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMap.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt]]"
 ---
-
 ## Purpose
 
 The enum of supported SSRC grouping semantics: `Sim` for simulcast and `Fid` for RTX flow ID (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupSemantics.kt:21-27). Unknown semantics are rejected at parse time, so the focus never stores a group it cannot reason about.

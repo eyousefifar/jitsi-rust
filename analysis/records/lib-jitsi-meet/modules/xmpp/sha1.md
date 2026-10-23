@@ -20,7 +20,6 @@ fixtures_needed: ["xmpp/caps-ver.txt"]
 links:
   - "[[lib-jitsi-meet:modules/xmpp/Caps.ts]]"
 ---
-
 ## Purpose
 
 Vendored SHA-1 and HMAC-SHA-1 (FIPS 180-1, BSD, Paul Johnston 2.1a) reduced to the entry points Strophe needs: `b64_sha1`, `b64_hmac_sha1`, `str_sha1`, `str_hmac_sha1`, `binb2str` (lib-jitsi-meet:modules/xmpp/sha1.ts:166-173).

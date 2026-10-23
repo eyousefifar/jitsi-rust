@@ -20,7 +20,6 @@ fixtures_needed: ["colibri-ws/"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
 ---
-
 ## Purpose
 
 Wire-format conformance for every bridge-channel message type: serialization snapshots, parsing, round-trips, and invalid-input rejection. This is the compatibility gate for stock lib-jitsi-meet clients.

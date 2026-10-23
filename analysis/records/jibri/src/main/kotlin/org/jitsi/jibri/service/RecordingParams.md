@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/error/BadRequest.kt]]"
 ---
-
 ## Purpose
 
 Models recording parameters as they arrive in a start request, and resolves them into the `RecordingProfile` the session uses or refuses the request. The philosophy: refuse rather than record something else, because a silently wrong-size recording is worse than no recording (jibri:.../service/RecordingParams.kt:85-90).

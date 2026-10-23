@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/RateUtils.kt]]"
 ---
-
 ## Purpose
 
 Tests the `RateUtils` extensions: `size atRate bandwidth == duration` and `howMuchCanISendAtRate(bandwidth).in(duration) == size`.

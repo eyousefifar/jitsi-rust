@@ -20,7 +20,6 @@ fixtures_needed: ["firewall/rules/"]
 links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/mod_firewall.lua]]"
 ---
-
 ## Purpose
 
 Offline rule harness for the firewall DSL. `prosodyctl mod_firewall test rules.pfw` loads the rule scripts, reads an XML stanza stream on stdin, runs each stanza through the `deliver` chain, prints stanzas that pass, and prints a dropped/passed summary (jitsi-meet:resources/prosody-plugins/mod_firewall/test.lib.lua:1-75).

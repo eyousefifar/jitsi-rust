@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriSipGateway.kt]]"
 ---
-
 ## Purpose
 
 Per-SIP-session state broadcast: jicofo adds one `<jibri-sip-call-state xmlns='http://jitsi.org/protocol/jibri/call_state' state='...' sipaddress='...' session_id='...'/>` per Jibri SIP session to its conference-MUC presence (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/SipCallState.java:21-53). Statuses reuse `JibriIq.Status`: `PENDING` starting, `ON` in progress, `OFF` stopped with an optional `failure_reason` when ungraceful (lines 24-31).

@@ -53,7 +53,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RTPHdrExtPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The bridge-side server for Colibri2. It turns one `conference-modify` IQ into a `conference-modified` IQ (or an error IQ) plus an "expire the conference" flag. It creates, updates, and expires endpoints and relays, applies media/sources/transport diffs, force-mute, initial-last-n, and ICE restarts. This is the server counterpart of jicofo's `Colibri2Session` ([R-mx-009], docs/03-control-plane.md#3 steps 7-18, docs/04-protocol-reference.md#4).

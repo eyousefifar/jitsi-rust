@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/ExternallyManagedKeyHandler.js]]"
 ---
-
 ## Purpose
 
 `KeyHandler` is the abstract base that binds the E2EE context to conference and media session events. It wires sender and receiver transforms, writes the `e2ee.enabled` presence property, and sequences the enable transition (lib-jitsi-meet:modules/e2ee/KeyHandler.js:16-49).

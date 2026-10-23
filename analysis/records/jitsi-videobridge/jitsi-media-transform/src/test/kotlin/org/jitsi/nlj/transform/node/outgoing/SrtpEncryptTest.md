@@ -20,7 +20,6 @@ fixtures_needed: ["srtp/"]
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/SrtpTransformerNode.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for SRTP/SRTCP encryption through the transformer nodes: encrypted output must match the `SrtpSample` golden bytes byte-for-byte.

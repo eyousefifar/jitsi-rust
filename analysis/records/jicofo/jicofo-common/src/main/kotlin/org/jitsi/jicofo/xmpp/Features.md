@@ -22,8 +22,10 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ClientRequirementsConfig.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/MockChatRoom.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImplTest.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandlerTest.kt]]"
 ---
-
 ## Purpose
 
 The closed enum of disco feature strings the focus understands for endpoints (docs/04-protocol-reference.md#5, XEP-0115 caps). It also defines `FeatureDiscoveryResult`, which separates "the set of features" from "we actually discovered them" (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt:20-94).

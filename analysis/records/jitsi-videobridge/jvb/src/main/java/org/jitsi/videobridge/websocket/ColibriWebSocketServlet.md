@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
 ---
-
 ## Purpose
 
 The Jetty WebSocket upgrade handler for the colibri bridge channel. It validates the URL path (`/colibri-ws/{server-id}/{conf-id}/{endpoint-id}` or `/colibri-relay-ws/{server-id}/{conf-id}/{relay-id}`), checks the password, resolves the endpoint or relay, and returns a connected `ColibriWebSocket` wired to that target's message transport. It implements the server side of R-mx-005 (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocketServlet.java:95-214).

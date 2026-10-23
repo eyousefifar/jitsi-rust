@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LibreTranslateTranslationService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranslationService.java]]"
 ---
-
 ## Purpose
 
 `TranslationService` is the one-method backend interface for text translation: `translate(sourceText, sourceLang, targetLang)` returning the translated string.

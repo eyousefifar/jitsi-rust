@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/IqProcessingException.kt]]"
 ---
-
 ## Purpose
 
 The conference-side manager for colibri2 media export connects. It owns one running `Exporter` per `connect` id, applies connect deltas (expire, create, update) with validate-then-apply semantics, and exposes the running exporters to the conference send loop as `PotentialPacketHandler`s.

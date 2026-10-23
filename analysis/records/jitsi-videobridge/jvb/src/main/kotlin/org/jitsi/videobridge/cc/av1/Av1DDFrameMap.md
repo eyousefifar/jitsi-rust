@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ArrayCache.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameMap.java]]"
 ---
-
 ## Purpose
 
 A bounded history of recent `Av1DDFrame`s of one incoming SSRC, keyed by unwrapped AV1 frame number. It inserts packets into frames, detects stream resets (large jumps), and answers neighbor queries ("previous/next frame", "previous/next accepted frame") that the projection engine uses to compute sequence-number gaps. AV1 analogue of `VP8FrameMap`.

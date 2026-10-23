@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoParser.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/BitrateCalculator.kt]]"
 ---
-
 ## Purpose
 
 Stamps each received video packet with the encoding id of the simulcast/SVC encoding it belongs to. Downstream bitrate accounting keys on that id. A packet whose SSRC matches no known encoding is dropped with a warning.

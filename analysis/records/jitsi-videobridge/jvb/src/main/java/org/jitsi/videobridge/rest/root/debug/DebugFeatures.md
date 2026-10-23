@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/EndpointDebugFeatures.java]]"
 ---
-
 ## Purpose
 
 The enum of bridge-wide debug features for the `/debug` REST API. It defines the wire-visible feature names in URLs and the lowercase-hyphen to uppercase-underscore mapping (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/DebugFeatures.java:23-66).

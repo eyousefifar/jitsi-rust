@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.kt]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 One `<missing-feature/>` child of the client-requirements IQ: a feature the client was required to advertise but did not. Five attributes: `var` (the XEP-0030 feature, required), `name` (stable symbolic name, optional), `level` (`hard`/`soft`, required), `details` (human text, optional), `url` (link, optional) (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.kt:43-73).

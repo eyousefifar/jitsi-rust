@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt]]"
 ---
-
 ## Purpose
 
 Classifies one line of ffmpeg stdout as encoding progress, clean finish, a known error, or unknown. The Rust recorder port supervises ffmpeg as a child process, so these regexes are the exact parse rules for its supervision loop.

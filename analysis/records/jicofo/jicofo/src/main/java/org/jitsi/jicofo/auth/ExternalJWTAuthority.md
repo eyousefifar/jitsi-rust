@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/auth/AuthConfig.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 The JWT flavor of `XMPPDomainAuthAuthority`. Prosody holds a shared secret and already verified the token; the focus only trusts the sender's domain. The token itself arrives through the `token` attribute of the conference IQ and is parsed without validation elsewhere (see the [jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt] record). This file only changes the session policy.

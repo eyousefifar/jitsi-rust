@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
 ---
-
 ## Purpose
 
 Builds the output file path for a recording session: call name plus timestamp, inside the session directory (jibri:src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt:28-42). The name is a pure value; the class writes nothing itself.

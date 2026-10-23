@@ -31,7 +31,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/config/OveruseDetectorConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BitrateControllerConfig.kt]]"
 ---
-
 ## Purpose
 
 The classic "Google CC" bandwidth estimator: glue that combines the delay-based `RemoteBitrateEstimatorAbsSendTime` with the loss-based `SendSideBandwidthEstimation` behind the `BandwidthEstimator` facade. It owns no estimation math itself; it routes every facade call to the right component and publishes the loss-based estimate. This record covers the glue only; the internals are already recorded and are not re-derived here.

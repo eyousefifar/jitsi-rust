@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/RtpPacketGenerator.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `RemoteBandwidthEstimator` (REMB generation): signaling-gated feedback, bitrate growth, and receiver-SSRC reporting.

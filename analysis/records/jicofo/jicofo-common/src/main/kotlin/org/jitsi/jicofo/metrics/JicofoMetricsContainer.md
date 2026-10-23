@@ -21,8 +21,8 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/TaskPools.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/GlobalMetrics.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/IceRestartMetrics.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/JicofoCommonKotestProjectConfig.kt]]"
 ---
-
 ## Purpose
 
 The focus's metrics root. It extends `MetricsContainer` with the Prometheus namespace `jitsi_jicofo` and owns the single `MetricsUpdater` that periodically publishes all registered metrics (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/JicofoMetricsContainer.kt:27-28).

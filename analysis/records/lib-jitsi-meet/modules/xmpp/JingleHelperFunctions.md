@@ -24,7 +24,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/SourcePacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.java]]"
 ---
-
 ## Purpose
 
 Decodes the compact JSON source-signaling format that jicofo embeds in `json-message` elements inside Jingle IQs, and expands it in place into standard Jingle `source`/`ssrc-group` elements (modules/xmpp/JingleHelperFunctions.ts:134-208). The compact format exists to cut the size of source signaling to the client and the load on the XMPP server (comment at JingleHelperFunctions.ts:138-139). This is the client half of the `http://jitsi.org/json-encoded-sources` capability (lib-jitsi-meet:modules/xmpp/xmpp.ts:471); the server half is the jicofo offer encoder, so the two must stay byte-compatible.

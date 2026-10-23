@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/format/PayloadType.kt]]"
 ---
-
 ## Purpose
 
 Tests `PayloadTypeEncoding.createFrom`: codec name parsing is case-insensitive and maps to the `VP8` enum constant, while unknown names fall back to `OTHER` instead of failing.

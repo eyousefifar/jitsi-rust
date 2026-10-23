@@ -52,7 +52,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/InitialLastN.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt]]"
 ---
-
 ## Purpose
 
 `Endpoint` is the concrete local participant. It composes the full per-endpoint media stack: `Transceiver` (RTP/SRTP), `BitrateController` (video allocation), SSRC rewriting caches, ICE + DTLS transports, SCTP/data channels, and the message transport (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt:115-430). It implements `PotentialPacketHandler` (wants/send), `SsrcRewriter`, and the encodings-update listener. Deeper per-line material lives in [Endpoint-notes.md](Endpoint-notes.md).

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_meeting_id.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Marks the moment a MUC room first reaches two occupants and serves that timestamp in the room's disco#info, so clients can show how long the conference has run (jitsi-meet:resources/prosody-plugins/mod_conference_duration.lua:1-3).

@@ -29,7 +29,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.java]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
 ---
-
 ## Purpose
 
 The per-conference recording and live-streaming front end (docs/03-control-plane.md#2.1 row "Jibri", R-fc-009). It accepts moderator start/stop `<jibri>` IQs without a SIP address, owns at most one [jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java], and publishes session status to the MUC as `recording-status` presence.

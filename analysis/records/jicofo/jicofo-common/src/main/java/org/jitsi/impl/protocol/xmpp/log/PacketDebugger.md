@@ -22,8 +22,8 @@ links:
   - "[[jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/XmppPacketsFileHandler.java]]"
   - "[[jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/ExcludeXmppPackets.java]]"
   - "[[jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/IncludeXmppPackets.java]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/impl/protocol/xmpp/log/PacketDebuggerTest.kt]]"
 ---
-
 ## Purpose
 
 A Smack `SmackDebugger` that dumps every incoming and outgoing XMPP stream element at debug level (jicofo:jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/PacketDebugger.java:27-30). The dump lines use the prefixes `RCV PKT` and `SENT PKT` and carry the connection name.

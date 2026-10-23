@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vpx/VpxRtpLayerDesc.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp9/DePacketizer.java]]"
 ---
-
 ## Purpose
 
 Acceptance test for `Vp9Packet`: 17 captured VP9 packets (Chrome 81 K-SVC, window capture, Firefox 75/77, Chrome 91 flexible mode, mobile portrait) checked field by field against expected descriptor values, scalability structure, and descriptor byte size.

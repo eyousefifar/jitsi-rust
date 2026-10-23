@@ -39,7 +39,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQ.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt]]"
 ---
-
 ## Purpose
 
 The root component: it creates, indexes, and destroys `Conference` objects, routes colibri2 IQs to the right conference (creating it when `create=true`), owns drain and graceful-shutdown state, answers health-check and version IQs, and exposes the debug JSON tree.

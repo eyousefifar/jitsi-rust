@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt]]"
 ---
-
 ## Purpose
 
 The overall jibri status presence extension: `<jibri-status xmlns='http://jitsi.org/protocol/jibri'>` wrapping one `busy-status` and one `health-status` child (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.java:24-41). It is the brewery presence that tells jicofo whether a jibri instance is usable (docs/03-control-plane.md#3 step 17, brewery tracking R-fc-006).

@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/RegisterThread.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/osgi/EmptyUiServiceActivator.java]]"
 ---
-
 ## Purpose
 
 Headless stand-in for the sip-communicator UI credential prompt. It answers registration credential requests with the configured password and never asks a human (ServerSecurityAuthority.java:24-31, 53-72).

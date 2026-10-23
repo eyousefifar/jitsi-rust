@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.java]]"
 ---
-
 ## Purpose
 
 A process-wide singleton that keeps ICE round-trip-time statistics: one combined `Stats` plus one per harvester name. Each `Stats` is an RTT histogram, a sum, and a count. It renders to the JSON shape of the `/debug/ice-stats` REST feature ([R-mx-010] stats surfaces).

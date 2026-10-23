@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/Screen.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Resolution.kt]]"
 ---
-
 ## Purpose
 
 `Xrandr` changes the resolution of the X screen that Chrome draws on and ffmpeg captures, by shelling out to the `xrandr` binary. The X server is shared across sessions, so a session sets its resolution before Chrome starts and restores the default after it ends (jibri:src/main/kotlin/org/jitsi/jibri/util/Xrandr.kt:25-34).

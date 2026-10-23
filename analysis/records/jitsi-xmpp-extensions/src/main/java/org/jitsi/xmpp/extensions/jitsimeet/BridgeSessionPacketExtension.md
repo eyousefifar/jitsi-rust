@@ -26,7 +26,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.jingle.js]]"
 ---
-
 ## Purpose
 
 The `bridge-session` extension inside Jingle session-initiate, session-terminate, and session-info IQs. It names the client's media session on the bridge (`id`), its region (`region`), and carries two request flags: `restart` (re-create the whole session) and `ice-restart` (rotate ICE in place) (jitsi-xmpp-extensions:.../BridgeSessionPacketExtension.java:21-63).

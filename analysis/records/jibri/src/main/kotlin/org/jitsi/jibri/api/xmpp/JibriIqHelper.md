@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java]]"
 ---
-
 ## Purpose
 
 `JibriIqHelper` plus its extension functions build result IQs for a received `JibriIq` and classify a start request into a `JibriMode` (file, stream, sipgw, undefined) (jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriIqHelper.kt:26-71).

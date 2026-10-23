@@ -25,7 +25,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoPacketExtension.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt]]"
 ---
-
 ## Purpose
 
 Static builders for outgoing `JingleIQ`s: session-initiate, session-accept, description-info, transport-info, content-add/accept/reject/modify/remove, session-terminate (busy/bye/cancel), and session-info (ringing and friends). One place that fixes which attribute each action carries.

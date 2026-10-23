@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vpx/VpxUtils.kt]]"
 ---
-
 ## Purpose
 
 Table-driven tests for the four VP8/VP9 extended-picture-id and TL0PICIDX delta helpers used by projection rewriters to compute and apply wrap-aware sequence-like deltas.

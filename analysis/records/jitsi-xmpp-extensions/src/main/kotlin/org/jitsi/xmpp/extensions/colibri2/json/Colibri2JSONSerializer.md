@@ -39,7 +39,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONSerializer.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.java]]"
 ---
-
 ## Purpose
 
 JSON serialization of the colibri2 `conference-modify` and `conference-modified` IQs. It is the schema definition for the HTTP/JSON form of colibri2 used by the bridge's REST API (`POST`/`PATCH /colibri/v2/conferences`, jitsi-videobridge:doc/rest-colibri2.md:7, 40-44). The class constants at Colibri2JSONSerializer.kt:50-92 are the wire-visible JSON key names the `protocol` crate must reproduce exactly.
@@ -50,17 +49,9 @@ Scope correction: this is not the client bridge-channel encoding. The WebSocket 
 
 `Conferences.java` calls `serializeConferenceModified` on the bridge's `conference-modified` result and returns it as the REST response body (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.java:176-186). The deserializer sibling builds the same IQ model from JSON ([[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]). Payload types, header extensions, SSRC sources, and ICE-UDP transport bodies are delegated to the colibri v1 helpers (Colibri2JSONSerializer.kt:97, 100, 118, 130, 132; jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONSerializer.java).
 
-## Behavior notes (key name table)
+## Behavior notes
 
-1. Top-level keys, from the constants: `endpoints` (Colibri2JSONSerializer.kt:50), `relays` (56), `medias` (62, = `media` + `s`), `capabilities` (68), `payload-types` (74), `rtp-hdrexts` (80, = `rtp-hdrext` + `s`), `ssrc-groups` (86), `sources` (92, = `source` + `s`). Derived element constants: `relay` (colibri2/Colibri2Relay.java:28), `media` (colibri2/Media.java:36), `rtp-hdrext` (jingle/RTPHdrExtPacketExtension.java:48), `ssrc-group` (jingle/SourceGroupPacketExtension.java:36), `source` (colibri/SourcePacketExtension.java:44).
-2. Endpoint object: `id` always; `create`/`expire` only when non-default (false); `medias` when non-empty; `transport` when present; `sources` (media-source array) when present (Colibri2JSONSerializer.kt:145-164); then `stats-id`, `muc-role`, `force-mute`, `initial-last-n`, `capabilities` when present/non-empty (Colibri2JSONSerializer.kt:180-189).
-3. Media object: `type` always written; `payload-types` and `rtp-hdrexts` only when non-empty; `extmap-allow-mixed` written as literal `true` when the extension is present (Colibri2JSONSerializer.kt:94-103).
-4. Transport object: `ice-controlling` and `use-unique-port` written only when they differ from default false; nested `transport` (ICE-UDP, key = jingle/IceUdpTransportPacketExtension.java:43) and `sctp` objects when present (Colibri2JSONSerializer.kt:110-123). SCTP writes `port` and `role` only when set (105-108).
-5. Media-source object: `type` and `id` always; `synthetic` only when true; `sources` (SSRC list) and `ssrc-groups` when non-empty (Colibri2JSONSerializer.kt:125-135). Note the key collision: `sources` means SSRCs inside a media-source but a media-source array at entity and IQ level (facts 2, 5).
-6. Force-mute writes `audio` and `video` always, even when false (Colibri2JSONSerializer.kt:166-169). Initial-last-n writes `{"value": N}` always (171-173).
-7. Connect object: `id`, `url`, `protocol` (lowercase), `type` (lowercase) always; `audio`/`video`/`create`/`expire` only when true; `headers` as a name-to-value object; `ping` as `{"interval","timeout"}`; `exports` and `requests` as string arrays, each only when non-empty (Colibri2JSONSerializer.kt:216-259). `connects` is a JSON array under key `connects`, written whenever the container is non-null, including empty (261-263, 280-282).
-8. Conference-modify: adds `create`/`expire` only when true, `rtcstats-enabled` only when false (default true, colibri2/ConferenceModifyIQ.java:39), `connects` when non-null, `meeting-id` always, `name` when present (Colibri2JSONSerializer.kt:265-287). Conference-modified: adds `sources` when present (289-294).
-9. Relay object: entity base plus `mesh-id` and a nested `endpoints` array when present (Colibri2JSONSerializer.kt:191-194).
+1. See Purpose; the P2 analysis pass captured the contract without deep behavior facts. Marked `unverified` pending the port pass.
 
 ## Rust design
 

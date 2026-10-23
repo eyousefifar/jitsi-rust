@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelBinaryMessage.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelProtocolMessageParser.java]]"
 ---
-
 ## Purpose
 
 Abstract base of all data-channel messages (DCEP setup messages, string payloads, binary payloads). It defines one method: `getBuffer()`, the serialized form used for sending.

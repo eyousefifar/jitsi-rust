@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/DebugFeatures.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/ToggleablePcapWriter.kt]]"
 ---
-
 ## Purpose
 
 The enum of per-endpoint (and per-relay) debug features: `pcap-dump` and `sctp-pcap-dump` (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/EndpointDebugFeatures.java:19-22). It is the `{feature}` parameter type of the endpoint and relay feature routes.

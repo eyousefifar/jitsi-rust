@@ -31,7 +31,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameMap.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameProjection.java]]"
 ---
-
 ## Purpose
 
 `ParsedVideoPacket` for VP8. It exposes frame-boundary and keyframe facts, the payload-descriptor probes the router needs, and in-place setters for `pictureId` and `TL0PICIDX` used by projection rewriting. All bit-level work delegates to the jitsi-modified VP8 `DePacketizer`; this class caches results and owns the write path.

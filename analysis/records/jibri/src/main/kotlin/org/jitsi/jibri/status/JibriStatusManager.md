@@ -32,7 +32,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
 ---
-
 ## Purpose
 
 The single owner of jibri's overall status: a busy status plus health aggregated from per-component health entries. It publishes a `JibriStatus` whenever busy or health changes (jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt:64-128). It also defines the data types `ComponentHealthDetails`, `OverallHealth`, `JibriStatus`, `JibriFailure`, and `JibriSessionStatus` (lines 29-62).

@@ -23,9 +23,9 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConfig.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilterTest.kt]]"
 
 ---
-
 ## Purpose
 
 `ConferenceRoomFilter` decides which rooms may receive a focus. It accepts the conference MUC domain, tenant sub-domains of it, the discovered breakout-rooms domain (plus its tenant sub-domains), and configured extra domains. Reserved rooms (breweries) are always rejected (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceRoomFilter.kt:24-43).

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/XmppUtils.kt]]"
 ---
-
 ## Purpose
 
 Table test for `getCallUrlInfoFromJid` (jibri:src/main/kotlin/org/jitsi/jibri/util/XmppUtils.kt:24-33), the room-JID to browser-URL translation applied to every XMPP start request. Six vectors cover the tenant and strip rules.

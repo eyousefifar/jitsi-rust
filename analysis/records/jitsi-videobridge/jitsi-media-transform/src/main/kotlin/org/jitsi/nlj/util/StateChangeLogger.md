@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp8/Vp8Parser.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Parser.kt]]"
 ---
-
 ## Purpose
 
 Logs a boolean stream condition only when it changes: once when it first becomes false, and again when it flips back to true. It exists so per-packet parser checks do not spam the log (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StateChangeLogger.kt:22-41).

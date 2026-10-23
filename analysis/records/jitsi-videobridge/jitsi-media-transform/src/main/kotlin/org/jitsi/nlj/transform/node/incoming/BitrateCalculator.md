@@ -35,7 +35,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocation.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BandwidthAllocator.kt]]"
 ---
-
 ## Purpose
 
 Measures the incoming bitrate of a received stream so the allocator can fill the receiver's bandwidth without overshooting. The base class tracks one aggregate bitrate and packet rate per media type and answers "is this stream active". The video subclass additionally tracks bitrate per RTP layer and computes the measured cost of a keyframe per source.

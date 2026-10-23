@@ -30,7 +30,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/metrics/JicofoMetricsContainer.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 The conference lifecycle driver: it owns the set of live `JitsiMeetConference`s, creates and deregisters them, enforces global meeting-ID uniqueness, manages bridge-version pinning, fans out connection events, and publishes aggregate metrics and stats (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt:42-52).

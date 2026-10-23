@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.java]]"
 ---
-
 ## Purpose
 
 A jitsi-rtp `Packet` subtype that carries one SCTP user message plus its sid and PPID. It is the vehicle that moves a datachannel message off the SCTP callback into the ordered queue.

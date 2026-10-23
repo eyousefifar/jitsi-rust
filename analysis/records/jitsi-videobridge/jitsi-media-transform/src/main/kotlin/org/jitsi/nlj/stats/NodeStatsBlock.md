@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StringBufferExtensions.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/NodeStatsBlockExtensions.kt]]"
 ---
-
 ## Purpose
 
 A generic stats tree: a named block holding `Long`/`Double`/`String`/`Boolean` leaves, nested child blocks, and lazily evaluated compound values (ratios of other leaves). It aggregates sibling blocks by summing numeric leaves, pretty-prints with indentation, and serializes to JSON (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/NodeStatsBlock.kt:23-220).

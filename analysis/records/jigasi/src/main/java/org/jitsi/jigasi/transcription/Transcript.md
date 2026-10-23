@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionListener.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptPublisher.java]]"
 ---
-
 ## Purpose
 
 `Transcript` accumulates the whole session's transcript: start/end bookkeeping, four event lists, and the initial participant set. At the end, `getTranscript(publisher)` drives a formatter to produce the final artifact (text file or JSON).

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsClientImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsServerImpl.kt]]"
 ---
-
 ## Purpose
 
 Typed, validated configuration for the DTLS stack: handshake timeout, cipher suites, the local fingerprint hash function, and the accepted remote fingerprint hash functions. All values come from `jmt.dtls.*` properties with defaults in `reference.conf`.

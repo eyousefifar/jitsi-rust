@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt]]"
 ---
-
 ## Purpose
 
 The value type that describes one child-process observation: an alive/exited/failed state plus the process's most recent output line. It is the message carried from the publisher to every consumer.

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_jibri_session.lua]]"
   - "[[lib-jitsi-meet:modules/recording/JibriSession.ts]]"
 ---
-
 ## Purpose
 
 Outbound IQ filter on the main VirtualHost. It blocks `jibri` start and stop IQs from clients whose JWT features or room role do not allow them, and rate limits the allowed ones per IP and per room (jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua:1-7, 34-80).

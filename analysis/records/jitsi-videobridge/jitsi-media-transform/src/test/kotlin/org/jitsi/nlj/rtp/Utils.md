@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/PacketLossTest.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/AudioRtpPacket.kt]]"
 ---
-
 ## Purpose
 
 Shared test fixture for the `org.jitsi.nlj.rtp` tests: one canonical 81-byte Opus RTP packet with an audio-level extension, cloned on each access.

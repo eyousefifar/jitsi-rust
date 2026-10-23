@@ -26,7 +26,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Translates between public MUC JIDs of the form `room@muc.tenant.example.com` and the canonical internal form `[tenant]room@muc.example.com`. This is the multidomain (shard-tenant) addressing layer; every stanza crossing a session passes through it (jitsi-meet:resources/prosody-plugins/mod_muc_domain_mapper.lua:1-5, 21-53).

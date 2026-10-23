@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ParsedVideoPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.kt]]"
 ---
-
 ## Purpose
 
 The fallback projection context for non-scalable codecs, non-simulcast VP8, and any codec without a dedicated context. It has two qualities: suspended (-1) or on (0). On resume it drops everything until a keyframe, then rewrites sequence numbers and timestamps so the suspend/resume gap is invisible at the RTP level (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/GenericAdaptiveSourceProjectionContext.java:27-48).

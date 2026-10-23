@@ -31,7 +31,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpHeader.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RedPacketParser.kt]]"
 ---
-
 ## Purpose
 
 First media node of the receive pipeline. It reads the RTP payload type, resolves it against the endpoint's negotiated payload types, and re-types the raw packet into the `AudioRtpPacket` / `RedAudioRtpPacket` / `VideoRtpPacket` hierarchy. It drops packets whose payload type is unknown or whose parse fails.

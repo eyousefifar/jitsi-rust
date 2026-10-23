@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/HeaderExtensionHelpers.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/RtpParser.kt]]"
 ---
-
 ## Purpose
 
 A name-only class. It is a companion object of static helpers that read and write the fixed RTP header fields (RFC 3550 section 5.1) inside a byte array at an offset. No instances exist. `RtpPacket` exposes these helpers as properties; other code calls them directly on raw buffers.

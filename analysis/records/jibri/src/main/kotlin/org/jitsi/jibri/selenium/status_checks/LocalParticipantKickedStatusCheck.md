@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt]]"
 ---
-
 ## Purpose
 
 Detects that jibri's own participant was kicked from the conference and ends the session gracefully: returns `SeleniumEvent.LocalParticipantKicked`, which maps to `ComponentState.Finished` — a kick is not an error (jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/LocalParticipantKickedStatusCheck.kt:17-19; jibri:src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt:61-63).

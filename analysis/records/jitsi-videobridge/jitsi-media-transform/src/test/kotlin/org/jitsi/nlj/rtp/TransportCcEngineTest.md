@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ClassicTransportCcEngine.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/LossListener.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for the transport-cc receive-side bookkeeping in `ClassicTransportCcEngine`: how feedback reports update the loss statistics snapshot and the `LossListener` counters.

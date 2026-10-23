@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/HandlerImpl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/Main.java]]"
 ---
-
 ## Purpose
 
 `RESTBundleActivator` starts the REST API Jetty server: it is a thin `AbstractJettyBundleActivator` subclass with the `org.jitsi.jigasi.rest` config prefix that mounts `HandlerImpl` at `/*` (jigasi:src/main/java/org/jitsi/jigasi/rest/RESTBundleActivator.java:62-79).

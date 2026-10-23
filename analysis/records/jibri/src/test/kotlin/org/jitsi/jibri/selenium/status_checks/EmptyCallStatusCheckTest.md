@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt]]"
 ---
-
 ## Purpose
 
 Drives `EmptyCallStatusCheck` with a `FakeClock` to pin when the `CallEmpty` event fires: only after continuous emptiness beyond the timeout, restarting on any repopulation.

@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
 ---
-
 ## Purpose
 
 `JibriEvent` is the webhook payload model jibri pushes to autoscaler-style subscribers: a `HealthEvent` carrying overall status and a `SessionEvent` carrying one session's status (jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/Events.kt:26-29). The JSON shapes below are the wire parity surface.

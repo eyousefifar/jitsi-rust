@@ -38,7 +38,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/LoggingUtils.kt]]"
 ---
-
 ## Purpose
 
 `JibriSelenium` owns the browser for one recording or SIP-gateway session. It launches Chrome, joins the call page with prepared localStorage credentials, runs the recurring health checks, translates their events into component state, and exposes the in-call operations (presence, tile view, DTMF, participant list). This is the session-up/session-down authority of jibri.

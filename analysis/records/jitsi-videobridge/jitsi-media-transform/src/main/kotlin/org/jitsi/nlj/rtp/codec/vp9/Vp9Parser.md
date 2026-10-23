@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoParser.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StateChangeLogger.kt]]"
 ---
-
 ## Purpose
 
 VP9 stream-level parser. It tracks which spatial/temporal layers each SSRC actually sends, rebuilds the encoding's layer graph when a keyframe carries a scalability structure, synthesizes temporal layers for flexible-mode streams, and sets the K-SVC soft-dependency flag from observed inter-layer dependency. It never rewrites packets.

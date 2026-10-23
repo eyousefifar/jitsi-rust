@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
 ---
-
 ## Purpose
 
 Static helpers around process-output logging: `OutputLogger`/`logOutputOfProcess` pump a `ProcessWrapper`'s output lines into a logger on the ioPool, `createPublishingTail` is an overridable factory for the tail the process-state publisher uses, and `getLoggerWithHandler` builds a logger that writes only through one given `FileHandler` (jibri:src/main/kotlin/org/jitsi/jibri/util/LoggingUtils.kt:28-72).

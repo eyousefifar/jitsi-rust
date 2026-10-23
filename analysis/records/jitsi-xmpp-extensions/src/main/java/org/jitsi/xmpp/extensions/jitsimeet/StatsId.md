@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
 
 ---
-
 ## Purpose
 
 The `stats-id` presence element: the participant's stable identifier for statistics correlation (docs/04-protocol-reference.md#5). Element text carries the id; namespace `jabber:client` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.java:35-37).

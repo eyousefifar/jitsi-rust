@@ -20,7 +20,6 @@ fixtures_needed: ["srtp/"]
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/SrtpTransformerNode.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for SRTP/SRTCP decryption through the transformer nodes, plus the per-SSRC context-cache policy on authentication failure.

@@ -31,7 +31,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpParsers.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
 ---
-
 ## Purpose
 
 Abstract base of every RTCP sub-packet and the single-packet parse dispatcher. It binds a type and length to a buffer window, exposes the header fields, and maps each packet type to its concrete class: SR 200, RR 201, SDES 202, BYE 203, XR 207, the RTCP feedback family, and `UnsupportedRtcpPacket` for valid-range unknowns (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpPacket.kt:76-104).

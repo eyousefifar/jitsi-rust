@@ -26,8 +26,8 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
+  - "[[lib-jitsi-meet:modules/detection/TrackVADEmitter.ts]]"
 ---
-
 ## Purpose
 
 `JitsiLocalTrack` wraps one captured `MediaStreamTrack` and owns its sender-side lifecycle: mute semantics per platform, effect (virtual background, noise suppression) stream swapping, cached capture constraints for unmute, the signaling identity (`_sourceName`, `_ssrc`), and device-disconnect detection. It is the client half of the source-signaling API surface (lib-jitsi-meet:modules/RTC/JitsiLocalTrack.ts:82-107).

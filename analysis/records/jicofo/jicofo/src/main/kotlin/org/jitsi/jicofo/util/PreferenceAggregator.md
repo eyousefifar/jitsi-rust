@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/RateLimitedStat.kt]]"
 ---
-
 ## Purpose
 
 Aggregates preference lists (intended use: supported codecs of conference visitors) into one list supported by everyone, ordered by Borda-count consensus (PreferenceAggregator.kt:26-33).

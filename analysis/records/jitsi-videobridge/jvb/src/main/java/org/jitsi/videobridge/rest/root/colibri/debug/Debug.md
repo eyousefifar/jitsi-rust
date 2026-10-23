@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/Application.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.java]]"
 ---
-
 ## Purpose
 
 A compatibility shim: `/colibri/debug/*` answers 301 to the same path under `/debug/*`, preserving the `full` query parameter (Debug.java:27-56). The real handler is `rest/root/debug/Debug.java`.

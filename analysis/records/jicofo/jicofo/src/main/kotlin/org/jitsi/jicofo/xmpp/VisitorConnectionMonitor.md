@@ -23,9 +23,9 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppServices.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/VisitorConnectionMonitorTest.kt]]"
 
 ---
-
 ## Purpose
 
 `VisitorConnectionMonitor` watches the XMPP connections to visitor nodes. When a stream reconnects without resumption, the visitor node has lost jicofo's MUC state, so the callback discards the stale per-node rooms (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorConnectionMonitor.kt:25-34).

@@ -34,7 +34,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt]]"
 ---
-
 ## Purpose
 
 The VP8 projection context: a simulcast/temporal-scalability rewriter in the RFC 7667 sense. It groups packets into frames per SSRC, decides per frame (and per packet) what to forward at the current target index, and computes per-frame projections that rewrite SSRC, sequence number, timestamp, picture ID, and TL0PICIDX so every layer switch is invisible to the receiver (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionContext.java:34-41). It implements the VP8 rows of docs/02-media-plane.md#4.4 and doc/svc.md (R-mx-007).

@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameProjection.kt]]"
 ---
-
 ## Purpose
 
 An immutable snapshot of the egress RTP stream: the target SSRC, the highest sequence number sent, and the highest timestamp sent (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/RtpState.java:26-39). It is the token passed from one projection context to its successor on a context switch, so the receiver sees one continuous stream across codec or simulcast-mode changes.

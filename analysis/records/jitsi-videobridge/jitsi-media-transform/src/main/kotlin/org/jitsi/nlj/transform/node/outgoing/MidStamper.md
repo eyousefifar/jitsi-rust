@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamper.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtension.kt]]"
 ---
-
 ## Purpose
 
 Stamps the `sdes:mid` RTP header extension on outgoing packets using a per-SSRC mid supplied by a callback. Under SSRC rewriting, the receiving client demuxes forwarded media by mid. This disables Chrome's payload-type demux fallback, the trigger for the audio-demux wedge (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamper.kt:26-36).

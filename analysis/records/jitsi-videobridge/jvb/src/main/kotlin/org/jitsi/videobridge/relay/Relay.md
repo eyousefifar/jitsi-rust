@@ -57,7 +57,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt]]"
 ---
-
 ## Purpose
 
 `Relay` models one remote videobridge in a Colibri2 conference (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt:120-124). It is the bridge half of a bridge-to-bridge link: it owns the ICE/DTLS/SRTP transport to the peer bridge, the `colibri-relay-ws` control channel, and the fan-out of media between the peer's relayed endpoints and the local conference. Deep facts live in [Relay-notes.md](Relay-notes.md).

@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConfig.kt]]"
 ---
-
 ## Purpose
 
 `BaseBrewery` is the client side of the brewery pattern (R-fc-006). It joins one MUC room per service pool and tracks each service instance through the presence extension that the instance publishes (jicofo:jicofo-common/src/main/java/org/jitsi/jicofo/xmpp/BaseBrewery.java:34-44). It holds the instance list, the join/leave lifecycle, and the reconnect logic. Subclasses add only the status callback and the offline callback.

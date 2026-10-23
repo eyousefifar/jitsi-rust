@@ -51,7 +51,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 The Smack IQ provider that parses incoming `jingle` IQs, plus one constructor that registers every Jingle-related extension provider into Smack's global `ProviderManager`. It is the parse-rule authority for the whole Jingle wire model.

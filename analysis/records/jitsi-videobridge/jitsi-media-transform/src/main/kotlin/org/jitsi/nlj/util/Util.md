@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/NodeStatsBlockExtensions.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Picture.kt]]"
 ---
-
 ## Purpose
 
 A grab bag of small helpers: an Mbps calculator, iteration shortcuts over untyped iterables, floor-mod, list set-and-extend, a stack-trace stringifier, a JSON object merge, and the `PacketPredicate` alias (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Util.kt:24-80). Each helper has its own consumer set; two helpers are unused.

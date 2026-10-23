@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConnectionEnum.kt]]"
 ---
-
 ## Purpose
 
 Configuration for the jigasi (SIP audio bridge) brewery: its MUC JID, which XMPP client connection runs it, and private-address connectivity.

@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 One `<feature var='...'/>` child of the `features` presence extension: a capability string a client claims in a MUC presence (jitsi-xmpp-extensions:.../FeatureExtension.java:20-33; docs/04-protocol-reference.md#5 row `features`/`feature`).

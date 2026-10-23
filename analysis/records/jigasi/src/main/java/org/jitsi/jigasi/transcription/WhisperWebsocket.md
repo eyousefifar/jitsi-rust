@@ -24,7 +24,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionListener.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/metrics/JigasiMetricsContainer.java]]"
 ---
-
 ## Purpose
 
 `WhisperWebsocket` owns the room-wide websocket to the Whisper streaming server: connect with retry and JWT auth, multiplex every participant's audio over one connection, parse results back per participant, and reconnect on drops while the room is live.

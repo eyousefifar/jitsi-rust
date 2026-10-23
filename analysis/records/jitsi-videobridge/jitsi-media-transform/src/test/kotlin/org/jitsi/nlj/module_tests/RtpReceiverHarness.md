@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/AbstractPacketProducer.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"
 ---
-
 ## Purpose
 
 Throughput harness: feeds one PCAP into N receivers sharing an executor and prints total wall time plus each receiver's node stats. Its header says it answers how many threads N receivers need at a given input rate.

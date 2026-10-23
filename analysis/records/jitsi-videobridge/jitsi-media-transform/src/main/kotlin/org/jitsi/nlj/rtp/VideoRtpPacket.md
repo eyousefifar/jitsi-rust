@@ -31,7 +31,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoMuteNode.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookup.kt]]"
 ---
-
 ## Purpose
 
 The type tag for "this RTP packet carries video, but no codec-specific data has been parsed yet". It adds one mutable field, `encodingId`, and the `layerIds` accessor that the bitrate machinery uses to name a packet's layer. Downstream nodes branch on the type to run video-only logic, and the codec parsers upgrade it to a `ParsedVideoPacket` subclass.

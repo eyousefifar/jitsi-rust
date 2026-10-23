@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AbstractPageObject.kt]]"
 ---
-
 ## Purpose
 
 A page object for the jitsi-meet landing page (domain root, not in a call). The class adds nothing: it inherits only `AbstractPageObject.visit` (jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/HomePage.kt:22-26).

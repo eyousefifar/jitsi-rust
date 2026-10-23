@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNode.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/TccSeqNumTagger.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `TccGeneratorNode`: transport-cc feedback timing, report contents under loss and reordering, sequence-number wraparound, and the loss-listener accounting.

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt]]"
 ---
-
 ## Purpose
 
 Tests `VpxRtpLayerDesc` index math and smoothed-bitrate state machine: the encoding/tid/sid to flat index mapping for VP8 (simulcast) and VP9 (SVC), plus enable/disable/inherit semantics of the smoothed bitrate tracker.

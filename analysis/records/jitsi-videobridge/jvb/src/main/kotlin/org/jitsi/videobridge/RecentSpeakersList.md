@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/ConferenceSpeechActivity.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ConferenceSpeechActivityConfig.kt]]"
 ---
-
 ## Purpose
 
 An ordered history of recently active speakers. `promote` moves one speaker to the front. `recentSpeakers` exposes the top `numRecentSpeakers` in promotion order. `removeAllExcept` drops speakers that left the conference.

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_trace.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua]]"
 ---
-
 ## Purpose
 
 Test-only HTTP control plane loaded on the main VirtualHost. It exposes the state `mod_test_observer` records plus live-mutation endpoints (session context injection, room data overrides, lobby toggling, affiliation writes, an access-manager mock, an OTLP trace sink, and ASAP public-key routes) that the `tests/prosody` specs drive over plain HTTP (jitsi-meet:resources/prosody-plugins/mod_test_observer_http.lua:1-12).

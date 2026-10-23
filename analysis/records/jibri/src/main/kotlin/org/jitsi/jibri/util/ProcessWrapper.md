@@ -27,7 +27,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/OutputParser.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/OutputParser.kt]]"
 ---
-
 ## Purpose
 
 Wraps a child process with the behaviors jibri needs: merged output streams, an independent-reader tee over stdout, a last-line tail, and a graceful stop that sends SIGINT. It is the supervision primitive under ffmpeg and the SIP gateway.

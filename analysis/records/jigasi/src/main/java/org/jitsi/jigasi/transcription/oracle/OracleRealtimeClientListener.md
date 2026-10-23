@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClient.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `OracleRealtimeClientListener` is the six-method callback interface for OCI websocket events: `onClose`, `onAckMessage`, `onResult`, `onError`, `onConnect`, `onConnectMessage`.

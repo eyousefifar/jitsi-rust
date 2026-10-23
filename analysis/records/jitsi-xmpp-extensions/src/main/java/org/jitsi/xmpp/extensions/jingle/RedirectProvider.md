@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java]]"
 ---
-
 ## Purpose
 
 Parses `redirect` elements into `RedirectPacketExtension` instances (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RedirectProvider.java:26-33).

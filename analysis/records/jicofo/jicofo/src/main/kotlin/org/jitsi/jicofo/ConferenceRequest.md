@@ -20,8 +20,8 @@ fixtures_needed: ["focus-iq/"]
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.java]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceRequestTest.kt]]"
 ---
-
 ## Purpose
 
 A generic JSON DTO of the `conference` IQ — the request to create or join a conference — used by the REST mirror and convertible in both directions with `ConferenceIq` (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceRequest.kt:30-44).

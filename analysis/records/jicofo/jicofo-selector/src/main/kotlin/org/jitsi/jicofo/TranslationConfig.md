@@ -21,8 +21,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/TranslationConfigTest.kt]]"
 ---
-
 ## Purpose
 
 Configuration for live audio translation: the translator websocket URL template, static HTTP headers (e.g. service-token credentials), placement mode, per-connect language limit, and ping keepalive (jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt:28-99).

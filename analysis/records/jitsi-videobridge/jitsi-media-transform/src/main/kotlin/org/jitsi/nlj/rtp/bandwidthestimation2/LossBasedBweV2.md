@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/NetworkTypes.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BweDefines.kt]]"
 ---
-
 ## Purpose
 
 Loss-based bandwidth estimator of the `GoogleCc2` stack. It is a Kotlin port of libwebrtc `loss_based_bwe_v2` (Chromium 138, tag branch-heads/7204) (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2.kt:46-51). It fits a two-parameter channel model (inherent loss, loss-limited bandwidth) to a sliding window of packet feedback by Newton's method, then emits a bounded estimate plus a state (`kIncreasing`, `kIncreaseUsingPadding`, `kDecreasing`, `kDelayBasedEstimate`) that its owner merges with the delay-based estimate. This is the largest single file of the bwe2 corpus; a detailed walkthrough lives in [LossBasedBweV2-notes.md](LossBasedBweV2-notes.md).

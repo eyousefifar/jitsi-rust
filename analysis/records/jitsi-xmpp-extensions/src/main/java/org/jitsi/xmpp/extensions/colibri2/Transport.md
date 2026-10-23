@@ -28,7 +28,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The `<transport>` element (namespace `jitsi:colibri2`): the ICE/DTLS transport description of one endpoint or relay. Three request attributes — `ice-controlling`, `use-unique-port`, `ice-restart` — plus an ICE-UDP child transport (candidates, DTLS fingerprints, rtcp-mux, and the v1 `web-socket` advertisement) and an optional [[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.java]] child (jitsi-xmpp-extensions:.../Transport.java:30-60, 104-112).

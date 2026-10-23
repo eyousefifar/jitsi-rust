@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/DiscardableDiscarder.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.kt]]"
 ---
-
 ## Purpose
 
 Strips RTP padding from every received RTP packet, in place. A packet whose payload becomes empty after stripping is marked `shouldDiscard` so the discarders downstream can drop it while masking the sequence-number gap.

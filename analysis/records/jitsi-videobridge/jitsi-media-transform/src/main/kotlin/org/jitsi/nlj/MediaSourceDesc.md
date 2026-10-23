@@ -37,7 +37,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SourceGroupPacketExtension.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt]]"
 ---
-
 ## Purpose
 
 Describes one media source (RFC 7656 sense): a set of `RtpEncodingDesc` encodings of the same logical source, ordered by subjective quality from low to high. It maintains lookup tables from received packets to layers and from quality index to layer, and answers "what is this source's current bitrate at or below quality index N". This is the bridge-side data model that bandwidth allocation prices (docs/02-media-plane.md#4.3).

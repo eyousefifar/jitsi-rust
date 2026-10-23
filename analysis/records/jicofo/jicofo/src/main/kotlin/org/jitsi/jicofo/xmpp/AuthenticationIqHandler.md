@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.java]]"
 
 ---
-
 ## Purpose
 
 `AuthenticationIqHandler` serves the `login-url` get IQ and the logout set IQ on the client connection. It validates fields and delegates to the `AuthenticationAuthority` (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt:30-53).

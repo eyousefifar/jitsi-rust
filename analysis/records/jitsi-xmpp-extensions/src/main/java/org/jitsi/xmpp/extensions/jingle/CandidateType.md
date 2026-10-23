@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/CandidatePacketExtension.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt]]"
 ---
-
 ## Purpose
 
 Enum of the allowed `type` attribute values for `candidate` elements (XEP-0176, RFC 5245), including two legacy Google Talk aliases.

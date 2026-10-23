@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheck.kt]]"
 ---
-
 ## Purpose
 
 Drives `IceConnectionStatusCheck` with a `FakeClock` to pin when `IceFailedEvent` fires: only after a non-empty call stays ICE-disconnected beyond the timeout; recovery resets the window.

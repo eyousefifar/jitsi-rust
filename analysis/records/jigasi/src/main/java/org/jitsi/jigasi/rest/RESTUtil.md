@@ -20,8 +20,8 @@ fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJSONHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/HandlerImpl.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/rest/RESTUtilTests.java]]"
 ---
-
 ## Purpose
 
 `RESTUtil` holds the JSON content-type constants and the one regex that decides whether a request body counts as JSON (jigasi:src/main/java/org/jitsi/jigasi/rest/RESTUtil.java:30-59). The matcher is the wire rule behind the 415 response of the MUC configuration endpoints.

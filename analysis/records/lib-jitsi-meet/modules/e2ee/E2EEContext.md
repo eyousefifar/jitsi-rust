@@ -22,7 +22,6 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/Worker.ts]]"
   - "[[lib-jitsi-meet:modules/e2ee/Context.ts]]"
 ---
-
 ## Purpose
 
 `E2EEcontext` is the main-thread proxy of the E2EE worker. It starts the `Worker`, attaches encode and decode transforms to each `RTCRtpSender` and `RTCRtpReceiver`, and forwards control messages: set enabled, set key, cleanup (lib-jitsi-meet:modules/e2ee/E2EEContext.js:23-62).

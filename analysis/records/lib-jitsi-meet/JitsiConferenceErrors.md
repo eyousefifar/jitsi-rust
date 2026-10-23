@@ -23,8 +23,8 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/moderator.js]]"
   - "[[lib-jitsi-meet:modules/xmpp/Lobby.js]]"
+  - "[[lib-jitsi-meet:JitsiConferenceErrors.spec.ts]]"
 ---
-
 ## Purpose
 
 `JitsiConferenceErrors` is the string enum of conference failure reasons. The values are the strings the app UI switches on after `CONFERENCE_FAILED` events. `AUTH_ERROR_TYPES` is the sub-type vocabulary for `NOT_ALLOWED_ERROR` join failures.

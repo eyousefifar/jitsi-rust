@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
 ---
-
 ## Purpose
 
 `StropheLogger` is a connection plugin that hooks Strophe's `rawInput`/`rawOutput` and appends `[timestamp, 'incoming'|'outgoing', stanza]` entries to an in-memory array for later download (lib-jitsi-meet:modules/xmpp/strophe.logger.ts:27-47).

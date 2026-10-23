@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClient.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `OracleServiceDisruptionException` is the checked exception signaling that the OCI speech session is unusable, either at connect or on send.

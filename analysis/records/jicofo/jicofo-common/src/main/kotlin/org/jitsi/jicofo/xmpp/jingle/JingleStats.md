@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 Static per-action Jingle stanza counters. It counts every Jingle IQ received and sent, keyed by `JingleAction`, and exports the counts as JSON for the `/stats` HTTP interface.

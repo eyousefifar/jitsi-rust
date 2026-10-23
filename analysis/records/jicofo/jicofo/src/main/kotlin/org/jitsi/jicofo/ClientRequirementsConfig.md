@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt]]"
 ---
-
 ## Purpose
 
 Configuration for the client capabilities the focus requires participants to advertise: the base requirement list (in code), per-feature overrides (in config), and the enforcement switch (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ClientRequirementsConfig.kt:44-57).

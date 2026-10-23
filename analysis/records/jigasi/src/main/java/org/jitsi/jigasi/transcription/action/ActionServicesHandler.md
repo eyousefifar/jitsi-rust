@@ -26,7 +26,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptEvent.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGateway.java]]"
 ---
-
 ## Purpose
 
 `ActionServicesHandler` is the voice-command webhook. It loads phrase/URL pairs from config at startup, matches final transcription text against the phrases case-insensitively, strips everything through the phrase, and POSTs the remainder as JSON to the action's URL. At conference end it POSTs an END event to every URL the conference touched.

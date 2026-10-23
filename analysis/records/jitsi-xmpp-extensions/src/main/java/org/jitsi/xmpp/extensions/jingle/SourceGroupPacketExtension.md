@@ -30,7 +30,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt]]"
 ---
-
 ## Purpose
 
 The `ssrc-group` element of XEP-0339 (source-specific media): a semantics string plus a list of `source` children, grouping SSRCs as simulcast layers, RTX/FEC companions, and so on (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SourceGroupPacketExtension.java:23-46).

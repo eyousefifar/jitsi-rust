@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamper.kt]]"
 ---
-
 ## Purpose
 
 Codec for the RFC 7941 SDES text item extension, used in Jitsi for MID (and potentially RID) values. Get and set the text value in place inside an extension's data bytes.

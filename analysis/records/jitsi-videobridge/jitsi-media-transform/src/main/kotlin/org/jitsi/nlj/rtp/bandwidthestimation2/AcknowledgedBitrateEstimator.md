@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/NetworkTypes.kt]]"
 ---
-
 ## Purpose
 
 Thin acknowledged-bitrate estimator: it feeds each acknowledged packet (from transport-cc feedback) into a windowed `BitrateEstimator` and forwards the ALR state to it. It adds one behavior of its own: after the ALR ends, it tells the estimator to expect a fast rate change once, for packets sent after the ALR end time. It is a port of WebRTC `acknowledged_bitrate_estimator.{h,cc}` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AcknowledgedBitrateEstimator.kt:22-29).

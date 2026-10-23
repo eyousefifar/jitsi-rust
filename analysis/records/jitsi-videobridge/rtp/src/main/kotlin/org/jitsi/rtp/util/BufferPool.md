@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/BufferPool.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Main.kt]]"
 ---
-
 ## Purpose
 
 The `rtp` library's global indirection for packet buffer acquisition and release. The class comment states the contract: every `ByteArray` the library needs for packets comes from `getArray`, and a finished buffer goes back through `returnArray` (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/BufferPool.kt:19-25). Defaults allocate fresh and free nothing; the host binary installs a real pool at startup.

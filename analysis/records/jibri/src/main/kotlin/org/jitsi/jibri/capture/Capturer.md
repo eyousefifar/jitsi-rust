@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt]]"
 ---
-
 ## Purpose
 
 `Capturer` is the one-method-pair abstraction for "a process which will capture media": `start(sink)` and `stop` (jibri:src/main/kotlin/org/jitsi/jibri/capture/Capturer.kt:25-38). It also defines the two capture errors: `UnsupportedOsException` and `UnsupportedSinkTypeException` (jibri:src/main/kotlin/org/jitsi/jibri/capture/Capturer.kt:22-23).

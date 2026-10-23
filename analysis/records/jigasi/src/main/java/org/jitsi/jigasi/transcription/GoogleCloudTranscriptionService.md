@@ -28,7 +28,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionAlternative.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `GoogleCloudTranscriptionService` streams conference audio to the Google Cloud Speech-to-Text API and converts the responses into `TranscriptionResult` events, including interims. It emulates an indefinite streaming session over Google's 60-second stream limit by chaining bidi gRPC streams, and it owns the cost accounting that the `total_transcriber_*` stats report. Deep walkthrough: [GoogleCloudTranscriptionService-notes.md](GoogleCloudTranscriptionService-notes.md).

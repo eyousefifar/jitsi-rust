@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 The colibri2 `<initial-last-n>` element: one integer attribute that tells the bridge the initial Last-N value for an endpoint at create or update time. It is a child of `<endpoint>` (docs/04-protocol-reference.md#4, docs/04-protocol-reference.md:69).

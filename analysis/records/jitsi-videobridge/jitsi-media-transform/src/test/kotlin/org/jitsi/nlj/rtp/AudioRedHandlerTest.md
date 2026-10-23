@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/RedAudioRtpPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/Utils.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `AudioRedHandler`. Drives a seven-packet Opus stream (sequence 4 lost) and a matching RED stream through the handler under both RED policies, and checks the exact output stream.

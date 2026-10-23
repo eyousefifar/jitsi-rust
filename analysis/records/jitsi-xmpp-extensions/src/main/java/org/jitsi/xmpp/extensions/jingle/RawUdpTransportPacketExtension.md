@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/UdpCandidatePacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The XEP-0177 raw-UDP `transport` element. It is `IceUdpTransportPacketExtension` with only the namespace changed; it inherits everything, including candidate handling that actually expects ICE candidates.

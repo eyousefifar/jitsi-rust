@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBwe.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBweUnittestHelper.kt]]"
 ---
-
 ## Purpose
 
 Unit tests of `DelayBasedBwe`. Port of WebRTC `delay_based_bwe_unittest.cc` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBweTest.kt:31-36). It pins probe-cluster detection, capacity-drop reaction, and initial overuse through the `OneDelayBasedBweTest` harness.

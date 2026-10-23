@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.kt]]"
 ---
-
 ## Purpose
 
 The colibri2 `<connect>` element: the wire description of one JSON-speaking WebSocket connection the bridge must open out of the conference (recorder, transcriber, translator, voice agent). It lives inside the `<connects>` child of `conference-modify` (docs/04-protocol-reference.md#4, row `<connect>`/`<connects>` at docs/04-protocol-reference.md:70). One Kotlin file defines the element, its five nested child elements, and the Smack provider.

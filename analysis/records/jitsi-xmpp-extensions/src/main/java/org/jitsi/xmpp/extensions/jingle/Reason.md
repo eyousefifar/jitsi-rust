@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
 ---
-
 ## Purpose
 
 The enum of machine-readable `reason` values (XEP-0166) carried inside a `jingle` element by `ReasonPacketExtension`. It is how the focus tells a client why a session terminated.

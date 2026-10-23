@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.kt]]"
 ---
-
 ## Purpose
 
 A delay histogram: buckets of millisecond delays with default edges 0, 5, 50, 500, and infinity. `PacketDelayStats` extends it with a counter for samples that had no timestamp (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/DelayStats.kt:23-41).

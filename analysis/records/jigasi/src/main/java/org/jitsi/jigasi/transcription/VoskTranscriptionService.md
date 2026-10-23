@@ -24,7 +24,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionListener.java]]"
 ---
-
 ## Purpose
 
 `VoskTranscriptionService` sends participant audio to a local Vosk speech server (one websocket per participant session) and converts Vosk's `partial`/`text` JSON replies into `TranscriptionResult`s. It supports both a streaming path (used by `Transcriber`) and a blocking single-shot path (unused by `Transcriber`, which refuses non-streaming services).

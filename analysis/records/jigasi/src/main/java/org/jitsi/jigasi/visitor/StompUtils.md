@@ -20,7 +20,6 @@ fixtures_needed: ["visitors/"]
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/visitor/WebsocketClient.java]]"
 ---
-
 ## Purpose
 
 `StompUtils` builds the two STOMP frames jigasi sends to the visitors-queue service: CONNECT (with a bearer JWT and heart-beat negotiation) and SUBSCRIBE to the conference topic (StompUtils.java:22-30).

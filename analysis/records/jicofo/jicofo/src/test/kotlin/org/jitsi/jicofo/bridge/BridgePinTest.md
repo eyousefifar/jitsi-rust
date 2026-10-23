@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt]]"
 ---
-
 ## Purpose
 
 Tests conference bridge-version pinning: `pinConference`, `unpinConference`, `getPinnedConferences`, `getBridgeVersionForConference`, driven by a `FakeClock`. Note: despite the `bridge` package, the pinned state lives in `FocusManager` (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt:73,328-375), not `BridgeConfig`.

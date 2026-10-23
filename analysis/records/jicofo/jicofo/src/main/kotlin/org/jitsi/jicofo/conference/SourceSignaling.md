@@ -23,8 +23,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourcesToAddOrRemove.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceConfig.kt]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceSignalingTest.kt]]"
 ---
-
 ## Purpose
 
 Per-endpoint bookkeeping of which sources have been signaled to a client. It keeps a pre-filtered "signaled" set and a pre-filtered "updated" set, filters both by the endpoint's media support (and optionally strips simulcast), and computes the minimal `source-add`/`source-remove` delta to send.

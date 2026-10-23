@@ -22,7 +22,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/MockClasses.ts]]"
 ---
-
 ## Purpose
 
 Test doubles for the XMPP layer: `MockChatRoom` (a `Listenable` no-op) and `MockStropheConnection` (a scriptable stand-in for `Strophe.Connection`) (lib-jitsi-meet:modules/xmpp/MockClasses.ts:10-95).

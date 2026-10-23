@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/DelayStats.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `DelayStats`, the delay histogram. It pins bucket assignment, the JSON bucket export, p99/p999 bounds, and constructor validation.

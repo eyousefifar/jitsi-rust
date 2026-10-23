@@ -26,7 +26,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StatefulJibriService.kt]]"
 ---
-
 ## Purpose
 
 Base class that gives a state machine a listener list for state transitions. Subclasses call `notify(from, to)` after a transition; interested parties register with `onStateTransition`.

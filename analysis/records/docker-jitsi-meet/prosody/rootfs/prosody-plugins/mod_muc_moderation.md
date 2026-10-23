@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_message_moderation.lua]]"
   - "[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]"
 ---
-
 ## Purpose
 
 XEP-0425 Message Moderation for MUC: a moderator retracts a previously sent message by stanza id. The module validates the actor's role, fetches the original from the MUC log archive, broadcasts a moderation announcement to all occupants, and optionally writes a tombstone back into the archive (docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_muc_moderation.lua:1-242).

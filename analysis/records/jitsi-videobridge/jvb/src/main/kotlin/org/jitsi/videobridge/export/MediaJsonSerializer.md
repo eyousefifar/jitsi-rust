@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/IndexTracker.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterEventHandler.kt]]"
 ---
-
 ## Purpose
 
 Encodes outbound conference audio into the `mediajson` wire format for an exporter peer. It maintains one state per SSRC so every stream gets a common, monotonic timestamp and sequence space, and announces each stream with a `start` event before its `media` events.

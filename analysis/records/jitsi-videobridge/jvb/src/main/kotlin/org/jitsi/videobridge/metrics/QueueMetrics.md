@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.kt]]"
 ---
-
 ## Purpose
 
 Registers the queue-drop and queue-exception counters and wires them into the RTP receiver and sender queue error handlers, so queue overflow on the packet path is observable.

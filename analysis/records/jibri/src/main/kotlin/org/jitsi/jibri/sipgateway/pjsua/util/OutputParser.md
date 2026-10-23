@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt]]"
 ---
-
 ## Purpose
 
 A two-value `PjsuaStatus` enum (`HEALTHY`, `EXITED`) and one extension function `ProcessWrapper.getPjsuaStatus()` that pairs the alive state with the process' most recent output line (jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/OutputParser.kt:21-30).

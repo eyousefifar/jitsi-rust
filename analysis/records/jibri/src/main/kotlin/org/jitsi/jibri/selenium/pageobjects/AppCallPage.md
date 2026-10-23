@@ -26,7 +26,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 The `CallPage` implementation that drives the deployed jitsi-meet web client from inside the page: every method is one JavaScript snippet executed against `APP.conference` and `APP.store` (Redux). It defines what jibri waits for before the session counts as joined, and supplies every fact the recurring health checks read.

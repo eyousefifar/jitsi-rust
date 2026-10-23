@@ -26,7 +26,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.java]]"
 ---
-
 ## Purpose
 
 Abstract base class for one Jingle session (XEP-0166). It holds the identity and connection fields every implementation shares (`sid`, `localJid`, `remoteJid`, `isInitiator`, `state`), enforces the one-time `initialize` lifecycle, and declares the empty method contract that `JingleSessionPC` implements: `acceptOffer`, `addIceCandidates`, `addSources`, `removeSources`, `terminate` (modules/xmpp/JingleSession.ts:21-291). Behavior reference for the Jingle wire records in `crates/protocol` and the focus's session handling.

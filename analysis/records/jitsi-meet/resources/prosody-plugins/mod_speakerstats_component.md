@@ -25,7 +25,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_features_identity.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Tracks dominant-speaker time and face-landmark history per occupant and serves the totals to clients. Clients push `<speakerstats>` (dominant speaker changes) and `<faceLandmarks>` messages; the component accumulates time per room and, on request or on join, answers with a `json-message` of type `speakerstats` (jitsi-meet:resources/prosody-plugins/mod_speakerstats_component.lua:1-7).

@@ -39,7 +39,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
 ---
-
 ## Purpose
 
 The Jingle ICE-UDP `transport` element (XEP-0176). It carries the ICE credentials (`ufrag`, `pwd`), the optional `ice-generation` restart tag, the candidate list, one `remote-candidate`, the `rtcp-mux` flag, DTLS fingerprints, and the colibri `web-socket` advertisement. It is the transport object both the bridge and the focus copy between Jingle and Colibri2 signaling.

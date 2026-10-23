@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/BandwidthAllocator.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocation.kt]]"
 ---
-
 ## Purpose
 
 The definitive bandwidth-allocation conformance suite: stage/tile view behavior under LastN, selection, prioritization, expiry, and bandwidth fit, with golden per-endpoint layer expectations.

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TreeCache.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `TreeCache` (cache window 16): ordered keyed store whose `getEntryBefore(n)` lookup lazily expires entries far outside the window.

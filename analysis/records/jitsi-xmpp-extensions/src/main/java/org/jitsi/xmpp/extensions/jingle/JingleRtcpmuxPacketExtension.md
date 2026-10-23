@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `rtcp-mux` flag inside an RTP `description` (XEP-0167 + RFC 5761), as opposed to the same-named element inside the ICE-UDP `transport`. Same name and shape, different namespace; both must be modeled.

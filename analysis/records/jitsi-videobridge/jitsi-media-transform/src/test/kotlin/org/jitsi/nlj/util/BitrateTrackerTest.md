@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/BitrateTracker.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `BitrateTracker` (5 s window, 100 ms bucket, FakeClock): the difference between rate-since-start and rate-over-full-window during window fill and age-out.

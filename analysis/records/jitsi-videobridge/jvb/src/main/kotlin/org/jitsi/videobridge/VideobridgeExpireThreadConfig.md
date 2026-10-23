@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/VideobridgeExpireThreadConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 Holds the entity-expiration timing: `videobridge.entity-expiration.timeout` (how long an idle entity lives) and `check-interval` (how often the expire thread runs). The interval keeps a legacy ice4j-property fallback.

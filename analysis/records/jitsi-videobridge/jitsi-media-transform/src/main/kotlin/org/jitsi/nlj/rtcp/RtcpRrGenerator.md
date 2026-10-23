@@ -30,7 +30,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpRrPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpReportBlock.kt]]"
 ---
-
 ## Purpose
 
 Generates the receiver reports this endpoint sends upstream. Every 500 ms it snapshots per-SSRC receive statistics, builds RTCP RR report blocks (fraction lost, cumulative loss, extended highest seq, jitter, LSR, delay since last SR), and sends them together with any additional packets such as REMB (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.kt:57-70).

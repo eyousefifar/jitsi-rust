@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/conditions.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/actions.lib.lua]]"
 ---
-
 ## Purpose
 
 Definition handler table for the firewall DSL. `%TYPE name: value` lines create the named objects that conditions and actions reference: host ZONEs, RATE throttles, LIST containers with four backends, PATTERN regexes, and SEARCH stanza paths (jitsi-meet:resources/prosody-plugins/mod_firewall/definitions.lib.lua:1-335).

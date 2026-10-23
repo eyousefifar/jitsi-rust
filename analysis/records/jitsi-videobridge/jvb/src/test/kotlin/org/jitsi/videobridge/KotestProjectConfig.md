@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/ConfigTest.kt]]"
 ---
-
 ## Purpose
 
 Kotest project-wide test setup: disables metaconfig caching and metric name-conflict checking so test classes can be re-instantiated freely.

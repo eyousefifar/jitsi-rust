@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java]]"
 ---
-
 ## Purpose
 
 The per-conference SIP-gateway front end (docs/03-control-plane.md#2.1 row "Jibri", R-fc-009). Unlike the recorder it manages multiple simultaneous [jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java]s, keyed by SIP address, and publishes each session's state as `SipCallState` presence.

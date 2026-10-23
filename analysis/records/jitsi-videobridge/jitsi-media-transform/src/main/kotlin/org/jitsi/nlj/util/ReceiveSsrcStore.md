@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/SsrcAssociationStore.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/SsrcAssociation.kt]]"
 ---
-
 ## Purpose
 
 Tracks every SSRC signaled as received by one endpoint, split into four views: all receive SSRCs, SSRCs per media type, primary media SSRCs, and primary video SSRCs. It keeps SSRCs that are secondary in an association (for example RTX) out of the primary views (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ReceiveSsrcStore.kt:35-54).

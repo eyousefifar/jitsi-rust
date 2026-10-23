@@ -26,7 +26,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_features_identity.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Server component for AV moderation. It accepts moderator commands as plain messages, keeps one enable flag and one whitelist per media type on the room, broadcasts state as `json-message` payloads, and writes the `startMuted` room metadata that jicofo enforces for late joiners (jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua:1-437).

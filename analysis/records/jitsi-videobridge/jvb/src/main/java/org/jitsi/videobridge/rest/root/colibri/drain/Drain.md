@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/Application.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Videobridge.java]]"
 ---
-
 ## Purpose
 
 REST control of bridge drain mode: `POST /colibri/drain/enable`, `POST /colibri/drain/disable`, and `GET /colibri/drain` returning `{"drain": bool}` (Drain.java:30-74).

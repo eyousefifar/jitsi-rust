@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/health/JvbHealthChecker.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Videobridge.java]]"
 ---
-
 ## Purpose
 
 The bridge's liveness probe. It runs the generic periodic `HealthChecker` (jicoco) with a bridge-specific check: valid harvest addresses, optional STUN discovery, and a bound single port (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/health/JvbHealthChecker.kt:44-58). The result backs the XMPP `health-check` IQ, the REST `/about/health` endpoint, and the `healthy` Prometheus boolean (lines 73-82).

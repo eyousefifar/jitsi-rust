@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/TileSizeStatusCheck.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Resolution.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec for `TileSizeStatusCheck`. It pins when a tile-size mismatch is reported (a metrics counter callback), and that the check never ends a session.

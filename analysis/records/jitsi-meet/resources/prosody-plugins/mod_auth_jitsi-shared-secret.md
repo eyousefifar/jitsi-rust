@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_jitsi_session.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_token.lua]]"
 ---
-
 ## Purpose
 
 Password authentication where every user shares one configured secret and the username is ignored. It backs the SASL `PLAIN` flow for internal service accounts such as the focus (jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-shared-secret.lua:1-2).

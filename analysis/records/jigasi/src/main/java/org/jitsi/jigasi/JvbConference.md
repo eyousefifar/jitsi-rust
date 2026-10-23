@@ -46,8 +46,9 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_jigasi_invite.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/CallsHandlingTest.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/MockJvbConferenceFocus.java]]"
 ---
-
 ## Purpose
 
 `JvbConference` is the MUC conference side of every jigasi session. It creates a throwaway XMPP account per call, joins the conference MUC, invites the focus with a `conference` IQ, answers the focus's Jingle invite as the JVB leg, and drives lobby, visitors, room-config, and media-activity handling. Deep walkthrough: [JvbConference-notes.md](JvbConference-notes.md).

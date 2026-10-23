@@ -15,7 +15,7 @@ requirements: [R-pr-001, R-pr-002, R-pr-003]
 touchpoints: ["endpoint@jitsi:colibri2", "conference-modify@jitsi:colibri2", "conference-modified@jitsi:colibri2", "force-mute@jitsi:colibri2", "initial-last-n@jitsi:colibri2"]
 rust_crates: [quick-xml, serde]
 perf_items: 1
-tests_to_port: []
+tests_to_port: ["src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2EndpointTest.java"]
 fixtures_needed: ["colibri2/"]
 links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.java]]"
@@ -30,7 +30,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 The `<endpoint>` element of Colibri2 (docs/04-protocol-reference.md#4). It is the per-participant payload of both `conference-modify` and `conference-modified`: endpoint-specific attributes (`stats-id`, `muc-role`, `diarize`) on top of the shared entity attributes and children.

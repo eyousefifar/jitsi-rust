@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.java]]"
 ---
-
 ## Purpose
 
 Static test helpers: exception-free sleep, poll-until-equals (`waitForEquals`), and timeout handling for tests that wait on background threads.

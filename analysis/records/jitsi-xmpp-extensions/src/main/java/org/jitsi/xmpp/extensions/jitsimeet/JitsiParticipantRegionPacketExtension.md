@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
 ---
-
 ## Purpose
 
 The `jitsi_participant_region` presence element. It holds one participant's datacenter region as element text (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.java:50-61). Namespace `jabber:client` (:37). docs/04-protocol-reference.md#5 lists it under the short name `region`.

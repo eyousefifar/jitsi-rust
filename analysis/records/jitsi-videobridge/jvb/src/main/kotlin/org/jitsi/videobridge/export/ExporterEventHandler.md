@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
 ---
-
 ## Purpose
 
 The interface between the exporter subsystem and the conference. It declares three event sinks for what an exporter peer sends back (transcription results, translated-audio media events, and talk start/stop brackets) and two SSRC lookups the exporter needs to filter and annotate outbound audio.

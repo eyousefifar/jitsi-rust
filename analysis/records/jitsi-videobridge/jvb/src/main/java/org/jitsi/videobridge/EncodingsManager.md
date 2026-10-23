@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EncodingsManager.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
 ---
-
 ## Purpose
 
 A per-conference pub-sub hub for signaled encoding information: SSRC associations (Rtx, grouped, mid) keyed by endpoint id. It exists so a newly joined endpoint can learn the associations of every existing endpoint without each old endpoint needing its own "new peer" trigger (EncodingsManager.java:24-37).

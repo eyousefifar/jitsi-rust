@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_reservations.lua]]"
 ---
-
 ## Purpose
 
 Lets a lobby room outlive an empty main room. Without it, Prosody deletes the empty main room after its grace period, which also deletes the lobby while people still wait in it (jitsi-meet:resources/prosody-plugins/mod_persistent_lobby.lua:1-5). It loads on the main VirtualHost and requires the `main_muc` and `lobby_muc` component options (5-6, 16-28).

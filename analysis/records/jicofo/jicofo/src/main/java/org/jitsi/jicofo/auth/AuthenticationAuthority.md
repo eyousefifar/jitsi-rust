@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 The authentication-strategy interface of the focus (R-fc-003): create a login URL, authenticate `conference` IQs, process `logout` IQs, expose session lookups by JID, and report whether the method is external (jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.java:30-118).

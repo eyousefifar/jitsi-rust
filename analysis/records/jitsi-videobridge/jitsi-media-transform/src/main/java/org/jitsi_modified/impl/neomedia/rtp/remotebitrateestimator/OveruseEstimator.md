@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OverUseDetectorOptions.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/BandwidthUsage.java]]"
 ---
-
 ## Purpose
 
 Kalman filter over the inter-arrival deltas. It estimates the slope (bytes to delay) and offset (queued delay, ms) of the one-way-delay gradient, plus the noise variance. The offset feeds the over-use detector. Lineage: `webrtc/modules/remote_bitrate_estimator/overuse_estimator.cc` (jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/OveruseEstimator.java:25-31).

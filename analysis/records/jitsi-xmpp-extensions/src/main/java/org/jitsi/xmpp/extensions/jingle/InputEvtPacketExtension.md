@@ -20,7 +20,6 @@ fixtures_needed: ["jingle/"]
 links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The empty `inputevt` marker element, namespace `http://jitsi.org/protocol/inputevt` (docs/04-protocol-reference.md section 3, "Remote control"). It rides inside a Jingle `content` to mark remote-control capability. Presence on the wire is the only information.

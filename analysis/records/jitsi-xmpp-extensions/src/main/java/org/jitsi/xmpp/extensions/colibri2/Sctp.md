@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtension.java]]"
 ---
-
 ## Purpose
 
 The `<sctp>` element (namespace `jitsi:colibri2`): signals one SCTP data-channel connection for an endpoint or relay, with a `role` attribute (`client`/`server`) and an optional `port` (jitsi-xmpp-extensions:.../Sctp.java:33-53).

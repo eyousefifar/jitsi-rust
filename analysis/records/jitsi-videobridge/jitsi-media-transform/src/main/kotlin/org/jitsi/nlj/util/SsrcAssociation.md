@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
 ---
-
 ## Purpose
 
 A value object linking two SSRCs of one media source: a primary SSRC, a secondary SSRC, and the association type. Two subclasses mark ownership: `LocalSsrcAssociation` belongs to the endpoint itself, `RemoteSsrcAssociation` belongs to another endpoint (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/SsrcAssociation.kt:21-49).

@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResult.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java]]"
 ---
-
 ## Purpose
 
 `TranslationResultListener` is the one-method callback interface for translated results: `notify(TranslationResult)`.

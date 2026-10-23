@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_visitors.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 MUC message filter for restricted chat. The room metadata carries two flags, `permissions.groupChatRestricted` and `permissions.privateChatRestricted`. When a flag is on, the sender needs the matching JWT feature (`send-groupchat` or `send-private-message`) to send a message with a body. Blocked messages get `cancel/not-allowed` (jitsi-meet:resources/prosody-plugins/mod_filter_messages.lua:1-25, 47-51).

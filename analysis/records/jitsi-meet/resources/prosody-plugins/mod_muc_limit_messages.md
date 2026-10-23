@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_rate_limit.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 Caps the total number of messages a room accepts with `muc_limit_messages_count`. The first message above the cap is rejected and a one-time announcement is broadcast; all later messages fail with `cancel/not-allowed` (jitsi-meet:resources/prosody-plugins/mod_muc_limit_messages.lua:1-8, 82-98).

@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt]]"
 ---
-
 ## Purpose
 
 The XEP-0338 group element: groups Jingle contents by semantics, in practice always `BUNDLE`. On the Jitsi wire it lists the bundled contents by name only.

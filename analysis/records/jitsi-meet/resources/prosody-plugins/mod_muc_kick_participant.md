@@ -23,7 +23,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/token/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 An internal HTTP `PUT /kick-participant` endpoint that removes one participant from a room. It matches the target by occupant nick resource (`participantId`) or by SIP Jigasi display-name prefix (`number`) (jitsi-meet:resources/prosody-plugins/mod_muc_kick_participant.lua:16-38).

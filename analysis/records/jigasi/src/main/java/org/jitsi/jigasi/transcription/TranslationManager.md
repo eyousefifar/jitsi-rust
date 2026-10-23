@@ -30,7 +30,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResult.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResultListener.java]]"
 ---
-
 ## Purpose
 
 `TranslationManager` subscribes to transcription results and translates each final result into every requested target language. It owns the reference-counted target-language set and the translation listener fan-out.

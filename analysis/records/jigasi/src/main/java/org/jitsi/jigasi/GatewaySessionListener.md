@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/AbstractGatewaySession.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGateway.java]]"
 ---
-
 ## Purpose
 
 `GatewaySessionListener<T>` is the observer interface for session lifecycle: the MUC room was joined, the conference went live, and the session is waiting in the lobby. `AbstractGateway` implements it to register sessions; concrete gateways implement it for their leg logic.

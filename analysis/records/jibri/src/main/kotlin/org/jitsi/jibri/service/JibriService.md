@@ -27,7 +27,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StatefulJibriService.kt]]"
 
 ---
-
 ## Purpose
 
 Base types of the service layer: the `AppData` JSON payload parsed from the jibri IQ, `ServiceParams`, the `JibriServiceStatusHandler` type, and the abstract `JibriService` which every feature service extends (jibri:.../service/JibriService.kt:30-70).

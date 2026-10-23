@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/AudioLevelReader.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/DiscardableDiscarder.kt]]"
 ---
-
 ## Purpose
 
 Marks every incoming video packet for discard when the endpoint is force-muted. It is a pure observer: it sets `shouldDiscard` on the `PacketInfo` and counts. Downstream nodes do the actual dropping.

@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt]]"
 ---
-
 ## Purpose
 
 The event interface of the focus-side MUC room (R-fc-002). All methods have default bodies, so subscribers implement only what they need (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomListener.kt:21-47). `DefaultChatRoomListener` exists only to avoid `@JvmDefault` (ChatRoomListener.kt:49-50).

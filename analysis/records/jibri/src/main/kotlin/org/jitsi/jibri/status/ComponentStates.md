@@ -27,7 +27,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegStatusStateMachine.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt]]"
 ---
-
 ## Purpose
 
 The per-component lifecycle state, `ComponentState` (StartingUp, Running, Error, Finished), plus `ErrorScope` (SESSION, SYSTEM), the severity split of `JibriError` (jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt:21-47). This is the currency every jibri component publishes.

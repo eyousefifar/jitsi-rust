@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp8/DePacketizer.java]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/Byte.kt]]"
 ---
-
 ## Purpose
 
 Static bit-level parser for the VP9 RTP payload descriptor (draft-ietf-payload-vp9-10). It reads and writes picture ID, layer indices (SID/TID), TL0PICIDX, frame boundary bits, and flexible-mode flags, and it computes the descriptor size including the scalability structure. This is the parse-only codec knowledge behind VP9 SVC routing, layer filtering, and rewriting (R-mx-002, R-mx-007; docs/02-media-plane.md#3.5, docs/02-media-plane.md#4.4).

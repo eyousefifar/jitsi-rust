@@ -26,7 +26,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
 ---
-
 ## Purpose
 
 Base class that attaches a `JibriServiceStateMachine` to a service and funnels every subcomponent's `ComponentState` into it (jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StatefulJibriService.kt:26-28, 43-48). All three real services extend it.

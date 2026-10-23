@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/BitrateCalculator.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/PacketTransitStats.kt]]"
 ---
-
 ## Purpose
 
 RFC 3550 interarrival jitter: `J(i) = J(i-1) + (|D| - J(i-1))/16` over consecutive packets in arrival order. `BridgeJitterStats` reuses the same filter to measure jitter added inside the bridge (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/JitterStats.kt:25-97).

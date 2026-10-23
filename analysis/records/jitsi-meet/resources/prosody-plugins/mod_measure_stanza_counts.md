@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_domain_mapper.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Counts every top-level message, presence, and IQ stanza in and out of Prosody, per session type and stanza kind. It exposes two labeled counter families `received` and `sent` (jitsi-meet:resources/prosody-plugins/mod_measure_stanza_counts.lua:1-14).

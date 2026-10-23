@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/load_management/PacketRateMeasurement.kt]]"
 ---
-
 ## Purpose
 
 Division operator semantics for `PacketRateMeasurement` (used for rate ratios in load math).

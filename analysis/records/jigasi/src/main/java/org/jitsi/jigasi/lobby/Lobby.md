@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.kt]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua]]"
 ---
-
 ## Purpose
 
 `Lobby` parks a SIP caller in the conference's lobby room when the main room requires lobby approval. It joins the lobby under the call's resource, plays waiting sounds, and reacts to MUC invitation, kick, leave-with-alternate, and room-destroyed events to either grant access into the main room or reject the caller (Lobby.java:35-45, 128-135, 198-231).

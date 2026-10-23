@@ -30,7 +30,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/KeyframeCostTracker.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/GenericAdaptiveSourceProjectionContext.java]]"
 ---
-
 ## Purpose
 
 The abstract contract for a video RTP packet that has been codec-parsed: it exposes frame-boundary facts (`isKeyframe`, `isStartOfFrame`, `isEndOfFrame`) and a routing preference (`meetsRoutingNeeds`). It carries no state itself; each codec subclass computes the properties from its parsed descriptor.

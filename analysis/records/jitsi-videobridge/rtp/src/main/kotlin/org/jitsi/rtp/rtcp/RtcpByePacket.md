@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
 ---
-
 ## Purpose
 
 Parses the RTCP BYE packet (PT 203, RFC 3550 section 6.6): a list of SSRC/CSRC values leaving the session plus an optional reason string. Parse-only; there is no builder. Fields are lazily parsed once and cached because the packet is treated as immutable (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpByePacket.kt:22-26, 47-67).

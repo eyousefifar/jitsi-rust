@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java]]"
 ---
-
 ## Purpose
 
 `SoundRateLimiter` is a one-shot cooldown timer for sound notifications. It answers one question: is this sound still within its silence window since the last allowed play?

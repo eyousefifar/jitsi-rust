@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 The `ice-state` extension inside a Jingle `session-info` IQ: the client's ICE connection state for its bridge session (jitsi-xmpp-extensions:.../IceStatePacketExtension.java:21-37). Element `ice-state`, namespace `http://jitsi.org/protocol/focus`, state string in the element text.

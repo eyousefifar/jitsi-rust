@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua]]"
 ---
-
 ## Purpose
 
 Test-only instrumentation loaded on the conference MUC component. It records MUC lifecycle events, Jibri IQs, and Rayo dial IQs into a shared table that `mod_test_observer_http` serves over HTTP for test assertions. Never load in production (jitsi-meet:resources/prosody-plugins/mod_test_observer.lua:1-13).

@@ -26,7 +26,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
 ---
-
 ## Purpose
 
 Computes a service's overall `ComponentState` as a function of its subcomponents' states (jibri:.../service/JibriServiceStateMachine.kt:39-44). Subcomponents are `JibriSelenium` and the capturer (or the SIP client). Their status updates drive this machine; the machine publishes the service state.

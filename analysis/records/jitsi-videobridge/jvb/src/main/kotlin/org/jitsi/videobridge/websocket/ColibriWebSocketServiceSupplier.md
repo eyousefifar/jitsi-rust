@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketServiceSupplier.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.kt]]"
 ---
-
 ## Purpose
 
 A set-once global holder for the (optional) `ColibriWebSocketService`. It decouples transport-description code from server startup order: the service may not exist when websockets are disabled or before the public HTTP server starts (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketServiceSupplier.kt:22-29).

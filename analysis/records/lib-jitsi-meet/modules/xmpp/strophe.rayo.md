@@ -24,7 +24,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua]]"
 ---
-
 ## Purpose
 
 Rayo client plugin for SIP dial-out. It sends `<dial>` IQ sets with `JvbRoomName` (and optional `JvbRoomPassword`) headers to the focus MUC JID, remembers the returned call resource, and hangs up with `<hangup>` addressed to that resource (lib-jitsi-meet:modules/xmpp/strophe.rayo.ts:54-155).

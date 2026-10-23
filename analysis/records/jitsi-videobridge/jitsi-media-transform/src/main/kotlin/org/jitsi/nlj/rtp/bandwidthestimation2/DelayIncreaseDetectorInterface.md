@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBwe.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BweDefines.kt]]"
 ---
-
 ## Purpose
 
 Contract for the one-bit-per-packet delay trend detector: `update` receives one inter-arrival sample (arrival-time delta, send-time delta, timestamps, packet size, and whether the deltas were computable), and `state` returns the current `BandwidthUsage` verdict. Port of WebRTC `delay_increase_detector_interface.h` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayIncreaseDetectorInterface.kt:19-24).

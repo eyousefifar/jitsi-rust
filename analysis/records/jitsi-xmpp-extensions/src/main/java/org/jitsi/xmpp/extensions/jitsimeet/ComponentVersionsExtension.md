@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
 ---
-
 ## Purpose
 
 The `versions` presence extension broadcast by the focus: a wrapper of `<component name='...'>version</component>` children, one per system component (focus, xmpp, videobridge) (jitsi-xmpp-extensions:.../ComponentVersionsExtension.java:22-54; docs/04-protocol-reference.md#5 row `componentversions`).

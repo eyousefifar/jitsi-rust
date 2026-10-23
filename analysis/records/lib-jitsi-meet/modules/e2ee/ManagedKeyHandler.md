@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
   - "[[lib-jitsi-meet:modules/e2ee/crypto-utils.ts]]"
 ---
-
 ## Purpose
 
 `ManagedKeyHandler` is the self-managed key mode. It owns the local 256-bit media key, runs the Olm key exchange through `OlmAdapter`, and applies ratchet on join and rotation on leave with a 5 second debounce (lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js:14, 19-65).

@@ -22,7 +22,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Per-account lift of connection limits. JIDs listed in `unlimited_jids` get an unlimited byte rate on their connection and a raised stanza size limit (default 10 MB) after successful authentication (jitsi-meet:resources/prosody-plugins/mod_limits_exception.lua:1-15).

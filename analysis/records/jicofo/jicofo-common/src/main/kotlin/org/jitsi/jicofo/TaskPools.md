@@ -22,8 +22,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/Main.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/InPlaceExecutors.kt]]"
 ---
-
 ## Purpose
 
 The focus's two shared executor services: an unbounded cached thread pool for IO tasks and a 3-thread daemon scheduled pool for timers (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/TaskPools.kt:29-45). Nearly every async handoff in jicofo goes through them.

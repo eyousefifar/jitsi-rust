@@ -24,7 +24,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/IqProviderUtils.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
 ---
-
 ## Purpose
 
 The colibri2 `<connects>` container: a bare child of `conference-modify` that holds zero or more `<connect>` elements ([[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.kt]]). It exists so Smack's extension model can attach the connect list to the IQ (docs/04-protocol-reference.md#4, docs/04-protocol-reference.md:70).

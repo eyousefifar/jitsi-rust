@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/AudioRedHandler.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/RtpParser.kt]]"
 ---
-
 ## Purpose
 
 Parses and builds RED (RFC 2198) audio redundancy packets. `RedPacketParser.decapsulate` destructively strips the RED encapsulation from an `RtpPacket`: it optionally materializes each redundant block as a standalone reconstructed packet, then leaves the packet holding only the primary block payload. `RedPacketBuilder.build` does the reverse and produces a RED packet from a primary plus redundancy packets. Block header codec classes are in the same file.

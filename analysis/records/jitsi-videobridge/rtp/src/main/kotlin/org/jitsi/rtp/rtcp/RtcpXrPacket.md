@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpHeader.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
 ---
-
 ## Purpose
 
 Stub for the RTCP extended report (PT 207, RFC 3611 section 2). It only binds the packet type and length to a buffer window so the compound parser can skip XR sub-packets instead of failing. No fields are parsed and no builder exists; upstream labels it explicitly a stub to parse and ignore (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpXrPacket.kt:19-21).

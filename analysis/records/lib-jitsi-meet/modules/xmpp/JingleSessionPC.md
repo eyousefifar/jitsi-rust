@@ -40,8 +40,15 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt]]"
+  - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.spec.ts]]"
+  - "[[lib-jitsi-meet:modules/connectivity/ConnectionQuality.ts]]"
+  - "[[lib-jitsi-meet:modules/connectivity/IceFailedHandling.ts]]"
+  - "[[lib-jitsi-meet:modules/qualitycontrol/CodecSelection.ts]]"
+  - "[[lib-jitsi-meet:modules/qualitycontrol/QualityController.ts]]"
+  - "[[lib-jitsi-meet:modules/qualitycontrol/ReceiveVideoController.ts]]"
+  - "[[lib-jitsi-meet:modules/qualitycontrol/SendVideoController.ts]]"
+  - "[[lib-jitsi-meet:modules/util/OTel.ts]]"
 ---
-
 ## Purpose
 
 `JingleSessionPC` is one WebRTC Jingle media session: the JVB session with jicofo or one P2P session with a peer. It translates Jingle IQs to SDP, runs offer/answer cycles, manages ICE state and in-place ICE restarts, generates `source-add`/`source-remove` from SDP diffs, and applies remote receiver constraints (`content-modify`). Deep material lives in [JingleSessionPC-notes.md](JingleSessionPC-notes.md).

@@ -25,7 +25,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_fmuc.lua]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 Server-authoritative feature permissions. On a moderator's self-presence it injects a `permissions` element into the outgoing presence so the client learns which features the server allows; it also copies the granting moderator's token features onto a participant's session when an owner grant happens, and restores them on revoke (jitsi-meet:resources/prosody-plugins/mod_jitsi_permissions.lua:1-18, 83-148, 162-228).

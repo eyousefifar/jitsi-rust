@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RembHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.kt]]"
 ---
-
 ## Purpose
 
 The abstract seam of send-side congestion control. It defines the contract every transport-cc engine implements: RTCP feedback entry points, packet tagged/sent notifications, RTT updates, lifecycle, statistics, and two listener families (loss listeners and bandwidth listeners). The two production engines are the classic estimator wrapper and the GoogCC2 port.

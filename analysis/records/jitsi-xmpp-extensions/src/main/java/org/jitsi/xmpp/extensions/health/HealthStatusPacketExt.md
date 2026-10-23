@@ -24,7 +24,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentHealthStatus.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 A generic health-status extension: `<health-status xmlns='http://jitsi.org/protocol/health' status='healthy|unhealthy|undefined'/>` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/health/HealthStatusPacketExt.java:42-52). The class doc says "component" means any logical component, not an XMPP component (lines 23-32). In this stack jibri nests it inside `jibri-status` presence.

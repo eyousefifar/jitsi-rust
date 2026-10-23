@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriService.kt]]"
 ---
-
 ## Purpose
 
 Runs the session finalize hook as an external process and waits for it. It is the only production `JibriServiceFinalizer` (jibri:src/main/kotlin/org/jitsi/jibri/service/impl/JibriServiceFinalizeCommandRunner.kt:26-29). Both the file-recording and SIP-gateway services run it last, in `stop()`.

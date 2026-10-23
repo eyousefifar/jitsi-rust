@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameProjection.kt]]"
 ---
-
 ## Purpose
 
 Immutable description of how one accepted `VP8Frame` is rewritten onto the outgoing stream: a target SSRC, one RTP timestamp, one extended picture ID, one TL0PICIDX, and a sequence-number delta. `rewriteRtp` applies all of it to a packet in place. A `closedSeq` watermark lets the context seal a projection after an encoding switch so late packets of the old frame cannot overlap the next projection (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameProjection.java:25-86).

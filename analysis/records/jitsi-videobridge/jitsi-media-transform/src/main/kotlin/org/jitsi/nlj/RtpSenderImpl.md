@@ -61,7 +61,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Util.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/metrics/QueueMetrics.kt]]"
 ---
-
 ## Purpose
 
 `RtpSenderImpl` is the outgoing half of a transceiver. It builds three ordered node pipelines (RTP, RTX, RTCP), the transport-cc bandwidth estimation engine, the retransmission cache, the keyframe requester, and the probing sender, and it drains an ordered packet queue through them. It implements the outbound path of docs/02-media-plane.md#4.5.

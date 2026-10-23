@@ -23,7 +23,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/brewery.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Distributed-tracing tap for the colibri2 control plane. On every `conference-modify` IQ that carries a `traceparent` element it exports one OpenTelemetry span to an OTLP/HTTP endpoint, then rewrites `traceparent@parent_id` so the next hop parents onto Prosody's span (jitsi-meet:resources/prosody-plugins/mod_trace.lua:24-46).

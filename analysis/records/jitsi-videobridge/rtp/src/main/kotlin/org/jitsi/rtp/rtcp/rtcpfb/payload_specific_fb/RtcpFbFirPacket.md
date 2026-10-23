@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
 ---
-
 ## Purpose
 
 One-FCI FIR (Full Intra Request, RFC 5104 section 4.3.1) packet: PT 206, FMT 4, one 8-byte FCI block of target media-sender SSRC plus a per-request sequence number. The bridge both generates FIRs when a receiver needs a keyframe and forwards received FIRs upstream (docs/02-media-plane.md:70, 141).

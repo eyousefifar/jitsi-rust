@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ResumableStreamRewriter.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `ResumableStreamRewriter.rewriteSequenceNumber(accept, seq)`: the sequence-number delta applied when a remote receiver resumes a stream, across retransmissions, drops, reordering, and wraparound, with and without gap history.

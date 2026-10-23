@@ -36,7 +36,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_presence_identity.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 The JWT SASL backend for the main VirtualHost. The client logs in with the SASL `ANONYMOUS` mechanism and presents its JWT in the WebSocket or BOSH URL query; this module verifies it and copies the claims onto the session. It also re-verifies the token when a session resumes over a new connection (jitsi-meet:resources/prosody-plugins/mod_auth_token.lua:1-277).

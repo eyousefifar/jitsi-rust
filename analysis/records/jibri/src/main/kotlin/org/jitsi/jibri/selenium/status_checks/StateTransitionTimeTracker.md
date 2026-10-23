@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt]]"
 ---
-
 ## Purpose
 
 Tracks the instant at which a boolean condition became continuously true, and whether it has stayed true longer than a timeout. It stores the transition, not the last occurrence of the event (jibri:.../selenium/status_checks/StateTransitionTimeTracker.kt:23-28).

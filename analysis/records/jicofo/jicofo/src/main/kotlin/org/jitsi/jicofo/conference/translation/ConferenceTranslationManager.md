@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranslationConfig.kt]]"
 ---
-
 ## Purpose
 
 Applies live-translation requests to one conference. It maintains the synthetic audio `Source`s in the conference source map, signals their delta to the bridges, and drives the translator `<connect>` on the Colibri session manager. All side effects live here; the pure naming and SSRC logic lives in [jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/TranslationSourceManager.kt].

@@ -24,7 +24,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/JibriStatusManager.kt]]"
 ---
-
 ## Purpose
 
 `WebhookClient` POSTs jibri events to a set of subscriber base URLs: overall status to `<base>/v1/status` and session status to `<base>/v1/session/status` (jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt:48-50, 90-128). This is jibri's autoscaler integration.

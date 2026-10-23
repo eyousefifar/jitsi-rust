@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/BufferPool.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.kt]]"
 ---
-
 ## Purpose
 
 `main()` end-to-end run: PCAP replay into `RtpReceiverImpl`, whose media output feeds `RtpSenderImpl`. It counts every pool get/return to detect buffer leaks across a full decrypt-parse-encrypt cycle.

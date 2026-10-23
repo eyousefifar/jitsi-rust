@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BitrateControllerConfig.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Bandwidth.kt]]"
 ---
-
 ## Purpose
 
 Five config properties that select and bound the bandwidth estimator: the engine enum (classic Google CC versus GoogCC2) and the initial/minimum/maximum bitrates. Also declares the `BandwidthEstimatorEngine` enum. This is the single switch that implements the engine-selection rule of docs/02-media-plane.md:164.

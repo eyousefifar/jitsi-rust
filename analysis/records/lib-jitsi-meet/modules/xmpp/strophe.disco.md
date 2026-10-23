@@ -22,7 +22,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/XmppConnection.ts]]"
 ---
-
 ## Purpose
 
 The Strophe `disco` connection plugin. It answers incoming `disco#info` and `disco#items` GETs from the client's own identity/feature/item lists, and sends outgoing `info`/`items` queries on behalf of the app (lib-jitsi-meet:modules/xmpp/strophe.disco.js:6-28, 124-167).

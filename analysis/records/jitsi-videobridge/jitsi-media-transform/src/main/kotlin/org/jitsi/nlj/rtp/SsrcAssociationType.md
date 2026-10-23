@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/RetransmissionSender.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpEncodingDesc.kt]]"
 ---
-
 ## Purpose
 
 A three-value enum that classifies the relationship between a primary SSRC and a secondary SSRC: retransmission (`RTX`), simulcast (`SIM`), or forward error correction (`FEC`). It keys every secondary-SSRC lookup in the bridge.

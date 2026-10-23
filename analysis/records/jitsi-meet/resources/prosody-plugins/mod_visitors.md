@@ -31,7 +31,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 The main-server half of visitor mode. Loaded on the main VirtualHost, it mirrors the main room onto visitor nodes (vnodes): it sends `visitors` IQs (`connect`/`update`/`disconnect`) to each vnode's conference service, replays MUC history and every occupant presence/message change to connected vnodes over s2s, and routes visitor messages back into the main room (jitsi-meet:resources/prosody-plugins/mod_visitors.lua:1-10).

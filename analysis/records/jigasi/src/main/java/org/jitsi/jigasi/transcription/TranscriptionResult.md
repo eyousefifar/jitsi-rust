@@ -34,7 +34,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResult.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionResult` is the value object for one speech-to-text result. It carries the recognized alternatives, the owning participant, the interim-update identity, and the language and stability metadata that every consumer in the transcription stack reads.

@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/stats/Stats.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.java]]"
 ---
-
 ## Purpose
 
 The `GET /colibri/stats` REST handler. It returns the bridge's legacy statistics snapshot as one JSON object. The body is one line that renders `VideobridgeStatisticsShim` output (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/stats/Stats.java:30-35).

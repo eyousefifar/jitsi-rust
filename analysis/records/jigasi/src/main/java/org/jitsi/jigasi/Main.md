@@ -28,7 +28,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
-
 ## Purpose
 
 `Main` is the jigasi entry point. It parses command-line arguments, sets JVM and Smack system properties, disables unused Smack packages, boots the OSGi framework with the fixed bundle list, and installs the shutdown service. In the Rust port this becomes the `sip-server` binary's `main`, not a class to port.

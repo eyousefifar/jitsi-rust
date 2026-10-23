@@ -34,7 +34,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_limits_exception.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
 ---
-
 ## Purpose
 
 Site config for Prosody "visitors" mode: one visitor shard at `v$INDEX.$VISITORS_XMPP_DOMAIN`. It hosts the visitor client vhost, the visitor MUC (bridged to the main room over s2s/FMUC), and the shard's polls component (docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua:1-202).

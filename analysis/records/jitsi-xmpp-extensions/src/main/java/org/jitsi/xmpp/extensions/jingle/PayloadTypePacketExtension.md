@@ -30,7 +30,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.kt]]"
 ---
-
 ## Purpose
 
 The XEP-0167 `payload-type` element: one codec offer/answer entry with `id`, `name`, `clockrate`, `channels`, `ptime`, `maxptime`, plus child `parameter` and `rtcp-fb` lists. The media-description atom every offer, answer, and colibri2 `media` element carries.

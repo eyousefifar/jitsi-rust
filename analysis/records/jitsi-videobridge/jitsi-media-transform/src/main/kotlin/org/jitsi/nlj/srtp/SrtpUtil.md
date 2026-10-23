@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/SrtpUtils.kt]]"
 ---
-
 ## Purpose
 
 The seam between DTLS and SRTP. It maps profile names to BouncyCastle constants, maps a negotiated protection profile to its key and tag lengths, and splits the DTLS-exported keying material into two jitsi-srtp context factories (one per direction) wrapped in the four transformers (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.kt:29-235). It also defines the `TlsRole` enum used across the DTLS/SRTP boundary (SrtpUtil.kt:24-27).

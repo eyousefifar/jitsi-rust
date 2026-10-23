@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameProjection.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.kt]]"
 ---
-
 ## Purpose
 
 `ParsedVideoPacket` for any RTP packet carrying an AV1 Dependency Descriptor header extension — the packet may be AV1, VP8, or VP9. It parses the descriptor against the stream's previous template dependency structure, keeps a stateless fallback when the full parse fails, exposes frame facts and decode-target info, and can re-encode the descriptor after modification. It also hosts the top-level helpers that turn a descriptor into an `RtpEncodingDesc` layer graph and the 6-bit template-id rollover arithmetic.

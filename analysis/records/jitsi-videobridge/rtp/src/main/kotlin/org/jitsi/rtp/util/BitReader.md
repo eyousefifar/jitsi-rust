@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/VlaExtension.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt]]"
 ---
-
 ## Purpose
 
 Reads single bits and unaligned bit fields from one `ByteArray` with an incrementing bit cursor. It is the decode side of every bit-packed wire structure in the `rtp` library: AV1 dependency descriptors, AV1 flexible-mode (VLA) extensions, and the AV1 `ns()` and LEB128 integer encodings.

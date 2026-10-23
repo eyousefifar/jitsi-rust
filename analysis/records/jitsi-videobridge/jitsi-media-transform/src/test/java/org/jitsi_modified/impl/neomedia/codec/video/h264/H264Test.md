@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/h264/H264.java]]"
 ---
-
 ## Purpose
 
 JUnit tests for the two `H264` static helpers: big-endian `getUint16` and STAP-A NALU-length validation. It pins the byte-level STAP-A layout that RTP depacketizers must honor.

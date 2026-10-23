@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.kt]]"
 
 ---
-
 ## Purpose
 
 The `ssrc-info` child of a Jingle `<source>` element. It names the SSRC owner (a MUC JID) and, for video, the track type `camera` or `screen` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.java:27-34, 51-69). Namespace `http://jitsi.org/jitmeet`.

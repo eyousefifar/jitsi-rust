@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/conditions.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/actions.lib.lua]]"
 ---
-
 ## Purpose
 
 Persistent user marks for the firewall DSL. It answers the `firewall/marked/user` and `firewall/unmarked/user` events by updating the in-memory user session and the `firewall_marks` key-value store (jitsi-meet:resources/prosody-plugins/mod_firewall/marks.lib.lua:1-35).

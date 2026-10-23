@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
 ---
-
 ## Purpose
 
 `CallUrlInfo` models the URL the recorder's browser joins: a `baseUrl`, a `callName`, a `tenant`, and optional `urlParams` appended after a `#` joined by `&` (jibri:src/main/kotlin/org/jitsi/jibri/CallUrlInfo.kt:24-34).

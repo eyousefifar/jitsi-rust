@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGateway.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java]]"
 ---
-
 ## Purpose
 
 Probes the SIP registration path end to end by placing a real call to a configured health-check SIP URI every 5 minutes and requiring received audio within 10 seconds. `Health.check()` reads only its cached verdict (SipHealthPeriodicChecker.java:39-44, 179-212).

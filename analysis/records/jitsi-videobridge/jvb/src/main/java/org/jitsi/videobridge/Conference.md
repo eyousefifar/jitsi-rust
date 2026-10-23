@@ -40,7 +40,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt]]"
 ---
-
 ## Purpose
 
 `Conference` is the bridge-side conference object. It owns the endpoint and relay maps, routes every inbound packet to the handlers that want it, serializes colibri2 requests through a per-conference queue, and drives speech activity, LastN ordering, and pre-emptive keyframes. It is the meeting point of the media path and the control path. Deep material lives in the sidecar [Conference-notes.md](Conference-notes.md).

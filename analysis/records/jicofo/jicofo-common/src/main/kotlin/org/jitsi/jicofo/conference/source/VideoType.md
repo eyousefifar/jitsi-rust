@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.kt]]"
 ---
-
 ## Purpose
 
 The enum of client-declared video source kinds: `Camera` and `Desktop` (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/VideoType.kt:18-20). The focus uses it to tell screenshare sources apart from camera sources in the source-signaling model.

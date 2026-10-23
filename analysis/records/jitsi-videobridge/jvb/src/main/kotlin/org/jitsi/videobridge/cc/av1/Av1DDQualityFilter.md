@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8QualityFilter.java]]"
 ---
-
 ## Purpose
 
 Decides, per incoming AV1 frame, whether the bridge forwards it, given the allocation target (encoding plus decode target). It tracks the currently forwarded index, drives encode and decode-target switches, and raises `needsKeyframe` when a switch cannot be done from an inter frame. AV1 analogue of `VP8QualityFilter`, extended with decode-target (DT) switching.

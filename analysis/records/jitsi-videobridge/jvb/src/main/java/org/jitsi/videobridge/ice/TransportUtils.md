@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.kt]]"
 ---
-
 ## Purpose
 
 One static helper: `canReach(Component, RemoteCandidate)` answers whether any local candidate of an ICE component can reach a remote candidate, per ice4j's own reachability notion (TransportUtils.java:38-45).

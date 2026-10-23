@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 Builds `MediaSourceDesc` trees (nlj) from jingle `source`/`source-group` XML. It groups SSRCs into video sources via the SIMULCAST/FID/FEC-FR group semantics, attaches RTX secondary SSRCs, assigns owner and name, and constructs the per-encoding spatial/temporal layer descriptions (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/xmpp/MediaSourceFactory.java:39-53, 511-568).

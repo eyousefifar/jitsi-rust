@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNode.kt]]"
 ---
-
 ## Purpose
 
 The sender-side transport-cc engine ("classic" GoogleCC): it records the send time and length of every outgoing video packet, then matches incoming `RtcpFbTccPacket` feedback reports against that history. Matches feed the `BandwidthEstimator` (arrival deltas and losses), fire loss notifications, and update counters. This implements the "at least one delay-based estimator" half of R-mx-003, consuming feedback the receive side generates (TccGeneratorNode) — see docs/04-protocol-reference.md transport-cc.

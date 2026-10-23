@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt]]"
 ---
-
 ## Purpose
 
 The REST error type hierarchy and the global ktor exception handler (Exceptions.kt:26-48).

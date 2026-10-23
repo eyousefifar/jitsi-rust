@@ -29,7 +29,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RTPHdrExtPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The Jingle `content` element (XEP-0166): one media description of the session. It groups the RTP description, the transport, and their attributes. The creator-plus-name pair is the content's identity across both parties.

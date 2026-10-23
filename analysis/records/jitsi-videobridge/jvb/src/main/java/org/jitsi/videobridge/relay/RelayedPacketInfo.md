@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
 ---
-
 ## Purpose
 
 A `PacketInfo` subclass tagging a packet that arrived from a `Relay` with the `meshId` of the mesh it came from (RelayedPacketInfo.java:22-38). The tag is the relay-loop breaker.

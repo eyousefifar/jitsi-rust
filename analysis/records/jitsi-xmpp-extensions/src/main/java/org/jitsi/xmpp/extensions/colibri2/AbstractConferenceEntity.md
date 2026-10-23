@@ -28,7 +28,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt]]"
 ---
-
 ## Purpose
 
 Abstract base of the two Colibri2 conference participants: `<endpoint>` and `<relay>`. It owns the shared attribute set (`id`, `create`, `expire`) and the shared child-element slots (`Media` list, one `Transport`, one `Sources`) in namespace `jitsi:colibri2` (docs/04-protocol-reference.md#4).

@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/MetricsHandler.java]]"
 ---
-
 ## Purpose
 
 `AbstractJettyBundleActivator` starts and stops a Jetty HTTP(S) server inside OSGi. It builds one connector (plain HTTP or the hardened TLS set), mounts `/metrics` always, gives subclasses a hook for their servlets, and gates startup on a positive port (jigasi:src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.java:125-147, 291-318).

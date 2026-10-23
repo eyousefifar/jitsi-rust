@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/PacketIOActivity.kt]]"
 ---
-
 ## Purpose
 
 A property-delegate builder: the same as Kotlin's `Delegates.vetoable`, but with a lock around assignment. The wrapped value updates only when the callback accepts it (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ThreadSafeVetoable.kt:23-40).

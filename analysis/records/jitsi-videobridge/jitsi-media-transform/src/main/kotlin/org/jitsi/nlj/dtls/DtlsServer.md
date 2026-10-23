@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsServerImpl.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/CertificateInfo.kt]]"
 ---
-
 ## Purpose
 
 The server half of the DTLS role. It runs BouncyCastle's `DTLSServerProtocol.accept` against a `TlsServerImpl`, waits for an incoming ClientHello, completes the handshake, and reports the negotiated SRTP profile, role, and keying material.

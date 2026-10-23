@@ -28,8 +28,8 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/TranslationSourceManager.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceTest.kt]]"
 ---
-
 ## Purpose
 
 `Source` is the focus-side description of one SSRC: the equivalent of one `a=ssrc` line in SDP (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.kt:25-44). It is the leaf value type of the source-signaling model. Clients signal it in Jingle (`source` element, namespace `urn:xmpp:jingle:apps:rtp:ssma:0`); the focus forwards it to the bridge in Colibri2 and to other clients in `source-add`/`source-remove` and `SourceInfo` presence.

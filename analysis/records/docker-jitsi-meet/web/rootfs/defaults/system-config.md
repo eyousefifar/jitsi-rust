@@ -22,7 +22,6 @@ links:
   - "[[docker-jitsi-meet:web/rootfs/defaults/settings-config.js]]"
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
 ---
-
 ## Purpose
 
 A Go template that generates the deployment-mandatory part of the client `config` object: XMPP domains, BOSH and WebSocket URLs, and the bridge-channel preference (system-config.js:16-70). It runs before the stock `config.js` so operators only set environment variables.

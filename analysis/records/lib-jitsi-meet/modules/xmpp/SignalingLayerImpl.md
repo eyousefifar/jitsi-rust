@@ -30,9 +30,10 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/VideoMutedExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecList.kt]]"
+  - "[[lib-jitsi-meet:modules/proxyconnection/CustomSignalingLayer.ts]]"
 
+  - "[[lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.spec.ts]]"
 ---
-
 ## Purpose
 
 XMPP implementation of the `SignalingLayer` interface. It is the SSRC-to-owner lookup and the mute/videoType state store that the media layer consults per remote track. Two state planes: `_ssrcOwners` fed from Jingle (`ssrc-info` owners and bridge source maps), and `_localSourceState`/`_remoteSourceState` fed from MUC presence `SourceInfo` JSON (lib-jitsi-meet:modules/xmpp/SignalingLayerImpl.ts:29-51).

@@ -35,7 +35,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceProperties.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java]]"
 ---
-
 ## Purpose
 
 `JigasiBundleActivator` is the OSGi bootstrap of jigasi: it registers the XMPP extension providers, constructs `SipGateway` and `TranscriptionGateway` per config, waits for the first SIP protocol provider, starts health checks, and implements graceful shutdown once all sessions drain. In the Rust port this becomes the `sip` crate's startup module, not a class to port.

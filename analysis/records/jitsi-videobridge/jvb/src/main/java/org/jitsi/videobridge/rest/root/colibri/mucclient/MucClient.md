@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/Application.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.kt]]"
 ---
-
 ## Purpose
 
 Runtime management of the bridge's XMPP MUC clients: `POST /colibri/muc-client/add` and `/remove` take one `MucClientConfiguration` as JSON; `GET /colibri/muc-client/list` returns the configured client ids (MucClient.java:31-99). This is how operators add a second XMPP server to a running bridge.

@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/BaseJibri.kt]]"
 ---
-
 ## Purpose
 
 The public contract of one conference, extracted from `JitsiMeetConferenceImpl` as a test seam (jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConference.java:33-37). It is the API other services call: participant and visitor counts, bridge queries, mute, jibri requests, endpoint moves, and visitor redirection. The behavior lives in the [jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java] record.

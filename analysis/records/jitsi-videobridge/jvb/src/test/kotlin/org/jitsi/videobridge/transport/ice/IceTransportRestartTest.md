@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/Harvesters.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ice/IceConfig.kt]]"
 ---
-
 ## Purpose
 
 Full ICE-restart lifecycle suite for the transport: agent replacement, credential description, dual-agent sending, timeouts, failure paths, and config gates.

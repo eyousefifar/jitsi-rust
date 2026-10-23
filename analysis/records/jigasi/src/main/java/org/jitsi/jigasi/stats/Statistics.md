@@ -33,7 +33,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/version/CurrentVersionImpl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
-
 ## Purpose
 
 `Statistics` is jigasi's whole stats surface. It owns the metric registry behind the `/about/stats` JSON endpoint and the `ColibriStatsExtension` presence block that jigasi publishes to its call-control brewery room so jicofo can pick a healthy instance. Metric names are parity-critical: jicofo's selection logic and dashboards read them verbatim.

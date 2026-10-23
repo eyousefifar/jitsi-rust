@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceStatistics.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt]]"
 ---
-
 ## Purpose
 
 The `/debug` REST root: feature toggles, per-conference/endpoint/relay debug state, and per-feature stat dumps. Upstream warns that using it may disrupt conferences or deadlock, and disables it by default (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.java:46-57).

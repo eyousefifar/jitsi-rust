@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2Util.kt]]"
 ---
-
 ## Purpose
 
 The per-conference ordered queue of colibri2 XMPP requests. It is an unbounded `PacketQueue` over `XmppConnection.ColibriRequest` whose notable behavior is its drop policy: a request released after queue close is answered with a `conference_not_found` error instead of being silently dropped, because jicofo treats that as a stale session and re-invites, while an unanswered request times out and marks the whole bridge non-operational (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.kt:33-46, 53-62, issue #2462).

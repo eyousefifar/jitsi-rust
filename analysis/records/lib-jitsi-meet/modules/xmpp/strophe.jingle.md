@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/XmppConnection.ts]]"
 ---
-
 ## Purpose
 
 `JingleConnectionPlugin` is the connection-level Jingle dispatcher. It registers the `urn:xmpp:jingle:1` IQ-set handler, validates sessions, acks every request, routes the eight supported actions to `JingleSessionPC` or XMPP events, and fetches STUN/TURN credentials over XEP-0215 (lib-jitsi-meet:modules/xmpp/strophe.jingle.js:94-123, 371-415).

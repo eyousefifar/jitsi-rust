@@ -27,7 +27,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 A per-room key-value metadata store on a dedicated component. Clients write keys through moderated messages; the component holds the table on the room, broadcasts the whole table as a `json-message` on every change, pushes it to each joiner before the joiner's own self-presence, and gives jicofo extra fields that regular clients never see (jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua:1-53).

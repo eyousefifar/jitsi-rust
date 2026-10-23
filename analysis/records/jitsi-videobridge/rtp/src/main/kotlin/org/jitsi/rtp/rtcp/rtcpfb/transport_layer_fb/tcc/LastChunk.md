@@ -20,7 +20,6 @@ fixtures_needed: ["rtcp/"]
 links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacket.kt]]"
 ---
-
 ## Purpose
 
 Status-vector-chunk accumulator for transport-cc feedback. It buffers up to 14 "delta sizes" (0, 1, or 2 bytes per reported packet) and emits them as one of the three 16-bit chunk encodings of draft-holmer-rmcat-transport-wide-cc-extensions-01: run-length (T=0), 1-bit symbol list (T=1,S=0), or 2-bit symbol list (T=1,S=1). It is a direct port of libwebrtc `TransportFeedback::LastChunk` (LastChunk.kt:25-34).

@@ -27,7 +27,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppCapsStats.kt]]"
 ---
-
 ## Purpose
 
 The jicofo REST surface: one ktor (Netty) server with eight route groups, each individually gated by `RestConfig` flags (Application.kt:85-108).

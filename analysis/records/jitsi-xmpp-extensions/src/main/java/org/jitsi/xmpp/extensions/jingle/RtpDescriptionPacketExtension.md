@@ -36,7 +36,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.java]]"
 ---
-
 ## Purpose
 
 The `description` element of RTP-over-Jingle (XEP-0167): the media type, the sending SSRC, and the full codec/hdr-ext/feedback/encryption negotiation for one content (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java:24-50). It is the media half of every `session-initiate`/`session-accept` content and the wire source for the bridge's source model.

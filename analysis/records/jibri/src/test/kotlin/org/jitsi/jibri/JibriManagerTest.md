@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt]]"
 ---
-
 ## Purpose
 
 Drives a real `JibriManager` with a mocked `Xrandr` to pin the start-failure contract: validation errors never make the instance busy, and screen-preparation failures publish UNHEALTHY.

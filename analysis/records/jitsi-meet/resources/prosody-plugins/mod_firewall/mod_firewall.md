@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/marks.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/test.lib.lua]]"
 ---
-
 ## Purpose
 
 A stanza firewall DSL engine, vendored from the Prosody community module. It reads `.pfw` rule scripts, parses them into chains of rules, and compiles each chain to Lua code that runs as an event handler on the stanza path. The Rust `xmpp` crate re-implements the same rule semantics as a compiled rule program, not as code generation (jitsi-meet:resources/prosody-plugins/mod_firewall/mod_firewall.lua:1-45, 543-568).
@@ -32,26 +31,6 @@ A stanza firewall DSL engine, vendored from the Prosody community module. It rea
 ## In the system
 
 The engine binds four libraries: `definitions.lib.lua` (definition handlers ZONE, RATE, LIST, PATTERN, SEARCH), `conditions.lib.lua` (condition handlers), `actions.lib.lua` (action handlers), and `marks.lib.lua` (persistent user marks) (mod_firewall.lua:315-321). `test.lib.lua` is the offline harness of the `prosodyctl mod_firewall test` command (lines 696-699). No jitsi-meet config or test enables firewall scripts; deployments supply `firewall_scripts` themselves (grep over reference/jitsi-meet found no consumer, `unverified` beyond that). The handler contracts match the hook events that the jitsi filter plugins also use, so firewall rules and plugins compose through the same event chain order.
-
-## The DSL vocabulary (extracted for the Rust re-implementation)
-
-Chains (mod_firewall.lua:24-45, 368-380):
-
-| Chain | Events | Priority |
-|---|---|---|
-| `preroute` | pre-message, pre-presence, pre-iq, each bare/full/host | 0.1 |
-| `deliver` (default) | message, presence, iq, each bare/full/host | 0.1 |
-| `deliver_remote` | route/remote | 0.1 |
-| `user/<name>` | custom; fires as `firewall/chains/user/<name>` | 1, pass_return false |
-| config `firewall_extra_chains` | user-supplied event chains | as configured |
-
-Definitions, one `%TYPE name: value` line each (mod_firewall.lua:381-411; definitions.lib.lua:17-63, 311-333): `ZONE` (host name set; built-in `$local` is every local host, mod_firewall.lua:17-22), `RATE` (`rate (burst N) (entries N) (allow overflow)`, returns single or per-key throttles), `LIST` (backends `memory`, `http`/`https`, `file`, `pubsubitemid`; options `limit`, `ttl`, `pattern`, `hash`, `checkcert`, `missing`, `filter` with `upper`, `lower`, `md5`, `sha1`, `sha256`, `prep`, `bare`, `log`), `PATTERN` (validated Lua pattern), `SEARCH` (stanza find path). A definition value may come from a file with `:<path>` (mod_firewall.lua:390-398).
-
-Conditions, `name: arg` lines with an optional `NOT` word modifier (mod_firewall.lua:442-463; conditions.lib.lua:24-384): `KIND`, `TO`, `FROM`, `FROM_FULL_JID`, `TO_FULL_JID`, `FROM_EXACTLY`, `TO_EXACTLY`, `TO_SELF`, `TYPE`, `ENTERING zone`, `LEAVING zone`, `IN_ROSTER`, `IN_ROSTER_GROUP`, `SUBSCRIBED`, `PENDING_SUBSCRIPTION_FROM_SENDER`, `PAYLOAD ns`, `INSPECT path[=~/$value]`, `FROM_GROUP`, `TO_GROUP`, `CROSSING_GROUPS`, `FROM_ADMIN[_OF]`, `TO_ADMIN[_OF]` (deprecated), `MAY permission`, `FROM_ROLE`, `TO_ROLE`, `DAY`, `TIME`, `LIMIT name [on expr]`, `ORIGIN_MARKED name [(Ns)]`, `USER_MARKED name [(Ns)]`, `SENT_DIRECTED_PRESENCE_TO_SENDER`, `CHECK_LIST list contains expr`, `SCAN search for pattern in list`, `COUNT pattern in search op N`.
-
-Actions, `NAME = arg` lines (mod_firewall.lua:412-432; actions.lib.lua:57-278): `PASS` (returns pass_return), `DROP` (returns true), `DEFAULT` (returns false), `RETURN`, `STRIP tag [ns]`, `INJECT xml`, `BOUNCE error[:type] [(text)]`, `REDIRECT jid`, `COPY jid`, `REPLY text`, `FORWARD jid`, `LOG [[level] text]`, `RULEDEP dep`, `EVENT name`, `JUMP_EVENT name`, `JUMP_CHAIN name`, `MARK_ORIGIN name`, `UNMARK_ORIGIN name`, `MARK_USER name`, `UNMARK_USER name`, `ADD_TO list value`, `UNSUBSCRIBE_SENDER`, `REPORT_TO jid [spam|abuse] [text]`. JID match parts accept `<regex>`, `*` wildcard-to-any, and `?` (conditions.lib.lua:29-49).
-
-Meta interpolation inside quoted action and condition arguments (mod_firewall.lua:75-135): `$(expr)` Lua escape, `$<path>` stanza lookup with `@attr`, `name#` child text, generic `stanza:find`, function chain `|bare |node |host |resource`, and `||"default"` fallback; `$$name` template substitution (actions.lib.lua:3-4).
 
 ## Behavior notes
 

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacket.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilter.kt]]"
 ---
-
 ## Purpose
 
 `RtpLayerDesc` for AV1 decode targets. AV1 layers are named by decode target (DT), not by (spatial, temporal) coordinates, so this class prices each decode target's own bitrate only, with no dependency recursion, and packs its index as `(eid << 6) | dt`.

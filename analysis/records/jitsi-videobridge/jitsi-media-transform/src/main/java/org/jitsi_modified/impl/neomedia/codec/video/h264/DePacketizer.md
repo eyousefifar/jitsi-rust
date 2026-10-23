@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoParser.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/GenericAdaptiveSourceProjectionContext.java]]"
 ---
-
 ## Purpose
 
 Static H.264 RTP payload inspection. The single public method `isKeyFrame` decides whether a payload holds a keyframe-related NAL unit. It handles single NAL, STAP-A, and FU-A packets. It parses only; it never rebuilds NAL units (R-mx-002).

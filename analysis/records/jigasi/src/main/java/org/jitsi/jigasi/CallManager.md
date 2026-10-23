@@ -28,7 +28,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/util/Util.java]]"
 ---
-
 ## Purpose
 
 `CallManager` is a static facade that moves blocking call operations (answer, hangup, invite, merge) off event threads onto a managed thread pool. It tracks pool saturation in a `healthy` flag that the health check reports, and keeps processing hangups on raw threads when the pool is dead so teardown can still proceed.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/bytearray/ByteArrayExtensions.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/BufferPool.kt]]"
 ---
-
 ## Purpose
 
 Fourteen helper names (16 overloads) on `java.nio.ByteBuffer`: pooled deep clone, 3-byte big-endian get/put, bit put helpers, hex rendering, sub-buffer slicing, data shifting, comparison, and concatenation. They mirror the `ByteArray` twin in [jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/bytearray/ByteArrayExtensions.kt], because the code base reads packets both as arrays and as NIO buffers.

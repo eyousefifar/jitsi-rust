@@ -19,7 +19,6 @@ tests_to_port: []
 fixtures_needed: []
 links: []
 ---
-
 ## Purpose
 
 Kotest project configuration for the `jitsi-media-transform` test run. It contains no tests; it only turns off metaconfig caching before the project starts.

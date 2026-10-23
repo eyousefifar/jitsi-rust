@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RemoteBitrateObserver.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/config/OveruseDetectorConfig.kt]]"
 ---
-
 ## Purpose
 
 The delay-based half of the classic `GoogleCc` bandwidth estimator. It is a Java port of the webrtc.org `abs_send_time` remote bitrate estimator pinned to commit `23fbd2aa` of 2017-06-26 (jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RemoteBitrateEstimatorAbsSendTime.java:27-33). Per packet it computes inter-arrival deltas from the `abs-send-time` header extension, runs the Kalman-filter overuse estimator and detector, and updates an AIMD rate controller. Callers poll it for the latest estimate.

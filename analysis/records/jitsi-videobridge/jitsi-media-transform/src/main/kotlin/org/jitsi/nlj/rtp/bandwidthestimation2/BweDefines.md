@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/RateControlInput.java]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/BandwidthUsage.java]]"
 ---
-
 ## Purpose
 
 Shared constants and small types for the GoogCC2 bandwidth-estimation stack: the floor bitrate `kCongestionControllerMinBitrate`, the `kBitrateWindow` constant, the `RateControlInput` sample type, and the `BandwidthUsage` three-state signal. It is a Kotlin restatement of WebRTC `bwe_defines.h` plus `bandwidth_usage.h` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/BweDefines.kt:26-64).

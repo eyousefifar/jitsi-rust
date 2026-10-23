@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeCost.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/RateUtils.kt]]"
 ---
-
 ## Purpose
 
 Value type for an amount of data, stored as a bit count. It is the data-volume counterpart of `Bandwidth` and the unit of every size that flows through bandwidth estimation and keyframe budgeting.

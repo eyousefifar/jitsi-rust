@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
-
 ## Purpose
 
 `CallControlAuthorizationException` marks a Rayo request from a non-permitted JID. It carries the offending IQ and can produce the `forbidden` error reply directly (CallControlAuthorizationException.java:26-30, 62-65).

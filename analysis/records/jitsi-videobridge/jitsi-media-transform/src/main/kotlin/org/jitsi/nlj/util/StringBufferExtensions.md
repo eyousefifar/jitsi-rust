@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/NodeStatsBlock.kt]]"
 ---
-
 ## Purpose
 
 One extension on Java `StringBuffer`: `appendLnIndent(numSpaces, msg)` appends the given number of spaces, then the message, then a newline (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StringBufferExtensions.kt:19-21).

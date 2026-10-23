@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNode.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt]]"
 ---
-
 ## Purpose
 
 Two declarations in one file. `LossListener` is the callback interface for packet-loss notifications. `LossTracker` is its concrete implementation: two sliding-window rate counters that produce the endpoint's incoming and outgoing loss statistics.

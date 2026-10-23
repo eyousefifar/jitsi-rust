@@ -28,7 +28,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/NotifyingStateMachine.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt]]"
 ---
-
 ## Purpose
 
 A tiny finite state machine for the browser component. Events in, `ComponentState` transitions out, transition notifications to subscribers. It is the only place that decides which Selenium event means "running" and which means "finished" versus "error".

@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/WeakValueMap.kt]]"
 ---
-
 ## Purpose
 
 The IQ router for incoming Jingle stanzas: it keeps the sid-to-session map and routes each `jingle` IQ on any connection to its `JingleSession` (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleIqRequestHandler.kt:31-37).

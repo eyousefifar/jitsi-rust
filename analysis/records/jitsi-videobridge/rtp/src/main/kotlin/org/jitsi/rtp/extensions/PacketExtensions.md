@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/PacketExtensions.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.kt]]"
 ---
-
 ## Purpose
 
 RFC 7983 first-byte demultiplexing for packets: `looksLikeRtp`, `looksLikeRtcp`, and `looksLikeDtls`. Three pure predicates over the first two bytes. This is the branch that decides whether a datagram entering the bridge is media, control, or a DTLS handshake.

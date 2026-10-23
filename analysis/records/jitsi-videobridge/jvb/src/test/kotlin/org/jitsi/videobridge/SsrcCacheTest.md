@@ -20,7 +20,6 @@ fixtures_needed: ["rtp/"]
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/SsrcCache.kt]]"
 ---
-
 ## Purpose
 
 Property-style test of `AudioSsrcCache` RTP rewriting: bounded slot pool, recency-based eviction, and stable mid assignment when mid demux is enabled.

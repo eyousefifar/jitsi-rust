@@ -25,7 +25,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_av_moderation_component.lua]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java]]"
 ---
-
 ## Purpose
 
 Client-side state and command sender for AV moderation. It keeps the enabled flag and whitelist per media type, sends moderator commands (`enable`, `approve`, `reject`) as `<message><av_moderation/></message>` stanzas to the moderation component, and diffs incoming whitelist updates into per-participant approve/reject events (modules/xmpp/AVModeration.ts:30-208). Behavior reference only (analysis/ANCHOR.md); the port target is the server component [mod_av_moderation_component.lua (`reference/jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.lua`, no record yet).

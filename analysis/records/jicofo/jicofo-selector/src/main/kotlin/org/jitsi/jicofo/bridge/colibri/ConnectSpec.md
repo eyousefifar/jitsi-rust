@@ -24,8 +24,9 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpecTest.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/colibri/PerSourceTranslatorSpecsTest.kt]]"
 ---
-
 ## Purpose
 
 `ConnectSpec` is the jicofo-side desired state for one colibri2 `<connect>` (transcriber or translator) on one bridge. It converts to the wire `Connect` element with delta markers, and `sameAs` decides whether a connect changed. The session class and its delta protocol are covered by [[jicofo:.../Colibri2Session.kt]].

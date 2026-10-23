@@ -33,7 +33,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpReportBlock.kt]]"
 ---
-
 ## Purpose
 
 Endpoint-level connection stats: RTT measured from the SR/RR exchange (RFC 3550 section 6.4.1), plus incoming and outgoing loss trackers. It listens to sent and received RTCP and notifies RTT listeners (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt:49-181).

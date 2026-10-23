@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The COIN conference-information element (`conference-info`, namespace `urn:xmpp:coin:1`) with the `isfocus` attribute. Stock clients use it to recognize a peer as a conference focus.

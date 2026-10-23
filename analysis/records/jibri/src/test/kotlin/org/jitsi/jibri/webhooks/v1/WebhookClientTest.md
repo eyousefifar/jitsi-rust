@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/Events.kt]]"
 ---
-
 ## Purpose
 
 Unit test for `WebhookClient` (jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt). It pins the autoscaler-facing contract: POST `/v1/status` with a `HealthEvent` JSON body to every subscriber, per update, tolerating errors and delays.

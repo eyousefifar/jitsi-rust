@@ -34,7 +34,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacket.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester.kt]]"
 ---
-
 ## Purpose
 
 One instance projects one source to one receiver: it filters that source's packets to the currently chosen quality and hides every switch from the receiver. It owns a single codec context, replaces it when the packet stream demands it, and hands the egress RTP state across each replacement (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/AdaptiveSourceProjection.java:37-53). This is the "one per source, per receiver" rewriter of docs/02-media-plane.md#4.4 row 1.

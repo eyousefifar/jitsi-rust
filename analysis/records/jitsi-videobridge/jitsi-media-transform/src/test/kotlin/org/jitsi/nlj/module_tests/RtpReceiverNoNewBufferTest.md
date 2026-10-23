@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/ReceiverFactory.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/AbstractPacketProducer.kt]]"
 ---
-
 ## Purpose
 
 Pins the receiver's zero-copy contract: the same backing byte array that enters the receive pipeline must leave it, so pooled arrays can be returned safely. Upstream is a `main()`, not a CI test yet.

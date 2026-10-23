@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/RaiseHandExtension.java]]"
 ---
-
 ## Purpose
 
 `AudioModeration` handles all mute logic for the SIP leg of a session: start-muted, remote mute from the focus (`mute` IQ), mute requests arriving over SIP JSON (the IVR), and AV moderation state (moderators may unmute, visitors raise a hand). It mirrors mute state between the two legs: XMPP presence extensions one way, SIP INFO JSON the other.

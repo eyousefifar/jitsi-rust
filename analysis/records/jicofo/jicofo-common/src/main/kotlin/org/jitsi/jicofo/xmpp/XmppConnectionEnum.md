@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriConfig.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiConfig.kt]]"
 ---
-
 ## Purpose
 
 A two-value enum naming which focus XMPP connection a subsystem uses: `Client` or `Service` (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConnectionEnum.kt:18).

@@ -25,7 +25,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/SourcePacketExtension.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/util/PayloadTypeUtil.kt]]"
 ---
-
 ## Purpose
 
 The XEP-0167 `parameter` element: one `name`/`value` attribute pair. It is the generic key-value child used by `payload-type` (codec format parameters), `rtp-hdrext` (the `attributes` value), and, under a second registration, `source` (ssma parameters).

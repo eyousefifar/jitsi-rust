@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpoint.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt]]"
 ---
-
 ## Purpose
 
 The endpoint base class: everything shared by a local `Endpoint` and a `RelayedEndpoint` (an endpoint served by a remote bridge). It owns receiver video constraints (who wants this endpoint's sources, at what height), the video-type cache, audio-source indexing, and the expire lifecycle (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpoint.kt:48-58).

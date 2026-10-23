@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/DebugStateMode.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Event.kt]]"
 ---
-
 ## Purpose
 
 Defines the tree-walk machinery used for everything except packet forwarding: stats collection, debug-state rendering, event fan-out, node enumeration, and teardown. The base class offers a forward `visit` (single root, many leaves) and a `reverseVisit` (many inputs, single termination), each delegating to an abstract `doWork` per node.

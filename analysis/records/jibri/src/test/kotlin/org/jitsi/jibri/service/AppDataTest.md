@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/JibriService.kt]]"
 ---
-
 ## Purpose
 
 Pins JSON deserialization of the `AppData` structure that clients pass in start requests. It proves that `file_recording_metadata.upload_credentials` survives parsing as a plain map, and that unknown top-level fields are ignored.

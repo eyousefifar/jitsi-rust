@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
 ---
-
 ## Purpose
 
 `E2EEErrors` is an enum of error code strings for the Olm key exchange and SAS verification. The codes travel in `olm.data.error` fields of `json-message` payloads (lib-jitsi-meet:modules/e2ee/E2EEErrors.ts:1-13).

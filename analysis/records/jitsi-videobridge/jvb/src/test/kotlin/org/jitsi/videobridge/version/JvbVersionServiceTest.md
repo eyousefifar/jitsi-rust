@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/version/JvbVersionService.kt]]"
 ---
-
 ## Purpose
 
 Tests version-string parsing for the version IQ and stats reporting.

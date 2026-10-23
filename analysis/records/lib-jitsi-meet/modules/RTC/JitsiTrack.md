@@ -22,8 +22,8 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts]]"
   - "[[lib-jitsi-meet:modules/RTC/RTCUtils.js]]"
   - "[[lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts]]"
+  - "[[lib-jitsi-meet:JitsiTrackEvents.ts]]"
 ---
-
 ## Purpose
 
 `JitsiTrack` is the abstract base class for local and remote tracks. It wraps one WebRTC `MediaStream` plus `MediaStreamTrack`, holds the rendering container list, the audio level, and the media type, and defines the virtual surface (`isMuted`, `isLocal`, `getSourceName`, `getSsrc`) that subclasses fill in (lib-jitsi-meet:modules/RTC/JitsiTrack.ts:50-64, 349-361, 462-489).

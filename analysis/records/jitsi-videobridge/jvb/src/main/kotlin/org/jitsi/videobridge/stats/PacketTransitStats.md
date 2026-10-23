@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/PacketTransitStats.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/DelayStats.kt]]"
 ---
-
 ## Purpose
 
 Bridge-wide end-to-end packet transit measurement. `packetSent(packetInfo)` is called at the last hop of the outgoing chains — `Endpoint.doSendSrtp` and `Relay`'s sender — and bins the time from `receivedTime` to send for RTP and RTCP separately (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/PacketTransitStats.kt:34-40, 77-102; Endpoint.kt:618; Relay.kt:672).

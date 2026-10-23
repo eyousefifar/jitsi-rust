@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacket.kt]]"
 ---
-
 ## Purpose
 
 The per-codec contract of the projection engine. One implementation projects one video source of one payload type: it decides per-packet acceptance against a target quality index, rewrites RTP and RTCP so the receiver sees one continuous stream, reports its egress RTP state for handover, and exposes debug state (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/AdaptiveSourceProjectionContext.java:23-36).

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQProvider.java]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
 ---
-
 ## Purpose
 
 Smack IQ provider that turns the wire form of `<conference-modified xmlns='jitsi:colibri2'>` into a `ConferenceModifiedIQ`. It is the receive half of the Colibri2 IQ pair on the focus side.

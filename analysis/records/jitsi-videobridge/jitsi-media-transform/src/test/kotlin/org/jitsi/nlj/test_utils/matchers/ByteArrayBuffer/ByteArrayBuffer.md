@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/SrtpDecryptTest.kt]]"
 ---
-
 ## Purpose
 
 Kotest matcher `haveSameContentAs(expected: ByteArrayBuffer)` for jitsi-utils' offset+length buffer view. Like the `ByteArray` matcher, but compares `value.buffer[value.offset + i]` against `expected.buffer[expected.offset + i]` — only the logical window counts, not the backing array.

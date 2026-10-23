@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/Smack.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Main.kt]]"
 ---
-
 ## Purpose
 
 One-time Smack bootstrap for the bridge process: library init, JID cache sizing, and registration of every XMPP provider the bridge parses (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/Smack.kt:32-76). It is the bridge-side inventory of which XMPP extensions the control plane understands.

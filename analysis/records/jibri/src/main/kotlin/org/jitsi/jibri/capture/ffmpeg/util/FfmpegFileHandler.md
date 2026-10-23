@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/PjsuaFileHandler.kt]]"
 ---
-
 ## Purpose
 
 An empty subclass of `java.util.logging.FileHandler`. It exists only so the JUL logging config can route the `ffmpeg` logger's output to its own file, separate from jibri's log (jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/util/FfmpegFileHandler.kt:22-26).

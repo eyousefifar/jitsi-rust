@@ -31,7 +31,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.kt]]"
 ---
-
 ## Purpose
 
 One recording, live-streaming, or SIP-gateway session on the focus side, with the full retry state machine (docs/03-control-plane.md#2.1 row "Jibri"; R-fc-009). It caches everything needed to start, tries one `Jibri` instance after another through `JibriDetector`, guards the PENDING phase with a timeout, and reports every transition to its owner. Deeper walk: [JibriSession-notes.md](JibriSession-notes.md).

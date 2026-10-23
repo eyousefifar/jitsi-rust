@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/MediaJsonSerializer.kt]]"
 ---
-
 ## Purpose
 
 Pins the `diarize` field on serialized `start` media events: present-true only when the SSRC resolver says so, omitted otherwise.

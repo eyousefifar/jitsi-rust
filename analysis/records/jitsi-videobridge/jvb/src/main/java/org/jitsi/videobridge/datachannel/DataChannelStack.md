@@ -29,7 +29,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayMessageTransport.kt]]"
 ---
-
 ## Purpose
 
 Per-endpoint router for the SCTP data-channel surface: parses every incoming SCTP user message, answers remote DCEP opens, routes later messages to the channel registered for their sid, and owns the sid-to-channel map. Also the factory for locally opened channels.

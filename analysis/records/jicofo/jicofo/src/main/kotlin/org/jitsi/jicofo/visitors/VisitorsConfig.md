@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/util/RateLimitedStat.kt]]"
 ---
-
 ## Purpose
 
 Config for the visitors feature: `enabled`, `maxParticipants`, `maxVisitorsPerNode`, `notificationInterval`, `autoEnableBroadcast`, `requireMucConfigFlag`, `enableLiveRoom` (VisitorsConfig.kt:24-49).

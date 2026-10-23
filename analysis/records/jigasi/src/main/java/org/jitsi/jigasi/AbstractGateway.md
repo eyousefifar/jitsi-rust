@@ -33,8 +33,8 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/stats/Statistics.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
+  - "[[jigasi:src/test/java/org/jitsi/jigasi/CallsHandlingTest.java]]"
 ---
-
 ## Purpose
 
 `AbstractGateway` is the base class for the two jigasi gateways, `SipGateway` and `TranscriptionGateway`. It keeps the map from `CallContext` to the active `AbstractGatewaySession`, fires session add/remove/fail/ready events to `GatewayListener`s, and owns the two timeout defaults: the JVB invite timeout and the empty-call leave timeout. It is the observer side of `GatewaySessionListener`: sessions call back into it when they join a room.

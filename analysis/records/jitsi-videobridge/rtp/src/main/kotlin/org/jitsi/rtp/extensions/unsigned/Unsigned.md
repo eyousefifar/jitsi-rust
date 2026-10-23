@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpHeader.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/FieldParsers.kt]]"
 ---
-
 ## Purpose
 
 Widening conversions that keep unsigned values unsigned: `Byte.toPositiveInt`, `Short.toPositiveInt`, `Int.toPositiveLong`, plus looser `Number` variants. Kotlin (on the JVM) lacks usable unsigned types here, so wire fields wider than their signed container are stored sign-clean with these masks.

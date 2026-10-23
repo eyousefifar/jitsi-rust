@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/Node.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.kt]]"
 ---
-
 ## Purpose
 
 One-method interface: `handleEvent(event: Event)`. It is the common type that lets `Transceiver` push a control event into any pipeline object without knowing its concrete class.

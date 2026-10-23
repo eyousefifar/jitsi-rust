@@ -24,7 +24,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/rest/HandlerImpl.java]]"
 ---
-
 ## Purpose
 
 Static façade for jigasi health. It owns the lifecycle of the SIP periodic checker and answers "is jigasi healthy" from cached state only; it never performs a check inline (Health.java:102-136).

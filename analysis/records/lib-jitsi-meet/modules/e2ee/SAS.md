@@ -20,7 +20,6 @@ fixtures_needed: ["e2ee/"]
 links:
   - "[[lib-jitsi-meet:modules/e2ee/OlmAdapter.js]]"
 ---
-
 ## Purpose
 
 `SAS.ts` renders 6 SAS bytes into human-comparable forms: three decimal numbers or seven emoji pairs. The logic is borrowed from the Matrix JS SDK (lib-jitsi-meet:modules/e2ee/SAS.ts:4-10, 94-100).

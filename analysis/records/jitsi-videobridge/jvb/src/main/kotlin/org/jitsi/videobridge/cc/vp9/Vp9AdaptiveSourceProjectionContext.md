@@ -34,7 +34,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vpx/VpxUtils.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt]]"
 ---
-
 ## Purpose
 
 The VP9 K-SVC/flexible-mode projection context, in the RFC 7667 sense. It groups packets into pictures (one per picture ID, several spatial-layer frames each), decides per frame what to forward at the target quality index, and computes per-frame projections that rewrite SSRC, sequence number, timestamp, picture ID, and TL0PICIDX so layer and encoding switches are invisible to the receiver (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt:44-53). It implements the VP9 rows of docs/02-media-plane.md#4.4 and `doc/svc.md` (R-mx-007). Unlike the VP8 context, its unit of work is the picture, not the frame, because VP9 K-SVC superframes share a picture ID.

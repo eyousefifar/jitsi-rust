@@ -38,7 +38,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONDeserializer.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.java]]"
 ---
-
 ## Purpose
 
 JSON deserialization into the colibri2 IQ builders: `deserializeConferenceModify` turns a REST request body into a `ConferenceModifyIQ`, `deserializeConferenceModified` into a `ConferenceModifiedIQ`. It is the input side of the bridge's colibri-over-REST API (jitsi-videobridge:doc/rest-colibri2.md:7, 40-44). Every field is type-checked at read time with Jackson `require` calls; violations throw `IllegalArgumentException`.

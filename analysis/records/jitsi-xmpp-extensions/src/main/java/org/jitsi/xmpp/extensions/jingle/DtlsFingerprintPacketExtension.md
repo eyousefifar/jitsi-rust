@@ -27,7 +27,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/ZrtpHashPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The XEP-0320 DTLS-SRTP `fingerprint` element: hash function, DTLS setup role, the fingerprint value as element text, plus the legacy `required` attribute and a non-standard `cryptex` attribute. This is the DTLS half of every transport on the focus-bridge and focus-client paths.

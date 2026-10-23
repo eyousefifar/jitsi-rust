@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/VideoRtpPacket.kt]]"
 ---
-
 ## Purpose
 
 Abstract base for codec-specific parsing of one video source. A subclass inspects received packets and updates the source's layer descriptions with facts that need more than one packet (heights, scalability structures, decode targets). It also owns the lookup helpers that map a packet back to its encoding and layers.

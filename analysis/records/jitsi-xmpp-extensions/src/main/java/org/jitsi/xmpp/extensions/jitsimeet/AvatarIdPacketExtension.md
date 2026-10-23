@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AvatarUrl.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The `avatar-id` presence extension: a free-text avatar identifier in a MUC presence. Namespace `jabber:client`, element `avatar-id`, value in the element text (jitsi-xmpp-extensions:.../AvatarIdPacketExtension.java:35-41).

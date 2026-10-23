@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbPliPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacket.kt]]"
 ---
-
 ## Purpose
 
 Abstract marker for RTCP payload-specific feedback packets: packet type 206 (RFC 4585 section 6.3). It exists so dispatch and type tests can group FIR (4), PLI (1), and REMB (15) under one PT (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/PayloadSpecificRtcpFbPacket.kt:21-30).

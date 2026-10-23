@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TimeExpiringCacheTest.kt]]"
 ---
-
 ## Purpose
 
 A generic cache keyed by an ordered index type. It stores each value with its insertion time and prunes on insert: by a data timeout and a maximum element count, with best-effort accuracy (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TimeExpiringCache.kt:23-46).

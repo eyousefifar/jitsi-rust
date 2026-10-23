@@ -27,7 +27,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
   - "[[lib-jitsi-meet:modules/RTC/BridgeChannel.ts]]"
 ---
-
 ## Purpose
 
 One end of a colibri WebSocket bridge channel (R-mx-005). It adapts a Jetty WebSocket session into four events (`connected`, `text`, `closed`, `error`) delivered to an `EventHandler`, adds fire-and-forget string sending, and sends keepalive pings when configured. It is transport only: every message's meaning belongs to the handler (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.java:33-69, 176-203).

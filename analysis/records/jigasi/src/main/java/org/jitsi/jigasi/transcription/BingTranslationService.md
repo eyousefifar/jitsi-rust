@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationService.java]]"
 ---
-
 ## Purpose
 
 `BingTranslationService` translates interim and final speech text through the Microsoft Translator Text API v3. It is one of three swappable `TranslationService` backends, chosen by the translation feature config.

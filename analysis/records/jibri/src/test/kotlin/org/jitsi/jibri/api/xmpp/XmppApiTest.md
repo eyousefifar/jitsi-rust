@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriIqHelper.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt]]"
 ---
-
 ## Purpose
 
 Drives `XmppApi.handleIq` against a mocked `MucClient` to pin the jicofo-facing IQ contract: pending-then-on flows, busy errors, app-data parsing, and the bad-request fallback for old jicofo.

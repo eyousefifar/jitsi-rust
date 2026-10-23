@@ -27,7 +27,6 @@ links:
   - "[[lib-jitsi-meet:modules/RTC/RTC.js]]"
   - "[[lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts]]"
 ---
-
 ## Purpose
 
 `JitsiConferenceEventManager` wires every lower-layer event to the `JitsiConference` state machine and its public event emitter. It has four setup passes: XMPP (Jingle callbacks, AV moderation, visitors), chat room (presence, errors, moderation), RTC (tracks, dominant speaker, bridge channel), and statistics (audio levels, byte-sent stats).

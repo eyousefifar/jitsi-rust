@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelectionStrategy.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt]]"
 ---
-
 ## Purpose
 
 Kotest spec for `RegionBasedBridgeSelectionStrategy.select`. It pins three scenarios: plain region match, stress preference (`preferLowestStress` port), and region-preferred-over-stress (`preferRegionWhenStressIsEqual` port).

@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/RegionBasedBridgeSelectionStrategy.kt]]"
 ---
-
 ## Purpose
 
 The default bridge selection strategy. It keeps every participant of a conference on one bridge (jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/SingleBridgeSelectionStrategy.kt:21-25). The shipped default is `selection-strategy = SingleBridgeSelectionStrategy` (jicofo-selector/src/main/resources/reference.conf:51; docs/03-control-plane.md#2.1 fact 5).

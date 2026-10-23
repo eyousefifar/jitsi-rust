@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt]]"
 ---
-
 ## Purpose
 
 Tests `MediaSourceDesc` construction and the dependency-aware `getBitrate` walk over its layer tree: 3 simulcast encodings (SSRCs 0xdeadbeef, 0xcafebabe, 0x01234567) times 3 Vpx temporal layers.

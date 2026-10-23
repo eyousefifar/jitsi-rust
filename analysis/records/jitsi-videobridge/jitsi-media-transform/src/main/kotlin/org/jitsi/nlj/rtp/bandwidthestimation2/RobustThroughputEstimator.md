@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/NetworkTypes.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/LossBasedBweV2.kt]]"
 ---
-
 ## Purpose
 
 Estimates the acknowledged (received) bitrate from a window of packet feedback, defending against reordering and delay spikes. It is a Kotlin port of libwebrtc `robust_throughput_estimator` (Chromium 138, branch-heads/7204) (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/RobustThroughputEstimator.kt:36-42). It implements `AcknowledgedBitrateEstimatorInterface` and is the default implementation of that factory (AcknowledgedBitrateEstimatorInterface.kt:39-45).

@@ -35,7 +35,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/config/BitrateControllerConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
 ---
-
 ## Purpose
 
 `BandwidthAllocator` solves the per-receiver layer allocation. It orders the conference media sources by selection and speech activity, computes LastN-adjusted effective constraints, then greedily distributes the available bandwidth over `SingleSourceAllocation`s until a fixed point. It fires events when the allocation or the effective constraints change. It is pure decision logic; `PacketHandler` applies the result.

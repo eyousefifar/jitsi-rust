@@ -25,7 +25,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt]]"
 ---
-
 ## Purpose
 
 Periodic end-to-end health check of jicofo. It is a `HealthCheckService` whose check creates a real test conference and pings every XMPP provider (JicofoHealthChecker.kt:46-51, 100-145).

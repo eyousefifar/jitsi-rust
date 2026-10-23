@@ -34,7 +34,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbFirPacket.kt]]"
 ---
-
 ## Purpose
 
 Handles all outgoing keyframe requests of one sending endpoint: bridge-triggered requests (`requestKeyframe`), translation of forwarded PLI/FIR to what the media sender supports, and aggregation through two rate limits (per receiver per source, and source-wide) plus an optional keyframe-cost budget. docs/02-media-plane.md:141 states the rule; docs/10-performance-playbook.md#4 M5 requires exact semantics ("PLI storms are a self-inflicted outage").

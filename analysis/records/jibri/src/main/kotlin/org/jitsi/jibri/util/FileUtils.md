@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt]]"
 ---
-
 ## Purpose
 
 One function, `createIfDoesNotExist(path, logger)`: create a directory (with parents) if absent, log and return false on failure, true otherwise (jibri:src/main/kotlin/org/jitsi/jibri/util/FileUtils.kt:23-33).

@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNode.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt]]"
 ---
-
 ## Purpose
 
 Codec for the transport-wide-cc (TCC) RTP header extension: a 2-byte big-endian sequence number assigned per outgoing media packet. Get and set only.

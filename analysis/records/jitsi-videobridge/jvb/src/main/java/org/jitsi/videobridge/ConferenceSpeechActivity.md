@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/RecentSpeakersList.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ConferenceSpeechActivityConfig.kt]]"
 ---
-
 ## Purpose
 
 Tracks who is talking in a conference. It wraps `DominantSpeakerIdentification` (from jitsi-utils), keeps three ordered views of the endpoints — by speech activity, in LastN order, and the recent-speakers list — and notifies the conference when the dominant speaker or the ordering changes.

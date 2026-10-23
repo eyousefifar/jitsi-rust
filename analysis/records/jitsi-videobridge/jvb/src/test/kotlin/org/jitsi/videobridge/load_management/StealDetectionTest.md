@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/load_management/StealDetection.kt]]"
 ---
-
 ## Purpose
 
 CPU steal detection from `/proc/stat`-format files: steal percentage math and robustness against malformed input.

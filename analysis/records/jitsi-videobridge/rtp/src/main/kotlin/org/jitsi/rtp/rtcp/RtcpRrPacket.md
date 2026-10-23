@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt]]"
 ---
-
 ## Purpose
 
 Parses and builds the RTCP receiver report (PT 201, RFC 3550 section 6.4.2): an 8-byte header block (including the packet sender SSRC) followed by `reportCount` 24-byte report blocks. The bridge both receives RRs (from endpoints) and generates its own RRs (toward endpoints), so this class is on both wire directions (docs/02-media-plane.md:67, RTCP RR and SR generation).

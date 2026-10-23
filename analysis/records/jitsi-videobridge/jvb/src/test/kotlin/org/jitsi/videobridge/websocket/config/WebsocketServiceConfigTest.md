@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfig.kt]]"
 ---
-
 ## Purpose
 
 Config matrix for the colibri WebSocket service: accessors when disabled, domain/relay-domain resolution, and single vs list properties.

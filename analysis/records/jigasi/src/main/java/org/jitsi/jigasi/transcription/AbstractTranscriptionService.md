@@ -27,7 +27,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/VoskTranscriptionService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `AbstractTranscriptionService` is the shared base of every transcription backend. It owns the lazy audio mixer device that taps conference audio into the backend and the silence-filter opt-out flag.

@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/Node.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/PipelineDsl.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `ExclusivePathDemuxer`, the RTP/RTCP splitter: a packet goes to at most one path even when several predicates match.

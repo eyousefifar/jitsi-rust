@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/exceptions/BadRequestExceptionWithMessage.java]]"
 ---
-
 ## Purpose
 
 The 500 twin of `BadRequestExceptionWithMessage`: builds a JAX-RS `InternalServerErrorException` whose message reaches the response, which the stock String constructor fails to do (InternalServerErrorExceptionWithMessage.java:24-34).

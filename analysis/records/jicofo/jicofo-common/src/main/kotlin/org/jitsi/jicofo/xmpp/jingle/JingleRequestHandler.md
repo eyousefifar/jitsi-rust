@@ -21,7 +21,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt]]"
 ---
-
 ## Purpose
 
 The per-session callback interface `JingleSession` invokes for every accepted incoming Jingle action. Each method returns an optional `StanzaError`; non-null becomes the IQ error response (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleRequestHandler.kt:29-87).

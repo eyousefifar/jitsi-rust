@@ -22,7 +22,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.kt]]"
 ---
-
 ## Purpose
 
 A global, per-process counter of endpoint caps node/ver strings (XEP-0115) to the feature set seen with them (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppCapsStats.kt:28-59).

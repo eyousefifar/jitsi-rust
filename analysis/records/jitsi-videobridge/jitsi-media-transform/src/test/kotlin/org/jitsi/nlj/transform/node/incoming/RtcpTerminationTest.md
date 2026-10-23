@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `RtcpTermination`: the bridge strips receiver report blocks from compound RTCP before forwarding, and recycles the original buffer.

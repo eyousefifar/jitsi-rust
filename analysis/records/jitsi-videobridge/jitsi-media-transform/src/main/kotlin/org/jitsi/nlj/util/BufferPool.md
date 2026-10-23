@@ -28,7 +28,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/ByteArrayBufferImpl.java]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/Packet.kt]]"
 ---
-
 ## Purpose
 
 Global indirection for packet buffer acquisition and release. The comment states the contract: all byte buffers the pipeline needs come from `getBuffer`; every used buffer goes back through `returnBuffer` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/BufferPool.kt:19-23). By default it allocates fresh arrays and frees nothing; the bridge installs a real pool at startup.

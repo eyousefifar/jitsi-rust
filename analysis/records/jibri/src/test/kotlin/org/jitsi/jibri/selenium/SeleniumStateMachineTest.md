@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt]]"
 ---
-
 ## Purpose
 
 Pins the selenium state machine's startup transitions: join -> running, join-failure -> error, error latching (no further updates), and invalid transitions throwing.

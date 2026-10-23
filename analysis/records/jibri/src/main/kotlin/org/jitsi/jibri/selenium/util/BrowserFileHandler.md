@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/util/PjsuaFileHandler.kt]]"
 ---
-
 ## Purpose
 
 An empty subclass of `java.util.logging.FileHandler` (jibri:.../selenium/util/BrowserFileHandler.kt:21). It exists only as a named type for the handler which writes the "browser" logger's output (chromedriver output) to a file.

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/IndexTracker.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for the four unwrapping index trackers: RTP sequence (16-bit), Long (configurable bits), picture id (15-bit), and RTP timestamp (32-bit). Each must extend cyclic values into monotonic indices, reject out-of-range input, and support reset.

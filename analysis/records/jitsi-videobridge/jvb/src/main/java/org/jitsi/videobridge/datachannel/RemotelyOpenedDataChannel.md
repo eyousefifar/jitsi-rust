@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/OpenChannelAckMessage.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelProtocolConstants.java]]"
 ---
-
 ## Purpose
 
 The `DataChannel` variant for channels the remote side opened: it marks itself ready at once and answers the DCEP open with an ack. It adds no other behavior.

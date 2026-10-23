@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/NodeVisitor.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeVisitorTest.kt]]"
 ---
-
 ## Purpose
 
 Smoke test for `NodeTeardownVisitor`: it walks an incoming-style and an outgoing-style pipeline teardown without throwing. There are no assertions beyond "no exception".

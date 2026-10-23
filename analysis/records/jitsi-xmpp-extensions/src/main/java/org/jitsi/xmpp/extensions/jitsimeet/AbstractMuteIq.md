@@ -24,7 +24,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/strophe.emuc.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/ChatRoom.ts]]"
 ---
-
 ## Purpose
 
 The Smack `IQ` shell of the `<mute>` element. One abstract class serves all three mute namespaces (`http://jitsi.org/jitmeet/audio|video|desktop`; subclasses in MuteIq.kt:18-43, matching docs/04-protocol-reference.md#3 row `<mute>`). It carries `jid`, optional `actor`, and a `mute` boolean in the element text.

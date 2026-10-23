@@ -22,7 +22,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/token/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_test_observer_http.lua]]"
 ---
-
 ## Purpose
 
 Internal HTTP endpoint `POST /send-system-chat-message` that delivers private system chat messages to specific participants of a MUC room. Authenticated with a dedicated ASAP system token (separate key set from login tokens); a valid token authorizes action on any room (jitsi-meet:resources/prosody-plugins/mod_system_chat_message.lua:1-24).

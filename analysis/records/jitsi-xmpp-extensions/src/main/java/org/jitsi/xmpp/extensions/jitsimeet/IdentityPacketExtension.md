@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Participant.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AvatarIdPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The `identity` MUC-presence extension for authenticated deployments. It carries the JWT user profile: `<user>` with `<id>`, `<name>`, `<avatar>`, plus a top-level `<group>` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IdentityPacketExtension.java:30-42). Namespace `jabber:client` (IdentityPacketExtension.java:58), so the xmlns is omitted inside normal presence stanzas.

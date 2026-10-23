@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `EndpointConnectionStats` RTT computation from SR/RR pairs. It pins the round-trip arithmetic and every degenerate case.

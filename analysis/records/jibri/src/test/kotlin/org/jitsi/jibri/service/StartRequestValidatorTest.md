@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidator.kt]]"
 ---
-
 ## Purpose
 
 Pins `StartRequestValidator` end to end: minimal requests from any jicofo release pass for streaming, file recording, and SIP; bad RTMP URLs and bad recording params are refused.

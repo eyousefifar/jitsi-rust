@@ -23,8 +23,8 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfoTest.kt]]"
 ---
-
 ## Purpose
 
 `SourceInfo` is one source's presence-advertised state (name, muted, videoType, mediaType), and `parseSourceInfoJson` decodes the JSON payload of the `SourceInfo` presence extension the jitsi-meet client publishes (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.kt:24-64). It drives the focus's per-member mute state and unmuted-sender counts (R-fc-008 observability).

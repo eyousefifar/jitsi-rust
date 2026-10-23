@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeBitrateEstimator.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/ProbingDataSender.kt]]"
 ---
-
 ## Purpose
 
 Decides when the `GoogleCc2` stack should send probe clusters and at what rate. It is a Kotlin port of libwebrtc `probe_controller` (Chromium 138, branch-heads/7204), with field-trial knobs frozen at defaults (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeController.kt:35-40, 71-127). It runs a three-state machine (`kInit`, `kWaitingForProbingResult`, `kProbingComplete`) and returns lists of `ProbeClusterConfig` for the pacer. The network-state-estimate hooks of upstream are deliberately stubbed out (ProbeController.kt:161, 349-351, 424, 457-460).

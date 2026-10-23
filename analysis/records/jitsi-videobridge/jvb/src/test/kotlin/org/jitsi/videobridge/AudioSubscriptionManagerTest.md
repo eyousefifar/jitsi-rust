@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AudioSubscriptionManager.kt]]"
   - "[[jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/AudioSubscriptionTest.kt]]"
 ---
-
 ## Purpose
 
 Conference-level suite for `AudioSubscriptionManager`: per-endpoint want/deny decisions per SSRC, subscription modes (All/None/Include/Exclude), explicit-subscription source tracking, endpoint removal cleanup, and debug state.

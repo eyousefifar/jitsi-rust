@@ -21,7 +21,6 @@ links:
   - "[[docker-jitsi-meet:prosody/rootfs/prosody-plugins/sasl_cyrus.lua]]"
   - "[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]"
 ---
-
 ## Purpose
 
 Prosody auth provider that delegates the whole SASL exchange to the system Cyrus SASL library (libsasl2), typically backed by LDAP or Kerberos in Jitsi deployments. It is a vendored copy of the upstream Prosody module (docker-jitsi-meet:prosody/rootfs/prosody-plugins/mod_auth_cyrus.lua:1-85).

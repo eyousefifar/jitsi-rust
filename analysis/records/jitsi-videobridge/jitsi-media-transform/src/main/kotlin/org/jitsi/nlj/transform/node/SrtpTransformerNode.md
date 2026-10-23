@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/PacketInfo.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/NodeStatsBlock.kt]]"
 ---
-
 ## Purpose
 
 Pipeline wrapper that applies an SRTP/SRTCP transform to every packet, once the crypto transformer exists. Before the transformer arrives (DTLS handshake not finished), it caches up to 1024 packets so the start of the stream, likely a keyframe, is not lost. It also counts SRTP error outcomes for stats.

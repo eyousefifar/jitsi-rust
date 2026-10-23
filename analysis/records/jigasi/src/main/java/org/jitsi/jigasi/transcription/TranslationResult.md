@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationResultListener.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java]]"
 ---
-
 ## Purpose
 
 `TranslationResult` is the value object for one translated speech segment. It bundles the target language tag, the translated text, and the `TranscriptionResult` it came from.

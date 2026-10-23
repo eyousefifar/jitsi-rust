@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtxHandler.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameProjection.java]]"
 ---
-
 ## Purpose
 
 Rewrites RTP sequence numbers of one SSRC so the receiver never sees gaps the bridge created by dropping packets. Accepts or drops are declared by the caller. An optional bounded history keeps the accept/drop map, so a retransmission or a late packet still gets the number the receiver expects.

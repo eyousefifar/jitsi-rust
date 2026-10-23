@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpLayerDesc.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/MediaSourceDesc.kt]]"
 ---
-
 ## Purpose
 
 `BandwidthAllocation` is the output value of the allocation algorithm: one `SingleAllocation` per media source, plus `oversending`, total ideal and target bps, and the list of sources suspended by bandwidth limits. `SingleAllocation` names the chosen target layer and the unconstrained ideal layer for one source.

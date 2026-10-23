@@ -26,7 +26,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/strophe.rayo.ts]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
-
 ## Purpose
 
 Outbound IQ filter on the main VirtualHost for Rayo `dial` IQs (SIP dial-out and transcription). It strips client-supplied dial headers, gates the dial on JWT features or owner affiliation, applies per-session and per-room call limits, and re-injects trusted headers that jigasi reads (jitsi-meet:resources/prosody-plugins/mod_filter_iq_rayo.lua:1-7, 91-226).

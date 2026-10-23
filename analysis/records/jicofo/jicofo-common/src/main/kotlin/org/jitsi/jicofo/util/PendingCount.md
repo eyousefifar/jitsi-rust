@@ -19,8 +19,8 @@ tests_to_port: ["jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/PendingCoun
 fixtures_needed: []
 links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/PendingCountTest.kt]]"
 ---
-
 ## Purpose
 
 Counts events that were triggered but may never happen, and expires them from the count after a timeout. The documented use case is visitors invited to a visitor chat room who have not joined yet (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/util/PendingCount.kt:26-29).

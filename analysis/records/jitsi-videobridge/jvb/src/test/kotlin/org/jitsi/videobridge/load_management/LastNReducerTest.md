@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/load_management/LastNReducer.kt]]"
 ---
-
 ## Purpose
 
 Tests `LastNReducer` against a mock videobridge/conferences: reducing the bridge-wide Last-N when loaded and recovering it stepwise.

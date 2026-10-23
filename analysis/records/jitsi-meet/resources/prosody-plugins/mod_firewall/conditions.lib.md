@@ -23,7 +23,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/actions.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_firewall/definitions.lib.lua]]"
 ---
-
 ## Purpose
 
 Condition handler table for the firewall DSL. Each handler turns one `CONDITION: arg` line into Lua predicate code plus a dependency list. This file defines the full condition vocabulary of the rule language (jitsi-meet:resources/prosody-plugins/mod_firewall/conditions.lib.lua:1-384).

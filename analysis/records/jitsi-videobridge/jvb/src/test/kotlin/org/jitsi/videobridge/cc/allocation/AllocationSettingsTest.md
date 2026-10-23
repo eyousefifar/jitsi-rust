@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/AllocationSettings.kt]]"
 ---
-
 ## Purpose
 
 Pins `AllocationSettings` update semantics: source-name signaling, `changed` detection, and assumed-bandwidth clamping.

@@ -28,7 +28,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RTPHdrExtPacketExtension.java]]"
 ---
-
 ## Purpose
 
 Models one RTP payload type from signaling: the 7-bit pt number, encoding name, media type, clock rate, fmtp parameters, and the set of rtcp-fb strings. Subclasses fix known encodings (VP8, VP9, AV1, H264, RTX, Opus, telephone-event, RED) with their default clock rates and channels.

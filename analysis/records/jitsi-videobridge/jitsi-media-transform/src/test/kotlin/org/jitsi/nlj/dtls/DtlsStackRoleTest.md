@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsStack.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsRole.kt]]"
 ---
-
 ## Purpose
 
 Tests `DtlsStack` role application: first-time `actAsServer`/`actAsClient` install the role, a repeated application must be a no-op returning false and keep the same role object, and a genuine change replaces the role.

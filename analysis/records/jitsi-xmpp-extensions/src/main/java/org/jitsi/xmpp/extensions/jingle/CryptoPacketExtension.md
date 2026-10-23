@@ -22,7 +22,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
 ---
-
 ## Purpose
 
 The `crypto` element (XEP-0167 / RFC 4568 SDES signaling) describing one SRTP crypto suite: `crypto-suite`, `key-params`, optional `session-params`, and a `tag` identifier. It is the value type carried by `encryption`.

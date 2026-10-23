@@ -23,7 +23,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Redirects outbound s2s connections for chosen domains to a fixed host and port, bypassing SRV discovery. The option `mod_s2sout_override` maps a destination domain to a `tcp://host:port` or `tls://host:port` URL (jitsi-meet:resources/prosody-plugins/mod_s2sout_override.lua:1-7).

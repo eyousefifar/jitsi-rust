@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_debug_traceback.lua]]"
 ---
-
 ## Purpose
 
 A custom Prosody log sink named `ringbuffer`. It keeps recent log lines in memory and writes them to a file when a configured OS signal or Prosody event fires. It is the post-mortem log capture for the server process (jitsi-meet:resources/prosody-plugins/mod_log_ringbuffer.lua:1-5).

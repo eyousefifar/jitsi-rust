@@ -24,8 +24,8 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.kt]]"
+  - "[[jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRoleTest.kt]]"
 ---
-
 ## Purpose
 
 The focus's four-level role model over XEP-0045 role/affiliation pairs: OWNER, MODERATOR, PARTICIPANT, VISITOR (jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.kt:24-35). `fromSmack` maps the raw pair to this model; two extension functions encode "at least moderator" and "at least owner" (MemberRole.kt:37-55).

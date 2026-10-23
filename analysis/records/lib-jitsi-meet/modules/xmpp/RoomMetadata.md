@@ -27,7 +27,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
 
 ---
-
 ## Purpose
 
 Client half of room metadata: it stores the latest metadata object delivered by the room-metadata XMPP component and sends metadata updates for a key as a `<room_metadata>` message (lib-jitsi-meet:modules/xmpp/RoomMetadata.ts:11-14).

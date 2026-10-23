@@ -20,7 +20,6 @@ fixtures_needed: ["jibri-http/"]
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
 ---
-
 ## Purpose
 
 HTTP-level tests of the external API through the ktor test application: the `/health` JSON shape and the `startService` request parsing, including YouTube stream-key normalization.

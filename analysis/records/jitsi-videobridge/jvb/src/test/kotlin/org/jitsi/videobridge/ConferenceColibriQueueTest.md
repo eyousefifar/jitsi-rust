@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
 ---
-
 ## Purpose
 
 Pins the interaction between `ColibriQueue` request serialization and conference expiration. Every queued/outstanding request must get a `conference_not_found` error IQ once the conference expires, and expiration is deferred while requests are pending.

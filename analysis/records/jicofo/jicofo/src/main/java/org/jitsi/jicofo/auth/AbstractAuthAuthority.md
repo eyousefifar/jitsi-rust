@@ -32,7 +32,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
 ---
-
 ## Purpose
 
 Shared engine for the two `AuthenticationAuthority` implementations (`XMPPDomainAuthAuthority`, `ExternalJWTAuthority`). It owns the session store (keyed by session id), the login/logout IQ flow, session verification for `conference` IQs, expiry, and listener notification (jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.java:40-42). Full flow walk: [AbstractAuthAuthority-notes.md](AbstractAuthAuthority-notes.md).

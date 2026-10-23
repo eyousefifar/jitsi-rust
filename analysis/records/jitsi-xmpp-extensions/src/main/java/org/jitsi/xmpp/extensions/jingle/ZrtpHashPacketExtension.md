@@ -21,7 +21,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/DtlsFingerprintPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The `zrtp-hash` element of XEP-0262 (a deferred XEP): carries a ZRTP hello hash plus the ZRTP version, letting peers bind ZRTP to the signaling channel (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/ZrtpHashPacketExtension.java:20-41).

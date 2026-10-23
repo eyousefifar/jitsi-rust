@@ -25,7 +25,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSender.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Util.kt]]"
 ---
-
 ## Purpose
 
 An `ObserverNode` that feeds every passing packet's length into a `PacketStreamStats` tracker, producing the stream's bitrate and packet rate. The receive instance answers "is this endpoint sending/receiving media"; the send instance feeds endpoint bandwidth statistics.

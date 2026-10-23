@@ -32,7 +32,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionContext.java]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.kt]]"
 ---
-
 ## Purpose
 
 `PacketHandler` applies a `BandwidthAllocation` to the packet stream. It owns one `AdaptiveSourceProjection` per forwarded media source, keyed by every SSRC of every encoding, and routes RTP accept/rewrite and RTCP SR rewrite through them. It converts layer decisions into forwarded packets.

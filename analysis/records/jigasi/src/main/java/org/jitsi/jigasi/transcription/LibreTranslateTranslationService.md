@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/BingTranslationService.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationService.java]]"
 ---
-
 ## Purpose
 
 `LibreTranslateTranslationService` translates text through a self-hosted LibreTranslate instance. It is one of three swappable `TranslationService` backends.

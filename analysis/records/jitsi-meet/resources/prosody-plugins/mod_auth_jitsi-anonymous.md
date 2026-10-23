@@ -25,7 +25,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/ResumeTask.ts]]"
   - "[[lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts]]"
 ---
-
 ## Purpose
 
 Authentication provider for the anonymous guest VirtualHost (`guest.<domain>`). Any client logs in with SASL `ANONYMOUS`. The extra behavior over the vanilla plugin is stable identity across XEP-0198 reconnects: a returning session reuses the JID of the session it resumes (jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-anonymous.lua:1-3).

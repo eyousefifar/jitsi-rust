@@ -42,8 +42,11 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_jiconop.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
   - "[[jitsi-meet:config.js]]"
+  - "[[lib-jitsi-meet:modules/xmpp/xmpp.spec.ts]]"
+  - "[[lib-jitsi-meet:JitsiConnection.ts]]"
+  - "[[lib-jitsi-meet:JitsiConnectionErrors.ts]]"
+  - "[[lib-jitsi-meet:JitsiConnectionEvents.ts]]"
 ---
-
 ## Purpose
 
 `XMPP` is the lib-jitsi-meet connection facade. It owns connection setup and status classification, JWT token handling, feature discovery of server components via domain disco#info, the client's advertised capability list, room creation and JID rules, and the private-message routing for the jitsi-meet plugin components (lib-jitsi-meet:modules/xmpp/xmpp.ts:267-297, 315-437).

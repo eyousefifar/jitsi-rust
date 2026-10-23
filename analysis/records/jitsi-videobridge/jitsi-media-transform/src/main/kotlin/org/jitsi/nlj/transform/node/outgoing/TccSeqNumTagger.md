@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/StreamInformation.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/TccHeaderExtension.kt]]"
 ---
-
 ## Purpose
 
 Stamps a per-sender transport-cc sequence number on every outgoing video RTP packet and reports each number to the transport-cc engine twice: once when tagged, once when the packet is actually sent. The engine uses the sequence numbers to build the transport-cc feedback packets it sends to the media sender.

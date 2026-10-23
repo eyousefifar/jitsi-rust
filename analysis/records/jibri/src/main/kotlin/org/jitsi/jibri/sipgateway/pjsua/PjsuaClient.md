@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessState.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
 ---
-
 ## Purpose
 
 Runs the `pjsua` SIP client as an external process and supervises it: builds the pjsua command line from the request params, maps process exits to component states, and shuttles DTMF commands from pjsua to the service over a named FIFO (jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt:53-66). It is the only `SipClient` implementation (SipClient.kt:74-84).

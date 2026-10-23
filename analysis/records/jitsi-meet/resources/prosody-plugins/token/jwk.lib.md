@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/token/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/luajwtjitsi.lib.lua]]"
 ---
-
 ## Purpose
 
 Converts an RSA JWK (`n`, `e` in base64url) into a PEM `PUBLIC KEY` block, using a hand-written ASN.1 DER encoder. `token/util.lib.lua` calls it for every key in a JWKS response from `cache_keys_url` (token/jwk.lib.lua:1-10; token/util.lib.lua:213-223).

@@ -24,7 +24,6 @@ links:
   - "[[lib-jitsi-meet:JitsiConference.ts]]"
   - "[[lib-jitsi-meet:JitsiConnection.ts]]"
 ---
-
 ## Purpose
 
 The stock client's default configuration object and its inline documentation (config.js:27 onward). Clients stay stock per the mission, so this file is a behavior reference: the key names, defaults, and comments here define what our server-side config must honor and what deployment templates must emit.

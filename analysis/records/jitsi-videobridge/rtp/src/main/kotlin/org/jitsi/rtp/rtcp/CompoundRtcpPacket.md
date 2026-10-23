@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.kt]]"
 ---
-
 ## Purpose
 
 Models one RTCP compound datagram: a sequence of RTCP SR/RR/SDES/BYE/XR and feedback sub-packets in one buffer. It parses the datagram into typed sub-packets and builds compounds for sending. The compound is itself an `RtcpPacket` whose buffer is the whole datagram (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/CompoundRtcpPacket.kt:22-28).

@@ -23,7 +23,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/StropheLastSuccess.ts]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_auth_jitsi-anonymous.lua]]"
 ---
-
 ## Purpose
 
 The XEP-0198 client state machine, hooked into Strophe by monkey-patching `connect`, `_doDisconnect`, `disconnect`, `xmlOutput`, and `_onStreamFeaturesAfterSASL`. It counts sent and received stanzas, keeps an unacknowledged-stanza queue, answers server `<r>` requests, and drives the full resume flow: `enable resume='true'` -> token -> reconnect with `previd` -> `resumed` -> unacked replay (lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts:77-98, 235-254, 297-365).

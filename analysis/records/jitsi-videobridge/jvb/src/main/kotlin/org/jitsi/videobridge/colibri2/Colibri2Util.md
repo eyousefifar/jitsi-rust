@@ -26,7 +26,6 @@ links:
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Error.java]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java]]"
 ---
-
 ## Purpose
 
 Five factory functions that build Colibri2 error IQs. Each pairs an XMPP stanza condition with a machine-readable `Colibri2Error` reason extension. The reasons are the contract jicofo's `Colibri2Session` switches on ([R-mx-009], docs/02-media-plane.md#8 item 8, docs/04-protocol-reference.md#4 `<error>` row).

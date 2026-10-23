@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/BandwidthEstimationTest.kt]]"
 ---
-
 ## Purpose
 
 Developer debug aid: a Google Charts `ScatterChart` renderer for the bandwidth-estimation simulation output. It draws one chart per entry of a global `charts` array.

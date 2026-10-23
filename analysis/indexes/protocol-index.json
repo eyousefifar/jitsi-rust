@@ -140,6 +140,14 @@
    "sasl/session-query/"
   ]
  },
+ "BOSH": {
+  "records": [
+   "lib-jitsi-meet:JitsiConnection.ts",
+   "lib-jitsi-meet:JitsiConnectionErrors.ts",
+   "lib-jitsi-meet:JitsiConnectionEvents.ts"
+  ],
+  "fixtures": []
+ },
  "BOSH (XEP-0124)": {
   "records": [
    "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua",
@@ -374,8 +382,11 @@
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt",
+   "lib-jitsi-meet:JitsiTrackEvents.ts",
    "lib-jitsi-meet:modules/RTC/BridgeChannel.ts",
-   "lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts"
+   "lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts",
+   "lib-jitsi-meet:modules/connectivity/TrackStreamingStatus.ts",
+   "lib-jitsi-meet:modules/qualitycontrol/QualityController.ts"
   ],
   "fixtures": [
    "colibri-ws/",
@@ -547,6 +558,18 @@
    "http/room-size/"
   ]
  },
+ "Jingle": {
+  "records": [
+   "lib-jitsi-meet:modules/xmpp/JingleSessionPC.spec.ts",
+   "lib-jitsi-meet:modules/xmpp/JingleSessionState.spec.ts",
+   "lib-jitsi-meet:service/RTC/MediaDirection.ts",
+   "lib-jitsi-meet:service/xmpp/XMPPEvents.ts",
+   "lib-jitsi-meet:service/xmpp/XMPPExtensioProtocols.ts"
+  ],
+  "fixtures": [
+   "jingle/content-modify/"
+  ]
+ },
  "Jingle (XEP-0166)": {
   "records": [
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecConfig.kt",
@@ -611,6 +634,15 @@
   "fixtures": [
    "colibri-ws/",
    "colibri/"
+  ]
+ },
+ "MUC": {
+  "records": [
+   "lib-jitsi-meet:modules/xmpp/ChatRoom.spec.ts",
+   "lib-jitsi-meet:service/xmpp/XMPPEvents.ts"
+  ],
+  "fixtures": [
+   "muc/presence/"
   ]
  },
  "MUC 407 registration-required with lobbyroom": {
@@ -966,9 +998,11 @@
    "jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/RtpParser.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/PerSsrcMapCapTest.kt",
    "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/AudioRedHandlerTest.kt",
-   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/Utils.kt"
+   "jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/Utils.kt",
+   "lib-jitsi-meet:modules/red/red.spec.ts"
   ],
   "fixtures": [
+   "audio-red/",
    "rtp/"
   ]
  },
@@ -1587,7 +1621,8 @@
   "records": [
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt",
-   "lib-jitsi-meet:modules/RTC/BridgeChannel.ts"
+   "lib-jitsi-meet:modules/RTC/BridgeChannel.ts",
+   "lib-jitsi-meet:modules/qualitycontrol/ReceiveAudioController.ts"
   ],
   "fixtures": [
    "colibri-ws/",
@@ -1610,7 +1645,8 @@
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/AllocationSettingsTest.kt",
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/ReceiverConstraintsMapTest.kt",
    "lib-jitsi-meet:modules/RTC/BridgeChannel.ts",
-   "lib-jitsi-meet:modules/RTC/RTC.js"
+   "lib-jitsi-meet:modules/RTC/RTC.js",
+   "lib-jitsi-meet:modules/qualitycontrol/ReceiveVideoController.ts"
   ],
   "fixtures": [
    "colibri-ws/",
@@ -1724,6 +1760,15 @@
  "SDES": {
   "records": [
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EncodingsManager.java"
+  ],
+  "fixtures": []
+ },
+ "SDP": {
+  "records": [
+   "lib-jitsi-meet:service/RTC/CodecMimeType.spec.ts",
+   "lib-jitsi-meet:service/RTC/CodecMimeType.ts",
+   "lib-jitsi-meet:service/RTC/MediaDirection.spec.ts",
+   "lib-jitsi-meet:service/RTC/MediaDirection.ts"
   ],
   "fixtures": []
  },
@@ -1855,7 +1900,8 @@
  },
  "SenderVideoConstraints": {
   "records": [
-   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt"
+   "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt",
+   "lib-jitsi-meet:modules/qualitycontrol/SendVideoController.ts"
   ],
   "fixtures": [
    "colibri-ws/",
@@ -1886,9 +1932,19 @@
  },
  "SourceInfo presence": {
   "records": [
-   "lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts"
+   "lib-jitsi-meet:JitsiParticipant.ts",
+   "lib-jitsi-meet:JitsiTrackEvents.ts",
+   "lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts",
+   "lib-jitsi-meet:modules/qualitycontrol/CodecSelection.ts",
+   "lib-jitsi-meet:modules/sdp/LocalSdpMunger.ts",
+   "lib-jitsi-meet:modules/sdp/SDPDiffer.ts",
+   "lib-jitsi-meet:modules/sdp/SDPUtil.ts",
+   "lib-jitsi-meet:modules/sdp/SdpSimulcast.ts",
+   "lib-jitsi-meet:modules/sdp/constants.ts"
   ],
-  "fixtures": []
+  "fixtures": [
+   "jingle/codec-presence"
+  ]
  },
  "SourceInfo presence (jabber:client)": {
   "records": [
@@ -2079,6 +2135,15 @@
    "http/room-size/"
   ]
  },
+ "XEP-0176 ICE-UDP": {
+  "records": [
+   "lib-jitsi-meet:modules/sdp/SDP.ts",
+   "lib-jitsi-meet:modules/sdp/constants.ts"
+  ],
+  "fixtures": [
+   "jingle/sdp-to-jingle-sample"
+  ]
+ },
  "XEP-0198 stream management": {
   "records": [
    "docker-jitsi-meet:prosody/rootfs/defaults/conf.d/brewery.cfg.lua",
@@ -2185,6 +2250,15 @@
   ],
   "fixtures": []
  },
+ "XEP-0320 DTLS-SRTP": {
+  "records": [
+   "lib-jitsi-meet:modules/sdp/SDP.ts",
+   "lib-jitsi-meet:modules/sdp/constants.ts"
+  ],
+  "fixtures": [
+   "jingle/sdp-to-jingle-sample"
+  ]
+ },
  "XMPP BOSH/WebSocket raw input": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/StropheLastSuccess.ts"
@@ -2194,6 +2268,13 @@
  "XMPP MUC brewery": {
   "records": [
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/mucclient/MucClient.java"
+  ],
+  "fixtures": []
+ },
+ "XMPP WebSocket": {
+  "records": [
+   "lib-jitsi-meet:JitsiConnection.ts",
+   "lib-jitsi-meet:JitsiConnectionEvents.ts"
   ],
   "fixtures": []
  },
@@ -2229,6 +2310,12 @@
   "fixtures": [
    "muc/"
   ]
+ },
+ "XMPP over WebSocket": {
+  "records": [
+   "lib-jitsi-meet:modules/xmpp/XmppConnection.spec.ts"
+  ],
+  "fixtures": []
  },
  "XMPP over WebSocket (RFC 7395)": {
   "records": [
@@ -2410,6 +2497,12 @@
    "room-metadata/"
   ]
  },
+ "audio-translation XMPP error conditions": {
+  "records": [
+   "lib-jitsi-meet:JitsiAudioTranslationErrors.ts"
+  ],
+  "fixtures": []
+ },
  "audiomuted@jabber:client": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.java"
@@ -2460,6 +2553,12 @@
   "fixtures": [
    "muc/av-moderation/"
   ]
+ },
+ "available-media@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/ConferenceMediaPacketExtension.java"
+  ],
+  "fixtures": []
  },
  "avatar-id@jabber:client": {
   "records": [
@@ -2578,6 +2677,18 @@
   ],
   "fixtures": []
  },
+ "call-info@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/CallInfoPacketExtension.java"
+  ],
+  "fixtures": []
+ },
+ "callid@http://jitsi.org/protocol/condesc": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/condesc/CallIdExtension.java"
+  ],
+  "fixtures": []
+ },
  "cancel/item-not-found error": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_filter_iq_jibri.lua"
@@ -2634,7 +2745,8 @@
  },
  "capability@jitsi:colibri2": {
   "records": [
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Capability.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Capability.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/colibri2/CapabilityTest.java"
   ],
   "fixtures": [
    "colibri2/"
@@ -2661,7 +2773,8 @@
  },
  "client-requirements@jitsi:client-requirements": {
   "records": [
-   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.kt"
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.kt",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIqTest.kt"
   ],
   "fixtures": [
    "clientrequirements/"
@@ -2680,11 +2793,34 @@
  },
  "client-version@http://jitsi.org/protocol/focus": {
   "records": [
-   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.kt"
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.kt",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtensionTest.kt"
   ],
   "fixtures": [
    "jingle/session-accept.xml"
   ]
+ },
+ "clientrequirements": {
+  "records": [
+   "lib-jitsi-meet:modules/xmpp/ChatRoom.clientRequirements.spec.ts"
+  ],
+  "fixtures": [
+   "clientrequirements/"
+  ]
+ },
+ "codec-list": {
+  "records": [
+   "lib-jitsi-meet:modules/qualitycontrol/CodecSelection.ts"
+  ],
+  "fixtures": [
+   "jingle/codec-presence"
+  ]
+ },
+ "coin text helper": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/ParsingUtils.java"
+  ],
+  "fixtures": []
  },
  "colibri REST": {
   "records": [
@@ -2717,6 +2853,13 @@
    "xmpp/colibri-stats-presence.xml"
   ]
  },
+ "colibri v1 json bridge (unused)": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONDeserializer.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/json/JSONSerializer.java"
+  ],
+  "fixtures": []
+ },
  "colibri websocket JSON": {
   "records": [
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java",
@@ -2724,10 +2867,16 @@
    "jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelStringMessage.java",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt",
    "lib-jitsi-meet:JitsiConference.ts",
+   "lib-jitsi-meet:JitsiMeetJS.ts",
    "lib-jitsi-meet:modules/RTC/BridgeChannel.ts",
    "lib-jitsi-meet:modules/RTC/RTC.js",
    "lib-jitsi-meet:modules/RTC/ScreenObtainer.ts",
-   "lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts"
+   "lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts",
+   "lib-jitsi-meet:modules/connectivity/ConnectionQuality.ts",
+   "lib-jitsi-meet:modules/connectivity/TrackStreamingStatus.ts",
+   "lib-jitsi-meet:modules/qualitycontrol/QualityController.ts",
+   "lib-jitsi-meet:modules/qualitycontrol/ReceiveVideoController.ts",
+   "lib-jitsi-meet:modules/statistics/RTPStatsCollector.js"
   ],
   "fixtures": [
    "colibri-ws/",
@@ -2737,6 +2886,14 @@
    "muc/",
    "rtp/"
   ]
+ },
+ "colibri-json": {
+  "records": [
+   "lib-jitsi-meet:service/RTC/BridgeVideoType.ts",
+   "lib-jitsi-meet:service/RTC/ReceiverAudioSubscription.spec.ts",
+   "lib-jitsi-meet:service/RTC/ReceiverAudioSubscription.ts"
+  ],
+  "fixtures": []
  },
  "colibri-relay-ws": {
   "records": [
@@ -2817,6 +2974,14 @@
    "colibri2/"
   ]
  },
+ "colibri2 rest json": {
+  "records": [
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt"
+  ],
+  "fixtures": [
+   "xmpp/colibri2-json-golden.json"
+  ]
+ },
  "colibri2-error": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ColibriQueue.kt",
@@ -2833,6 +2998,13 @@
   "fixtures": [
    "colibri-ws/"
   ]
+ },
+ "componentversions": {
+  "records": [
+   "lib-jitsi-meet:JitsiTranscriptionStatus.ts",
+   "lib-jitsi-meet:modules/version/ComponentsVersions.ts"
+  ],
+  "fixtures": []
  },
  "conference IQ (http://jitsi.org/protocol/focus)": {
   "records": [
@@ -2855,6 +3027,20 @@
   "fixtures": [
    "xmpp/multitenancy/"
   ]
+ },
+ "conference-description@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/DescriptionPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/DescriptionProvider.java"
+  ],
+  "fixtures": []
+ },
+ "conference-info@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/CoinIQ.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/CoinIQProvider.java"
+  ],
+  "fixtures": []
  },
  "conference-info@urn:xmpp:coin:1": {
   "records": [
@@ -2937,7 +3123,9 @@
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connects.kt",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/InitialLastN.kt",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.kt",
-   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt"
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.kt",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.java",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQTest.kt"
   ],
   "fixtures": [
    "colibri2/",
@@ -2955,6 +3143,7 @@
    "rtp/",
    "source-signaling/",
    "xmpp/colibri-modify-iq.xml",
+   "xmpp/colibri2-conference-modify.xml",
    "xmpp/health-check-iq.xml"
   ]
  },
@@ -2986,13 +3175,36 @@
    "muc/"
   ]
  },
+ "conference-state@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/StatePacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/StateProvider.java"
+  ],
+  "fixtures": []
+ },
+ "conference@http://jitsi.org/protocol/colibri": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriConferenceIQ.java"
+  ],
+  "fixtures": []
+ },
+ "conference@http://jitsi.org/protocol/condesc": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/condesc/ConferenceDescriptionExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/condesc/ConferenceDescriptionExtensionProvider.java"
+  ],
+  "fixtures": []
+ },
  "conference@http://jitsi.org/protocol/focus": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.java",
-   "lib-jitsi-meet:modules/xmpp/moderator.js"
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProviderTest.java",
+   "lib-jitsi-meet:modules/xmpp/moderator.js",
+   "lib-jitsi-meet:modules/xmpp/moderator.spec.js"
   ],
   "fixtures": [
+   "conference-iq/",
    "focus-iq/",
    "xmpp/conference-iq.xml"
   ]
@@ -3016,7 +3228,11 @@
  "conference@jitsi.org/protocol/focus": {
   "records": [
    "lib-jitsi-meet:JitsiConference.ts",
-   "lib-jitsi-meet:JitsiConferenceErrors.ts"
+   "lib-jitsi-meet:JitsiConferenceErrors.ts",
+   "lib-jitsi-meet:JitsiConnection.ts",
+   "lib-jitsi-meet:JitsiConnectionErrors.ts",
+   "lib-jitsi-meet:JitsiMeetJS.ts",
+   "lib-jitsi-meet:modules/connectivity/IceFailedHandling.ts"
   ],
   "fixtures": [
    "colibri2/",
@@ -3054,7 +3270,8 @@
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/Exporter.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterEventHandler.kt",
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.kt",
-   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.kt"
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.kt",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConnectTest.kt"
   ],
   "fixtures": [
    "colibri2/",
@@ -3194,6 +3411,16 @@
    "jitsi-meet:resources/prosody-plugins/mod_test_observer.lua"
   ],
   "fixtures": []
+ },
+ "dial@urn:xmpp:rayo:1": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/DialIq.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIqProvider.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/rayo/DialIqProviderTest.java"
+  ],
+  "fixtures": [
+   "xmpp/rayo-dial.xml"
+  ]
  },
  "diarize": {
   "records": [
@@ -3370,6 +3597,12 @@
    "visitors/"
   ]
  },
+ "disconnection-method@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/DisconnectionType.java"
+  ],
+  "fixtures": []
+ },
  "dtls": {
   "records": [
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/transport/ice/IceTransportRestartTest.kt"
@@ -3396,6 +3629,12 @@
    "muc/"
   ]
  },
+ "empty-element iq base": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/EmptyElementIqProvider.java"
+  ],
+  "fixtures": []
+ },
  "enable/enabled": {
   "records": [
    "lib-jitsi-meet:modules/xmpp/strophe.stream-management.ts"
@@ -3413,6 +3652,12 @@
    "jingle/session-initiate.xml"
   ]
  },
+ "end@urn:xmpp:rayo:1": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/EndExtension.java"
+  ],
+  "fixtures": []
+ },
  "end_conference message element": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_end_conference.lua"
@@ -3429,12 +3674,20 @@
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Capability.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifiedIQ.java",
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2EndpointTest.java"
   ],
   "fixtures": [
    "colibri2/",
    "colibri2/conference-modified-response"
   ]
+ },
+ "endpoint@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/EndpointPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/EndpointProvider.java"
+  ],
+  "fixtures": []
  },
  "error@jitsi.org/protocol/jibri (empty namespace child of jibri-recording-status)": {
   "records": [
@@ -3446,7 +3699,8 @@
  },
  "error@jitsi:colibri2": {
   "records": [
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Error.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Error.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2ErrorExtensionTest.java"
   ],
   "fixtures": [
    "colibri2/"
@@ -3530,6 +3784,12 @@
    "muc/filesharing/"
   ]
  },
+ "file@http://jabber.org/protocol/si/profile/file-transfer": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/thumbnail/ThumbnailFile.java"
+  ],
+  "fixtures": []
+ },
  "fingerprint@urn:xmpp:jingle:apps:dtls:0": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/DtlsFingerprintPacketExtension.java",
@@ -3582,10 +3842,20 @@
  },
  "force-mute@jitsi:colibri2": {
   "records": [
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/colibri2/ForceMuteTest.java"
   ],
   "fixtures": [
    "colibri2/"
+  ]
+ },
+ "force-shutdown@http://jitsi.org/protocol/colibri": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIQ.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIqProvider.java"
+  ],
+  "fixtures": [
+   "xmpp/shutdown-iq.xml"
   ]
  },
  "forceful shutdown": {
@@ -3596,6 +3866,18 @@
    "xmpp/colibri-modify-iq.xml",
    "xmpp/health-check-iq.xml"
   ]
+ },
+ "generic extension element base": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java"
+  ],
+  "fixtures": []
+ },
+ "generic extension provider": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/DefaultPacketExtensionProvider.java"
+  ],
+  "fixtures": []
  },
  "graceful shutdown": {
   "records": [
@@ -3611,6 +3893,15 @@
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/VideobridgeTest.kt"
   ],
   "fixtures": []
+ },
+ "graceful-shutdown@http://jitsi.org/protocol/colibri": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIQ.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIqProvider.java"
+  ],
+  "fixtures": [
+   "xmpp/shutdown-iq.xml"
+  ]
  },
  "group@urn:xmpp:jingle:apps:grouping:0": {
   "records": [
@@ -3628,6 +3919,25 @@
    "jingle/session-info-mute.xml",
    "jingle/session-initiate.xml",
    "jingle/transport-info.xml"
+  ]
+ },
+ "hangup@urn:xmpp:rayo:1": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/HangUp.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIqProvider.java"
+  ],
+  "fixtures": [
+   "xmpp/rayo-dial.xml"
+  ]
+ },
+ "header@urn:xmpp:rayo:1": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/HeaderExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIq.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIqProvider.java"
+  ],
+  "fixtures": [
+   "xmpp/rayo-dial.xml"
   ]
  },
  "health-check": {
@@ -3683,6 +3993,12 @@
    "disco/jiconop/"
   ]
  },
+ "host-info@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/HostInfoPacketExtension.java"
+  ],
+  "fixtures": []
+ },
  "http://jabber.org/protocol/nick": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_muc_displayname.lua",
@@ -3700,12 +4016,22 @@
   ],
   "fixtures": []
  },
+ "http://jitsi.org/json-encoded-sources": {
+  "records": [
+   "lib-jitsi-meet:modules/sdp/LocalSdpMunger.ts"
+  ],
+  "fixtures": []
+ },
  "http://jitsi.org/opus-red": {
   "records": [
-   "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RedPacketParser.kt"
+   "jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RedPacketParser.kt",
+   "lib-jitsi-meet:modules/browser/BrowserCapabilities.ts",
+   "lib-jitsi-meet:modules/flags/FeatureFlags.ts",
+   "lib-jitsi-meet:modules/red/red.ts"
   ],
   "fixtures": [
-   "rtp/"
+   "rtp/",
+   "rtp/red-encode"
   ]
  },
  "http://jitsi.org/protocol/colibri stats element": {
@@ -3724,6 +4050,18 @@
   "fixtures": [
    "muc/displayname/"
   ]
+ },
+ "http://jitsi.org/protocol/jibri": {
+  "records": [
+   "lib-jitsi-meet:modules/recording/JibriSession.ts",
+   "lib-jitsi-meet:modules/recording/RecordingManager.ts",
+   "lib-jitsi-meet:modules/recording/recordingConstants.ts",
+   "lib-jitsi-meet:modules/recording/recordingXMLUtils.ts",
+   "lib-jitsi-meet:modules/videosipgw/JitsiVideoSIPGWSession.ts",
+   "lib-jitsi-meet:modules/videosipgw/VideoSIPGW.ts",
+   "lib-jitsi-meet:modules/videosipgw/VideoSIPGWConstants.ts"
+  ],
+  "fixtures": []
  },
  "http://jitsi.org/protocol/jibri (disco feature)": {
   "records": [
@@ -3759,6 +4097,12 @@
   "fixtures": [
    "e2ee/"
   ]
+ },
+ "https://jitsi.org/protocol/colibri": {
+  "records": [
+   "lib-jitsi-meet:modules/e2eping/e2eping.ts"
+  ],
+  "fixtures": []
  },
  "ice-restart": {
   "records": [
@@ -3823,6 +4167,9 @@
  },
  "inputevt@http://jitsi.org/protocol/inputevt": {
   "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/inputevt/InputEvtAction.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/inputevt/InputEvtIQ.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/inputevt/InputEvtIQProvider.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/InputEvtPacketExtension.java"
   ],
   "fixtures": [
@@ -3862,6 +4209,12 @@
  "jibri iq@http://jitsi.org/protocol/jibri": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_test_observer.lua"
+  ],
+  "fixtures": []
+ },
+ "jibri-recording-status presence": {
+  "records": [
+   "lib-jitsi-meet:modules/recording/RecordingManager.ts"
   ],
   "fixtures": []
  },
@@ -3917,7 +4270,8 @@
    "jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt",
    "jibri:src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java",
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java"
   ],
   "fixtures": [
    "jibri/",
@@ -4010,6 +4364,11 @@
   "records": [
    "lib-jitsi-meet:JitsiConference.ts",
    "lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts",
+   "lib-jitsi-meet:modules/proxyconnection/ProxyConnectionPC.js",
+   "lib-jitsi-meet:modules/proxyconnection/ProxyConnectionService.js",
+   "lib-jitsi-meet:modules/proxyconnection/constants.ts",
+   "lib-jitsi-meet:modules/sdp/SDP.ts",
+   "lib-jitsi-meet:modules/sdp/SDPUtil.ts",
    "lib-jitsi-meet:modules/xmpp/JingleHelperFunctions.ts",
    "lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts",
    "lib-jitsi-meet:modules/xmpp/JingleSessionState.ts"
@@ -4018,6 +4377,7 @@
    "colibri2/",
    "jingle/",
    "jingle/json-sources/",
+   "jingle/sdp-to-jingle-sample",
    "muc/"
   ]
  },
@@ -4031,6 +4391,7 @@
  },
  "jingle session-terminate": {
   "records": [
+   "lib-jitsi-meet:modules/connectivity/IceFailedHandling.ts",
    "lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts",
    "lib-jitsi-meet:modules/xmpp/JingleSessionState.ts"
   ],
@@ -4161,11 +4522,14 @@
   "records": [
    "lib-jitsi-meet:JitsiConference.ts",
    "lib-jitsi-meet:JitsiConferenceEventManager.ts",
+   "lib-jitsi-meet:JitsiParticipant.ts",
    "lib-jitsi-meet:modules/RTC/JitsiLocalTrack.ts",
    "lib-jitsi-meet:modules/e2ee/Context.ts",
    "lib-jitsi-meet:modules/e2ee/KeyHandler.js",
    "lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js",
-   "lib-jitsi-meet:modules/e2ee/OlmAdapter.js"
+   "lib-jitsi-meet:modules/e2ee/OlmAdapter.js",
+   "lib-jitsi-meet:modules/qualitycontrol/SendVideoController.ts",
+   "lib-jitsi-meet:modules/statistics/SpeakerStatsCollector.ts"
   ],
   "fixtures": [
    "colibri2/",
@@ -4211,7 +4575,8 @@
  "jitsi:visitors": {
   "records": [
    "jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java",
-   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceUtil.kt"
+   "jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceUtil.kt",
+   "lib-jitsi-meet:JitsiConnectionEvents.ts"
   ],
   "fixtures": [
    "jibri/",
@@ -4262,6 +4627,12 @@
   "fixtures": [
    "muc/"
   ]
+ },
+ "jitsi_participant_codecList@http://jitsi.org/jitmeet": {
+  "records": [
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecListTest.kt"
+  ],
+  "fixtures": []
  },
  "jitsi_participant_codecList@jabber:client": {
   "records": [
@@ -4342,6 +4713,18 @@
   "fixtures": [
    "xmpp/presence-transcription.xml"
   ]
+ },
+ "joining-info@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/ExecutionPacketExtension.java"
+  ],
+  "fixtures": []
+ },
+ "joining-method@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/JoiningType.java"
+  ],
+  "fixtures": []
  },
  "json events": {
   "records": [
@@ -4440,9 +4823,13 @@
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.kt",
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.kt",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java",
+   "lib-jitsi-meet:JitsiTranscriptionStatus.ts",
+   "lib-jitsi-meet:modules/connectivity/ConnectionQuality.ts",
    "lib-jitsi-meet:modules/e2ee/E2EEErrors.ts",
    "lib-jitsi-meet:modules/e2ee/ManagedKeyHandler.js",
    "lib-jitsi-meet:modules/e2ee/OlmAdapter.js",
+   "lib-jitsi-meet:modules/statistics/SpeakerStats.ts",
+   "lib-jitsi-meet:modules/statistics/SpeakerStatsCollector.ts",
    "lib-jitsi-meet:modules/xmpp/xmpp.ts"
   ],
   "fixtures": [
@@ -4486,6 +4873,13 @@
    "visitors/"
   ]
  },
+ "languages@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserLanguagesPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserLanguagesProvider.java"
+  ],
+  "fixtures": []
+ },
  "last-n": {
   "records": [
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/JvbLastNKtTest.kt",
@@ -4505,6 +4899,13 @@
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/ConferenceSizeLastNLimitsTest.kt",
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/JvbLoadManagerTest.kt",
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/StealDetectionTest.kt"
+  ],
+  "fixtures": []
+ },
+ "log redaction": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/util/RedactColibri.kt",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/util/RedactColibriTest.kt"
   ],
   "fixtures": []
  },
@@ -4577,7 +4978,8 @@
  },
  "media-source@jitsi:colibri2": {
   "records": [
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/colibri2/MediaSourceTest.java"
   ],
   "fixtures": [
    "colibri2/conference-modified-response",
@@ -4595,6 +4997,13 @@
    "jingle/session-initiate.xml"
   ]
  },
+ "media@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/MediaPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/MediaProvider.java"
+  ],
+  "fixtures": []
+ },
  "mediajson": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/Exporter.kt",
@@ -4606,6 +5015,13 @@
    "colibri2/",
    "mediajson/"
   ]
+ },
+ "medium@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/ConferenceMediumPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/ConferenceMediumProvider.java"
+  ],
+  "fixtures": []
  },
  "message body filter": {
   "records": [
@@ -4993,6 +5409,7 @@
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIq.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIqProvider.java",
    "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIq.kt",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIqTest.kt",
    "lib-jitsi-meet:modules/xmpp/strophe.emuc.ts"
   ],
   "fixtures": [
@@ -5086,7 +5503,8 @@
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Media.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java",
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtension.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtension.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtensionTest.java"
   ],
   "fixtures": [
    "colibri2/media-audio-video",
@@ -5221,6 +5639,13 @@
    "xmpp/conference-iq.xml"
   ]
  },
+ "query@google:jingleinfo": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/JingleInfoQueryIQ.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/JingleInfoQueryIQProvider.java"
+  ],
+  "fixtures": []
+ },
  "query@http://jabber.org/protocol/disco#info": {
   "records": [
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt",
@@ -5272,6 +5697,12 @@
    "jingle/session-terminate.xml"
   ]
  },
+ "reason@urn:xmpp:rayo:1": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/ReasonExtension.java"
+  ],
+  "fixtures": []
+ },
  "receiver-video-constraints@jitsi:colibri": {
   "records": [
    "jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpoint.kt"
@@ -5312,6 +5743,16 @@
   ],
   "fixtures": []
  },
+ "ref@urn:xmpp:rayo:1": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIqProvider.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RefIq.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/rayo/RefIqProviderTest.java"
+  ],
+  "fixtures": [
+   "xmpp/rayo-dial.xml"
+  ]
+ },
  "relay": {
   "records": [
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt"
@@ -5321,6 +5762,13 @@
  "relay config": {
   "records": [
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/relay/RelayConfigTest.kt"
+  ],
+  "fixtures": []
+ },
+ "relay@google:jingleinfo": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/RelayPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/RelayProvider.java"
   ],
   "fixtures": []
  },
@@ -5356,6 +5804,13 @@
    "colibri2/",
    "jingle/session-initiate.xml"
   ]
+ },
+ "remote-control@http://jitsi.org/protocol/inputevt": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/inputevt/RemoteControlExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/inputevt/RemoteControlExtensionProvider.java"
+  ],
+  "fixtures": []
  },
  "reservation-error": {
   "records": [
@@ -5406,6 +5861,12 @@
   "fixtures": [
    "jingle/session-initiate.xml"
   ]
+ },
+ "roles@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserRolesPacketExtension.java"
+  ],
+  "fixtures": []
  },
  "room destroy": {
   "records": [
@@ -5591,9 +6052,16 @@
    "s2s/"
   ]
  },
+ "safe parse wrapper": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/SafeParseIqProvider.java"
+  ],
+  "fixtures": []
+ },
  "sctp@jitsi:colibri2": {
   "records": [
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/colibri2/SctpTest.java"
   ],
   "fixtures": [
    "colibri2/sctp-endpoint",
@@ -5623,6 +6091,12 @@
   "fixtures": [
    "disco/jiconop/"
   ]
+ },
+ "server@google:jingleinfo": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/ServerPacketExtension.java"
+  ],
+  "fixtures": []
  },
  "session-id/identity attributes": {
   "records": [
@@ -5677,6 +6151,18 @@
    "xmpp/logout.xml"
   ]
  },
+ "si@http://jabber.org/protocol/si": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/thumbnail/ThumbnailStreamInitiationProvider.java"
+  ],
+  "fixtures": []
+ },
+ "sidebars-by-val@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/SidebarsByValPacketExtension.java"
+  ],
+  "fixtures": []
+ },
  "simulcast": {
   "records": [
    "docker-jitsi-meet:web/rootfs/defaults/settings-config.js",
@@ -5707,6 +6193,18 @@
    "muc-presence/"
   ]
  },
+ "sip@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/SIPDialogIDPacketExtension.java"
+  ],
+  "fixtures": []
+ },
+ "smack bootstrap": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/Smack.kt"
+  ],
+  "fixtures": []
+ },
  "source (urn:xmpp:jingle:apps:rtp:ssma:0)": {
   "records": [
    "jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.kt",
@@ -5716,6 +6214,14 @@
   ],
   "fixtures": [
    "source-signaling/"
+  ]
+ },
+ "source-add": {
+  "records": [
+   "lib-jitsi-meet:modules/xmpp/JingleSessionPC.spec.ts"
+  ],
+  "fixtures": [
+   "jingle/content-modify/"
   ]
  },
  "source-add/source-remove": {
@@ -5767,6 +6273,14 @@
    "muc/"
   ]
  },
+ "source-remove": {
+  "records": [
+   "lib-jitsi-meet:modules/xmpp/JingleSessionPC.spec.ts"
+  ],
+  "fixtures": [
+   "jingle/content-modify/"
+  ]
+ },
  "source-signaling (jitsi:source-json)": {
   "records": [
    "jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMapTest.kt",
@@ -5794,14 +6308,17 @@
  },
  "source@urn:xmpp:jingle:apps:rtp:ssma:0": {
   "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/SourcePacketExtension.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.java",
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.java",
+   "lib-jitsi-meet:service/xmpp/XMPPExtensioProtocols.ts"
   ],
   "fixtures": [
    "colibri2/",
    "colibri2/conference-modified-response",
    "colibri2/sources-fid-synthetic",
-   "jingle/session-initiate.xml"
+   "jingle/session-initiate.xml",
+   "xmpp/source-ssma.xml"
   ]
  },
  "sources@jitsi:colibri2": {
@@ -5944,11 +6461,27 @@
  "startmuted@http://jitsi.org/jitmeet/start-muted": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.java",
-   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.java"
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProviderTest.java"
   ],
   "fixtures": [
    "xmpp/startmuted.xml"
   ]
+ },
+ "stat@http://jitsi.org/protocol/colibri": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIqProvider.java"
+  ],
+  "fixtures": [
+   "xmpp/colibri-stats.xml"
+  ]
+ },
+ "state@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/StateType.java"
+  ],
+  "fixtures": []
  },
  "stats": {
   "records": [
@@ -5992,6 +6525,24 @@
    "muc/census/"
   ]
  },
+ "stats@http://jitsi.org/protocol/colibri": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIQ.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIqProvider.java",
+   "jitsi-xmpp-extensions:src/test/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtensionTest.java"
+  ],
+  "fixtures": [
+   "xmpp/colibri-stats.xml"
+  ]
+ },
+ "status@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/EndpointStatusType.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/MediaStatusType.java"
+  ],
+  "fixtures": []
+ },
  "stream error policy-violation": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua"
@@ -6008,6 +6559,25 @@
    "xmpp/tls/"
   ]
  },
+ "stream-management": {
+  "records": [
+   "lib-jitsi-meet:modules/xmpp/ResumeTask.spec.ts"
+  ],
+  "fixtures": []
+ },
+ "string-valued enum pattern": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/StringValueEnum.kt"
+  ],
+  "fixtures": []
+ },
+ "stun@google:jingleinfo": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/StunPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/StunProvider.java"
+  ],
+  "fixtures": []
+ },
  "svc-layers": {
   "records": [
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocationTest.kt"
@@ -6021,6 +6591,18 @@
   "fixtures": [
    "xmpp/s2s/"
   ]
+ },
+ "thumbnail@urn:xmpp:thumbs:0": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/thumbnail/Thumbnail.java"
+  ],
+  "fixtures": []
+ },
+ "trace-parent@jitsi:opentelemetry": {
+  "records": [
+   "lib-jitsi-meet:modules/util/OTel.ts"
+  ],
+  "fixtures": []
  },
  "traceparent": {
   "records": [
@@ -6045,6 +6627,13 @@
  "traceparent XMPP extension (jicofo \u2194 jigasi)": {
   "records": [
    "jigasi:src/main/java/org/jitsi/jigasi/util/TracingUtil.java"
+  ],
+  "fixtures": []
+ },
+ "traceparent@jitsi:opentelemetry": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/TraceParent.kt",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/TraceParentTest.kt"
   ],
   "fixtures": []
  },
@@ -6222,6 +6811,12 @@
    "xmpp/jingle-session-initiate.xml"
   ]
  },
+ "transport@http://jitsi.org/protocol/condesc": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/condesc/TransportExtension.java"
+  ],
+  "fixtures": []
+ },
  "transport@jitsi:colibri2": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Transport.java"
@@ -6276,6 +6871,26 @@
    "visitors/"
   ]
  },
+ "uri@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/URIPacketExtension.java"
+  ],
+  "fixtures": []
+ },
+ "uris@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/URIsPacketExtension.java"
+  ],
+  "fixtures": []
+ },
+ "urn:ietf:rfc:4588": {
+  "records": [
+   "lib-jitsi-meet:modules/browser/BrowserCapabilities.ts",
+   "lib-jitsi-meet:modules/flags/FeatureFlags.ts",
+   "lib-jitsi-meet:modules/sdp/RtxModifier.js"
+  ],
+  "fixtures": []
+ },
  "urn:xmpp:extdisco:1/2 IQ gets": {
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua"
@@ -6306,6 +6921,15 @@
   ],
   "fixtures": [
    "muc/message-moderation/"
+  ]
+ },
+ "urn:xmpp:jingle:1": {
+  "records": [
+   "lib-jitsi-meet:modules/proxyconnection/ProxyConnectionService.js",
+   "lib-jitsi-meet:modules/sdp/SDP.ts"
+  ],
+  "fixtures": [
+   "jingle/sdp-to-jingle-sample"
   ]
  },
  "urn:xmpp:message-correct:0 replace": {
@@ -6389,6 +7013,13 @@
    "firewall/rules/"
   ]
  },
+ "user@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserProvider.java"
+  ],
+  "fixtures": []
+ },
  "userinfo@http://jitsi.org/jitmeet/userinfo": {
   "records": [
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.java"
@@ -6396,6 +7027,13 @@
   "fixtures": [
    "xmpp/presence-userinfo.xml"
   ]
+ },
+ "users@urn:ietf:params:xml:ns:conference-info": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UsersPacketExtension.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UsersProvider.java"
+  ],
+  "fixtures": []
  },
  "version IQ": {
   "records": [
@@ -6499,7 +7137,8 @@
   "records": [
    "jitsi-meet:resources/prosody-plugins/mod_visitors.lua",
    "jitsi-meet:resources/prosody-plugins/mod_visitors_component.lua",
-   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt"
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.kt",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIqTest.kt"
   ],
   "fixtures": [
    "visitors/"
@@ -6548,11 +7187,13 @@
  },
  "web-socket@http://jitsi.org/protocol/colibri": {
   "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/WebSocketPacketExtension.java",
    "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/Transport.java"
   ],
   "fixtures": [
    "colibri2/transport-create",
-   "colibri2/transport-restart-refusal"
+   "colibri2/transport-restart-refusal",
+   "xmpp/colibri2-transport.xml"
   ]
  },
  "whisper-ws": {
@@ -6563,6 +7204,13 @@
   "fixtures": [
    "sip/whisper-ws/"
   ]
+ },
+ "x@vcard-temp:x:update": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/vcardavatar/VCardTempXUpdateInterceptor.java",
+   "jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/vcardavatar/VCardTempXUpdatePresenceExtension.java"
+  ],
+  "fixtures": []
  },
  "x_proxy_region header": {
   "records": [
@@ -6577,6 +7225,15 @@
    "jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfigTest.kt"
   ],
   "fixtures": []
+ },
+ "xmpp stringprep (domainprep)": {
+  "records": [
+   "jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/stringprep/JitsiXmppStringprep.kt",
+   "jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/JidTest.kt"
+  ],
+  "fixtures": [
+   "xmpp/jid-cases.txt"
+  ]
  },
  "zrtp-hash@urn:xmpp:jingle:apps:rtp:zrtp:1": {
   "records": [

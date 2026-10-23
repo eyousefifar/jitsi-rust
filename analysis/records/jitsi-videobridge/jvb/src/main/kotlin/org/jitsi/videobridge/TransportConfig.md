@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/TransportConfig.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayEndpointSender.kt]]"
 ---
-
 ## Purpose
 
 Holds one setting: `videobridge.transport.send.queue-size`, the capacity of the outgoing packet queues for endpoints and relays.

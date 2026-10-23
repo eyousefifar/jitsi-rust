@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RedPacketParser.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt]]"
 ---
-
 ## Purpose
 
 A 16-bit RTP sequence number with wraparound-correct arithmetic, as a Kotlin inline (value) class. It stores the raw `Int` coerced to 0..65535 and delegates comparison to the serial-number delta. The file also provides a wraparound-correct range/progression type.

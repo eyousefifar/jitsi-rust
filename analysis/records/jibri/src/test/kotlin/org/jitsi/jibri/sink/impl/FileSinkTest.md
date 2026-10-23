@@ -21,7 +21,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sink/impl/FileSink.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/sink/Sink.kt]]"
 ---
-
 ## Purpose
 
 Pins `FileSink` path construction: the recorded file lives under the recordings directory and contains the call name, and very long call names are truncated to a fixed maximum filename length.

@@ -33,7 +33,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9Picture.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9PictureMap.kt]]"
 ---
-
 ## Purpose
 
 `ParsedVideoPacket` for VP9. It exposes frame/picture boundary facts, layer indices, and in-place `pictureId`/`TL0PICIDX` setters for projection rewriting. Its companion `getScalabilityStructure` converts a VP9 scalability structure (in a keyframe's payload descriptor) into an `RtpEncodingDesc` layer graph of [[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vpx/VpxRtpLayerDesc.kt]] entries. Bit parsing delegates to the jitsi-modified VP9 `DePacketizer`; this class caches results and adds the layer-graph synthesis.

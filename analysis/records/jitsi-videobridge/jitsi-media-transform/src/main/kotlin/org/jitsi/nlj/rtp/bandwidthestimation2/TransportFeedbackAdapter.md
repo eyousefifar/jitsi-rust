@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/ccfb/RtcpFbCcfbPacket.kt]]"
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpSequenceNumber.kt]]"
 ---
-
 ## Purpose
 
 Converts RTCP transport feedback into feedback-format-agnostic `PacketResult` vectors for the congestion controller. It keeps a send-time history keyed by transport-wide sequence number, tracks bytes in flight, and supports two wire formats: TWCC (`RtcpFbTccPacket`, draft-holmer-rmcat-transport-wide-cc-extensions-01) and RFC 8888 congestion control feedback (`RtcpFbCcfbPacket`) (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt:82-90). It is "based loosely on" libwebrtc `transport_feedback_adapter` (Chromium 128), modified for Jitsi types and without network routes (TransportFeedbackAdapter.kt:45-50).
@@ -49,10 +48,6 @@ Converts RTCP transport feedback into feedback-format-agnostic `PacketResult` ve
 9. RFC 8888 processing (244-310): report timestamps are compact-NTP deltas accumulated into `currentOffset` (negative deltas reset it); per (SSRC, RTP seq) lookup via the RTP map; ECN markings are surfaced and `transportSupportsEcn` is the AND of all markings being not-kNotEct; results are sorted by transport sequence number. No caller in the main tree invokes this path (verified by grep; only the TWCC branch exists in GoogCcTransportCcEngine.kt:91-110).
 10. Output `TransportPacketsFeedback` carries feedback time, packet results, data in flight, and the ECN flag; empty result vectors produce `null` (322-337).
 11. `getStatisitics` [sic] snapshots nine state fields for diagnostics JSON (409-443).
-
-## Behavior facts feeding loss listeners
-
-`previouslyReportedLost` on each result lets `GoogCcTransportCcEngine` fire `packetReceived(wasLost)` / `packetLost` for its loss listeners (TransportFeedbackAdapter.kt:59-61, 212-229; GoogCcTransportCcEngine.kt:100-110). This is a Jitsi addition over libwebrtc.
 
 ## Rust design
 

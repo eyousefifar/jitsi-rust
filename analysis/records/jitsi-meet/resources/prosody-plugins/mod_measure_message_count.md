@@ -21,7 +21,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_polls_component.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
 ---
-
 ## Purpose
 
 Counts chat messages and polls per conference and reports one Amplitude `conference_ended` event when the main room is destroyed. Loaded on both the main and the breakout MUC components; counters always live on the main room object (jitsi-meet:resources/prosody-plugins/mod_measure_message_count.lua:1-7).

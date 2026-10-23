@@ -23,7 +23,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/InterArrival.java]]"
 ---
-
 ## Purpose
 
 Groups packet-feedback records into send-time groups and computes the delta tuple (send-time delta, arrival-time delta, size delta) between consecutive groups. The deltas feed the trendline delay estimator. It is the WebRTC `inter_arrival_delta` shape (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/InterArrivalDelta.kt:28-35).

@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Tee.kt]]"
 ---
-
 ## Purpose
 
 Unit test for `TeeLogic` and `Tee`, the stdout fan-out used by every subprocess (jibri:src/main/kotlin/org/jitsi/jibri/util/Tee.kt). The file holds two specs: `TeeLogicTest` for branch and EOF semantics, `TeeTest` for pump stop.

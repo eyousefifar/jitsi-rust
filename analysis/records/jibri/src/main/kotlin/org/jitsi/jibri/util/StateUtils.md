@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/status/ComponentStates.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt]]"
 ---
-
 ## Purpose
 
 `StateUtils` defines `whenever(statusPublisher).transitionsTo(state) { ... }`: a one-shot hook that runs a block the first time a component's status reaches a given `ComponentState` (jibri:src/main/kotlin/org/jitsi/jibri/util/StateUtils.kt:22-30).

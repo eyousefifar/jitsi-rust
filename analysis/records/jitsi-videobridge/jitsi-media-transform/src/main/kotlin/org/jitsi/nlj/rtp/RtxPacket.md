@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/RtpPacketExtensions.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/SsrcAssociationType.kt]]"
 ---
-
 ## Purpose
 
 Wire-level helpers for RTP retransmission streams (RFC 4588 section 4): read, remove, and add the 2-byte Original Sequence Number (OSN) that sits between the RTP header and the retransmitted payload. All functions mutate the packet buffer in place.

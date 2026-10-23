@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/AimdRateControl.java]]"
 ---
-
 ## Purpose
 
 The send-side AIMD rate controller of GoogCC2: it owns the current delay-based bitrate estimate and moves it additively when close to a known link capacity, multiplicatively when capacity is unknown, and down by factor `beta = 0.85` on over-use. Port of WebRTC `aimd_rate_control.{h,cc}` at branch-heads/7204 (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControl.kt:45-53).

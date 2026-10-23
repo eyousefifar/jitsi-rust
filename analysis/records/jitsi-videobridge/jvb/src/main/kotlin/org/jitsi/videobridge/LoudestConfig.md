@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/ConferenceSpeechActivity.java]]"
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/Conference.java]]"
 ---
-
 ## Purpose
 
 Holds the five `videobridge.loudest.*` settings that control loudest-speaker audio routing. It is a private-constructor singleton of static config delegates. It owns no behavior.

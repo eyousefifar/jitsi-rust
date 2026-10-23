@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/service/impl/StreamingJibriService.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt]]"
 ---
-
 ## Purpose
 
 Wraps a network stream destination, currently an RTMP URL, as a `Sink` (jibri:src/main/kotlin/org/jitsi/jibri/sink/impl/StreamSink.kt:22-27). `path` is the URL; the class is a named string.

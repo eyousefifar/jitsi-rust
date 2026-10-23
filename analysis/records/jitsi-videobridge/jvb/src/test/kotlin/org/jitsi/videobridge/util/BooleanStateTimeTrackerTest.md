@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/util/BooleanStateTimeTracker.kt]]"
 ---
-
 ## Purpose
 
 Tests the boolean state time accumulator used for oversending and similar "time spent in state" statistics.

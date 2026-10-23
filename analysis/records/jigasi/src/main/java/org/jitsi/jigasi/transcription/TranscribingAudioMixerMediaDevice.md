@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/WhisperTranscriptionService.java]]"
 ---
-
 ## Purpose
 
 `TranscribingAudioMixerMediaDevice` is the audio mixer that taps every mixed input stream and hands each source's buffers, tagged with the source `ReceiveStream`, to a `ReceiveStreamBufferListener` — in practice, the `Transcriber`.

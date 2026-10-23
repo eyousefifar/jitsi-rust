@@ -21,7 +21,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/version/AbstractVersionActivator.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/version/CurrentVersionImpl.java]]"
 ---
-
 ## Purpose
 
 `VersionActivator` binds jigasi's concrete version to the OSGi `VersionService`: it extends `AbstractVersionActivator` and returns `CurrentVersionImpl.VERSION` (VersionActivator.java:21-36).

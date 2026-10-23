@@ -20,8 +20,8 @@ fixtures_needed: []
 links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt]]"
+  - "[[jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/TranscriptionConfigTest.kt]]"
 ---
-
 ## Purpose
 
 Configuration for the transcription websocket endpoint: its URL template, static HTTP headers, and ping keepalive settings, plus the merge of per-room transcription metadata over the static headers (jicofo-selector/src/main/kotlin/org/jitsi/jicofo/TranscriptionConfig.kt:28-106).

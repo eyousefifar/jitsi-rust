@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/Transcriber.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranslationService.java]]"
 ---
-
 ## Purpose
 
 `GoogleCloudTranslationService` translates text through the Google Cloud Translation API. It is the default `TranslationService` backend and one of three swappable implementations.

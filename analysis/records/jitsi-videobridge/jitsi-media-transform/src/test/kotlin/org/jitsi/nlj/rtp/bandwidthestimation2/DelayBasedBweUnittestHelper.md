@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBweTest.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/ProbeBitrateEstimator.kt]]"
 ---
-
 ## Purpose
 
 Test harness for `DelayBasedBwe`, ported from WebRTC `delay_based_bwe_unittest_helper.{h,cc}` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBweUnittestHelper.kt:43-48). No `FreeSpec` spec of its own; it is infrastructure that DelayBasedBweTest.kt drives.

@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/NetworkTypes.kt]]"
 ---
-
 ## Purpose
 
 The delay-based core of GoogCC2: for each transport-cc feedback report it feeds send/receive time deltas through `InterArrivalDelta` into a trendline detector, then drives its own `AimdRateControl` (send-side mode) with the detector's bandwidth-usage state, the acknowledged bitrate, and any probe result. It is the component that satisfies the "at least one delay-based estimator" clause of R-mx-003 (docs/02-media-plane.md#5). Port of WebRTC `delay_based_bwe.{h,cc}` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBwe.kt:32-38).

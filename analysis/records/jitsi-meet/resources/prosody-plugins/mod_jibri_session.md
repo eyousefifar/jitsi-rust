@@ -24,7 +24,6 @@ links:
   - "[[lib-jitsi-meet:modules/recording/JibriSession.ts]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Outbound IQ filter that enriches a client's jibri `start` IQ with recording metadata before the MUC routes it to the focus occupant. It writes the sender's identity into `app_data.file_recording_metadata.initiator` and the room's meetingId into `...conference_details.session_id`, replacing anything the client sent (jitsi-meet:resources/prosody-plugins/mod_jibri_session.lua:1-29).

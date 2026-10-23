@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayEndpointSender.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/stats/QueueStats.kt]]"
 ---
-
 ## Purpose
 
 Sends media from one local endpoint to one remote relay. It is the send half of the relay cluster: one `RtpSenderImpl` (outgoing RTCP pipeline, header rewriting inputs) per (relay, local endpoint), with no receiver and no BWE (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayEndpointSender.kt:49-51).

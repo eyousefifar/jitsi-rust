@@ -37,7 +37,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_room_metadata_component.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Implements the Jitsi lobby: a waiting room paired with a members-only main room. Non-members that join the main room are rejected with a 407 error carrying the lobby room JID; they wait in the lobby MUC, where only moderators see them, and are admitted with a mediated invite or denied with a kick. Lobby enable and disable, admissions, and denials are announced to the main room as `lobby-notify` json-messages (jitsi-meet:resources/prosody-plugins/mod_muc_lobby_rooms.lua:1-34).

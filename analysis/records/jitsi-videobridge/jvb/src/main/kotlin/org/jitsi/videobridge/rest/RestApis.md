@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestConfig.kt]]"
 ---
-
 ## Purpose
 
 The enum of the bridge's REST API groups: COLIBRI, DEBUG, DRAIN, HEALTH, PROMETHEUS, RTCSTATS, SHUTDOWN, VERSION (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/rest/RestApis.kt:18-27). Each name is one independently toggleable servlet/resource group.

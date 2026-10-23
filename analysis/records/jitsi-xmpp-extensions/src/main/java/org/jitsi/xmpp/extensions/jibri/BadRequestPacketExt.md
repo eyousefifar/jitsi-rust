@@ -24,7 +24,6 @@ links:
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
 ---
-
 ## Purpose
 
 A jibri-to-jicofo detail element: `<bad-request xmlns='http://jitsi.org/protocol/jibri'>detail text</bad-request>`, included in a start response to say the request itself is invalid and no jibri can serve it, so it must not be retried (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jibri/BadRequestPacketExt.java:23-32).

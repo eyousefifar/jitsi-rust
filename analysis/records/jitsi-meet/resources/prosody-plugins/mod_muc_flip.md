@@ -23,7 +23,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/util.lib.lua]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_password_whitelist.lua]]"
 ---
-
 ## Purpose
 
 Moves one JWT identity from one device to another inside the same room. A join presence carrying `<flip_device/>` from a session whose token `context.user.id` matches an existing occupant kicks the old occupant, transfers its role and affiliation, bypasses lobby and password gates, and silences the kicked device's presence notifications (jitsi-meet:resources/prosody-plugins/mod_muc_flip.lua:1-4, 46-49).

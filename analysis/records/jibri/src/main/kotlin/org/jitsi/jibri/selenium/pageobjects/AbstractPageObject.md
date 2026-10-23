@@ -23,7 +23,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/HomePage.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
 ---
-
 ## Purpose
 
 Base class for all page objects. It holds the `RemoteWebDriver` and offers one shared operation: `visit`, which navigates the driver to a call URL and logs how long the page load took (jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AbstractPageObject.kt:29-41).

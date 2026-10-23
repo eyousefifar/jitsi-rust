@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt]]"
 ---
-
 ## Purpose
 
 Unit test for `ProcessWrapper` (jibri:src/main/kotlin/org/jitsi/jibri/util/ProcessWrapper.kt). It pins the subprocess lifecycle contract: output tee independence, the most-recent-line tail, delegation to the wrapped `Process`, and the stop/stopAndWaitFor/destroyForciblyAndWaitFor semantics.

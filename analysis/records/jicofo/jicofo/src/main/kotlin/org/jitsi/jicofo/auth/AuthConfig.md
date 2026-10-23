@@ -21,8 +21,8 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/XMPPDomainAuthAuthority.java]]"
   - "[[jicofo:jicofo/src/main/java/org/jitsi/jicofo/auth/ExternalJWTAuthority.java]]"
+  - "[[jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/auth/AuthConfigTest.kt]]"
 ---
-
 ## Purpose
 
 Configuration for the authentication service (docs/07 config layer). It decides whether authentication is enabled and which authority type to build: XMPP domain or external JWT.

@@ -26,7 +26,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/Tee.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt]]"
 ---
-
 ## Purpose
 
 `TaskPools` holds two JVM-wide executor pools: a cached thread pool for one-off IO work and a single-thread scheduled executor for recurring tasks. The `var` fields let tests swap in mock executors (jibri:src/main/kotlin/org/jitsi/jibri/util/TaskPools.kt:23-28).

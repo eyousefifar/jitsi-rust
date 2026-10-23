@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.kt]]"
   - "[[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/OfferOptions.kt]]"
 ---
-
 ## Purpose
 
 Immutable value pair: a Jingle offer is a `ConferenceSourceMap` (the `source`/`ssrc-group` set) plus the raw jingle `content` extensions with payloads and transport (Offer.kt:27).

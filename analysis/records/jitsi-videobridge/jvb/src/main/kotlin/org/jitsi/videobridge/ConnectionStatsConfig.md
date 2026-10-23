@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ConnectionStatsConfig.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.kt]]"
 ---
-
 ## Purpose
 
 Config for periodic connection-statistics messages to endpoints: `videobridge.connection-stats.enabled` and `.interval` (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/ConnectionStatsConfig.kt:23-27). Companion-object properties, metaconfig-cached.

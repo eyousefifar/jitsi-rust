@@ -24,7 +24,6 @@ links:
   - "[[jitsi-meet:resources/prosody-plugins/mod_roster_command.lua]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 The `focus.<domain>` component. It is a NAT between clients and the focus account `focus@auth.<domain>`: outbound IQs get their sender encoded into a resource ("NAT"), inbound replies get de-NATed, so clients talk to `focus.<domain>` while the focus runs as an ordinary XMPP client account (jitsi-meet:resources/prosody-plugins/mod_client_proxy.lua:1-16).

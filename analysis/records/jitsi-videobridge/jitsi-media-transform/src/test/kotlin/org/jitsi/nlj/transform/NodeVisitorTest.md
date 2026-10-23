@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/NodeVisitor.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeTeardownVisitorTest.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for `NodeVisitor` traversal order over both pipeline shapes the bridge uses: a demux tree (incoming) and converging chains (outgoing).

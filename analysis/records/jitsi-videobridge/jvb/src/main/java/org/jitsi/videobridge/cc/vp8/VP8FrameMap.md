@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/PacketCache.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDFrameMap.kt]]"
 ---
-
 ## Purpose
 
 A bounded history of recent VP8 frames of one incoming SSRC, indexed by 15-bit extended picture ID. It groups arriving packets into `VP8Frame`s, detects stream resets and picture-ID wrap cycles, and answers neighbor queries ("next accepted frame", "previous TL0 frame") that the projection engine needs to renumber output. All methods are `synchronized` (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8FrameMap.java:54-227).

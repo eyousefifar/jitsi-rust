@@ -23,7 +23,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt]]"
   - "[[jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java]]"
 ---
-
 ## Purpose
 
 The `client-version` extension a stock client includes in the Jingle `session-accept` it sends to the focus. One optional attribute `version` (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.kt:26-32). The focus uses it for logging, mostly when a client misses a required capability (jitsi-xmpp-extensions:.../ClientVersionPacketExtension.kt:22-25).

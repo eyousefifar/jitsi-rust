@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/rest/exceptions/InternalServerErrorExceptionWithMessage.java]]"
 ---
-
 ## Purpose
 
 A JAX-RS `BadRequestException` whose message actually reaches the HTTP response body. The stock JAX-RS String constructor does not include the message; this class builds the 400 `Response` with the message as the reason phrase instead (BadRequestExceptionWithMessage.java:24-34).

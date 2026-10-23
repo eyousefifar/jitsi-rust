@@ -28,7 +28,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControl.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.java]]"
 ---
-
 ## Purpose
 
 `TranscriptionGateway` creates `TranscriptionGatewaySession`s for conferences whose audio gets transcribed. Its one interesting job is transcriber selection per call: query a remote config URL (with optional ASAP JWT auth), fall back to the local `customService` property, else default to Google Cloud (TranscriptionGateway.java:142-177, 244-277).

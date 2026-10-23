@@ -39,7 +39,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
   - "[[jitsi-meet:resources/prosody-plugins/mod_muc_cleanup_backend_services.lua]]"
 ---
-
 ## Purpose
 
 `JibriManager` owns the single active recording service and its busy/idle lifecycle (jibri:src/main/kotlin/org/jitsi/jibri/JibriManager.kt:82-93). It validates start requests, prepares the X screen, constructs one of the three services, runs a usage timeout, translates service errors into health/busy status, and returns to idle (or `EXPIRED` in single-use mode).

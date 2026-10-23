@@ -24,7 +24,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt]]"
 ---
-
 ## Purpose
 
 Detects a dead media connection: if ICE is not "connected" for longer than `iceConnectionTimeout`, return `SeleniumEvent.IceFailedEvent`, which the state machine maps to `Error(IceFailed)` (jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/IceConnectionStatusCheck.kt:12-15; jibri:src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt:58-60). Unlike the empty-call check, an ICE failure is an error, so the recording ends unhealthy.

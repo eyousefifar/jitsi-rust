@@ -27,7 +27,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocation.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
 ---
-
 ## Purpose
 
 Immutable value type for one receiver's wish about one video source: a maximum height in pixels and a maximum frame rate. Sentinel value -1 means "unlimited" in each field; 0 disables the source. It is the currency of the allocation subsystem (R-mx-004) and of the `ReceiverVideoConstraints` bridge-channel message.

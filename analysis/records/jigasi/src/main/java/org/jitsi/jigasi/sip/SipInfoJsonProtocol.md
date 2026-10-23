@@ -22,7 +22,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/JvbConference.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/SipGatewaySession.java]]"
 ---
-
 ## Purpose
 
 `SipInfoJsonProtocol` builds and sends the JSON payloads that jigasi exchanges with the SIP leg over SIP INFO. It is the wire-visible contract between the `sip` crate and stock Jitsi SIP clients. Two JSON dialects live here: an `{i, t, d}` numeric-type dialect and a `{type, data, id}` string-type dialect.

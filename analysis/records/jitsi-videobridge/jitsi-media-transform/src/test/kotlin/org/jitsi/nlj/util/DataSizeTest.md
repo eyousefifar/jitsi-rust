@@ -21,7 +21,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/DataSize.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/BandwidthTest.kt]]"
 ---
-
 ## Purpose
 
 Acceptance test for the `DataSize` type: unit equivalence, arithmetic, and human-readable Display.

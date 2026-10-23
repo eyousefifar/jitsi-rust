@@ -30,7 +30,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.kt]]"
 ---
-
 ## Purpose
 
 The DTLS endpoint used per transport: it owns the handshake role, bridges the push-style incoming packet path to BouncyCastle's pull-style API through a queue, verifies the remote certificate against signaled fingerprints, and exposes application-data send/receive after the handshake. It never touches sockets.

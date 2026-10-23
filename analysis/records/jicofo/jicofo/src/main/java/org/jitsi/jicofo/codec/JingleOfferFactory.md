@@ -33,7 +33,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/JingleHelperFunctions.ts]]"
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/Offer.kt]]"
 ---
-
 ## Purpose
 
 Builds the Jingle contents of the initial offer that the focus sends in `session-initiate` (docs/03-control-plane.md#3 step 10). It is a stateless singleton: audio, video, and data `content` elements, each with an RtpDescription and a placeholder transport. The real ICE/DTLS transport comes from the bridge and replaces the placeholder later.

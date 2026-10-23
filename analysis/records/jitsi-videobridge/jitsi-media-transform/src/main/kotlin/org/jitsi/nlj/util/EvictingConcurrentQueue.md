@@ -19,7 +19,6 @@ tests_to_port: []
 fixtures_needed: []
 links: []
 ---
-
 ## Purpose
 
 A concurrent FIFO that evicts its oldest element when an insert would exceed a maximum size.

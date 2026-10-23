@@ -22,7 +22,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt]]"
 ---
-
 ## Purpose
 
 The four configuration keys that control jibri's metrics outputs: StatsD on/off, StatsD host and port, and Prometheus on/off (jibri:src/main/kotlin/org/jitsi/jibri/metrics/StatsConfig.kt:22-39).

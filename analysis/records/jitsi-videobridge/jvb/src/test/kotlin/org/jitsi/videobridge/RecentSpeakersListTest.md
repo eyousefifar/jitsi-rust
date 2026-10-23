@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/RecentSpeakersList.kt]]"
 ---
-
 ## Purpose
 
 Table test for the bounded most-recent-speakers list (`RecentSpeakersList`) used to rank endpoints.

@@ -26,7 +26,6 @@ links:
   - "[[jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/JicofoServices.kt]]"
   - "[[jicofo:jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.kt]]"
 ---
-
 ## Purpose
 
 Two jobs in one class (LoadRedistributor.kt:36-43): an external API (`moveEndpoint`, `moveEndpoints`, `moveFraction`) exposed over HTTP, and an optional periodic loop that moves endpoints off stressed bridges, driven by `BridgeConfig.config.loadRedistribution`.

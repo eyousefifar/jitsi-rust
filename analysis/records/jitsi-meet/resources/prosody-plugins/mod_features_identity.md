@@ -26,7 +26,6 @@ links:
   - "[[lib-jitsi-meet:modules/xmpp/xmpp.ts]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Shared event handler that turns the `jitsi-add-identity` event into a disco identity on the main virtual host. Components fire the event; this module registers the identity so clients discover component addresses (jitsi-meet:resources/prosody-plugins/mod_features_identity.lua:1-8).

@@ -26,7 +26,6 @@ links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.kt]]"
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.kt]]"
 ---
-
 ## Purpose
 
 Transport-cc (TWCC) feedback packet, draft-holmer-rmcat-transport-wide-cc-extensions-01 section 3.1: PT 205, FMT 15. The builder turns a stream of (transport seq, arrival time) into a chunk-encoded status vector with per-packet receive deltas; the parser decodes that vector back into `PacketReport`s. It is a direct port of libwebrtc `TransportFeedback` (RtcpFbTccPacket.kt:63-72). This is the wire format R-mx-003 names as "transport-cc feedback" (docs/04-protocol-reference.md:130; docs/02-media-plane.md:69).

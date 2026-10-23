@@ -24,7 +24,6 @@ links:
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/prosody.cfg.lua]]]]"
   - "[[[[docker-jitsi-meet:prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua]]]]"
 ---
-
 ## Purpose
 
 Drops every inbound MUC presence whose sender domain is outside `muc_filter_whitelist`. It restricts a MUC component to a set of trusted (authenticated) domains (jitsi-meet:resources/prosody-plugins/mod_muc_filter_access.lua:1-5).

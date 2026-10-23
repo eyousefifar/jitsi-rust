@@ -22,7 +22,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayedEndpoint.kt]]"
 ---
-
 ## Purpose
 
 One endpoint's audio subscription state: mode (`all`), explicit include/exclude source-name sets, and the SSRC sets those names currently resolve to. It answers two per-packet questions: is this SSRC wanted, and is it explicitly wanted (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AudioSubscription.kt:24-59).

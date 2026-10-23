@@ -25,7 +25,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/MediaReceivedStatusCheck.kt]]"
 ---
-
 ## Purpose
 
 Ends the session gracefully when nobody else is in the call: if `isCallEmpty` stays true longer than `callEmptyTimeout`, return `SeleniumEvent.CallEmpty`, which the state machine maps to `ComponentState.Finished` (jibri:src/main/kotlin/org/jitsi/jibri/selenium/status_checks/EmptyCallStatusCheck.kt:12-18; jibri:src/main/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachine.kt:52-54).

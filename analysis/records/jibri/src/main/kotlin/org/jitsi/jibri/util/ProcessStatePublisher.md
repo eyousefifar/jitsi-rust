@@ -31,7 +31,6 @@ links:
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/util/TaskPools.kt]]"
   - "[[jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegStatusStateMachine.kt]]"
 ---
-
 ## Purpose
 
 Turns a live child process into a stream of `ProcessState` updates. It publishes one update per stdout line, plus a timer-driven update when the process goes quiet, so consumers learn about both output and exit.

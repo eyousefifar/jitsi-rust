@@ -24,7 +24,6 @@ links:
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AudioSubscriptionManager.kt]]"
   - "[[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.kt]]"
 ---
-
 ## Purpose
 
 Conference-wide audio subscription state: per-endpoint `AudioSubscription`s, the authoritative set of known audio sources, and the name-to-subscriber index for local sources. Its hot-path job is one question: is this SSRC's audio wanted by this endpoint (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/AudioSubscriptionManager.kt:25-61, 101-115).

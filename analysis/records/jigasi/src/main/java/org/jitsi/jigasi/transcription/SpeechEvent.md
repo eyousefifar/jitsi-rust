@@ -23,7 +23,6 @@ links:
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.java]]"
   - "[[jigasi:src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.java]]"
 ---
-
 ## Purpose
 
 `SpeechEvent` is a `TranscriptEvent` of type SPEECH that wraps one final `TranscriptionResult`.

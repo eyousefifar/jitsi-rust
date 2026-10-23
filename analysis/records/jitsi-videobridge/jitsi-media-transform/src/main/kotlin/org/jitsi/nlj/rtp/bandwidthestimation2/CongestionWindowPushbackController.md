@@ -20,7 +20,6 @@ fixtures_needed: []
 links:
   - "[[jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcNetworkController.kt]]"
 ---
-
 ## Purpose
 
 Reduces the target bitrate toward the encoder when the outstanding-data window (congestion window) is overfilled: it multiplies the target by a slowly recovering `encodingRateRatio` that drops while the window is full and climbs back to 1.0 when it drains. Port of WebRTC `congestion_window_pushback_controller.{h,cc}` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/CongestionWindowPushbackController.kt:22-27).
