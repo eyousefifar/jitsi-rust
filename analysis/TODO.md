@@ -1,13 +1,13 @@
 # TODO — Analysis Worklist
 
-Generated 2026-10-23T00:01:59+00:00.
+Generated 2026-10-23T00:36:30+00:00.
 Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Mission: `analysis/ANCHOR.md`.
 
 | Priority | Total | todo | doing | done | skipped |
 |---|---|---|---|---|---|
 | P0 core-hot-path | 427 | 0 | 0 | 427 | 0 |
 | P1 control-correctness | 479 | 0 | 0 | 479 | 0 |
-| P2 ops-tests | 762 | 56 | 0 | 706 | 0 |
+| P2 ops-tests | 762 | 0 | 0 | 762 | 0 |
 | P3 reference | 0 | 0 | 0 | 0 | 0 |
 
 ---
@@ -1290,7 +1290,7 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RtpPacketExtensionsKtTest.kt` (76 loc, kt)
 - [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TimeExpiringCacheTest.kt` (141 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TimeExpiringCache.kt`
 - [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/TreeCacheTest.kt` (100 loc, kt) -> tests `jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/TreeCache.kt`
-- [ ] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/test_utils/Pcap.kt` (188 loc, kt)
+- [x] **P2** `jitsi-media-transform/src/test/kotlin/org/jitsi/test_utils/Pcap.kt` (188 loc, kt)
 - [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannel.java` (155 loc, java)
 - [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.java` (181 loc, java)
 - [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/datachannel/RemotelyOpenedDataChannel.java` (56 loc, java)
@@ -1304,34 +1304,34 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelStringMessage.java` (57 loc, java)
 - [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/OpenChannelAckMessage.java` (31 loc, java)
 - [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/OpenChannelMessage.java` (115 loc, java)
-- [ ] **P2** `jvb/src/main/java/org/jitsi/videobridge/util/ByteBufferPool.java` (327 loc, java)
-- [ ] **P2** `jvb/src/main/java/org/jitsi/videobridge/util/PartitionedByteBufferPool.java` (420 loc, java)
-- [ ] **P2** `jvb/src/main/java/org/jitsi/videobridge/util/TaskPools.java` (90 loc, java)
-- [ ] **P2** `jvb/src/main/java/org/jitsi/videobridge/util/UlimitCheck.java` (113 loc, java)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/ConferenceSizeLastNLimits.kt` (36 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/CpuLoadSampler.kt` (26 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/CpuMeasurement.kt` (45 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/JvbLoadManager.kt` (211 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/JvbLoadMeasurement.kt` (31 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/JvbLoadReducer.kt` (43 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/LastNReducer.kt` (130 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/PacketRateLoadSampler.kt` (42 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/PacketRateMeasurement.kt` (56 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/StealDetection.kt` (78 loc, kt)
+- [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/util/ByteBufferPool.java` (327 loc, java)
+- [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/util/PartitionedByteBufferPool.java` (420 loc, java)
+- [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/util/TaskPools.java` (90 loc, java)
+- [x] **P2** `jvb/src/main/java/org/jitsi/videobridge/util/UlimitCheck.java` (113 loc, java)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/ConferenceSizeLastNLimits.kt` (36 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/CpuLoadSampler.kt` (26 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/CpuMeasurement.kt` (45 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/JvbLoadManager.kt` (211 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/JvbLoadMeasurement.kt` (31 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/JvbLoadReducer.kt` (43 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/LastNReducer.kt` (130 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/PacketRateLoadSampler.kt` (42 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/PacketRateMeasurement.kt` (56 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/load_management/StealDetection.kt` (78 loc, kt)
 - [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/metrics/JvmMetrics.kt` (106 loc, kt)
 - [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/metrics/Metrics.kt` (53 loc, kt)
 - [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/metrics/QueueMetrics.kt` (73 loc, kt)
 - [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetrics.kt` (367 loc, kt)
 - [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetricsContainer.kt` (45 loc, kt)
 - [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.kt` (370 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/shutdown/ShutdownConfig.kt` (40 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/shutdown/ShutdownManager.kt` (109 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/shutdown/ShutdownState.kt` (22 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/util/BooleanStateTimeTracker.kt` (72 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/util/MultiStreamCompatibility.kt` (3 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/util/PacketUtils.kt` (32 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/util/PayloadTypeUtil.kt` (125 loc, kt)
-- [ ] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/version/JvbVersionService.kt` (62 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/shutdown/ShutdownConfig.kt` (40 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/shutdown/ShutdownManager.kt` (109 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/shutdown/ShutdownState.kt` (22 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/util/BooleanStateTimeTracker.kt` (72 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/util/MultiStreamCompatibility.kt` (3 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/util/PacketUtils.kt` (32 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/util/PayloadTypeUtil.kt` (125 loc, kt)
+- [x] **P2** `jvb/src/main/kotlin/org/jitsi/videobridge/version/JvbVersionService.kt` (62 loc, kt)
 - [x] **P2** `jvb/src/test/java/org/jitsi/videobridge/Util.java` (97 loc, java)
 - [x] **P2** `jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.java` (1208 loc, java)
 - [x] **P2** `jvb/src/test/java/org/jitsi/videobridge/rest/MockBinder.java` (43 loc, java)
@@ -1384,37 +1384,37 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P2** `jvb/src/test/kotlin/org/jitsi/videobridge/version/JvbVersionServiceTest.kt` (45 loc, kt) -> tests `jvb/src/main/kotlin/org/jitsi/videobridge/version/JvbVersionService.kt`
 - [x] **P2** `jvb/src/test/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfigTest.kt` (128 loc, kt) -> tests `jvb/src/main/kotlin/org/jitsi/videobridge/websocket/config/WebsocketServiceConfig.kt`
 - [x] **P2** `jvb/src/test/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfigTest.kt` (196 loc, kt) -> tests `jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfig.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteArrayBufferTest.kt` (81 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteBufferExtensionsTest.kt` (216 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteExtensionsTest.kt` (89 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/VlaExtensionTest.kt` (372 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/VlaExtension.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/bytearray/ByteArrayExtensionsKtTest.kt` (57 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/unsigned/UnsignedKtTest.kt` (54 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/CompoundRtcpPacketTest.kt` (78 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/CompoundRtcpPacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpByePacketTest.kt` (98 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpByePacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpPacketTest.kt` (68 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpPacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpReportBlockTest.kt` (96 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpReportBlock.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpRrPacketTest.kt` (113 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpRrPacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacketTest.kt` (228 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacketTest.kt` (141 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/RtcpFbNackPacketTest.kt` (143 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/RtcpFbNackPacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/ccfb/RtcpFbCcfbPacketTest.kt` (170 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/ccfb/RtcpFbCcfbPacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacketTest.kt` (211 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacket.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/RedRtpPacketTest.kt` (511 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpHeaderTest.kt` (203 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpHeader.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpPacketTest.kt` (982 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpSequenceNumberTest.kt` (90 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpSequenceNumber.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/AudioLevelHeaderExtensionTest.kt` (105 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/AudioLevelHeaderExtension.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtensionTest.kt` (605 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/DumpAv1DependencyDescriptor.kt` (36 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtensionTest.kt` (154 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtension.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/util/BitReaderTest.kt` (132 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/util/BitReader.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/util/ByteBufferUtilsKtTest.kt` (37 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/util/RtpUtilsTest.kt` (120 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.kt`
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/ByteArray.kt` (42 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/ByteArrayBuffer.kt` (43 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/ByteBuffer.kt` (31 loc, kt)
-- [ ] **P2** `rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/RtpPacket.kt` (56 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteArrayBufferTest.kt` (81 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteBufferExtensionsTest.kt` (216 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteExtensionsTest.kt` (89 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/VlaExtensionTest.kt` (372 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/VlaExtension.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/bytearray/ByteArrayExtensionsKtTest.kt` (57 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/extensions/unsigned/UnsignedKtTest.kt` (54 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/CompoundRtcpPacketTest.kt` (78 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/CompoundRtcpPacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpByePacketTest.kt` (98 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpByePacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpPacketTest.kt` (68 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpPacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpReportBlockTest.kt` (96 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpReportBlock.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpRrPacketTest.kt` (113 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpRrPacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacketTest.kt` (228 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacketTest.kt` (141 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/RtcpFbNackPacketTest.kt` (143 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/RtcpFbNackPacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/ccfb/RtcpFbCcfbPacketTest.kt` (170 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/ccfb/RtcpFbCcfbPacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacketTest.kt` (211 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacket.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/RedRtpPacketTest.kt` (511 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpHeaderTest.kt` (203 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpHeader.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpPacketTest.kt` (982 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpSequenceNumberTest.kt` (90 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpSequenceNumber.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/AudioLevelHeaderExtensionTest.kt` (105 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/AudioLevelHeaderExtension.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtensionTest.kt` (605 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/DumpAv1DependencyDescriptor.kt` (36 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtensionTest.kt` (154 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtension.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/util/BitReaderTest.kt` (132 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/util/BitReader.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/util/ByteBufferUtilsKtTest.kt` (37 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/rtp/util/RtpUtilsTest.kt` (120 loc, kt) -> tests `rtp/src/main/kotlin/org/jitsi/rtp/util/RtpUtils.kt`
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/ByteArray.kt` (42 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/ByteArrayBuffer.kt` (43 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/ByteBuffer.kt` (31 loc, kt)
+- [x] **P2** `rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/RtpPacket.kt` (56 loc, kt)
 ## jitsi-xmpp-extensions
 
 - [x] **P2** `src/main/java/org/jitsi/xmpp/extensions/AbstractPacketExtension.java` (555 loc, java)
@@ -1530,7 +1530,7 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P2** `src/test/kotlin/org/jitsi/xmpp/util/RedactColibriTest.kt` (326 loc, kt) -> tests `src/main/kotlin/org/jitsi/xmpp/util/RedactColibri.kt`
 ## lib-jitsi-meet
 
-- [ ] **P2** `.eslintrc.js` (33 loc, js)
+- [x] **P2** `.eslintrc.js` (33 loc, js)
 - [x] **P2** `JitsiAudioTranslationErrors.ts` (31 loc, ts)
 - [x] **P2** `JitsiConference.spec.ts` (481 loc, ts)
 - [x] **P2** `JitsiConferenceErrors.spec.ts` (92 loc, ts)
@@ -1629,7 +1629,7 @@ Source of truth: `analysis/worklist.json`. Procedure: `analysis/GOAL.md`. Missio
 - [x] **P2** `modules/statistics/AnalyticsAdapter.ts` (385 loc, ts)
 - [x] **P2** `modules/statistics/AvgRTPStatsReporter.ts` (1061 loc, ts)
 - [x] **P2** `modules/statistics/LocalStatsCollector.ts` (187 loc, ts)
-- [ ] **P2** `modules/statistics/PreCallTest.ts` (40 loc, ts)
+- [x] **P2** `modules/statistics/PreCallTest.ts` (40 loc, ts)
 - [x] **P2** `modules/statistics/RTPStatsCollector.js` (800 loc, js)
 - [x] **P2** `modules/statistics/SpeakerStats.spec.ts` (60 loc, ts)
 - [x] **P2** `modules/statistics/SpeakerStats.ts` (195 loc, ts)

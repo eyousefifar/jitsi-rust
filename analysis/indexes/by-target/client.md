@@ -1,9 +1,9 @@
 # Target: client
 
-246 record(s), dependency order (linked-as-dependency first).
+248 record(s), dependency order (linked-as-dependency first).
 
 - [x] `lib-jitsi-meet:JitsiConference.ts` — client.conferenceadapt/highlinks 43
-- [x] `lib-jitsi-meet:JitsiMeetJS.ts` — client.coreadapt/mediumlinks 13
+- [x] `lib-jitsi-meet:JitsiMeetJS.ts` — client.coreadapt/mediumlinks 14
 - [x] `lib-jitsi-meet:modules/xmpp/JingleSessionPC.ts` — client.jingleadapt/highlinks 30
 - [x] `lib-jitsi-meet:modules/xmpp/ChatRoom.ts` — client.xmpp.mucadapt/highlinks 54
 - [x] `lib-jitsi-meet:modules/RTC/TraceablePeerConnection.ts` — client.rtcadapt/highlinks 19
@@ -166,6 +166,7 @@
 - [x] `lib-jitsi-meet:service/statistics/constants.ts` — client.statisticsadapt/lowlinks 2
 - [x] `lib-jitsi-meet:modules/RTCStats/DefaulLogStorage.ts` — client.statsadapt/lowlinks 1
 - [x] `lib-jitsi-meet:modules/RTCStats/RTCStatsEvents.ts` — client.statsadapt/lowlinks 2
+- [x] `lib-jitsi-meet:modules/statistics/PreCallTest.ts` — client.statsadapt/lowlinks 1
 - [x] `lib-jitsi-meet:modules/watchRTC/functions.ts` — client.statsadapt/lowlinks 1
 - [x] `lib-jitsi-meet:modules/watchRTC/interfaces.ts` — client.statsadapt/lowlinks 1
 - [x] `lib-jitsi-meet:modules/util/Deferred.ts` — client.utiladapt/lowlinks 1
@@ -188,6 +189,7 @@
 - [x] `lib-jitsi-meet:modules/xmpp/xmpp.spec.ts` — client.xmppport/lowlinks 2
 - [x] `lib-jitsi-meet:modules/xmpp/JingleHelperFunctions.ts` — client.xmpp.jingleadapt/mediumlinks 5
 - [x] `lib-jitsi-meet:modules/red/red.spec.ts` — client.audioport/lowlinks 1
+- [x] `lib-jitsi-meet:.eslintrc.js` — client.builddrop/lowlinks 0
 - [x] `lib-jitsi-meet:tools/gen-version.js` — client.builddrop/lowlinks 1
 - [x] `lib-jitsi-meet:JitsiTranscriptionStatus.spec.ts` — client.conferenceport/lowlinks 1
 - [x] `lib-jitsi-meet:JitsiAudioTranslationErrors.ts` — client.connectionadapt/lowlinks 1

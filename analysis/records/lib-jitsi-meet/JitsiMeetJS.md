@@ -23,6 +23,7 @@ links:
   - "[[lib-jitsi-meet:index.js]]"
   - "[[lib-jitsi-meet:modules/RTC/RTC.js]]"
   - "[[lib-jitsi-meet:modules/statistics/statistics.ts]]"
+  - "[[lib-jitsi-meet:modules/statistics/PreCallTest.ts]]"
   - "[[lib-jitsi-meet:modules/settings/Settings.ts]]"
   - "[[lib-jitsi-meet:modules/RTCStats/RTCStats.ts]]"
   - "[[lib-jitsi-meet:JitsiMediaDevices.ts]]"

@@ -15,7 +15,7 @@ requirements: []
 touchpoints: []
 rust_crates: []
 perf_items: 0
-tests_to_port: []
+tests_to_port: ["rtp/src/test/kotlin/org/jitsi/rtp/util/ByteBufferUtilsKtTest.kt"]
 fixtures_needed: []
 links: []
 ---

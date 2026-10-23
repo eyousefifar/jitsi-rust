@@ -1,17 +1,17 @@
 # STATE — Analysis Run
 
-Updated 2026-10-23T00:01:59+00:00 by tools/build_worklist.py.
+Updated 2026-10-23T00:36:30+00:00 by tools/build_worklist.py.
 
 ## Progress
 
 - In-scope files: **1668**
-- done: **1612** / doing: **0** / todo: **56** / skipped: **0**
-- Complete: **96.6%**
+- done: **1668** / doing: **0** / todo: **0** / skipped: **0**
+- Complete: **100.0%**
 
 ### By rust target
 
-- `bridge`: 520/574 records done
-- `client`: 246/248 records done
+- `bridge`: 574/574 records done
+- `client`: 248/248 records done
 - `focus`: 228/228 records done
 - `protocol`: 233/233 records done
 - `recorder`: 124/124 records done
@@ -160,3 +160,7 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-22 | batch 103 (wave 26) | 111 in | 111 done | jitsi-xmpp-extensions P2 complete (dead packages dropped: coin/condesc/inputevt/jingleinfo/thumbnail/vcardavatar; JitsiXmppStringprep risk-high; XmlStringBuilderPerfTest golden fixture flagged); review PASS after bulk normalization
 2026-10-22 | batch 104 (wave 26) | 152 in | 152 done | jicofo P2 tail (78) + jigasi P2 tail (25) + jitsi-hammer (49, decision: reference); review PASS after bulk normalization
 2026-10-22 | note | - | - | wave-26 bulk normalization pass: section order normalized across 1584 records, missing subsystem/sections filled, doubled target: prefix fixed; upstream defects: Thumbnail.toXML width/height, DCEP charset asymmetry, XMPPEvents.MUC_DENIED_ACCESS literal space
+2026-10-22 | batch 105 (wave 27) | 23 in | 23 done | jvb P2 stragglers (load_management, shutdown, buffer pools, Pcap); review PASS
+2026-10-22 | batch 106 (wave 27) | 31 in | 31 done | rtp P2 tests (RtpPacketTest 982, Av1DD test 605, RTCP family; hex-vector goldmine); review PASS
+2026-10-22 | batch 107 (wave 27) | 2 in | 2 done | lib-jitsi-meet stragglers (.eslintrc drop, PreCallTest); review PASS
+2026-10-22 | note | - | - | CORPUS COMPLETE: 1668/1668 records lint-clean. Bulk normalization pass applied (section order, missing sections, subsystem fields)

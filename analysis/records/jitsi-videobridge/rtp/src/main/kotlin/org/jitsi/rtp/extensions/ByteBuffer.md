@@ -15,7 +15,7 @@ requirements: [R-mx-002, R-ar-003]
 touchpoints: [RTP, RTCP]
 rust_crates: []
 perf_items: 0
-tests_to_port: []
+tests_to_port: ["rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteBufferExtensionsTest.kt", "rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/ByteBuffer.kt"]
 fixtures_needed: []
 links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/extensions/bytearray/ByteArrayExtensions.kt]]"

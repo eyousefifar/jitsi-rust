@@ -15,7 +15,7 @@ requirements: [R-mx-002, R-mx-006, R-mx-007]
 touchpoints: [RTP]
 rust_crates: [bytes]
 perf_items: 3
-tests_to_port: ["rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpPacketTest.kt"]
+tests_to_port: ["rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpPacketTest.kt", "rtp/src/test/kotlin/org/jitsi/test_helpers/matchers/RtpPacket.kt"]
 fixtures_needed: ["rtp/"]
 links:
   - "[[jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/UnparsedPacket.kt]]"
