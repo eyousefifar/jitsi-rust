@@ -1,131 +1,121 @@
-# GOAL — The Analysis Loop
+# GOAL — Docs Completion & Port Readiness (Phase M0.9)
 
-You are the orchestrator of the jitsi-rust file-analysis loop. Your job: drive every item in `analysis/worklist.json` from `status: todo` to `status: done` (or `skipped` with a reason), by producing knowledge records per `docs/11-agent-knowledge-base.md`. Use subagents for parallelism. This file is the complete procedure. `analysis/ANCHOR.md` is the mission; never contradict it.
+You are the orchestrator of the documentation-completion phase. The analysis loop is DONE: 1668/1668
+records in `analysis/worklist.json` are `status: done`, lint-clean, committed (see `analysis/STATE.md`
+batches 0-107 and `docs/12-upstream-defect-ledger.md`). Your job is to close everything the analysis
+loop deferred, so that M1 (`crates/protocol`) can start against finished docs and real fixtures.
+`analysis/ANCHOR.md` is the mission; never contradict it. Use subagents for parallelism.
 
-## 1. Objective
+## Done-so-far (do not redo)
 
-```
-for every item in worklist.json where status == "todo":
-    produce analysis/records/<repo>/<path>.md that passes review (docs/11 section 6)
-    set status accordingly
-    update STATE.md
-```
+- 1668 knowledge records, all sections, one per worklist file; ~25 `-notes.md` sidecars.
+- `analysis/indexes/by-target/{bridge,client,focus,protocol,recorder,shared,sip,xmpp}.md` (dependency order).
+- `analysis/indexes/protocol-index.json` (771 elements), `analysis/indexes/by-requirement.md`.
+- `tools/build_indexes.py --lint` passes 1668/1668. `coverage.md` reports 100%.
+- `docs/12-upstream-defect-ledger.md` consolidates 40 verified upstream defects with port stances.
+- `analysis/DOC-UPDATE-FLAGS.json` lists 11 concrete docs/04(2,3) corrections with evidence.
 
-Done means: `worklist.json` has zero `todo` items, `coverage.md` reports 100% done-or-skipped, and every record passed a reviewer agent.
+## Phase 1 — Apply the doc-update pass (docs/00-12)
 
-## 2. Inputs
+Apply every correction the analysis records proved, into the docs. Evidence lives in the cited records;
+docs/04 is the main target. The authoritative flag list is `analysis/DOC-UPDATE-FLAGS.json` plus these
+sweeps (grep the records, do not trust memory):
 
-| Input | Use |
-|---|---|
-| `analysis/worklist.json` | The queue. `items[]` with `id, repo, path, priority, target, status`. Process in order: priority ascending, then repo, then path. |
-| `reference/<repo>/` | The upstream source. Read-only. |
-| `analysis/manifests/*.json` | `imports`, `declares`, `test_of` per file — use for collaborator discovery. |
-| `docs/00` `docs/02..11` | Rules and truths. Cite them; do not re-derive them. |
-| `analysis/records/` | Existing records — link, never duplicate. |
-| `analysis/fixtures/` | Wire captures referenced by records. |
+1. **docs/04 corrections** (each flag: edit the doc, cite the record that proved it):
+   a. Fix `password equals the ICE pwd` (line ~105): colibri WS password is a random 24-char URL-safe
+      string, constant per endpoint/relay lifetime, ICE-independent (ColibriWebSocketPassword.md).
+   b. Rewrite the colibri2 `<endpoint>` attribute row (~line 63): shipped keys are `stats-id`,
+      `muc-role`, `diarize` (+ inherited id/create/expire); `visitor`/`ready`/`ice-controlling` are NOT
+      element attributes (visitor state travels as capability + vnode routing).
+   c. Add missing wire elements, each with namespace, example, and the record link:
+      `colibri-relay-ws` URL scheme + component; `ice-generation` transport-info attribute (jitsi
+      extension, not in XEP-0166); `jitsi-participant-metadata` presence container +
+      `jitsi_participant_e2ee.enabled/.idKey.<type>` dotted children; `XEP-0425` message-moderation
+      element (fasten v0.2 / moderate v0.3); RTMP URL touchpoint; rayo `urn:xmpp:rayo:1` dial IQ;
+      `<visitors focusjid='...'>` attribute (Smack round-trip drops it — flag for the Rust model).
+   d. Extend the colibriClass catalog (line ~103) to the full 19-type set incl.
+      `ReceiverAudioSubscriptionMessage`, `VideoTypeMessage`, `ReceiverVideoConstraintsMessage`,
+      `SenderSourceConstraintsMessage`, `SyntheticSourceSendingChangeEvent` (BridgeChannelMessage.md).
+   e. Annotate the dead packages (COIN, jingle-info, input-evt, thumbnail, vcardavatar, condesc,
+      colibri1 JSON) as zero-consumer/dropped, with the record links.
+2. **Requirement registries**: add transcription/translation requirement IDs to docs/03 (the jigasi
+   transcription records carry `requirements: []` + a doc-gap comment). Re-run
+   `python3 tools/build_indexes.py` after; fix any record requirements that now resolve.
+3. **docs/02**: add the `jitsi_participant_codecList` case asymmetry and the visitor focusjid gap.
+4. **docs/00**: no changes expected. **docs/05**: add the E2EE frame format summary (30-byte overhead,
+   16-slot key ring) from Context.md. **docs/07**: confirm crate plan counts still match
+   `coverage.md` (they do as of the audit).
+5. Constraint: a doc change must cite the record(s) that proved it (`analysis/records/...` path inline).
+   Never import new claims without a record.
 
-## 3. Per-file procedure (what each analyzer subagent does)
+Definition of done: every entry in `analysis/DOC-UPDATE-FLAGS.json` applied; a fresh grep for each
+flagged string ("password equals the ICE pwd", "visitor/ready/ice-controlling", etc.) returns nothing;
+docs/04 sections 3-6 name every element in `protocol-index.json`.
 
-1. **Locate and read** the file fully. Note its size and shape.
-2. **Understand it in the system.** Read its 2-4 most important collaborators (callers first: grep the manifests' `imports` in reverse; then the types it declares). Grep the clone for usages. One grep per collaborator maximum.
-3. **Map to requirements and protocols.** Which `[R-xx-nnn]` requirements and wire elements (`docs/04`) does this file touch? Check docs/02/03/04 section tables first; grep only to confirm.
-4. **Design the Rust re-implementation.** Types, ownership, async model, error handling. Name crates from docs/07 section 3. Check docs/09 for applicable RustDesk patterns. Time-box: 15 min for P2/P3, 30 min for P0/P1. Unresolved points go to `Open questions`, never to guessing.
-5. **Hunt performance.** Apply the docs/10 section 5 checklist. Every accepted idea needs gain, risk, and a first-principles reason. Write "none applies" with a reason when true.
-6. **Write the record** at `analysis/records/<repo>/<path>.md` per the docs/11 section 3 template. Create parent directories as needed.
-7. **Report back** one line: `<id> -> done|blocked|skipped (<reason>)`.
+## Phase 2 — Fixture capture (unblocks every record's Tests section)
 
-Test files (`kind: test`): the record is short — purpose, what the tests prove, vector extracts worth porting, `decision: port` with the Rust test target.
+`analysis/fixtures/` has 5 `.gitkeep` stubs. Records reference **258 fixture families** (authoritative
+list: grep `fixtures_needed:` across records, or `analysis/DOC-UPDATE-FLAGS.json` sibling to be
+generated in Phase 1 step 0: run `tools/fixture_report.py` — write it first, ~40 lines, same pattern as
+build_indexes.py).
 
-## 4. Subagent orchestration
+Priority order (records are risk-ranked; risk:high fixtures first):
 
-### 4.1 Topology
+1. `colibri2/` — conference-modify create/transport-restart-refusal/error-responses (from
+   ConferenceModifyIQTest.kt + Colibri2IQTest.java literals, already quoted in the records).
+2. `jingle/` — session-initiate/accept/transport-info/source-add (from JingleOfferFactory + TPCUtils
+   spec vectors already in the records).
+3. `rtp/` — vp9-packets.hex (Vp9PacketTest.kt:90-780, 19 vectors), av1 DD hex (Av1DDPacketTest),
+   rtx-packet.bin (RtxPacketTest 0xDEAD), red-audio, srtp samples (SrtpSample.kt golden bytes).
+4. `xmpp/` — jid-cases.txt, colibri2-json-golden.json, presence-* series, conference-iq.xml.
+5. `muc/` + `jibri/` + `sip/` + `webhooks/` + `config/` + the rest — many are literal XML/JSON blocks
+   already embedded in records; extract them verbatim with a header comment naming the source record.
 
-- **Orchestrator** (you): owns the queue, spawns subagents, merges state, enforces quality. Never analyzes files itself unless a subagent fails twice.
-- **Analyzer subagents**: N in parallel (start N=4; raise toward 8 if quality holds and tokens allow). Each handles one **batch**.
-- **Reviewer subagents**: 1 per 4 analyzer batches, run after analyzers complete a wave. Check docs/11 section 6 items 1-5. Reject violations back to `todo` with the violation list.
+Rules: fixtures are text files with a 2-line provenance header (source file + record link). Binary
+samples stay `.bin`/`.hex` with a sibling `.md` provenance note. Never invent a fixture: if the bytes
+are not in the records or derivable from cited test code, leave the family listed in
+`analysis/FIXTURE-TODO.md` with the blocking reason.
 
-### 4.2 Batches
+Definition of done: every `fixtures_needed` entry that is extractable from reference/ test code or
+record literals exists under `analysis/fixtures/`; the remainder is listed in `analysis/FIXTURE-TODO.md`
+with reasons; `tools/build_indexes.py` extended to report fixture coverage.
 
-- A batch is 8-12 consecutive worklist items, **same repo and same priority**, so collaborator reads overlap and caching helps.
-- Prefer subsystem coherence: keep `jitsi-media-transform/.../dtls/` together, `colibri2` together, and so on.
-- Never split a file's `test_of` pair across analyzers; analyze the test right after its source.
+## Phase 3 — Open-questions & unverified resolution
 
-### 4.3 Wave cycle
+711 records carry 683 open items; 484 records carry 611 `unverified` markers. Work in target order
+(protocol, bridge, focus, then the rest):
 
-```
-loop until worklist has no todo items:
-  1. take the next K batches (K = number of parallel analyzers)
-  2. spawn analyzers with the prompt template (section 5.1)
-  3. as each finishes: validate its records exist + parse (frontmatter YAML); mark statuses in worklist.json
-  4. after the wave: spawn reviewer for the wave's records; apply rejections
-  5. append one STATE.md batch-log line per batch: date | batch id | files in | done | notes
-  6. regenerate indexes (tools/build_indexes.py) and coverage.md
-  7. git commit the wave ("analysis: wave <n> (<repo>/<area>, x/y files)")
-```
+1. Generate `analysis/OPEN-QUESTIONS.md` (write `tools/open_questions.py`, same pattern) grouping by
+   target, with the answer where a later-wave record already resolved it (grep the corpus).
+2. For each resolvable item: answer it IN the record (edit `Open questions` → move the resolution into
+   `Behavior notes` with a citation, or mark `resolved: <record link>`), keeping the audit trail.
+3. For each `unverified` marker in a risk:high or risk:medium record: verify against the source now
+   (the file is in reference/), replace the marker with a real citation, or keep `unverified` with a
+   one-line reason why it cannot be verified statically.
+4. Definition of done: zero open items that are answerable from the corpus remain unanswered; every
+   remaining one names its blocker (missing clone, needs wire capture, needs product call).
 
-### 4.4 Failure handling
+## Phase 4 — Consistency close-out
 
-| Failure | Action |
-|---|---|
-| Subagent produced no record | Retry once. Then analyze inline (orchestrator). |
-| Record fails lint/review twice | Set `blocked`, write the violation into `STATE.md` notes, continue. Blocked items get a dedicated pass at 80% completion. |
-| File turns out out-of-scope (generated code, vendored) | `skipped` + reason in the record frontmatter's `decision: drop` equivalent and the batch log. |
-| Conflicting truth vs docs/02..10 | The record wins if it cites lines. Flag the doc for update in the batch log. Docs are versioned; update them at wave end. |
-| Context exhaustion mid-batch | Finish the current file's record, mark remaining as `todo`, end cleanly. Never leave a half-written record. |
+1. Re-run `python3 tools/build_indexes.py --lint` — 1668/1668 must pass.
+2. Re-run the 5% spot check (sample across targets, verify lint + 3 citations each) — < 5% rejection.
+3. Update `README.md`: analysis phase complete (1,668 records, 27 waves, corpus stats), next = M1.
+4. Update `analysis/GOAL.md` header to point at the next phase (M1 crates/protocol per docs/07).
+5. Commit each phase separately: `docs: doc-update pass (M0.9 phase 1)`, `fixtures: capture pass`,
+   `analysis: open-questions resolution`, `docs: consistency close-out`.
 
-## 5. Prompt templates
+## Failure handling
 
-### 5.1 Analyzer prompt (fill the `<...>` slots)
+- A doc correction contradicts another doc: the record with line citations wins (GOAL analysis-loop
+  §4.4 rule still applies); note the conflict in STATE.md.
+- A fixture cannot be authored from the corpus: list in FIXTURE-TODO.md, never guess.
+- An open question needs a wire capture or product call: keep it open with the blocker named.
 
-```
-You are an analyzer agent for the jitsi-rust project. First read /home/sixpath/Codes/jitsi-rust/analysis/ANCHOR.md,
-then /home/sixpath/Codes/jitsi-rust/docs/11-agent-knowledge-base.md (sections 3-6), then
-/home/sixpath/Codes/jitsi-rust/docs/10-performance-playbook.md (section 5). Obey them exactly.
+## Completion criteria
 
-Your batch (from analysis/worklist.json — re-verify each item still has status "todo"):
-<JSON array of items: id, repo, path, priority, target, kind, test_of>
-
-For each item, in order:
-1. Read <reference/<repo>/<path>> fully.
-2. Understand it in its system: read its 2-4 most important collaborators (grep callers in reference/<repo>/).
-   Check docs/02, docs/03, docs/04 for the subsystem it belongs to — cite them, do not re-derive.
-3. Apply docs/10 section 5 performance checklist and docs/09 patterns where relevant.
-4. Write the record to analysis/records/<repo>/<path>.md using the exact docs/11 section 3 template
-   (YAML frontmatter + all sections). Copy id/priority/target/status from the worklist item; set status: done.
-5. Reply with one line per file: "<id> -> done|blocked (<reason>)".
-
-Rules: reference/ is read-only. Cite repo:path:lines for every behavior fact; write "unverified" otherwise.
-Time-box 15 min/file (30 for priority 0). Short sentences (docs/00). Do not touch worklist.json — the
-orchestrator updates statuses. Working directory: /home/sixpath/Codes/jitsi-rust.
-```
-
-### 5.2 Reviewer prompt
-
-```
-You are a reviewer agent for the jitsi-rust knowledge base. Read analysis/ANCHOR.md and
-docs/11-agent-knowledge-base.md sections 3, 4, and 6.
-
-Review these records against their source files in reference/:
-<list of record paths>
-
-Check docs/11 section 6 items 1-5 plus: citations resolve to real lines, links resolve both directions,
-frontmatter matches worklist.json, performance sections follow docs/10 section 5.
-Reply per record: "<path> PASS" or "<path> FAIL: <violation list>".
-Do not edit anything.
-```
-
-## 6. How to run this loop
-
-1. **ZCode dynamic workflow (preferred)**: implement section 4 as a workflow script — `agent()` calls for analyzers (prompt 5.1 with batch JSON), a gate for lint, `agent()` for reviewers (5.2), `world.run("python3 tools/build_worklist.py")` to refresh state each wave. The worklist file is the shared queue; statuses merge by id.
-2. **Manual batches**: any agent session can run one wave: read this file, take the next K batches from `TODO.md` (first unchecked P0 items), spawn subagents, update state, commit.
-3. Either way: **one wave = one commit.** Never commit half-marked statuses.
-
-## 7. Completion criteria
-
-1. `worklist.json`: zero `todo`, zero `doing`; every item `done` or `skipped` with reason.
-2. `coverage.md` shows 100% and per-target counts match doc 07's crate plan.
-3. `indexes/by-target/*.md` exist for every crate with dependency-ordered records.
-4. `indexes/protocol-index.json` covers every element in docs/04 sections 3-6 with at least one record.
-5. `STATE.md` batch log is complete.
-6. Spot check: the orchestrator re-reviews 5% of records (sampled across targets) and finds < 5% rejection.
-7. Then, and only then: declare M0.5 complete and start M1 (`crates/protocol` skeleton) per docs/07.
+1. `analysis/DOC-UPDATE-FLAGS.json` fully applied; docs/04 sections 3-6 == protocol-index.json keys.
+2. `analysis/fixtures/` covers every extractable family; FIXTURE-TODO.md lists the rest with reasons.
+3. `analysis/OPEN-QUESTIONS.md` shows zero answerable-but-unanswered items.
+4. `unverified` markers reduced to those with named blockers; zero in risk:high records.
+5. Lint 1668/1668; spot check < 5% rejection; STATE.md log updated per phase.
+6. README.md + GOAL.md point at M1 as the next action.
