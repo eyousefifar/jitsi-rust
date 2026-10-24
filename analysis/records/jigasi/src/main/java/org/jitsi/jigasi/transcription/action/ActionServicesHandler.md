@@ -11,7 +11,7 @@ subsystem: sip.transcription
 status: done
 decision: port
 risk: medium
-requirements: []  # docs 02-07 have no transcription requirement IDs
+requirements: [R-si-006]
 touchpoints: ["json-message@http://jitsi.org/protocol/jitsi-meet"]
 rust_crates: [tokio, reqwest, serde_json, regex, tracing]
 perf_items: 1

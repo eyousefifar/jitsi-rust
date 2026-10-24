@@ -120,6 +120,17 @@ Project requirement: the apps also run as web apps (Expo web, react-native-web).
 3. The Nitro modules of section 5 exist only on native. On web, their JS fallback implementations run instead. This is why R-cl-002 exists.
 4. Expo specifics: use a development build or config plugin for the native WebRTC dependency. Expo Go does not support it. Unverified against the current Expo SDK; verify at client-workstream start.
 
+### 8.1 E2EE frame format (server must pass it unmodified)
+
+The browser E2EE worker (lib-jitsi-meet `modules/e2ee/Context.ts`) encrypts each encoded frame as `header | ciphertext | IV | trailer`:
+
+- Cleartext header: first bytes of the codec payload stay unencrypted — VP8 key frame 10, VP8 delta frame 3, audio (Opus TOC) 1 byte.
+- IV: 12 bytes (AES-GCM 96-bit), sent in plain.
+- Trailer: 2 bytes at the end, `[IV_LENGTH, keyIndex]`; the 4-bit key id bounds the key ring to 16 slots.
+- Total per-frame overhead is 24 bytes worst case (VP8 key frame), 17 (VP8 delta), 15 (audio). Key rotation ratchets with a window of 8 retries before the frame is dropped.
+
+(`analysis/records/lib-jitsi-meet/modules/e2ee/Context.md` facts 1-5, 9, 12; `reference/lib-jitsi-meet/modules/e2ee/Context.ts:16-30, 104-124`.) Identity keys and the enable flag ride presence as the dotted `jitsi_participant_e2ee.*` children (docs/04 sections 5 and 9.3); the server relays both unmodified.
+
 ## Sources
 
 - `jitsi-meet:react-native-sdk/README.md`, `react-native-sdk/index.tsx`

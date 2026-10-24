@@ -11,7 +11,7 @@ subsystem: sip.transcription
 status: done
 decision: port
 risk: high
-requirements: []  # docs 02-07 have no transcription requirement IDs
+requirements: [R-si-003]
 touchpoints: ["oracle-realtime-ws"]
 rust_crates: [tokio, tokio-tungstenite, serde_json, tracing]
 perf_items: 1

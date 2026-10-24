@@ -83,6 +83,8 @@ This document describes the media plane of `jitsi-videobridge`. It follows one U
 
 The bridge never decodes or encodes video. [R-mx-002] The Rust bridge must stay codec-parse-only. This is a design constraint, not a limitation.
 
+Codec preference signaling (`jitsi_participant_codecList` presence element, docs/04 section 5): the extension setter/getter lowercase the comma-separated text, but the client-side reader (`SignalingLayerImpl.ts:298`) does not — an uppercase sender value keeps its case on the client while the focus sees lowercase. The Rust parser must preserve raw text and lowercase only in the typed accessor, so both views stay byte-compatible (`analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecList.md` facts 1, 2, 4).
+
 ## 4. Data path narrative
 
 ### 4.1 Inbound path
@@ -173,14 +175,14 @@ Probing sends cached packets, padding, or garbage.
 1. The bridge holds conferences. A conference holds endpoints.
 2. Each endpoint has a `Transceiver` (receive pipeline + send pipeline) and one ICE/DTLS transport.
 3. RTP packets carry the sender SSRC. The bridge maps SSRC to source and source to endpoints (`MediaSourceDesc`, `RtpEncodingDesc`, `RtpLayerDesc`).
-4. Visitors (relay-only endpoints) drop everything except PLI/FIR.
+4. Visitors (relay-only endpoints) drop everything except PLI/FIR. Visitor routing state is not an XMPP attribute of the endpoint: it travels as `muc-role='visitor'` plus vnode routing, and the component-to-client `visitors` IQ carries a `focusjid` attribute that the upstream Smack model drops on round-trip — the Rust model must keep it (`analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.md` fact 7; `analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors_component.md` fact 5).
 5. Audio levels feed speech activity at the conference level. The speech activity path must not block (`conference.levelChanged`).
 
 ## 7. Bridge channel (client to bridge)
 
 Transport options:
 
-1. Colibri WebSocket. URL pattern: `wss://host/colibri-ws/{server-id}/{conf-id}/{endpoint-id}?pwd={password}`. The ICE ufrag rides in the path. `doc/web-sockets.md` documents it.
+1. Colibri WebSocket. URL pattern: `{ws|wss}://{host}/colibri-ws/{server-id}/{conf-id}/{endpoint-id}?pwd={password}`; relays use `/colibri-relay-ws/...` with the same shape. The path carries conference/endpoint/relay IDs (not the ICE ufrag), and the `pwd` query parameter is a random 24-character URL-safe string constant for the endpoint's lifetime, independent of ICE credentials (`analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.md` facts 1-6; `.../ColibriWebSocketPassword.md` facts 1-3). `doc/web-sockets.md` documents it.
 2. SCTP data channel over DTLS. Protocol string `http://jitsi.org/protocols/colibri`.
 
 Message catalog (JSON, field `colibriClass`):

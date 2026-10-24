@@ -11,7 +11,7 @@ subsystem: sip.transcription
 status: done
 decision: port
 risk: medium
-requirements: []  # docs 02-07 have no transcription requirement IDs yet; see STATE.md doc-gap note
+requirements: [R-si-005]
 touchpoints: []
 rust_crates: [tokio, serde_json, tracing]
 perf_items: 0

@@ -11,7 +11,7 @@ subsystem: sip.transcription
 status: done
 decision: port
 risk: medium
-requirements: []  # docs 02-07 have no transcription requirement IDs
+requirements: [R-si-003]
 touchpoints: ["vosk-ws"]
 rust_crates: [tokio, tokio-tungstenite, serde_json, tracing]
 perf_items: 2

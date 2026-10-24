@@ -162,7 +162,20 @@ Each component host in section 2.2 becomes a module of the `xmpp` crate or a sep
 | R-xs-024 | Port rate limiting, max occupants, message filtering, and message moderation (XEP-0425). |
 | R-xs-025 | Port the reservations HTTP client and the meeting-ID tagging. |
 
-## 6. Build-order note
+## 6. Rust `sip` crate requirements (transcription and translation gateway)
+
+Added by the M0.9 doc-update pass: the jigasi transcription records previously carried `requirements: []` with a doc-gap note because no registry existed (STATE.md note, 2026-10-21). These IDs close that gap. The gateway joins conferences as a participant, captures its own audio mix, and publishes transcripts; the records under `analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/` are the behavior source.
+
+| ID | Requirement |
+|---|---|
+| R-si-001 | The `sip` crate must run the transcription gateway session lifecycle: join/leave the conference as the transcriber, honor mute and translation start/stop controls, and provision the per-call XMPP account on its own thread (`RegisterThread`). |
+| R-si-002 | The `sip` crate must implement the transcription pipeline: audio buffering into `TranscriptionRequest`s, `TranscriptionResult`/`TranscriptionAlternative` delivery to listeners, the silence filter, and the transcription started/ended events. |
+| R-si-003 | The `sip` crate must implement pluggable transcription services with upstream-exact protocol behavior: Google Cloud, Vosk, Whisper WebSocket, and Oracle realtime (including the documented upstream defects, `docs/12-upstream-defect-ledger.md`). |
+| R-si-004 | The `sip` crate must implement pluggable translation services: Bing, Google Cloud, LibreTranslate, and the `TranslationManager` fan-out to per-language listeners. |
+| R-si-005 | The `sip` crate must implement transcript publishers with byte-exact output formats: the local JSON transcript handler, the REST transcript server, and the result/event publishers. |
+| R-si-006 | The `sip` crate must implement transcription action handling (`action` messages over the `transcription-status` presence / json-message channels) and the `transcription-status`, `transcription-request`, `requestingTranscription`, `transcription-language`, `translation-language` presence payloads (docs/04 section 3). |
+
+## 7. Build-order note
 
 We build `focus` and `bridge` first. During M1 to M4 they run against a Prosody reference deployment. The `xmpp` crate grows in parallel (M5). Conformance tests compare Rust behavior against captured Prosody behavior (golden stanzas). Document 07 schedules this.
 

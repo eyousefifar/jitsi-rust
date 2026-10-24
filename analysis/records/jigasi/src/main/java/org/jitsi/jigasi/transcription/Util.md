@@ -11,7 +11,7 @@ subsystem: sip.transcription
 status: done
 decision: port
 risk: low
-requirements: []  # docs 02-07 have no transcription requirement IDs
+requirements: [R-si-002]
 touchpoints: []
 rust_crates: [reqwest, tracing]
 perf_items: 1

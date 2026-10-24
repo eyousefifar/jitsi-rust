@@ -11,7 +11,7 @@ subsystem: sip.transcription
 status: done
 decision: port
 risk: medium
-requirements: []  # docs 02-07 have no transcription requirement IDs yet; see STATE.md doc-gap note
+requirements: [R-si-004]
 touchpoints: ["translation-language@jabber:client"]
 rust_crates: [tokio, reqwest, tracing]
 perf_items: 2

@@ -11,7 +11,7 @@ subsystem: sip.registration
 status: done
 decision: port
 risk: low
-requirements: []  # docs 02-07 have no transcription requirement IDs
+requirements: [R-si-001]
 touchpoints: []
 rust_crates: [tokio, tracing]
 perf_items: 0
