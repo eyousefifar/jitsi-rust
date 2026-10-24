@@ -1,0 +1,13 @@
+{
+ "password-ice-pwd": "docs/04:105 \u2014 colibri WS password is random 24-char, NOT the ICE pwd (ColibriWebSocketPassword.kt:22-33)",
+ "endpoint-attrs": "docs/04:63 \u2014 <endpoint> attr row stale: code has stats-id/muc-role/diarize, not visitor/ready/ice-controlling",
+ "colibri-relay-ws": "docs/04 \u2014 add colibri-relay-ws URL scheme + component (ColibriWebSocketService.kt:104-121)",
+ "ice-generation": "docs/04 \u2014 add ice-generation transport-info attribute (jitsi ext; JingleSessionPC.ts:408-416, IceTransport.kt:332-360)",
+ "participant-metadata": "docs/04 \u2014 add jitsi-participant-metadata presence + jitsi_participant_e2ee.* dotted children",
+ "colibri-catalog": "docs/04:103 \u2014 complete colibriClass catalog (ReceiverAudioSubscriptionMessage, VideoTypeMessage, ReceiverVideoConstraints client shapes)",
+ "rtmp-sip": "docs/04 \u2014 add RTMP (rtmp:// URLs) and SIP (rayo dial) touchpoint elements",
+ "message-moderation": "docs/04 \u2014 add XEP-0425 message-moderation element (docker mod_muc_moderation.lua, v0.2+0.3)",
+ "dead-packages": "docs/04:33/53/55 \u2014 annotate COIN/jingle-info/input-evt (+thumbnail, vcardavatar, condesc) as zero-consumer dropped",
+ "transcription-reqs": "docs/02 or 03 \u2014 add transcription requirement IDs (jigasi records carry empty requirements; invented R-fa-* rejected)",
+ "visitor-focusjid": "docs/04 \u2014 <visitors> focusjid attribute (mod_visitors_component.lua:140; Smack round-trip drops it)"
+}
