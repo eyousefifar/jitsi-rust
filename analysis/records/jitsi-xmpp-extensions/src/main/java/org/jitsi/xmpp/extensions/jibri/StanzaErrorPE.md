@@ -49,4 +49,4 @@ No upstream unit test (verified by listing). Coverage rides on the `jibri/record
 
 ## Open questions
 
-1. Confirm Smack's default handling of an unparsed `<error/>` child inside a custom extension (kept as a standard extension object vs dropped). Resolve when porting the XMPP parse loop; currently unverified.
+1. Confirm Smack's default handling of an unparsed `<error/>` child inside a custom extension (kept as a standard extension object vs dropped). Resolve when porting the XMPP parse loop; currently unverified. blocked: Smack parse-loop handling of <error/> inside custom extensions; needs Smack sources — resolve at the xmpp crate port

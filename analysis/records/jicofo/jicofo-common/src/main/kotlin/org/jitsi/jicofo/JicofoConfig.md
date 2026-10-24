@@ -54,4 +54,4 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/JicofoConfigTest.kt`: null 
 
 ## Open questions
 
-1. Whether any deployment sets the legacy `LOCAL_REGION` key; if the answer is no, the port can drop legacy keys after an audit (resolve by grepping deployment templates at M1).
+1. Whether any deployment sets the legacy `LOCAL_REGION` key; if the answer is no, the port can drop legacy keys after an audit (resolve by grepping deployment templates at M1). blocked: needs an M1 audit of deployment templates for the legacy LOCAL_REGION key

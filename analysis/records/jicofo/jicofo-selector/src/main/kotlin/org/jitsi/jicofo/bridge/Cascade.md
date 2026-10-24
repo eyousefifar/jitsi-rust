@@ -61,4 +61,4 @@ Port `CascadeTest.kt` wholesale: it defines `TestCascade`/`TestCascadeNode`/`Tes
 
 ## Open questions
 
-1. Whether `ColibriV2SessionManager`'s repair closure adds links in both directions itself (upstream `addLinkBetween` creates both relays with initiator flags, ColibriV2SessionManager.kt:559-560). Resolve when porting the manager; affects who owns symmetry. Currently unverified.
+1. Whether `ColibriV2SessionManager`'s repair closure adds links in both directions itself (upstream `addLinkBetween` creates both relays with initiator flags, ColibriV2SessionManager.kt:559-560). Resolve when porting the manager; affects who owns symmetry. Currently unverified. resolved: upstream addLinkBetween creates both relays with initiator flags (ColibriV2SessionManager.kt:559-560); the port's repair closure must create both directions itself, as the record assumes

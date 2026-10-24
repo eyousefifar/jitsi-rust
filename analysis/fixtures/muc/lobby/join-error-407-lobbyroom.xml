@@ -1,0 +1,14 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (lines 639-655: 407 reply with optional lobby_extra_reason element and both lobbyroom forms) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 7) -->
+<!-- 407 join rejection for a members-only room with a lobby: auth/registration-required carrying the -->
+<!-- lobby room JID in the jitmeet namespace and the un-namespaced legacy form. -->
+<!-- Lobby room jid form is room-node@lobby-domain (record fact 16); domains are the upstream test -->
+<!-- domains (conference.localhost / lobby.conference.localhost from tests/prosody). -->
+<presence to="user@example.com/res" from="room@conference.localhost/Alice" type="error">
+    <x xmlns="http://jabber.org/protocol/muc#user"/>
+    <error type="auth">
+        <registration-required xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <lobbyroom xmlns="http://jitsi.org/jitmeet">room@lobby.conference.localhost</lobbyroom>
+        <lobbyroom>room@lobby.conference.localhost</lobbyroom>
+    </error>
+</presence>

@@ -53,4 +53,4 @@ No dedicated upstream test. Coverage rides the per-package provider tests listed
 
 ## Open questions
 
-1. Whether any producer sends split text chunks (CDATA + text) — would resolve fact 4's real-world impact; check a stock-client capture.
+1. Whether any producer sends split text chunks (CDATA + text) — would resolve fact 4's real-world impact; check a stock-client capture. blocked: static analysis cannot answer CDATA/text chunking; needs a stock-client capture during the R-pr-002 conformance replay

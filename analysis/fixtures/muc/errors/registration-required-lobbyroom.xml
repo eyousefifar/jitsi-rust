@@ -1,0 +1,12 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (onPresenceError: registration-required branch with lobbyroom extraction, lines 1963-1983); reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (lines 639-655: 407 reply with both lobbyroom forms) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md -->
+<!-- Members-only room join rejected (407): auth/registration-required with the lobby room JID in both the -->
+<!-- jitmeet-namespaced and the un-namespaced legacy form kept for old mobile and jigasi clients. -->
+<presence to="user@example.com/res" from="room@conference.localhost/user" type="error">
+    <x xmlns="http://jabber.org/protocol/muc#user"/>
+    <error type="auth">
+        <registration-required xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <lobbyroom xmlns="http://jitsi.org/jitmeet">room@lobby.conference.localhost</lobbyroom>
+        <lobbyroom>room@lobby.conference.localhost</lobbyroom>
+    </error>
+</presence>

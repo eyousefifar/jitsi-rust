@@ -1,0 +1,9 @@
+<!-- Source: jibri/src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt createJibriIq(JibriIq.Action.START, JibriIq.RecordingMode.FILE) (lines 69-80, 144), verbatim literals (from_jid@xmppDomain / to_jid@xmppDomain / room_jid@xmppDomain / session_id); attribute order per JibriIq.java:405-441 -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md -->
+<iq to='to_jid@xmppDomain' from='from_jid@xmppDomain' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='start'
+         recording_mode='file'
+         room='room_jid@xmppDomain'
+         session_id='session_id'/>
+</iq>

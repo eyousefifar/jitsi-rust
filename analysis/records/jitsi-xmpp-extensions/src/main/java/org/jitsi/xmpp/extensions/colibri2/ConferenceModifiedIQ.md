@@ -57,4 +57,4 @@ No dedicated test. Fixtures: a create-response with feedback sources (`jvb-a0`/`
 
 ## Open questions
 
-1. Whether the response ever carries extensions other than endpoints, relays, and sources (for example transport on an ICE-restart response rides inside the endpoint entity). Confirm while porting the response handler; current evidence says entities plus sources only (ConferenceModifiedIQ.java:31-39, 53-56).
+1. Whether the response ever carries extensions other than endpoints, relays, and sources (for example transport on an ICE-restart response rides inside the endpoint entity). Confirm while porting the response handler; current evidence says entities plus sources only (ConferenceModifiedIQ.java:31-39, 53-56). resolved: transport on an ICE-restart response rides inside the endpoint entity (the handler decides whether the response endpoint carries a transport: Colibri2ConferenceHandler.kt:190-204, 317-359); no other extension types are evidenced

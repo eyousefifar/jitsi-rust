@@ -79,4 +79,4 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/Conferenc
 
 ## Open questions
 
-1. Whether any consumer depends on the unspecified iteration order of the underlying concurrent map in `toJingle` output. Resolve by reviewing `Offer` construction and the lib-jitsi-meet parser during the port. Currently unverified.
+1. Whether any consumer depends on the unspecified iteration order of the underlying concurrent map in `toJingle` output. Resolve by reviewing `Offer` construction and the lib-jitsi-meet parser during the port. Currently unverified. blocked: port-time review of Offer construction + the lib-jitsi-meet parser for iteration-order dependence

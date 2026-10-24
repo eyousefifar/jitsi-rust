@@ -1,0 +1,9 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_password_check.lua (routes, lines 231-234; endpoints doc lines 22-44)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_password_check.md
+# Routes registered on the MUC base domain, default_path = "/":
+#   GET  room-info?room=<name>[&prefix=<subdomain>] -> 200 application/json: get-room-info-response.json
+#        (404 no such room; 401 bad/missing token)
+#   PUT  room-info (Content-Type: application/json, body: put-room-info-request.json)
+#        -> 200 application/json: put-room-info-response.json
+#        (400 empty body / missing passcode)
+# Auth: "token" query parameter, verified against the room address.

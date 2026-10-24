@@ -1,0 +1,4 @@
+# Source: reference/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt "An unexpected exit output line" (line 56), verbatim
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.md
+# Parsed classification (OutputParser.kt FFMPEG_EXITED_LINE, signal != 2): FfmpegErrorStatus, ErrorScope.SESSION (FfmpegUnexpectedSignal)
+Exiting normally, received signal 15.

@@ -64,4 +64,4 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/JsonMessageTest.kt`; i
 
 ## Open questions
 
-1. serde cannot express Jackson's `STRICT_DUPLICATE_DETECTION` directly. Resolve by porting the duplicate-key check from the test expectations; confirm the exact failure mode (exception text is irrelevant, only the failure matters).
+1. serde cannot express Jackson's `STRICT_DUPLICATE_DETECTION` directly. Resolve by porting the duplicate-key check from the test expectations; confirm the exact failure mode (exception text is irrelevant, only the failure matters). resolved: failure mode settled: the port fails the parse on duplicate JSON keys; only the failure matters (the test pins it), matching Jackson's STRICT_DUPLICATE_DETECTION

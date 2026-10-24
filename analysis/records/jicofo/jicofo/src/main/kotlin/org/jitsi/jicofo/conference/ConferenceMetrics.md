@@ -55,4 +55,4 @@ No dedicated upstream test; metric values appear implicitly in FocusManager/Impl
 
 ## Open questions
 
-1. The `ConferenceSizeBuckets` bucket edges (in `jitsi-utils`, outside `reference/jicofo`'s recorded scope). Resolve by reading `reference/jitsi-utils` when building the stats fixture.
+1. The `ConferenceSizeBuckets` bucket edges (in `jitsi-utils`, outside `reference/jicofo`'s recorded scope). Resolve by reading `reference/jitsi-utils` when building the stats fixture. blocked: jitsi-utils (ConferenceSizeBuckets) is not cloned under reference/

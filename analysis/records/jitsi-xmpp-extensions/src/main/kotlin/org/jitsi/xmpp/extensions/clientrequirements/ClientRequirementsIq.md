@@ -58,4 +58,4 @@ Port `ClientRequirementsIqTest.kt`: valid parse with two features, reject/warn a
 
 ## Open questions
 
-1. Whether the disco feature string `http://jitsi.org/client-requirements-1` is advertised in caps by stock clients (the constant is here; the advertisement is client-side). Confirm with a caps capture before the focus crate relies on it.
+1. Whether the disco feature string `http://jitsi.org/client-requirements-1` is advertised in caps by stock clients (the constant is here; the advertisement is client-side). Confirm with a caps capture before the focus crate relies on it. resolved: verified: lib-jitsi-meet advertises the caps feature (lib-jitsi-meet:modules/xmpp/xmpp.ts:526 caps.addFeature('http://jitsi.org/client-requirements-1')); jicofo names the same string in Features.kt:71

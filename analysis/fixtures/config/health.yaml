@@ -1,0 +1,24 @@
+# Source: reference/jitsi-videobridge/jvb/src/main/resources/reference.conf videobridge.health block (lines 9-32), values verbatim; legacy alias keys from jvb/src/main/kotlin/org/jitsi/videobridge/health/config/HealthConfig.kt (lines 25-42); legacy-alias override literal from jvb/src/test/kotlin/org/jitsi/videobridge/health/config/HealthConfigTest.kt (org.jitsi.videobridge.health.INTERVAL=1000)
+# Record: analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/health/config/HealthConfig.md
+videobridge:
+  health:
+    # The interval between health checks
+    interval: 1 minute
+    # The timeout for a health check. This needs to be higher than [interval], otherwise health checks timeout
+    # because none were scheduled.
+    timeout: 90 seconds
+    # If performing a health check takes longer than this, it is considered unsuccessful.
+    max-check-duration: 3 seconds
+    # Whether or not health check failures should be 'sticky'
+    # (i.e. once the bridge becomes unhealthy, it will never go back to a healthy state)
+    sticky-failures: false
+    # If enabled, health checks fail when there are no valid addresses available for ICE. Here "valid" means not
+    # site local, link local or loopback.
+    require-valid-address: true
+    # If enabled, health checks will fail when a STUN mapping harvester is configured, but fails to get a mapping
+    # (even if there is a valid address available through other mappings or locally).
+    require-stun: false
+# Legacy alias keys (HealthConfig.kt:25-42; values are millisecond Longs):
+#   org.jitsi.videobridge.health.INTERVAL=1000
+#   org.jitsi.videobridge.health.TIMEOUT
+#   org.jitsi.videobridge.health.STICKY_FAILURES

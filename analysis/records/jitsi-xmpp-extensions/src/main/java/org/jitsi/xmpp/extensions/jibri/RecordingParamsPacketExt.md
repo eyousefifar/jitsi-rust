@@ -52,4 +52,4 @@ The upstream `JibriIqProviderTest.java` (worklist item) parses the nested elemen
 
 ## Open questions
 
-1. The exact refusal path and error shape jibri uses for an unservable parameter value (`BadRequestPacketExt` detail wording) lives in `RecordingProfiles.resolve`, outside this repo clone. Resolve when writing the `recorder` crate's params module; currently unverified here.
+1. The exact refusal path and error shape jibri uses for an unservable parameter value (`BadRequestPacketExt` detail wording) lives in `RecordingProfiles.resolve`, outside this repo clone. Resolve when writing the `recorder` crate's params module; currently unverified here. resolved: RecordingParams.kt is in the clone after all: RecordingProfiles.resolve throws BadRequestException for out-of-range maxFullResolutionParticipants (:101-108), tileResolution/tileCount mismatch (:113-115), tile layouts with xrandr disabled (:116-118) — jibri:src/main/kotlin/org/jitsi/jibri/service/RecordingParams.kt:91-121

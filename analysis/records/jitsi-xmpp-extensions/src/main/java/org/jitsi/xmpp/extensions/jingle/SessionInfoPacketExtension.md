@@ -56,4 +56,4 @@ No upstream unit test. Fixture `jingle/session-info.xml`: one `session-info` IQ 
 
 ## Open questions
 
-1. Whether jigasi or jibri send any session-info types beyond ringing. Resolve by grepping those repos when the recorder/sip crates are analyzed; marked unverified here.
+1. Whether jigasi or jibri send any session-info types beyond ringing. Resolve by grepping those repos when the recorder/sip crates are analyzed; marked unverified here. resolved: neither jigasi nor jibri sends XMPP session-info types: jigasi's 'X-session-info' is an internal call property (jigasi:src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.java:384), and jibri has no session-info writer (grep); only ringing remains evidenced

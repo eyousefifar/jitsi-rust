@@ -64,4 +64,4 @@ Port `ChatRoomRoleManagerTest.kt` (election preference, owner-left re-election, 
 
 ## Open questions
 
-1. Whether `memberJoined` in auto-owner must also handle the case where the new member is a better owner than the current one (upstream keeps the current owner, fact 3). Confirmed by code; test must pin it.
+1. Whether `memberJoined` in auto-owner must also handle the case where the new member is a better owner than the current one (upstream keeps the current owner, fact 3). Confirmed by code; test must pin it. resolved: self-answered in the record: confirmed by code, the test must pin it (upstream keeps the current owner)

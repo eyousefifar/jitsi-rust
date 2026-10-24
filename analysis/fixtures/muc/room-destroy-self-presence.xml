@@ -1,0 +1,12 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (onPresenceUnavailable lines 1500-1521: room destroy detection via muc#user destroy child); reason string from reference/jitsi-meet/resources/prosody-plugins/mod_end_conference.lua (END_CONFERENCE_REASON, line 16) -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.md (fact 8: unavailable + affiliation/role none triggers leave; "Tests and fixtures": room-destroy presence) ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_room_destroy.md -->
+<!-- Room-destroy presence: muc#user <destroy> carries the reason; ChatRoom.ts emits MUC_DESTROYED(reason, destroy@jid). -->
+<!-- mod_room_destroy/mod_end_conference destroy with no alternate venue, so there is no destroy@jid. -->
+<presence to="user@example.com/res" from="room@conference.localhost/focus" type="unavailable">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <destroy>
+            <reason>The meeting has been terminated</reason>
+        </destroy>
+    </x>
+</presence>

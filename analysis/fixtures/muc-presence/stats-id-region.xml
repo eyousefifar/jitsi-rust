@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.java (ELEMENT="stats-id"); reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (initPresenceMap lines 424-428: 'stats-id' node; case 'jitsi_participant_region' line 907) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.md ; analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.md -->
+<!-- Presence carrying stats-id (callstats identity) and jitsi_participant_region (deployment region routing). -->
+<!-- NOTE: element names are upstream literals; the payload values are opaque runtime strings -->
+<!-- (ChatRoom.ts sends options.statsId verbatim, no upstream literal exists), so the body text below -->
+<!-- is a placeholder marker, not fabricated protocol data. -->
+<presence xmlns="jabber:client" to="focus@auth.example" from="test@conference.example/deadbeef">
+    <stats-id>options.statsId</stats-id>
+    <jitsi_participant_region>deploymentInfo.userRegion</jitsi_participant_region>
+</presence>

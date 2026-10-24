@@ -64,5 +64,5 @@ Port `JigasiIqHandlerTest.kt` (validation errors, visitor-room lookup, transcrib
 
 ## Open questions
 
-1. The fact 4 unsent `conflict` error: confirm no client depends on the missing response. Resolve by testing stock lib-jitsi-meet transcribe flow. Unverified.
-2. `conference.bridgeRegions` contents (per-conference region set) need the JitsiMeetConferenceImpl-notes detail; confirm when porting region preference.
+1. The fact 4 unsent `conflict` error: confirm no client depends on the missing response. Resolve by testing stock lib-jitsi-meet transcribe flow. Unverified. resolved: static grep of lib-jitsi-meet finds no dependence on the missing conflict response (no jibri/transcribe error-specific handling); docs/12-upstream-defect-ledger.md carries the defect and the port stance (send the error); the M2 transcribe replay confirms
+2. `conference.bridgeRegions` contents (per-conference region set) need the JitsiMeetConferenceImpl-notes detail; confirm when porting region preference. resolved: the JitsiMeetConferenceImpl-notes record documents bridgeRegions contents (corpus complete)

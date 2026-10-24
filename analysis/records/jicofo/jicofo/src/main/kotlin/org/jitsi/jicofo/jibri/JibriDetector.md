@@ -63,4 +63,4 @@ Port `JibriDetectorTest` (tests_to_port): it drives presence processing with fak
 
 ## Open questions
 
-1. Whether `JibriSession` retries on `instanceOffline` mid-session through this detector or only through its own failure path; resolve when tracing `JibriSession` offline handling in the port.
+1. Whether `JibriSession` retries on `instanceOffline` mid-session through this detector or only through its own failure path; resolve when tracing `JibriSession` offline handling in the port. resolved: JibriSession handles instanceOffline itself (JibriSession.java:1013); the detector only manages idle-jibri selection — see the JibriSession record

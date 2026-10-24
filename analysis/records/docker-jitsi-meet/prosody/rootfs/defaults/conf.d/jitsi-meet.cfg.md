@@ -98,5 +98,5 @@ No upstream tests: this is a config template. The port's acceptance is the xmpp 
 
 ## Open questions
 
-1. `matrix_user_verification`, `hybrid_matrix_token`, `matrix_power_sync`, `matrix_affiliation`, and `matrix_lobby_bypass` modules are referenced here but their sources live in external plugin repos; resolve by cloning `jitsi-meet` contrib plugins or marking these auth modes out of scope for M5.
-2. Exact `smacks_*` defaults when `ENABLE_XMPP_WEBSOCKET=0`: this file sets none (fact 3); confirm Prosody defaults when porting R-xs-003.
+1. `matrix_user_verification`, `hybrid_matrix_token`, `matrix_power_sync`, `matrix_affiliation`, and `matrix_lobby_bypass` modules are referenced here but their sources live in external plugin repos; resolve by cloning `jitsi-meet` contrib plugins or marking these auth modes out of scope for M5. blocked: the matrix_* modules live in external plugin repos not under reference/ (missing clones); resolve if/when those features are ported
+2. Exact `smacks_*` defaults when `ENABLE_XMPP_WEBSOCKET=0`: this file sets none (fact 3); confirm Prosody defaults when porting R-xs-003. resolved: Prosody defaults apply when unset: reference/prosody/plugins/mod_smacks.lua reads smacks_max_unacked_stanzas with default 0 (:73); the port uses Prosody option defaults for any smacks_* key the docker config omits

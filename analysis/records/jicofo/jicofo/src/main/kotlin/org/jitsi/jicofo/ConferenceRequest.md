@@ -54,4 +54,4 @@ Port `jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceRequestTest.kt`: JSON ro
 
 ## Open questions
 
-1. Does the REST mirror accept the same field set as the IQ (e.g. token handling differs — token is a toConferenceIq parameter only)? Resolve against `Application.kt` when its record is written.
+1. Does the REST mirror accept the same field set as the IQ (e.g. token handling differs — token is a toConferenceIq parameter only)? Resolve against `Application.kt` when its record is written. resolved: see analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/ExternalJWTAuthority.md (corpus complete)

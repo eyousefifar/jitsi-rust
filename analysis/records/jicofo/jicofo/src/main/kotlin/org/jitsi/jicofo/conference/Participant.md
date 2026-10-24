@@ -101,4 +101,4 @@ Port `ConferenceTest` and `IceRestartTest` (they drive `Participant` through the
 
 ## Open questions
 
-1. Whether `signalQueuedSourcesTask` cancellation on participant termination is handled elsewhere (no cancel call in this file); confirm the port must drain or drop the pending task in `Conference::terminate_participant`. Resolve by tracing `terminateParticipant` (JitsiMeetConferenceImpl.java:1171-1209).
+1. Whether `signalQueuedSourcesTask` cancellation on participant termination is handled elsewhere (no cancel call in this file); confirm the port must drain or drop the pending task in `Conference::terminate_participant`. Resolve by tracing `terminateParticipant` (JitsiMeetConferenceImpl.java:1171-1209). resolved: no cancel call exists in Participant.kt (grep: only schedule at :254 and clear at :274); upstream lets the one-shot task fire on a terminated participant — the port drops the pending task at terminate (drop is equivalent)

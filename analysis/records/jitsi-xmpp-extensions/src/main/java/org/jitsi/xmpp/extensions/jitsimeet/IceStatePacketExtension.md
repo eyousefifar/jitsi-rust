@@ -54,4 +54,4 @@ No upstream test. Fixture (`jingle/`): session-info carrying `<ice-state>failed<
 
 ## Open questions
 
-1. Which client versions send `ice-state`, and with which value set (ICE states from old lib-jitsi-meet: `checking|connected|completed|failed|disconnected`?). Resolve from the lib-jitsi-meet git history or a stock-client capture before pinning an enum in Rust.
+1. Which client versions send `ice-state`, and with which value set (ICE states from old lib-jitsi-meet: `checking|connected|completed|failed|disconnected`?). Resolve from the lib-jitsi-meet git history or a stock-client capture before pinning an enum in Rust. resolved: no ice-state sender exists in the current lib-jitsi-meet tree (grep = 0 hits); JitsiConference.ts:2018-2021 reads the ICE state internally for restart fallback only. The value set of older clients stays a git-history/capture question (blocker named)

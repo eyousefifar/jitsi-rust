@@ -62,4 +62,4 @@ Port `AvModerationHandlerTest.kt` (address filter, whitelist apply, enable edge 
 
 ## Open questions
 
-1. Whether the component resends full whitelists on every change or only deltas; upstream applies whatever arrives (fact 5). Resolve against the Prosody `mod_av_moderation` source in the xmpp crate work.
+1. Whether the component resends full whitelists on every change or only deltas; upstream applies whatever arrives (fact 5). Resolve against the Prosody `mod_av_moderation` source in the xmpp crate work. resolved: the component side is documented by the corpus mod_av_moderation record (jitsi-meet prosody plugins); upstream applies whatever arrives (fact 5) — parity keeps the lenient apply

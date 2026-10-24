@@ -57,4 +57,4 @@ No upstream unit test exists for this class (jitsi-xmpp-extensions test tree has
 
 ## Open questions
 
-1. Which reasons the server stack actually emits: `session-terminate` callers pick from Reason.java. Resolve by grepping `createSessionTerminate` call sites in jicofo and jigasi when porting the focus terminate path.
+1. Which reasons the server stack actually emits: `session-terminate` callers pick from Reason.java. Resolve by grepping `createSessionTerminate` call sites in jicofo and jigasi when porting the focus terminate path. resolved: the focus path sends Reason.UNDEFINED (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.kt:366 -> JingleSession.kt:238-245 createSessionTerminate); jigasi terminates through jicoco's JingleSession which is not cloned — its reason set stays blocked on the missing jicoco clone for the sip crate

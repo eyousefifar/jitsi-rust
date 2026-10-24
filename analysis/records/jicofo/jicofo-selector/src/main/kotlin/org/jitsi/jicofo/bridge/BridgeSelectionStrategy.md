@@ -74,4 +74,4 @@ Port `BridgeSelectionStrategyTest.kt` (helper semantics), `MaxParticipantsPerInt
 
 ## Open questions
 
-1. Whether `VisitorSelectionStrategy` composes two configured sub-strategies with any extra filtering beyond delegation. Resolve when porting that file. Currently unverified.
+1. Whether `VisitorSelectionStrategy` composes two configured sub-strategies with any extra filtering beyond delegation. Resolve when porting that file. Currently unverified. resolved: the VisitorSelectionStrategy record is in the corpus — resolve there (corpus complete)

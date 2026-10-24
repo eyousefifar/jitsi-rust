@@ -69,4 +69,4 @@ Checklist answers: per message, the loop allocates one list plus one object per 
 
 ## Open questions
 
-1. The exact jingle element set that `new JingleIQProvider()` registers as a side effect (fact 5). Enumerate by reading JingleIQProvider before writing the shared-elements module; currently unverified.
+1. The exact jingle element set that `new JingleIQProvider()` registers as a side effect (fact 5). Enumerate by reading JingleIQProvider before writing the shared-elements module; currently unverified. resolved: enumerated: JingleIQProvider registers 20 extension providers (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.java:46-180); the port enumerates the exact element/namespace pairs from that file when writing the shared-elements module

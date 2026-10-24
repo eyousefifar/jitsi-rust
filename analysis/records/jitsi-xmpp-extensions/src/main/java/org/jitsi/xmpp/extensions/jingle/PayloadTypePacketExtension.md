@@ -62,4 +62,4 @@ Port `jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jingle/Paylo
 
 ## Open questions
 
-1. A missing `id` parses as -1 upstream (AbstractPacketExtension.java:390-392) and `PayloadTypeUtil.create` narrows it with `toByte()` (PayloadTypeUtil.kt:89); whether any real sender ever omits `id` decides if the Rust parse must accept it or fail. Resolve with a captured stanza corpus (R-pr-002).
+1. A missing `id` parses as -1 upstream (AbstractPacketExtension.java:390-392) and `PayloadTypeUtil.create` narrows it with `toByte()` (PayloadTypeUtil.kt:89); whether any real sender ever omits `id` decides if the Rust parse must accept it or fail. Resolve with a captured stanza corpus (R-pr-002). blocked: needs a captured stanza corpus (R-pr-002) to decide accept-vs-fail for a missing id

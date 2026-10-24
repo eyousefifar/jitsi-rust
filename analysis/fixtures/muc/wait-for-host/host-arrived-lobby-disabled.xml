@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_wait_for_host.lua (muc-occupant-pre-join hook lines 54-103; reason literal 'waiting-for-host' line 98, message literal 'Host arrived.' line 91) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_wait_for_host.md -->
+<!-- wait-for-host holds unauthenticated guests in a persistent lobby until an authenticated host joins. -->
+<!-- Wire effects are event-driven; the destroy path passes message='Host arrived.' to destroy-lobby-room, -->
+<!-- which broadcast_lobby_disabled relays as the lobby-notify json-message below; the create path uses -->
+<!-- reason='waiting-for-host' and skip_display_name_check=true for the 406/407 lobby errors. -->
+<message type="groupchat" from="room@conference.localhost">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"event":"LOBBY-ENABLED","value":"false"}</json-message>
+</message>

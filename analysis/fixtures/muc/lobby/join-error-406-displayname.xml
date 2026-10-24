@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (lines 628-637: 406 reply with displayname-required lobby='true') -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 6) -->
+<!-- 406 join rejection: joiner with no display name into a lobby-gated room. -->
+<presence to="user@example.com/res" from="room@conference.localhost/Alice" type="error">
+    <x xmlns="http://jabber.org/protocol/muc#user"/>
+    <error type="modify">
+        <not-acceptable xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <displayname-required xmlns="http://jitsi.org/jitmeet" lobby="true"/>
+    </error>
+</presence>

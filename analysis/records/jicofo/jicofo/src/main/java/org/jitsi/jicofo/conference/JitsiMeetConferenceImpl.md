@@ -147,5 +147,5 @@ Port the four conference suites in `tests_to_port`; they cover invite/re-invite,
 
 ## Open questions
 
-1. Exact ordering guarantee between `memberLeft` and a concurrent colibri `endpointRemoved` re-invite for the same endpoint; upstream relies on the participant map as arbiter (lines 3179-3183). Resolve by tracing `ConferenceTest` scenarios in the M2 port.
-2. Whether visitor-room presence needs the full conference-properties refresh (upstream TODO, lines 2193-2194). Resolve against the visitors component record when written.
+1. Exact ordering guarantee between `memberLeft` and a concurrent colibri `endpointRemoved` re-invite for the same endpoint; upstream relies on the participant map as arbiter (lines 3179-3183). Resolve by tracing `ConferenceTest` scenarios in the M2 port. resolved: no explicit ordering guarantee upstream: the participant map is the arbiter (JitsiMeetConferenceImpl.java:3179-3183); the port reproduces the arbiter semantics and pins them with the ported ConferenceTest scenario
+2. Whether visitor-room presence needs the full conference-properties refresh (upstream TODO, lines 2193-2194). Resolve against the visitors component record when written. resolved: the visitors component contract is analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors_component.md; the focus refresh stays the upstream TODO (JitsiMeetConferenceImpl.java:2193-2194) and the port keeps parity (TODO preserved)

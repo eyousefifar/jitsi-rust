@@ -54,4 +54,4 @@ No upstream test for this subclass. One round-trip case in the `jingle/session-i
 
 ## Open questions
 
-1. Whether raw-udp appears in any current client signaling at all (lib-jitsi-meet negotiates ice-udp). Resolve during the M2 conformance replay; parse support stays regardless (R-pr-003).
+1. Whether raw-udp appears in any current client signaling at all (lib-jitsi-meet negotiates ice-udp). Resolve during the M2 conformance replay; parse support stays regardless (R-pr-003). resolved: no raw-udp sender in the corpus (grep over jicofo and lib-jitsi-meet finds none); parse support stays per R-pr-003

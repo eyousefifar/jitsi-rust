@@ -1,0 +1,15 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (muc-config-submitted hook lines 534-564: muc#roomconfig_membersonly submit enables lobby, sets status code 104, fires jitsi-lobby-enabled); reference/jitsi-meet/tests/prosody/helpers/test_observer.js (enableLobby) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 1) -->
+<!-- 1/2 of the lobby-enable config exchange: submitting the config form with muc#roomconfig_membersonly=true. -->
+<iq type="set" to="room@conference.localhost" id="cfg-1">
+    <query xmlns="http://jabber.org/protocol/muc#owner">
+        <x xmlns="jabber:x:data" type="submit">
+            <field var="FORM_TYPE">
+                <value>http://jabber.org/protocol/muc#roomconfig</value>
+            </field>
+            <field var="muc#roomconfig_membersonly">
+                <value>1</value>
+            </field>
+        </x>
+    </query>
+</iq>

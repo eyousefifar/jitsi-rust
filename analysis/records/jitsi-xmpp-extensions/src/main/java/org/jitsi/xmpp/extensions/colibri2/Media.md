@@ -62,4 +62,4 @@ Round-trip in `src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.j
 
 ## Open questions
 
-1. The full `MediaType` enum and its `parseString` case rules live in the jitsi-utils dependency, which is not cloned under `reference/`. Resolve by pinning the jitsi-utils version and reading it; until then the Rust enum accepts lowercase `audio`/`video` only (unverified for other values).
+1. The full `MediaType` enum and its `parseString` case rules live in the jitsi-utils dependency, which is not cloned under `reference/`. Resolve by pinning the jitsi-utils version and reading it; until then the Rust enum accepts lowercase `audio`/`video` only (unverified for other values). blocked: jitsi-utils is not cloned under reference/ (MediaType enum lives there); resolve by pinning and reading the jitsi-utils version before the protocol crate media module lands

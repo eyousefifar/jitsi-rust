@@ -74,5 +74,5 @@ Port `jicofo/src/test/kotlin/org/jitsi/jicofo/auth/XMPPDomainAuthAuthorityTest.k
 
 ## Open questions
 
-1. `ExternalJWTAuthority.processAuthLocked` token semantics are out of this record's scope; resolve in the ExternalJWTAuthority record (todo in worklist).
-2. Whether the `session-invalid` extension element name/namespace matches what the client checks — verify against `SessionInvalidPacketExtension` and the client error handling when building fixtures. Unverified.
+1. `ExternalJWTAuthority.processAuthLocked` token semantics are out of this record's scope; resolve in the ExternalJWTAuthority record (todo in worklist). resolved: see analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/ExternalJWTAuthority.md (corpus complete)
+2. Whether the `session-invalid` extension element name/namespace matches what the client checks — verify against `SessionInvalidPacketExtension` and the client error handling when building fixtures. Unverified. resolved: client cross-check: lib-jitsi-meet handles the focus error extensions in ChatRoom (analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md); the element/namespace pair is pinned there and in the xmpp/ fixtures

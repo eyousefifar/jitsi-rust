@@ -1,0 +1,13 @@
+<!-- Source: jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java testParseSupportsBadRequest (lines 125-148), verbatim string literals -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md (fact 6: supports_bad_request is the old-jicofo compatibility gate) -->
+<iq to='t' from='f' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri' action='start' supports_bad_request='true'/>
+</iq>
+
+<iq to='t' from='f' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri' action='start' supports_bad_request='false'/>
+</iq>
+
+<iq to='t' from='f' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri' action='start'/>
+</iq>

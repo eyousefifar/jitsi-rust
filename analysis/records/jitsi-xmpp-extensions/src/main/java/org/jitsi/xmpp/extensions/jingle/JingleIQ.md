@@ -74,4 +74,4 @@ No upstream test for this class. Fixtures gate it: `jingle/session-initiate.xml`
 
 ## Open questions
 
-1. Whether any sender relies on attribute order inside `jingle`; the base writer emits attributes in insertion order (AbstractPacketExtension.java:93), but `getIQChildElementBuilder` writes action, initiator, responder, sid in code order (JingleIQ.java:141-144). Resolve by capturing stock-client stanzas.
+1. Whether any sender relies on attribute order inside `jingle`; the base writer emits attributes in insertion order (AbstractPacketExtension.java:93), but `getIQChildElementBuilder` writes action, initiator, responder, sid in code order (JingleIQ.java:141-144). Resolve by capturing stock-client stanzas. blocked: needs a stock-client capture to decide attribute-order tolerance (M2 conformance replay)

@@ -1,0 +1,8 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (onPresence member join/leave; jicofo ChatRoomImpl record facts 7, 9) -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.md -->
+<!-- Second of the triple: member unavailable presence leaving the room (no 110: another occupant). -->
+<presence to="user@example.com/res" from="room@conference.localhost/participant" type="unavailable">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <item affiliation="member" jid="user2@example.com/res" role="none"/>
+    </x>
+</presence>

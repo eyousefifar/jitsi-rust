@@ -56,4 +56,4 @@ none applies. Groups are few (up to 4 per endpoint per the validator comment, Va
 
 ## Open questions
 
-1. Whether any code path constructs an audio `SsrcGroup` in practice; the default media type is VIDEO and the constructor default suggests no. Resolve by grepping call sites during the port. Currently unverified.
+1. Whether any code path constructs an audio `SsrcGroup` in practice; the default media type is VIDEO and the constructor default suggests no. Resolve by grepping call sites during the port. Currently unverified. resolved: no audio SsrcGroup construction in the corpus: SsrcGroup.kt:59 carries the parsed mediaType, and the only default ctor use (ValidatingConferenceSourceMap.kt:334) is the VIDEO default

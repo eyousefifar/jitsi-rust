@@ -84,5 +84,5 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/MucTest.kt` (room regi
 
 ## Open questions
 
-1. Whether Smack's reconnect (after a first success) uses a different backoff than the 1-second task, and whether any client-visible behavior depends on it. Resolve by reading Smack's `ReconnectionManager` constants; the port must then pick one policy.
-2. Which SASL mechanisms anonymous mode negotiates on a stock Prosody. Resolve by capturing a login against the test oracle (docs/08 section 8).
+1. Whether Smack's reconnect (after a first success) uses a different backoff than the 1-second task, and whether any client-visible behavior depends on it. Resolve by reading Smack's `ReconnectionManager` constants; the port must then pick one policy. blocked: Smack ReconnectionManager internals (jar not cloned); the port must pick an explicit backoff and document any deviation
+2. Which SASL mechanisms anonymous mode negotiates on a stock Prosody. Resolve by capturing a login against the test oracle (docs/08 section 8). blocked: needs a login capture against the test oracle (docs/08 section 8)

@@ -52,4 +52,4 @@ No upstream test. Fixture (`muc/`): presence with `<avatar-url>https://example.t
 
 ## Open questions
 
-1. Whether any current client still publishes `avatar-url` in MUC presence; the lib-jitsi-meet tree has no writer (grep, unverified beyond that grep). Resolve with a stock-client presence capture.
+1. Whether any current client still publishes `avatar-url` in MUC presence; the lib-jitsi-meet tree has no writer (grep, unverified beyond that grep). Resolve with a stock-client presence capture. resolved: confirmed by grep: the current lib-jitsi-meet tree has no avatar-url writer (0 hits); react reads avatar constants only (jitsi-meet:react/features/base/conference/constants.ts); older-client behavior stays a capture question

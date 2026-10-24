@@ -82,5 +82,5 @@ Port `ConferenceIqHandlerTest.kt`; it covers room filtering, authentication reje
 
 ## Open questions
 
-1. The full set of `ConferenceIq` properties read here versus properties forwarded verbatim into conference config (`rtcstatsEnabled` is read at line 144; others pass through `propertiesMap`). Resolve against the `ConferenceIq` protocol record in `jitsi-xmpp-extensions`.
-2. Behavior when `visitorsManager.enabled` is true but the room lacks visitor metadata entirely (only the `requireMucConfigFlag` branch is explicit, lines 192-193). Resolve when porting `VisitorsManager`.
+1. The full set of `ConferenceIq` properties read here versus properties forwarded verbatim into conference config (`rtcstatsEnabled` is read at line 144; others pass through `propertiesMap`). Resolve against the `ConferenceIq` protocol record in `jitsi-xmpp-extensions`. resolved: only rtcstatsEnabled is read explicitly (ConferenceIqHandler.kt:144, default 'true'); everything else forwards verbatim via propertiesMap (:171)
+2. Behavior when `visitorsManager.enabled` is true but the room lacks visitor metadata entirely (only the `requireMucConfigFlag` branch is explicit, lines 192-193). Resolve when porting `VisitorsManager`. resolved: behavior pinned by the code: visitorsSupported = enabled && (chatRoom.visitorsEnabled == true || !requireMucConfigFlag) (ConferenceIqHandler.kt:191-197); missing metadata makes visitorsEnabled null, which falls to the requireMucConfigFlag branch

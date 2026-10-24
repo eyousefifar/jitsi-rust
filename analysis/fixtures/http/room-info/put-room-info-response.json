@@ -1,0 +1,3 @@
+{
+  "valid": "<boolean: room:get_password() == passcode>"
+}

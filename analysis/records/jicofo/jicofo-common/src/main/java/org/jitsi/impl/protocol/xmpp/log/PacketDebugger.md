@@ -60,4 +60,4 @@ No upstream unit tests exist, so nothing to port. Fixture `xmpp-debug/`: one sam
 
 ## Open questions
 
-1. Which fields `RedactColibri.redactToken` masks exactly. Resolve by reading `jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/util/RedactColibri.kt` when porting the redaction helper. Currently unverified.
+1. Which fields `RedactColibri.redactToken` masks exactly. Resolve by reading `jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/util/RedactColibri.kt` when porting the redaction helper. Currently unverified. resolved: RedactColibri.redactToken is an XSLT transform masking token attributes in focus-namespace stanzas (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/util/RedactColibri.kt:65-90)

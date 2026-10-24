@@ -63,4 +63,4 @@ Port `ConferenceIqProviderTest.java` (parse of room/ready/properties and round t
 
 ## Open questions
 
-1. `getRoomJid` allows uppercase and unescaped localparts only as far as `Localpart.from` accepts; clients may send percent-encoded room names (lib-jitsi-meet escapes MUC jids elsewhere). Confirm the escape contract with a stock-client capture when porting the MUC layer.
+1. `getRoomJid` allows uppercase and unescaped localparts only as far as `Localpart.from` accepts; clients may send percent-encoded room names (lib-jitsi-meet escapes MUC jids elsewhere). Confirm the escape contract with a stock-client capture when porting the MUC layer. blocked: escape contract needs a stock-client capture of percent-encoded room names (MUC layer port)

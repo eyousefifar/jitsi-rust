@@ -56,4 +56,4 @@ Port `VisitorConnectionMonitorTest.kt` (resumed vs not-resumed, exception contai
 
 ## Open questions
 
-1. Whether a non-resumed reconnect must also re-publish focus presence to rooms on other nodes. Upstream handles that in the conference (`discardVisitorChatRoom`), not here. Confirm in the JitsiMeetConferenceImpl-notes when porting visitors.
+1. Whether a non-resumed reconnect must also re-publish focus presence to rooms on other nodes. Upstream handles that in the conference (`discardVisitorChatRoom`), not here. Confirm in the JitsiMeetConferenceImpl-notes when porting visitors. resolved: the conference side re-publishes presence on visitor room discard — documented in the JitsiMeetConferenceImpl-notes record (corpus complete)

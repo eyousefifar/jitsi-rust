@@ -1,0 +1,8 @@
+<!-- Source: jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java testParseIQ (lines 46-53), verbatim string literal -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md and JibriIqProvider.md -->
+<iq to='t' from='f' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         status='off' action='stop' failure_reason='error'
+         should_retry='true'
+         session_id='abcd'/>
+</iq>

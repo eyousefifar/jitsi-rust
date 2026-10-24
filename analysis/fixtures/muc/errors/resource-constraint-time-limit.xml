@@ -1,0 +1,9 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (onPresenceError: resource-constraint branch lines 1948-1955; reference/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.ts lines 1340-1358 literal) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md -->
+<!-- Verbatim from ChatRoom.spec.ts: what mod_time_restricted replies with once the room hit its configured -->
+<!-- limit - the join presence bounced with a plain cancel/<resource-constraint/>, no <text/>. -->
+<presence to="user@example.com/res" from="someroom@muc.example.com/me" type="error">
+    <error type="cancel" by="muc.example.com">
+        <resource-constraint xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+    </error>
+</presence>

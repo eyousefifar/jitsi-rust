@@ -60,4 +60,4 @@ Port `src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java` (w
 
 ## Open questions
 
-1. Confirm `EmptyElementIqProvider`-style child skipping in `IqProviderUtils.parseExtensions` for deeply nested unknown XML (malformed input robustness). Resolve by reading jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/IqProviderUtils.java:38-60 when porting the parser; currently unverified beyond the entry point.
+1. Confirm `EmptyElementIqProvider`-style child skipping in `IqProviderUtils.parseExtensions` for deeply nested unknown XML (malformed input robustness). Resolve by reading jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/IqProviderUtils.java:38-60 when porting the parser; currently unverified beyond the entry point. resolved: verified: IqProviderUtils.parseExtensions attaches every parsed extension and skips unregistered tags (parseExtension returns null -> skipped; jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri2/IqProviderUtils.java:46-53, 62-76), so deeply nested unknown XML is skipped element-by-element

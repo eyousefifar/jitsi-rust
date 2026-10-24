@@ -1,0 +1,9 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (onPresenceError: service-unavailable branch, line 1957) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md -->
+<!-- Maximum users limit for the room reached: client emits ROOM_MAX_USERS_ERROR. -->
+<presence to="user@example.com/res" from="room@conference.localhost/user" type="error">
+    <x xmlns="http://jabber.org/protocol/muc#user"/>
+    <error type="wait">
+        <service-unavailable xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+    </error>
+</presence>

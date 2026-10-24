@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_end_conference.lua (on_message, lines 48-92; component config example in header comment line 9) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_end_conference.md -->
+<!-- Moderator ends the conference by sending a message with an <end_conference/> child to the -->
+<!-- end_conference component (loaded as a dedicated Prosody component; see header example -->
+<!-- Component "endconference.jitmeet.example.com" "end_conference", muc_component = muc.jitmeet.example.com). -->
+<!-- The sender must be an occupant with moderator role in the room resolved from the -->
+<!-- jitsi_web_query_room / jitsi_web_query_prefix session fields (set by mod_jitsi_session). -->
+<message to="endconference.jitmeet.example.com" from="user@jitmeet.example.com/deadbeef">
+    <end_conference/>
+</message>

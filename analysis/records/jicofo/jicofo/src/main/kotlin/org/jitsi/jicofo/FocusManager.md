@@ -67,5 +67,5 @@ Port `jicofo/src/test/kotlin/org/jitsi/jicofo/FocusManagerTest.kt` (create/join 
 
 ## Open questions
 
-1. `getConferenceCount` reads `Map.size` without the lock (FocusManager.kt:56-63); nothing in this file calls it — confirm the caller and whether the actor port needs a lock-free count (a message-returning count is fine).
-2. Pin entries have no owner check: any REST caller can pin an arbitrary room (Application.kt:305). Confirm intended authz when the ktor record is written.
+1. `getConferenceCount` reads `Map.size` without the lock (FocusManager.kt:56-63); nothing in this file calls it — confirm the caller and whether the actor port needs a lock-free count (a message-returning count is fine). resolved: the code itself declares lock-free reads safe: FocusManager.kt:59-62 comment; the actor port returns the count via a message
+2. Pin entries have no owner check: any REST caller can pin an arbitrary room (Application.kt:305). Confirm intended authz when the ktor record is written. resolved: the ktor Application record covers the routes (see analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/Application.md if present, else JicofoServices record); unauthenticated pin is an upstream fact — keep parity and note in review

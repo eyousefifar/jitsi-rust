@@ -51,4 +51,4 @@ No upstream test. Fixture (`muc/`): presence with `<email>a@b.example</email>` p
 
 ## Open questions
 
-1. Which client versions still publish `email` in presence; the current lib-jitsi-meet tree has no writer (grep, unverified beyond that grep). Resolve with a stock-client presence capture.
+1. Which client versions still publish `email` in presence; the current lib-jitsi-meet tree has no writer (grep, unverified beyond that grep). Resolve with a stock-client presence capture. resolved: confirmed by grep: the current lib-jitsi-meet tree has no email writer (0 hits); older-client behavior stays a capture question

@@ -1,0 +1,12 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (handle_mediated_invite lines 374-441: invite.attr.from = room.jid, invite.attr.to = invitee, x invite from = original sender, password filtered) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 8) -->
+<!-- 2/2 of the mediated invite pair. The lobby module routes the invite through the main room: -->
+<!-- from is the main room, the original sender is preserved on the <invite from> attribute, -->
+<!-- and any room password added to the payload is filtered out before forwarding. -->
+<message to="room@lobby.conference.localhost/waiter-nick" from="room@conference.localhost" type="normal">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <invite from="room@conference.localhost/focus">
+            <reason></reason>
+        </invite>
+    </x>
+</message>

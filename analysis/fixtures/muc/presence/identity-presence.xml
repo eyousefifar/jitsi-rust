@@ -1,0 +1,17 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.ts (onPresence, lines 297-311) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md -->
+<!-- Verbatim test stanza: presence with an <identity> node (user + group). -->
+<presence to="tojid" from="fromjid">
+    <x xmlns='http://jabber.org/protocol/muc#user'>
+        <item jid='fulljid'/>
+    </x>
+    <status>status-text</status>
+    <identity>
+        <user>
+            <id>id-text</id>
+            <name>name-text</name>
+            <avatar>avatar-text</avatar>
+        </user>
+        <group>group-text</group>
+    </identity>
+</presence>

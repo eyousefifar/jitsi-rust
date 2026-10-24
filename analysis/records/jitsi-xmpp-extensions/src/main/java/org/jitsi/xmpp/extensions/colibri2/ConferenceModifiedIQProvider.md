@@ -52,4 +52,4 @@ No dedicated test. Acceptance is a fixture round-trip: a `conference-modified` w
 
 ## Open questions
 
-1. Does Smack call the provider for IQs of type `result` only, or also for `error` responses carrying a `conference-modified`-conditioned error? The focus reads errors from a different path (Colibri2Session.kt:443-500). Resolve by grepping the Smack IQ dispatch, or accept the XMPP crate's own routing in the port.
+1. Does Smack call the provider for IQs of type `result` only, or also for `error` responses carrying a `conference-modified`-conditioned error? The focus reads errors from a different path (Colibri2Session.kt:443-500). Resolve by grepping the Smack IQ dispatch, or accept the XMPP crate's own routing in the port. blocked: Smack IQ dispatch internals; the Smack jar is not under reference/ — resolve when the xmpp crate's IQ routing is ported (own routing decision)

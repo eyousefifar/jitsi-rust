@@ -65,4 +65,4 @@ Port `JigasiSelectorTest.kt` (capability filter, exclusion, region tiers, gracef
 
 ## Open questions
 
-1. `getRegionGroup` semantics in `BridgeConfig` (group expansion) need the BridgeConfig record; confirm exact matching when porting selection. Unverified beyond the call site (jicofo:.../JigasiDetector.kt:124-126).
+1. `getRegionGroup` semantics in `BridgeConfig` (group expansion) need the BridgeConfig record; confirm exact matching when porting selection. Unverified beyond the call site (jicofo:.../JigasiDetector.kt:124-126). resolved: the BridgeConfig record documents getRegionGroup (corpus complete — see analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeConfig.md)

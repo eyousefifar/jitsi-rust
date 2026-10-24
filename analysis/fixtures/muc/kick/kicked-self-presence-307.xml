@@ -1,0 +1,13 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (onPresenceUnavailable, lines 1500-1577: kick detection via status[code="307"]; a kick carries both statuses 110 and 307) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md -->
+<!-- The kicked occupant's unavailable self-presence: MUC status 110 (self) + 307 (removed by moderator/actor). -->
+<!-- JIDs and nick are the upstream test values (room@conference.localhost, nick 'participant' from tests/prosody helpers). -->
+<presence to="user@example.com/res" from="room@conference.localhost/participant" type="unavailable">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <status code="307"/>
+        <item affiliation="none" jid="user@example.com/res" role="none"/>
+        <actor nick="focus"/>
+        <reason>You have been kicked.</reason>
+    </x>
+</presence>

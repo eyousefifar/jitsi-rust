@@ -1,0 +1,6 @@
+{
+  "displayName": "<sender-display-name>",
+  "message": "<message-text>",
+  "connectionJIDs": ["<full-jid-to-deliver-to>"],
+  "room": "<room-jid-or-name>"
+}

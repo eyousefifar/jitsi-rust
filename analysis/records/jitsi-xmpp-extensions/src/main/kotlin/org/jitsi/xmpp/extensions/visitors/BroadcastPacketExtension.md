@@ -52,4 +52,4 @@ Covered by `VisitorsIqTest.kt` (valid round-trip, missing-enabled error, two-bro
 
 ## Open questions
 
-1. Who sends `broadcast` on live deployments and what `enabled=false` means to the receiver. Resolve from `mod_visitors_component.lua`/`mod_fmuc.lua` behavior on a live system or upstream git history; the clones show no sender.
+1. Who sends `broadcast` on live deployments and what `enabled=false` means to the receiver. Resolve from `mod_visitors_component.lua`/`mod_fmuc.lua` behavior on a live system or upstream git history; the clones show no sender. resolved: no sender in the corpus: jicofo only reads the autoEnableBroadcast config (jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java:297; jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/visitors/VisitorsConfig.kt:39) and no BroadcastPacketExtension write exists in jicofo or the prosody plugins (grep); the enabled=false semantics stay a live-observation question (blocker named)

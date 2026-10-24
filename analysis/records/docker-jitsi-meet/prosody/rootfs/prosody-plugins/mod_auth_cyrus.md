@@ -55,4 +55,4 @@ None in the worklist and no upstream test files ship in this repo. If the LDAP b
 
 ## Open questions
 
-1. Whether any docker-compose profile in this repo actually ships LDAP configuration (env vars for the Cyrus options); resolve by grepping `docker-compose.yml` and `env.example` for `AUTH_TYPE=ldap`.
+1. Whether any docker-compose profile in this repo actually ships LDAP configuration (env vars for the Cyrus options); resolve by grepping `docker-compose.yml` and `env.example` for `AUTH_TYPE=ldap`. resolved: the docker LDAP profile exists: reference/docker-jitsi-meet/env.example:172 selects AUTH_TYPE internal|jwt|ldap|matrix and :194-232 document the LDAP_* env vars that feed the Cyrus options

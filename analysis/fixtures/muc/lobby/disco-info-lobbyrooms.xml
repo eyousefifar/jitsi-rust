@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_features_identity.lua (module:add_identity('component', event.name, event.host)); mod_muc_lobby_rooms.lua (host-disco-info-node hook lines 451-482) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 13) -->
+<!-- Host disco#info for node 'lobbyrooms' when the queried room has a lobby: identity is -->
+<!-- category=component/type=lobbyrooms (features_identity adds it from the jitsi-add-identity event) -->
+<!-- plus the displayname_required feature when a lobby room exists and check is enabled. -->
+<iq from="conference.localhost" to="user@example.com/res" type="result">
+    <query xmlns="http://jabber.org/protocol/disco#info" node="lobbyrooms">
+        <identity category="component" type="lobbyrooms"/>
+        <feature var="http://jitsi.org/protocol/lobbyrooms#displayname_required"/>
+    </query>
+</iq>

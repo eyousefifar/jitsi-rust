@@ -62,4 +62,4 @@ No test ports; implementation tests cover the behavior (see the ChatRoomMemberIm
 
 ## Open questions
 
-1. Which consumers actually need the real `jid` (trust decisions vs offer building) — resolves when porting `Participant` and `ChatRoomRoleManager`. Unverified beyond the greps in the ChatRoomMemberImpl record.
+1. Which consumers actually need the real `jid` (trust decisions vs offer building) — resolves when porting `Participant` and `ChatRoomRoleManager`. Unverified beyond the greps in the ChatRoomMemberImpl record. resolved: consumers are resolved by the Participant and ChatRoomRoleManager records (corpus complete): real jid is needed for trust decisions, offer building uses the member identity

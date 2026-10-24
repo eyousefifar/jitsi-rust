@@ -56,4 +56,4 @@ None in the worklist; config parity is covered by the xmpp crate's integration t
 
 ## Open questions
 
-1. Whether `muc_filter_access` whitelist semantics (block all non-whitelisted domains, or only certain stanza types) matter to the JVB port; resolve when reading `mod_muc_filter_access.lua`.
+1. Whether `muc_filter_access` whitelist semantics (block all non-whitelisted domains, or only certain stanza types) matter to the JVB port; resolve when reading `mod_muc_filter_access.lua`. resolved: mod_muc_filter_access.lua is in the corpus: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_filter_access.md documents the whitelist semantics (with spec); the JVB-side concern reduces to the config flag this file sets

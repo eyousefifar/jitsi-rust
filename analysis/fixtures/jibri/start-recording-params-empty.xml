@@ -1,0 +1,7 @@
+<!-- Source: jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java testParseRecordingParamsWithoutAttributes (lines 249-254), verbatim string literal -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.md -->
+<iq to='t' from='f' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri' action='start' recording_mode='file'>
+    <recording-params xmlns='http://jitsi.org/protocol/jibri'/>
+  </jibri>
+</iq>

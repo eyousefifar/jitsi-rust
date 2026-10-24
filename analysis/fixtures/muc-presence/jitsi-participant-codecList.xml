@@ -1,0 +1,6 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecListTest.kt (sampleXml literal) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecList.md -->
+<!-- Verbatim test stanza: jitsi_participant_codecList presence extension consumed by jicofo. -->
+<presence xmlns="jabber:client" xml:lang="en" to="focus@auth.example" from="test@conference.example/deadbeef">
+  <jitsi_participant_codecList>vp9,vp8,h264</jitsi_participant_codecList>
+</presence>

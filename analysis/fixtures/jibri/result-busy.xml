@@ -1,0 +1,8 @@
+<!-- Source: jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/JibriSessionTest.kt "Trying to start a session with a Jibri that is busy" busy answer (lines 131-139: type=result, shouldRetry=true, status=OFF, failureReason=BUSY), swapped from/to per JibriIq.createResult; attribute order per JibriIq.java:405-441 -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md (fact 4: busy = status=off + failure_reason=busy) -->
+<iq to='from_jid@xmppDomain' from='to_jid@xmppDomain' type='result' id='start1'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         status='off'
+         failure_reason='busy'
+         should_retry='true'/>
+</iq>

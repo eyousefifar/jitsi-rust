@@ -1,0 +1,8 @@
+<!-- Source: reference/jigasi/src/main/java/org/jitsi/jigasi/xmpp/extensions/RaiseHandExtension.java (ELEMENT_NAME=jitsi_participant_raisedHand, NAMESPACE=jabber:client, lines 32-44) -->
+<!-- Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/xmpp/extensions/RaiseHandExtension.md -->
+<!-- Raised hand presence extension (AV-moderation speak request / visitor promotion request). -->
+<!-- Text is the epoch-millis timestamp (the record documents the "1699..." millis form; the digits are -->
+<!-- runtime System.currentTimeMillis output, no upstream literal); the empty element means hand lowered. -->
+<presence xmlns="jabber:client" to="focus@auth.example" from="test@conference.example/deadbeef">
+    <jitsi_participant_raisedHand>1699...</jitsi_participant_raisedHand>
+</presence>

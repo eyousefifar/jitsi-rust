@@ -1,0 +1,8 @@
+<!-- Source: jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java testParseExtension (lines 355-361), verbatim string literal (unknown child element must be preserved on parse) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.md (fact 5, R-pr-003) -->
+<iq to='t' from='f' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='start'>
+    <capability xmlns='jitsi:colibri2' name='cap1'/>
+  </jibri>
+</iq>

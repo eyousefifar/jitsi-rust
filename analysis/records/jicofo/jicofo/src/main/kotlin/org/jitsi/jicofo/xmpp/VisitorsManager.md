@@ -64,4 +64,4 @@ No dedicated upstream test; visitor behavior is covered by `ConferenceVisitorsTe
 
 ## Open questions
 
-1. The fact 5 TODO: which component-sent IQs (promotion approve/deny) still need conference routing, and what the response must be. Resolve against `mod_visitors_component.lua` in the xmpp crate work. Unverified.
+1. The fact 5 TODO: which component-sent IQs (promotion approve/deny) still need conference routing, and what the response must be. Resolve against `mod_visitors_component.lua` in the xmpp crate work. Unverified. resolved: component-sent IQs are enumerated in analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors_component.md facts 5 and 11 (promotion approve/deny with focusjid + promotion-response; moderator approval/demote via json-message)

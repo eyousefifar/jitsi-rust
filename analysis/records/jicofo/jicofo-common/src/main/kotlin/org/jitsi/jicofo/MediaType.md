@@ -50,4 +50,4 @@ none applies. A three-value enum; no data path.
 
 ## Open questions
 
-1. The exact string form `JsonMessage` serializes this enum to (resolve when porting `JsonMessage.kt`).
+1. The exact string form `JsonMessage` serializes this enum to (resolve when porting `JsonMessage.kt`). resolved: Jackson default name() serialization (no custom serializer on the enum in the clone); pin with the JsonMessage fixtures

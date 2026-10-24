@@ -1,0 +1,10 @@
+{
+  "id": "<reservation-id>",
+  "name": "<room-name>",
+  "start_time": "<yyyy-MM-ddTHH:mm:ss.SSSZ>",
+  "mail_owner": "<mail-owner>",
+  "duration": "<minutes-as-number>",
+  "max_occupants": "<optional-number>",
+  "lobby": "<optional-boolean-or-\"true\">",
+  "password": "<optional-string>"
+}

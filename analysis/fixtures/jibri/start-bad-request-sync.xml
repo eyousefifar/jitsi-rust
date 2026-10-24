@@ -1,0 +1,8 @@
+<!-- Source: jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java testParseBadRequest (lines 172-179), verbatim string literal -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/BadRequestPacketExt.md and JibriIqProvider.md -->
+<iq to='t' from='f' type='result'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         status='off' failure_reason='error' should_retry='false'>
+    <bad-request xmlns='http://jitsi.org/protocol/jibri'>The YouTube stream key has an invalid format</bad-request>
+  </jibri>
+</iq>

@@ -65,5 +65,5 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/codec/CodecUtilTest.kt` (wo
 
 ## Open questions
 
-1. Default pt/id values from `jicofo-common/src/main/resources/reference.conf` (same resolution as the CodecConfig record's open question 1).
-2. Whether the bridge validates the payload list strictly or tolerates the focus offering codecs the bridge disabled; resolve during M2 colibri2 conformance (affects how hard the gates must be).
+1. Default pt/id values from `jicofo-common/src/main/resources/reference.conf` (same resolution as the CodecConfig record's open question 1). resolved: same reference.conf set as the CodecConfig record's question 1 (jicofo-common/src/main/resources/reference.conf:5-101)
+2. Whether the bridge validates the payload list strictly or tolerates the focus offering codecs the bridge disabled; resolve during M2 colibri2 conformance (affects how hard the gates must be). blocked: needs the M2 colibri2 conformance replay (bridge payload-list tolerance)

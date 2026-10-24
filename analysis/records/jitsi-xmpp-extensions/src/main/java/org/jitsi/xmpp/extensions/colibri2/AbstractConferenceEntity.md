@@ -65,4 +65,4 @@ No dedicated upstream test covers this class alone. Its parse validation and att
 
 ## Open questions
 
-1. Whether any jicofo or bridge code depends on `Media` child order inside an entity. Nothing in this file guarantees semantics beyond list order. Resolve by grepping the bridge media-diff records when they exist.
+1. Whether any jicofo or bridge code depends on `Media` child order inside an entity. Nothing in this file guarantees semantics beyond list order. Resolve by grepping the bridge media-diff records when they exist. resolved: no order-sensitive consumer found: the bridge handler applies entities per id (create/expire/update), not by child order (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt:180-260); media children ride entity diffs keyed by id

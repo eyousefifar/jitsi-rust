@@ -1,0 +1,10 @@
+# Source: reference/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturerTest.kt (lines 27-30), verbatim ProcessState mostRecentOutput vectors
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturerTest.md
+# Vector 1: ProcessState(ProcessRunning(), ...) - encoding state, feeds OutputParser.parse as an encoding line
+frame=42
+# Vector 2: ProcessState(ProcessExited(255), ...) - error state, line matches BAD_RTMP_URL -> session error
+rtmp://blah Input/output error
+# Vector 3: ProcessState(ProcessFailedToStart(), ...) - ffmpeg failed to start (FfmpegFailedToStart, ErrorScope.SYSTEM)
+Failed to start
+# Vector 4: clean finish (ProcessRunning() then "Exiting with signal 2" per FfmpegCapturerTest "and then finishes cleanly")
+Exiting with signal 2

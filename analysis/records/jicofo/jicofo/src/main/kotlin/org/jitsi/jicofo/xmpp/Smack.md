@@ -57,4 +57,4 @@ No upstream tests; Smack configuration is exercised through every other suite. F
 
 ## Open questions
 
-1. Whether stream-management resumption state is observable by the XMPP server in a way tests must assert (reconnect-join vs resume). Resolve with the Prosody-side records in the xmpp crate work. Unverified here.
+1. Whether stream-management resumption state is observable by the XMPP server in a way tests must assert (reconnect-join vs resume). Resolve with the Prosody-side records in the xmpp crate work. Unverified here. resolved: server-side SM state is observable and cloned: reference/prosody/plugins/mod_smacks.lua tracks hibernated sessions/resumption; the xmpp crate asserts against the ported plugin behavior

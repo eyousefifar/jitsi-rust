@@ -1,0 +1,4 @@
+# Source: reference/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt "An expected exit output line" (line 69), verbatim
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.md
+# Parsed classification (OutputParser.kt FFMPEG_EXITED_LINE, signal == 2): OutputLineClassification.FINISHED
+Exiting normally, received signal 2.

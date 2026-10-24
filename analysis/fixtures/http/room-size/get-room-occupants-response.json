@@ -1,0 +1,7 @@
+[
+  {
+    "jid": "<occupant-nick-jid>",
+    "email": "<email-from-presence-or-empty>",
+    "display_name": "<nick-from-presence-or-empty>"
+  }
+]

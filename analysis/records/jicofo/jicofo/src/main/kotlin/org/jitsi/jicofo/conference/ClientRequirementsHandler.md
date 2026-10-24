@@ -60,4 +60,4 @@ Port `jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandl
 
 ## Open questions
 
-1. Exact `Features.CLIENT_REQUIREMENTS_1` namespace string lives in the xmpp package, not here; resolve when porting `Features` ([jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt], unverified this pass).
+1. Exact `Features.CLIENT_REQUIREMENTS_1` namespace string lives in the xmpp package, not here; resolve when porting `Features` ([jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Features.kt], unverified this pass). resolved: verified: Features.kt:71 pins CLIENT_REQUIREMENTS_1 = 'http://jitsi.org/client-requirements-1' (jicofo-common)

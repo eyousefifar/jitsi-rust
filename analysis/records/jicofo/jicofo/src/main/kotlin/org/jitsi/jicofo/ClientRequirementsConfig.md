@@ -53,4 +53,4 @@ No direct upstream test; `ClientRequirementsHandlerTest` (jicofo/src/test/kotlin
 
 ## Open questions
 
-1. Upstream ships `defaultRequirements = emptyList` — the feature is config-only until a deployment edits code. Confirm whether the Rust port should instead make the default list configurable (source-compatible behavior is "empty").
+1. Upstream ships `defaultRequirements = emptyList` — the feature is config-only until a deployment edits code. Confirm whether the Rust port should instead make the default list configurable (source-compatible behavior is "empty"). blocked: product call: keep upstream default (empty, code-only) vs making it configurable in Rust; source-compatible default is empty

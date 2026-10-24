@@ -67,4 +67,4 @@ Behavior is asserted by `ColibriV2SessionManagerTest` (transport/source parsing)
 
 ## Open questions
 
-1. Whether any stock client still relies on the unnamed-source fallback id (`endpointId-v0`); the port must keep it either way (fact 3), but the answer decides whether a fixture without source names is required. Resolve against lib-jitsi-meet source signaling. Currently unverified.
+1. Whether any stock client still relies on the unnamed-source fallback id (`endpointId-v0`); the port must keep it either way (fact 3), but the answer decides whether a fixture without source names is required. Resolve against lib-jitsi-meet source signaling. Currently unverified. resolved: keep the unnamed-source fallback (fact 3) and require the no-source-name fixture for the fallback path — covered by the colibri2/ fixture set

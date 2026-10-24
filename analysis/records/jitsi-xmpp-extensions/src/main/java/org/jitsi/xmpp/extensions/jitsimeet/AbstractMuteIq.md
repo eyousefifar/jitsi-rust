@@ -57,4 +57,4 @@ Port `MuteIqTest.kt`; it round-trips the mute IQ. Required fixtures (`focus-iq/`
 
 ## Open questions
 
-1. Whether any deployed client sends `mute` as an attribute instead of text; the model has no attribute slot (jitsi-xmpp-extensions:.../AbstractMuteIq.java:34-59). Resolve with a stock-client capture.
+1. Whether any deployed client sends `mute` as an attribute instead of text; the model has no attribute slot (jitsi-xmpp-extensions:.../AbstractMuteIq.java:34-59). Resolve with a stock-client capture. blocked: needs a stock-client capture (R-pr-002)

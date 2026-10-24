@@ -1,0 +1,28 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (discoRoomInfo parsing, lines 660-740); field vars match reference/jitsi-meet/resources/prosody-plugins/{mod_conference_duration,mod_muc_meeting_id,mod_muc_lobby_rooms,mod_muc_breakout_rooms}.lua formdata keys -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.md ; analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md -->
+<!-- disco#info result for a MUC room as lib-jitsi-meet parses it. Every field var is an upstream literal. -->
+<!-- Value notes: muc#roominfo_meetingId is mod_muc_meeting_id's room._data.meetingId = uuid_gen() output -->
+<!-- (opaque, placeholder shown); muc#roominfo_created_timestamp is string.format('%i', os.time()*1000) -->
+<!-- (opaque, placeholder shown); lobby room jid form is room-node@lobby-domain (mod_muc_lobby_rooms record -->
+<!-- fact 16) with the upstream test domains conference.localhost / lobby.conference.localhost. -->
+<iq from="room@conference.localhost" to="user@example.com/res" type="result">
+    <query xmlns="http://jabber.org/protocol/disco#info">
+        <identity category="conference" name="room" type="text"/>
+        <feature var="muc_membersonly"/>
+        <feature var="muc_passwordprotected"/>
+        <x xmlns="jabber:x:data" type="result">
+            <field var="FORM_TYPE" type="hidden">
+                <value>http://jabber.org/protocol/muc#roominfo</value>
+            </field>
+            <field var="muc#roominfo_meetingId" type="text-single" label="Meeting Id">
+                <value>uuid_gen()</value>
+            </field>
+            <field var="muc#roominfo_created_timestamp" type="text-single" label="The meeting created_timestamp.">
+                <value>os.time()*1000</value>
+            </field>
+            <field var="muc#roominfo_lobbyroom" type="text-single" label="Lobby room jid">
+                <value>room@lobby.conference.localhost</value>
+            </field>
+        </x>
+    </query>
+</iq>

@@ -1,0 +1,9 @@
+<!-- Source: jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.java (element/namespace/attribute names, lines 25-61) with attribute insertion order from jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.kt publishJibriRecordingStatus (lines 180-195: status, failure_reason only when non-null, session_id, initiator, recording_mode); literals: status/session_id/recording_mode per JibriIq.md fixture note ("ON presence with session_id, recording_mode='file', initiator set"), initiator 'foo@bar.com/baz' from JibriSessionTest.kt (line 48); presence envelope is the MUC presence jicofo publishes (conference.setPresenceExtension) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.md -->
+<presence>
+  <jibri-recording-status xmlns='http://jitsi.org/protocol/jibri'
+                           status='on'
+                           session_id='sessionId'
+                           initiator='foo@bar.com/baz'
+                           recording_mode='file'/>
+</presence>

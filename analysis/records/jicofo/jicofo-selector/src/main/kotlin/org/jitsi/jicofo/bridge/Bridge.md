@@ -73,4 +73,4 @@ Port `BridgeTest.kt` (operational stickiness, stress correction, counters) and `
 
 ## Open questions
 
-1. `RateTracker` bucket semantics (accumulated count exact windowing) live in jitsi-utils, outside this repo. Resolve against reference/jitsi-videobridge or libjitsi sources when porting the counter; the Rust counter must reproduce `getAccumulatedCount` exactly. Currently unverified.
+1. `RateTracker` bucket semantics (accumulated count exact windowing) live in jitsi-utils, outside this repo. Resolve against reference/jitsi-videobridge or libjitsi sources when porting the counter; the Rust counter must reproduce `getAccumulatedCount` exactly. Currently unverified. blocked: jitsi-utils RateTracker is not cloned under reference/

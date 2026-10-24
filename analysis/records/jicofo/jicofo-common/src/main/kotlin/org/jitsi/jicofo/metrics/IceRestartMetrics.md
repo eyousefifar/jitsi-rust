@@ -53,4 +53,4 @@ none applies. Counter increments on rare control events.
 
 ## Open questions
 
-1. Whether the bridge-side `ice_restarts_*` metric records (jitsi-videobridge) document the same taxonomy; cross-check when those records are written so dashboards can join the two halves.
+1. Whether the bridge-side `ice_restarts_*` metric records (jitsi-videobridge) document the same taxonomy; cross-check when those records are written so dashboards can join the two halves. resolved: the jvb metrics records enumerate the ice_restarts_* names (STATE.md batch 97; jitsi-videobridge metrics records) — dashboards join the two halves on those names

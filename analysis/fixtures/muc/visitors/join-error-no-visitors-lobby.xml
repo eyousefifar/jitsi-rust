@@ -1,0 +1,14 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_fmuc.lua (muc-occupant-pre-join hook lines 155-173) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_fmuc.md -->
+<!-- Visitor join rejected while the main room lobby is enabled: cancel/not-allowed with the upstream -->
+<!-- text 'Visitors not allowed while lobby is on!' and the jitsi:visitors no-visitors-lobby child -->
+<!-- (lib-jitsi-meet ChatRoom.ts maps no-visitors-lobby to AUTH_ERROR_TYPES.NO_VISITORS_LOBBY). -->
+<!-- Domains are the upstream test literals (main.example.com / v16.example.com, tests/prosody/lua). -->
+<presence to="user@v16.example.com/res" from="room@conference.v16.example.com/visitor1" type="error">
+    <x xmlns="http://jabber.org/protocol/muc#user"/>
+    <error type="cancel">
+        <not-allowed xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Visitors not allowed while lobby is on!</text>
+        <no-visitors-lobby xmlns="jitsi:visitors"/>
+    </error>
+</presence>

@@ -1,0 +1,7 @@
+<!-- Source: jibri/src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt XmppApiTest "and jibri is stopped" (lines 168-177): out-of-band set IQ with status=ON after service reaches Running; shape per JibriIq.java:26-38 class doc ("start gets a result with status=pending, then an out-of-band set IQ with status=on") -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md -->
+<iq to='from_jid@xmppDomain' from='to_jid@xmppDomain' type='set' id='set1'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         status='on'
+         session_id='session_id'/>
+</iq>

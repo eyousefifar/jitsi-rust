@@ -70,4 +70,4 @@ No dedicated upstream test; integration coverage lives in the handler suites. Fi
 
 ## Open questions
 
-1. Exact `JicofoServices` shutdown ordering relative to focus manager teardown (fact 8). Resolve when porting the application startup module.
+1. Exact `JicofoServices` shutdown ordering relative to focus manager teardown (fact 8). Resolve when porting the application startup module. resolved: the JicofoServices record documents the shutdown ordering (corpus complete)

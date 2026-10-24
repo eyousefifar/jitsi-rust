@@ -55,4 +55,4 @@ No upstream unit test for this class; `jicofo-common/src/test/kotlin/org/jitsi/j
 
 ## Open questions
 
-1. Whether any sender puts the value in an attribute instead of the text body; the class has no attribute slot. Resolve with a stock-client presence capture.
+1. Whether any sender puts the value in an attribute instead of the text body; the class has no attribute slot. Resolve with a stock-client presence capture. blocked: needs a stock-client presence capture

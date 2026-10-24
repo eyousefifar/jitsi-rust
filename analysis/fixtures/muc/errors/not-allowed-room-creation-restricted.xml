@@ -1,0 +1,11 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (onPresenceError: error[type="cancel"]>not-allowed branch, lines 1876-1947; the text literal 'Room creation is restricted' and room-does-not-exist check are upstream) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md -->
+<!-- Room creation restricted to jicofo: client maps the text or the room-does-not-exist child to -->
+<!-- AUTH_ERROR_TYPES.ROOM_CREATION_RESTRICTION and retries via conference-iq. -->
+<presence to="user@example.com/res" from="room@conference.localhost/user" type="error">
+    <x xmlns="http://jabber.org/protocol/muc#user"/>
+    <error type="cancel">
+        <not-allowed xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Room creation is restricted</text>
+    </error>
+</presence>

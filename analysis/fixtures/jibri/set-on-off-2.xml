@@ -1,0 +1,9 @@
+<!-- Source: JibriIq.java class doc wire protocol (JibriIq.java:26-38) and XmppApiTest.kt stop path (lines 168-177): out-of-band set IQ with status=OFF; failure_reason + should_retry attributes per JibriIq record fixture note "set-on-off.xml (out-of-band set with status=on/off + failure_reason + should_retry)"; failure_reason='busy' from JibriSessionTest busy answer (lines 131-139) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md -->
+<iq to='from_jid@xmppDomain' from='to_jid@xmppDomain' type='set' id='set1'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         status='off'
+         failure_reason='busy'
+         should_retry='true'
+         session_id='session_id'/>
+</iq>

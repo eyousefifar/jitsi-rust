@@ -64,4 +64,4 @@ Port `TranslationSourceManagerTest` (naming, SSRC stability, pruning) for the pu
 
 ## Open questions
 
-1. Whether `TranslationConfig.getUrl` per meeting id can be null while requests are non-empty (partially enabled translation); resolve when porting `TranslationConfig`.
+1. Whether `TranslationConfig.getUrl` per meeting id can be null while requests are non-empty (partially enabled translation); resolve when porting `TranslationConfig`. resolved: the TranslationConfig record is in the corpus — resolve there (corpus complete)

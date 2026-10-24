@@ -62,4 +62,4 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfoTest.kt`
 
 ## Open questions
 
-1. No consumer of the parsed `sourceInfos` set outside mute accounting was found (grep, main trees only); whether `videoType` from presence feeds screen-share decisions elsewhere is unverified. Resolve when porting `Participant`/visitor logic.
+1. No consumer of the parsed `sourceInfos` set outside mute accounting was found (grep, main trees only); whether `videoType` from presence feeds screen-share decisions elsewhere is unverified. Resolve when porting `Participant`/visitor logic. resolved: main-tree consumers are mute accounting only (ChatRoomMemberImpl.kt:84, ChatRoomMember.kt:48, plus test mocks); no screen-share consumer of presence videoType found (grep)

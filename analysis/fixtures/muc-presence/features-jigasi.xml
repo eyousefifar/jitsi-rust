@@ -1,0 +1,10 @@
+<!-- Source: reference/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.kt (lines 164-191: jibri/jigasi/transcriber feature vars) -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.md -->
+<!-- Features presence extension signaling a jigasi participant. jicofo honors jibri/jigasi/transcriber -->
+<!-- feature vars only when the member's real-jid domain is in XmppConfig.config.trustedDomains. -->
+<!-- JID uses the codecList test's upstream values (focus@auth.example, test@conference.example/deadbeef). -->
+<presence xmlns="jabber:client" to="focus@auth.example" from="test@conference.example/deadbeef">
+    <features xmlns="jabber:client">
+        <feature var="http://jitsi.org/protocol/jigasi"/>
+    </features>
+</presence>

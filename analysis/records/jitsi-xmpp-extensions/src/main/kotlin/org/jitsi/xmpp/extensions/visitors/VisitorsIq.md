@@ -63,4 +63,4 @@ Port `VisitorsIqTest.kt`: valid parse (all three children), bad room, missing `v
 
 ## Open questions
 
-1. What an endpoint-to-focus visitors IQ carries in practice; upstream receive handling is a stub (VisitorsManager.kt:115). Resolve from mod_visitors.lua client-request handling or a live capture before porting the focus handler.
+1. What an endpoint-to-focus visitors IQ carries in practice; upstream receive handling is a stub (VisitorsManager.kt:115). Resolve from mod_visitors.lua client-request handling or a live capture before porting the focus handler. resolved: the endpoint-to-focus IQ in practice is the transcriber promotion-response path: jigasi ships VisitorsPromotionResponseExtension (jigasi:src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.java) answering the focus's promotion IQ, while generic client requests ride the promotion-request json-message channel (jitsi-meet:resources/prosody-plugins/mod_visitors_component.md fact 5), not the visitors IQ

@@ -87,5 +87,5 @@ Port `jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/JibriSessionTest.kt` (start 
 
 ## Open questions
 
-1. The exact response timeout inside `UtilKt.sendIqAndGetResponse` (line 600) is set elsewhere; the port must match it. Resolve by reading [jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt].
-2. Whether `stop()` should also handle a late result IQ that arrives after cleanup; upstream drops it via the null `currentJibriJid` filter (line 444). Confirm no observable difference when porting the message-driven state machine.
+1. The exact response timeout inside `UtilKt.sendIqAndGetResponse` (line 600) is set elsewhere; the port must match it. Resolve by reading [jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt]. resolved: same reply-timeout family: Util.kt:70-76 (sendIqAndGetResponse uses the connection replyTimeout = 15 s, reference.conf:157)
+2. Whether `stop()` should also handle a late result IQ that arrives after cleanup; upstream drops it via the null `currentJibriJid` filter (line 444). Confirm no observable difference when porting the message-driven state machine. blocked: port-time confirmation test for late result IQs after cleanup

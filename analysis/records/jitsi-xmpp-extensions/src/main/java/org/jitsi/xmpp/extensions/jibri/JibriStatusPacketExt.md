@@ -55,4 +55,4 @@ No upstream unit test (verified by listing the jitsi-xmpp-extensions test tree).
 
 ## Open questions
 
-1. Confirm whether Smack's `getChildExtension` after a real presence parse can return null for absent children (fact 4), i.e. whether upstream can actually crash on a one-child presence. Resolve by a live test against stock jicofo or by reading Smack's provider machinery when porting the XMPP stack. Currently unverified.
+1. Confirm whether Smack's `getChildExtension` after a real presence parse can return null for absent children (fact 4), i.e. whether upstream can actually crash on a one-child presence. Resolve by a live test against stock jicofo or by reading Smack's provider machinery when porting the XMPP stack. Currently unverified. blocked: Smack getChildExtension null behavior; needs Smack sources or a live one-child presence test

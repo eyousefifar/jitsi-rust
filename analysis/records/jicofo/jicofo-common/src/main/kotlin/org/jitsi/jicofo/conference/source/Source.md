@@ -65,4 +65,4 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceTes
 
 ## Open questions
 
-1. Whether any client still relies on `encodeMsid=false` output. The flag exists (Source.kt:56-60); grep its call sites when porting the jingle session. Currently unverified.
+1. Whether any client still relies on `encodeMsid=false` output. The flag exists (Source.kt:56-60); grep its call sites when porting the jingle session. Currently unverified. resolved: single call site: Extensions.kt:76 passes encodeMsid=false for bridge feedback sources only (jicofo:jicofo-selector/.../colibri/Extensions.kt:76); no client-side reliance

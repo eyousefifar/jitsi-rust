@@ -49,4 +49,4 @@ No direct test; covered through `XMPPDomainAuthAuthorityTest.kt` and role-manage
 
 ## Open questions
 
-1. Whether the event should fire before or after the IQ response in the Rust async model — upstream fires before (fact 2); keep it unless the ownership grant needs the response. Resolve when porting the conference handler.
+1. Whether the event should fire before or after the IQ response in the Rust async model — upstream fires before (fact 2); keep it unless the ownership grant needs the response. Resolve when porting the conference handler. blocked: port design decision (fire before or after the IQ response in the async model); upstream fires before (fact 2) — keep unless the ownership grant needs otherwise

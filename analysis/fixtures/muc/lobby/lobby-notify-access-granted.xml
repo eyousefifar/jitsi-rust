@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (notify_lobby_access lines 148-168; muc-invite hook lines 658-677 granting access; constants line 83) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 9) -->
+<!-- LOBBY-ACCESS-GRANTED json-message broadcast to the main room when an invite to the main room -->
+<!-- reaches an invitee waiting in the paired lobby room. -->
+<message type="groupchat" from="room@conference.localhost/focus">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"event":"LOBBY-ACCESS-GRANTED","value":"room@lobby.conference.localhost/waiter-nick","name":"Alice"}</json-message>
+</message>

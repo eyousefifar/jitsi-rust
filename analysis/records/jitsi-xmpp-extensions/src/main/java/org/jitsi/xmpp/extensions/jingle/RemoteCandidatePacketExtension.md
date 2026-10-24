@@ -54,4 +54,4 @@ No upstream unit test for this subclass. Round-trip a transport containing one `
 
 ## Open questions
 
-1. Whether any current client sends `remote-candidate` at all; resolve during the M2 Jingle conformance replay against lib-jitsi-meet. Until then the port keeps parse support (R-pr-003).
+1. Whether any current client sends `remote-candidate` at all; resolve during the M2 Jingle conformance replay against lib-jitsi-meet. Until then the port keeps parse support (R-pr-003). resolved: no sender in the corpus: grep over jicofo, lib-jitsi-meet and jigasi finds no remote-candidate writer; parse support stays per R-pr-003

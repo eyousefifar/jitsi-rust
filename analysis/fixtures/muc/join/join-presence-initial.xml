@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/helpers/xmpp_client.js (joinRoom, lines 213-243); reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (sendPresence, lines 565-606) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_token_verification.md -->
+<!-- Initial MUC join presence: empty <x xmlns='http://jabber.org/protocol/muc'/> carries the room password inside it -->
+<!-- (ChatRoom.ts puts <password> inside the muc <x>); displayName arrives as <nick> per XEP-0172, as the test helper builds it. -->
+<presence to="room@conference.localhost/Alice">
+    <x xmlns="http://jabber.org/protocol/muc">
+        <password>testpass</password>
+    </x>
+    <nick xmlns="http://jabber.org/protocol/nick">Alice</nick>
+</presence>

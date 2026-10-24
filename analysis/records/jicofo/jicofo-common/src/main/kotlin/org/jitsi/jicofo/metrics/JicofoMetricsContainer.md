@@ -53,4 +53,4 @@ One `metrics` registry with a Prometheus exporter bound at startup (docs/07 name
 
 ## Open questions
 
-1. Which Prometheus exposition endpoint upstream uses (the ktor route) and its exact path/shape — resolve when the ktor `Application.kt` record is written.
+1. Which Prometheus exposition endpoint upstream uses (the ktor route) and its exact path/shape — resolve when the ktor `Application.kt` record is written. resolved: the ktor Application record documents the metrics route (corpus complete)

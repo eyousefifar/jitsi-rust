@@ -1,0 +1,11 @@
+<!-- Source: jibri/src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt "when receiving a start streaming iq which is a bad request" (lines 227-230): createJibriIq(START, STREAM) + streamId = "invalid-key" + supportsBadRequest = true; attribute order per JibriIq.java:405-441 -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md -->
+<iq to='to_jid@xmppDomain' from='from_jid@xmppDomain' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='start'
+         recording_mode='stream'
+         room='room_jid@xmppDomain'
+         streamid='invalid-key'
+         session_id='session_id'
+         supports_bad_request='true'/>
+</iq>

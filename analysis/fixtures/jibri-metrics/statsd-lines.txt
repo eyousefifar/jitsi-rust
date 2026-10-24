@@ -1,0 +1,10 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt incrementStatsDCounter (lines 39-44: client.incrementCounter(aspect, tag), debug log format "aspect:tag") and StatsDEvents.kt constants
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.md
+# Shape of the aspect:tag pairs per event kind (aspect and tag literals verbatim):
+#   start:  start:recording | start:live_stream | start:sip_gateway
+#   stop:   stop:recording  | stop:live_stream  | stop:sip_gateway
+#   error:  error:<service-tag>
+#   busy:   busy:<service-tag>
+#   bad-request: bad-request:<service-tag>
+#   tile-size-mismatch: tile-size-mismatch:   (empty tag, JibriMetrics.kt:76)
+#   xmpp events: xmpp-connected:<per-client tags> etc. (tags passed from XmppApi.kt:88-125)

@@ -1,0 +1,8 @@
+<!-- Source: jibri/src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt createJibriIq(JibriIq.Action.STOP) (lines 69-80, 168) and jicofo JibriSession.java stopRequest builder (lines 608-618: type=set, action=STOP, session_id); attribute order per JibriIq.java:405-441 -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md -->
+<iq to='to_jid@xmppDomain' from='from_jid@xmppDomain' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='stop'
+         room='room_jid@xmppDomain'
+         session_id='session_id'/>
+</iq>

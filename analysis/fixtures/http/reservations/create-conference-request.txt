@@ -1,0 +1,6 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_reservations.lua call_api_create_conference (lines 379-395) and to_java_date_string (lines 150-156); api_prefix example "http://reservation.example.com" from line 55; body is form-encoded (not JSON) per line 382 comment
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_reservations.md
+# POST {reservations_api_prefix}/conference
+# Content-Type: application/x-www-form-urlencoded
+# Body (formencode of {name, start_time, mail_owner}; start_time is yyyy-MM-dd'T'HH:mm:ss.SSSX java date):
+name=<room-name>&start_time=<yyyy-MM-ddTHH:mm:ss.SSSZ>&mail_owner=<mail-owner>

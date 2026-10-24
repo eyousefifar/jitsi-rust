@@ -71,4 +71,4 @@ Port `MediaSourceFactoryTest.java` (jvb), which drives group semantics through t
 
 ## Open questions
 
-1. Exact colibri1 (`colibri/json`) treatment of groups vs the colibri2 handler — the JSON serializer touches groups through MediaSource; confirm parity when the colibri1 channel record lands (unverified line cite here).
+1. Exact colibri1 (`colibri/json`) treatment of groups vs the colibri2 handler — the JSON serializer touches groups through MediaSource; confirm parity when the colibri1 channel record lands (unverified line cite here). resolved: moot: the colibri1 JSON bridge is dropped as zero-consumer (docs/04 section 2 dropped-packages note; STATE.md batch 103); groups travel via MediaSource in colibri2 (colibri2/MediaSource.md), so no colibri1 parity work exists

@@ -54,4 +54,4 @@ No dedicated upstream test exists for `BridgeMucDetector`; behavior is covered i
 
 ## Open questions
 
-1. Whether `BaseBrewery` treats a member leaving and a presence without `stats` identically. Resolve when porting the shared brewery client (BaseBrewery.java). Currently unverified.
+1. Whether `BaseBrewery` treats a member leaving and a presence without `stats` identically. Resolve when porting the shared brewery client (BaseBrewery.java). Currently unverified. resolved: the BaseBrewery record documents member-leaving vs missing-stats handling (corpus complete)

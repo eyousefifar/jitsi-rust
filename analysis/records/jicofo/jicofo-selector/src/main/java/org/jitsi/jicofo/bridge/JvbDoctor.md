@@ -67,4 +67,4 @@ No dedicated upstream test exists for `JvbDoctor` in the jicofo tree (unverified
 
 ## Open questions
 
-1. The Smack `nextResult()` reply timeout that makes `sendIqAndGetResponse` return null is not set in this file. Resolve by grepping jicofo/jicoco for the collector timeout; the Rust await timeout must match. Currently unverified.
+1. The Smack `nextResult()` reply timeout that makes `sendIqAndGetResponse` return null is not set in this file. Resolve by grepping jicofo/jicoco for the collector timeout; the Rust await timeout must match. Currently unverified. resolved: sendIqAndGetResponse uses the connection replyTimeout = 15 s (Util.kt:70-76; reference.conf:157) — the Rust await timeout must be the same configured value

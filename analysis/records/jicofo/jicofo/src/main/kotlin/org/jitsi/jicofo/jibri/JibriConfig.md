@@ -52,4 +52,4 @@ No dedicated upstream test. Port decision: covered by the config-load unit test 
 
 ## Open questions
 
-1. Default values when new-config keys are absent: upstream `config` (required) throws at first access. Confirm whether the port should fail fast or ship defaults; resolve against the deployment docs (docs/07 section on configuration).
+1. Default values when new-config keys are absent: upstream `config` (required) throws at first access. Confirm whether the port should fail fast or ship defaults; resolve against the deployment docs (docs/07 section on configuration). blocked: product call: fail-fast vs defaults when new-config keys are absent; resolve against docs/07 configuration section at M1

@@ -1,0 +1,13 @@
+<!-- Source: jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.java (attribute names + StanzaErrorPE error child, lines 143-185) and StanzaErrorPE.java (element 'error', toXML delegates to Smack StanzaError.toXML); failure_reason='error' per RecordingStatus.md fixture note; error condition service_unavailable (type cancel) per jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/JibriSessionTest.kt line 96 StanzaError.Condition.service_unavailable; no upstream producer of the error child exists in reference/ (grep verified) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.md and StanzaErrorPE.md -->
+<presence>
+  <jibri-recording-status xmlns='http://jitsi.org/protocol/jibri'
+                           status='off'
+                           session_id='sessionId'
+                           failure_reason='error'
+                           recording_mode='file'>
+    <error type='cancel'>
+      <service-unavailable xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/>
+    </error>
+  </jibri-recording-status>
+</presence>

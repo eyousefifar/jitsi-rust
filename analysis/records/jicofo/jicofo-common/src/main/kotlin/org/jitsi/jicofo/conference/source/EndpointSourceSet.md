@@ -79,5 +79,5 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/EndpointS
 
 ## Open questions
 
-1. Which child location real clients use for `source` elements (description or content); the upstream comment leaves it open (EndpointSourceSet.kt:180-182). Resolve by capturing a lib-jitsi-meet offer into the fixture.
-2. Whether `SsrcGroup.mediaType` for audio ever occurs on the wire. Resolve with the same capture.
+1. Which child location real clients use for `source` elements (description or content); the upstream comment leaves it open (EndpointSourceSet.kt:180-182). Resolve by capturing a lib-jitsi-meet offer into the fixture. blocked: needs a captured lib-jitsi-meet offer (M2 replay)
+2. Whether `SsrcGroup.mediaType` for audio ever occurs on the wire. Resolve with the same capture. blocked: needs the same capture (audio SsrcGroup on the wire)

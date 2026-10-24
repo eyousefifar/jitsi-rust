@@ -57,4 +57,4 @@ No dedicated upstream test. Fixture (`jibri-iq/`): a start-recording `jibri` IQ 
 
 ## Open questions
 
-1. Whether any stock client sends jibri IQs with a `to` that is not the room JID; determines how often the fallback scan runs. Resolve against lib-jitsi-meet `recording.js` during the xmpp crate port. Unverified.
+1. Whether any stock client sends jibri IQs with a `to` that is not the room JID; determines how often the fallback scan runs. Resolve against lib-jitsi-meet `recording.js` during the xmpp crate port. Unverified. blocked: needs a stock-client capture of jibri IQ addressing (no sendIQ jibri site found in the cloned lib-jitsi-meet tree)

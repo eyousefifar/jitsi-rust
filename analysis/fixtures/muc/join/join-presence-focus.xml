@@ -1,0 +1,6 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/helpers/xmpp_client.js (joinWithFocus, line 103: joinRoom(roomJid, 'focus')) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md -->
+<!-- Focus joins the room with the reserved 'focus' nick, no display name needed (lobby gate bypasses the focus nick). -->
+<presence to="room@conference.localhost/focus">
+    <x xmlns="http://jabber.org/protocol/muc"/>
+</presence>

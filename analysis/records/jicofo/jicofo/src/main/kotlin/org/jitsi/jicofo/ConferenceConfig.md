@@ -57,4 +57,4 @@ Port `jicofo/src/test/kotlin/org/jitsi/jicofo/ConferenceConfigTest.kt`: legacy-k
 
 ## Open questions
 
-1. Default values come from the packaged `reference.conf` via metaconfig, not this file; enumerate the defaults from `jicofo/src/main/resources/reference.conf` when the config loader is written so parity is exact.
+1. Default values come from the packaged `reference.conf` via metaconfig, not this file; enumerate the defaults from `jicofo/src/main/resources/reference.conf` when the config loader is written so parity is exact. resolved: defaults are enumerated in jicofo/src/main/resources/reference.conf (packaged metaconfig defaults); the config loader reads the same keys for exact parity

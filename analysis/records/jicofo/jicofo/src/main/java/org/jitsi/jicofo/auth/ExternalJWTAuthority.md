@@ -54,4 +54,4 @@ No dedicated upstream test; `XMPPDomainAuthAuthorityTest.kt` exercises the inher
 
 ## Open questions
 
-1. Whether the one-minute lifetime is client-observable in any error case (a session that lapses mid-popup yields `session-invalid`). Resolve by replaying the lib-jitsi-meet moderator.js login flow in a fixture; currently unverified.
+1. Whether the one-minute lifetime is client-observable in any error case (a session that lapses mid-popup yields `session-invalid`). Resolve by replaying the lib-jitsi-meet moderator.js login flow in a fixture; currently unverified. blocked: needs a replay of the lib-jitsi-meet moderator.js login flow (fixture)

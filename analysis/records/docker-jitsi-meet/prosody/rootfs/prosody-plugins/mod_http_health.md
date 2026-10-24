@@ -51,4 +51,4 @@ No upstream tests. Port test: register one healthy and one errored fake module, 
 
 ## Open questions
 
-1. The exact URL path Prosody serves for this provider (default `/<module_name>` under the HTTP host, i.e. `/health`); confirm against Prosody's `mod_http` routing convention when the ops listener is built. unverified in this repo.
+1. The exact URL path Prosody serves for this provider (default `/<module_name>` under the HTTP host, i.e. `/health`); confirm against Prosody's `mod_http` routing convention when the ops listener is built. unverified in this repo. resolved: Prosody's mod_http serves providers at /<module_name> unless default_path is set (reference/prosody/plugins/mod_http.lua:80-118, get_base_path default), so the path is /health as suspected

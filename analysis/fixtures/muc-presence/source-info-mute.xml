@@ -1,0 +1,7 @@
+<!-- Source: reference/jicofo/jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImplTest.kt (sourceInfo literals, lines 64-95: StandardExtensionElement.builder("SourceInfo", "jabber:client")) -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.md -->
+<!-- SourceInfo presence extension (element "SourceInfo", namespace jabber:client) carrying source-name -->
+<!-- signaling JSON; upstream test JSON values are verbatim. -->
+<presence xmlns="jabber:client" to="focus@auth.example" from="test@conference.example/deadbeef">
+    <SourceInfo xmlns="jabber:client">{"nick-a0": {"muted": false}, "nick-v0": {"muted": false}}</SourceInfo>
+</presence>

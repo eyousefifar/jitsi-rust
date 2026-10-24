@@ -84,5 +84,5 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImplTest.k
 
 ## Open questions
 
-1. Smack `createOrJoin` retry/timeout semantics on no server response are not visible from this file; resolve against the Smack 4.4 sources or the join-timeout behavior test.
-2. `muc.getOccupant` network cost (it may disco the room) is a Smack detail; confirm before porting the lazy `jid` lookup in ChatRoomMemberImpl. Unverified.
+1. Smack `createOrJoin` retry/timeout semantics on no server response are not visible from this file; resolve against the Smack 4.4 sources or the join-timeout behavior test. blocked: Smack createOrJoin retry/timeout internals (Smack 4.4 sources not cloned)
+2. `muc.getOccupant` network cost (it may disco the room) is a Smack detail; confirm before porting the lazy `jid` lookup in ChatRoomMemberImpl. Unverified. blocked: Smack muc.getOccupant network-vs-cache behavior (Smack 4.4 sources not cloned)

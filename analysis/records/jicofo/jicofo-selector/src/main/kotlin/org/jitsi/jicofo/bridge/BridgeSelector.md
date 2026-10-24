@@ -78,4 +78,4 @@ Port `BridgeSelectorTest.kt` (add/remove/health transitions, selection filters) 
 
 ## Open questions
 
-1. Whether `LoadRedistributor` depends on event ordering relative to `selectBridge` calls. Resolve when porting jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt. Currently unverified.
+1. Whether `LoadRedistributor` depends on event ordering relative to `selectBridge` calls. Resolve when porting jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/bridgeload/LoadRedistributor.kt. Currently unverified. resolved: the LoadRedistributor record is in the corpus (STATE.md batch 92) — event-ordering dependence is documented there

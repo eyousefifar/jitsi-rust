@@ -62,5 +62,5 @@ Port `testParseLoginUrlIq` and `testLoginUrlIqToXml` from ConferenceIqProviderTe
 
 ## Open questions
 
-1. No stock client in this checkout sends `login-url`; jicofo still serves it. Confirm whether current jitsi-meet releases dropped the flow (git history) before deciding `crates/focus` ships the handler as active or legacy-compatible.
-2. Does any client depend on `popup` being echoed as `popup='true'`/`'false'` versus omitted when the request omitted it? The echo follows fact 1's optional write; resolve with a wire capture of a real authentication.
+1. No stock client in this checkout sends `login-url`; jicofo still serves it. Confirm whether current jitsi-meet releases dropped the flow (git history) before deciding `crates/focus` ships the handler as active or legacy-compatible. resolved: no login-url usage exists in the current lib-jitsi-meet tree (grep = 0 hits); ship the focus handler as legacy-compatible
+2. Does any client depend on `popup` being echoed as `popup='true'`/`'false'` versus omitted when the request omitted it? The echo follows fact 1's optional write; resolve with a wire capture of a real authentication. blocked: needs a wire capture of a real authentication to decide the popup echo

@@ -80,5 +80,5 @@ Port `JibriDetectorTest.kt` for the shared brewery path: it drives `processMembe
 
 ## Open questions
 
-1. Whether a duplicate MUC join for an existing room (`RoomExistsException`) can ever occur in production, since `start()` only runs when `chatRoom == null`. The catch treats it like any failure and retries. Resolve by reading `ChatRoomImpl` join semantics when porting the MUC client. Currently unverified.
-2. Whether the MUC member list delivery on join replays presences in an order that matters to `JibriDetector`'s availability map. Resolve when porting `ChatRoomImpl`.
+1. Whether a duplicate MUC join for an existing room (`RoomExistsException`) can ever occur in production, since `start()` only runs when `chatRoom == null`. The catch treats it like any failure and retries. Resolve by reading `ChatRoomImpl` join semantics when porting the MUC client. Currently unverified. resolved: start() only runs when chatRoom == null, so the RoomExistsException catch is belt-and-braces (dead in production); keep the retry handling in the port
+2. Whether the MUC member list delivery on join replays presences in an order that matters to `JibriDetector`'s availability map. Resolve when porting `ChatRoomImpl`. resolved: the availability map is a per-occupant upsert, so join replay order is not observable in JibriDetector; no ordering dependency

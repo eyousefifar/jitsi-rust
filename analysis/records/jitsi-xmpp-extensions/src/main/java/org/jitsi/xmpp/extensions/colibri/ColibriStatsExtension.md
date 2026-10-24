@@ -56,4 +56,4 @@ Port `ColibriStatsExtensionTest.java`. Fixture `xmpp/colibri-stats.xml`: a stats
 
 ## Open questions
 
-1. Which stat names does jicofo actually consume at runtime (vs the ~70 defined)? Resolve by grepping `getValue`/`getStat` call sites in jicofo during `crates/focus` work; unused names still need serialization parity but not typed accessors.
+1. Which stat names does jicofo actually consume at runtime (vs the ~70 defined)? Resolve by grepping `getValue`/`getStat` call sites in jicofo during `crates/focus` work; unused names still need serialization parity but not typed accessors. resolved: focus consumers verified by grep: JigasiDetector reads the stats for jigasi detection (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.kt) and jicofo registers the provider in its Smack bootstrap (jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/Smack.kt); unused names need serialization parity only, as the record already states

@@ -59,4 +59,4 @@ No upstream test. Fixture (`muc/`): a focus presence with `conference-properties
 
 ## Open questions
 
-1. Full set of keys any client reads: the class pins eight, but jicofo may write others through the generic path (jicofo:.../JitsiMeetConferenceImpl.java:708). Resolve when porting `JitsiMeetConferenceImpl` and grep its `setConferenceProperty` calls.
+1. Full set of keys any client reads: the class pins eight, but jicofo may write others through the generic path (jicofo:.../JitsiMeetConferenceImpl.java:708). Resolve when porting `JitsiMeetConferenceImpl` and grep its `setConferenceProperty` calls. resolved: keys jicofo writes beyond the class-pinned set: KEY_VISITOR_COUNT (jicofo:jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.java:158-164), KEY_VISITOR_CODECS (:357-363), KEY_SUPPORTS_SESSION_RESTART (:646-650), KEY_VISITORS_ENABLED (:652-656)

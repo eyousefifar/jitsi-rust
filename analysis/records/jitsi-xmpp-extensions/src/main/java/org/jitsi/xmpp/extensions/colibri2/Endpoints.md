@@ -55,4 +55,4 @@ Round-trip coverage comes with `src/test/java/org/jitsi/xmpp/extensions/colibri2
 
 ## Open questions
 
-1. Whether `DefaultPacketExtensionProvider` would retain unknown child types inside `<endpoints>` on parse (relevant to R-pr-003 round-trips). Resolve by reading DefaultPacketExtensionProvider when writing the shared-provider note; currently unverified.
+1. Whether `DefaultPacketExtensionProvider` would retain unknown child types inside `<endpoints>` on parse (relevant to R-pr-003 round-trips). Resolve by reading DefaultPacketExtensionProvider when writing the shared-provider note; currently unverified. resolved: answered by reading DefaultPacketExtensionProvider: an unregistered child (element,namespace) is logged and SKIPPED, not retained (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/DefaultPacketExtensionProvider.java:127-136); unknown children inside <endpoints> are dropped on parse — the Rust port may retain them instead for R-pr-003, a deliberate loosening to note in review

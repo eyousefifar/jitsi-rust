@@ -53,4 +53,4 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/WeakValueMapTest.kt`, 
 
 ## Open questions
 
-1. Does any code rely on the weak reference clearing while a session is still logically alive (a leak-tolerant path)? Resolve by checking `JingleSession` lifecycle at port time; if none, explicit removal is fully equivalent.
+1. Does any code rely on the weak reference clearing while a session is still logically alive (a leak-tolerant path)? Resolve by checking `JingleSession` lifecycle at port time; if none, explicit removal is fully equivalent. blocked: port-time check of JingleSession lifecycle for weak-clear reliance; if none, explicit removal is equivalent

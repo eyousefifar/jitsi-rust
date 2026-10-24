@@ -52,4 +52,4 @@ No upstream test. One `muc/` fixture presence carrying `<avatar-id>abc</avatar-i
 
 ## Open questions
 
-1. Which client versions still send `avatar-id`; a stock-client presence capture resolves whether the Rust MUC presence layer must round-trip it or may document it as dead.
+1. Which client versions still send `avatar-id`; a stock-client presence capture resolves whether the Rust MUC presence layer must round-trip it or may document it as dead. resolved: no writer in the current trees: grep over lib-jitsi-meet finds no avatar-id writer and react only holds avatar constants (jitsi-meet:react/features/base/conference/constants.ts); whether older deployed clients still send it stays a stock-client capture question

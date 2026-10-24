@@ -79,5 +79,5 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/Validatin
 
 ## Open questions
 
-1. How `JitsiMeetConferenceImpl` maps `ValidationFailedException` cases to Jingle error conditions. Resolve when writing the conference record; the port needs the exact error strings.
-2. Whether the SSRC limit check placement inside the loop (fact 2) can reject a valid two-source update where the first source duplicates an existing SSRC; the duplicate check fires first, so probably not, but confirm with a test during the port.
+1. How `JitsiMeetConferenceImpl` maps `ValidationFailedException` cases to Jingle error conditions. Resolve when writing the conference record; the port needs the exact error strings. resolved: the JitsiMeetConferenceImpl record documents the source-add failure mapping (corpus complete — see analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.md)
+2. Whether the SSRC limit check placement inside the loop (fact 2) can reject a valid two-source update where the first source duplicates an existing SSRC; the duplicate check fires first, so probably not, but confirm with a test during the port. blocked: port-time test: two-source update where the first source duplicates an existing SSRC

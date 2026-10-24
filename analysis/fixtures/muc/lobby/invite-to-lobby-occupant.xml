@@ -1,0 +1,9 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/Lobby.js (approveMembership, lines 506-510: $msg({to: mainRoomJid}).c('x', {xmlns: 'http://jabber.org/protocol/muc#user'}).c('invite', {to: jid})); reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (handle_mediated_invite lines 374-441) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 8) ; analysis/records/lib-jitsi-meet/modules/xmpp/Lobby.md -->
+<!-- 1/2 of the mediated invite pair. Moderator (waiting in the main room) approves a lobby waiter by -->
+<!-- sending a muc#user invite message to the MAIN room jid; one message can carry several <invite/> children. -->
+<message to="room@conference.localhost">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <invite to="room@lobby.conference.localhost/waiter-nick"/>
+    </x>
+</message>

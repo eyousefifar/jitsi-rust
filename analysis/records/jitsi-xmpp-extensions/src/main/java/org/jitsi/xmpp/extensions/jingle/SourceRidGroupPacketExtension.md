@@ -51,4 +51,4 @@ No upstream test. One round-trip case in the `jingle/session-initiate.xml` fixtu
 
 ## Open questions
 
-1. Which upstream component actually emits `rid-group` (probably lib-jitsi-meet unified-plan translation). Resolve during the M2 client conformance replay; until then the port keeps parse support only.
+1. Which upstream component actually emits `rid-group` (probably lib-jitsi-meet unified-plan translation). Resolve during the M2 client conformance replay; until then the port keeps parse support only. resolved: lib-jitsi-meet emits rid-group in the unified-plan simulcast translation (lib-jitsi-meet:modules/sdp/SDP.ts:920-924, SIM semantics under XEP.SOURCE_ATTRIBUTES)

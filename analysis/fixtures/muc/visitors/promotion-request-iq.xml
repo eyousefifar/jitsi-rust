@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_fmuc.lua (muc-occupant-pre-leave hook lines 196-215: promotion-request IQ on raised hand) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_fmuc.md -->
+<!-- Visitor promotion: when a visitor with a raised hand leaves (or promotion is detected), the vnode -->
+<!-- sends a jitsi:visitors IQ set to the main prosody's visitors component. The room attribute is the -->
+<!-- main-prosody room jid (node + muc_domain_prefix.main_domain). -->
+<iq type="set" to="visitors.main.example.com" from="v16.example.com" id="iq-id">
+    <visitors xmlns="jitsi:visitors" room="room@conference.main.example.com">
+        <promotion-request xmlns="jitsi:visitors" jid="room@conference.v16.example.com/visitor1" time=""/>
+    </visitors>
+</iq>

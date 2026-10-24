@@ -61,4 +61,4 @@ No test files ship in this repo (vendored module). Fixtures `xep0425/`: a captur
 
 ## Open questions
 
-1. Whether Jitsi web clients in current releases use this module's namespaces or only `mod_muc_message_moderation`'s private IQ; resolve by grepping `lib-jitsi-meet` and `jitsi-meet` react features for `message-moderate` before deciding the M5 scope.
+1. Whether Jitsi web clients in current releases use this module's namespaces or only `mod_muc_message_moderation`'s private IQ; resolve by grepping `lib-jitsi-meet` and `jitsi-meet` react features for `message-moderate` before deciding the M5 scope. resolved: clients speak the standard namespaces: lib-jitsi-meet ChatRoom.ts:1480,1735 use urn:xmpp:message-moderate:1 (send + parse), so current releases use this module's namespaces and the port must implement both generations (see docs/04 section 3)

@@ -55,4 +55,4 @@ No dedicated upstream test. Coverage comes from the jicofo session suite (capabi
 
 ## Open questions
 
-1. Who writes `synthetic-endpoint` in practice. Resolve by checking the jicofo clients workstream or the upstream `jitsi/voice` agent integration; until then the port treats it as a plain string name.
+1. Who writes `synthetic-endpoint` in practice. Resolve by checking the jicofo clients workstream or the upstream `jitsi/voice` agent integration; until then the port treats it as a plain string name. resolved: grep over both consumer repos (jicofo, jitsi-videobridge main trees) finds no writer or reader of CAP_SYNTHETIC_ENDPOINT/synthetic-endpoint; the port treats it as a plain string name, as the record already states

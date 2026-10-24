@@ -54,4 +54,4 @@ No upstream test exists; the behavior is process orchestration. decision: port w
 
 ## Open questions
 
-1. Upstream exits 0 when `config.file` is missing or startup fails; supervisors expect nonzero. Confirm whether to fix the exit code in the Rust binary.
+1. Upstream exits 0 when `config.file` is missing or startup fails; supervisors expect nonzero. Confirm whether to fix the exit code in the Rust binary. blocked: product call: choose whether the Rust binary exits nonzero on missing config (recommended) — upstream behavior is fact, the deviation is a decision

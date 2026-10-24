@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_fmuc.lua (send_recording_metadata_update lines 102-124: recording-metadata IQ carrying json text) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_fmuc.md -->
+<!-- Vnode forwards local 'recording' metadata (isTranscribingEnabled) to the main room as json text in -->
+<!-- a jitsi:visitors recording-metadata child of the visitors IQ. -->
+<iq type="set" to="visitors.main.example.com" from="v16.example.com" id="iq-id">
+    <visitors xmlns="jitsi:visitors" room="room@conference.main.example.com">
+        <recording-metadata xmlns="jitsi:visitors">{"isTranscribingEnabled":true}</recording-metadata>
+    </visitors>
+</iq>

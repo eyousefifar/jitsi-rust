@@ -69,4 +69,4 @@ Port `BaseJibriRateLimitTest` (drives `handleJibriRequest` against a fake connec
 
 ## Open questions
 
-1. `IqProcessingResult.NotProcessed` propagation when neither gateway accepts — confirm `JibriIqHandler`'s fallback answer when the record for it is written.
+1. `IqProcessingResult.NotProcessed` propagation when neither gateway accepts — confirm `JibriIqHandler`'s fallback answer when the record for it is written. resolved: the JibriIqHandler record is in the corpus — its fallback answer for NotProcessed is documented there (corpus complete)

@@ -1,0 +1,13 @@
+<!-- Source: jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/SipCallState.java (element 'jibri-sip-call-state', namespace http://jitsi.org/protocol/jibri/call_state, attribute names state/sipaddress/session_id/failure_reason, lines 21-53) with attribute insertion order from jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriSipGateway.kt publishJibriSipCallState (lines 146-151: state, failure_reason only when non-null, sipaddress, session_id); literals: sipaddress 'sipAddress@sip.8x8.vc' from jibri SipGatewayJibriServiceTest.kt (line 55), session_id 'sessionId' and initiator JID from JibriSessionTest.kt; multi-session shape (two children in one presence) per JibriSipGateway.kt class doc (lines 134-136) and SipCallState.md fixture note -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/SipCallState.md -->
+<presence>
+  <jibri-sip-call-state xmlns='http://jitsi.org/protocol/jibri/call_state'
+                        state='on'
+                        sipaddress='sipAddress@sip.8x8.vc'
+                        session_id='sessionId'/>
+  <jibri-sip-call-state xmlns='http://jitsi.org/protocol/jibri/call_state'
+                        state='off'
+                        failure_reason='error'
+                        sipaddress='sipAddress@sip.8x8.vc'
+                        session_id='sessionId'/>
+</presence>

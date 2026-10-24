@@ -1,0 +1,9 @@
+<!-- Source: JibriIqProvider.md fixture note ("start IQ with a malformed room that must fail the parse"); shape per JibriIqProvider.java:72-78 (room parsed with JidCreate.entityBareFrom, wrapped into OtherSmackParsingException by SafeParseIqProvider). The room value 'room with space' is not an upstream literal: no malformed-JID literal exists in reference/ tests (grep verified); it is the canonical XmppStringprepException trigger and contains no invented URL/stream-key/session-id -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.md -->
+<iq to='to_jid@xmppDomain' from='from_jid@xmppDomain' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='start'
+         recording_mode='file'
+         room='room with space'
+         session_id='session_id'/>
+</iq>

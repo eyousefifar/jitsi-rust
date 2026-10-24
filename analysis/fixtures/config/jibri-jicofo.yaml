@@ -1,0 +1,29 @@
+# Source: reference/jicofo/jicofo/src/main/resources/reference.conf jicofo.jibri / jicofo.jibri-sip / jicofo.jigasi blocks (lines 159-207), values verbatim; legacy key names from jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriConfig.kt (BREWERY, SIP_BREWERY, NUM_JIBRI_RETRIES per JibriConfig.md facts 1-2)
+# Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriConfig.md
+jicofo:
+  jibri:
+    # The JID of the MUC to be used as a brewery for jibri instances for streaming.
+    # Absent means the feature is disabled (no detector is created).
+    # brewery-jid: "jibribrewery@example.com"
+    num-retries: 5
+    pending-timeout: 90 seconds
+    start-request-rate-limits:
+      min-interval: 10 seconds
+      max-requests: 5
+      interval: 5 minutes
+    xmpp-connection-name: Client
+    use-private-address-connectivity: true
+  jibri-sip:
+    # The JID of the MUC to be used as a brewery for jibri instances for SIP.
+    # brewery-jid: "jibrisipbrewery@example.com"
+    xmpp-connection-name: Client
+    use-private-address-connectivity: true
+  jigasi:
+    # The JID of the MUC to be used as a brewery for jigasi instances.
+    # brewery-jid: "jigasibrewery@example.com"
+    xmpp-connection-name: Client
+    use-private-address-connectivity: true
+# Legacy keys (JibriConfig.kt:30-56), read first:
+#   org.jitsi.jicofo.jibri.BREWERY
+#   org.jitsi.jicofo.jibri.SIP_BREWERY
+#   org.jitsi.jicofo.NUM_JIBRI_RETRIES

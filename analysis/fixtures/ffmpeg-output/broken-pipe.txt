@@ -1,0 +1,4 @@
+# Source: reference/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt "A broken pipe output line" (line 43), verbatim
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.md
+# Parsed classification (OutputParser.kt BROKEN_PIPE = ".*Broken pipe.*"): FfmpegErrorStatus, ErrorScope.SESSION (BrokenPipe)
+av_interleaved_write_frame(): Broken pipe

@@ -1,0 +1,15 @@
+<!-- Source: jicofo/jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.java sendJibriStartIq (lines 543-605) with literals from jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/jibri/JibriSessionTest.kt (room@bar.com/baz, jibri1@bar.com, "displayName", "streamID", "youTubeBroadcastId", "sessionId", "applicationData"); attribute order per JibriIq.java:405-441 -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md -->
+<iq to='jibri1@bar.com' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='start'
+         recording_mode='stream'
+         room='room@bar.com'
+         streamid='streamID'
+         you_tube_broadcast_id='youTubeBroadcastId'
+         displayname='displayName'
+         session_id='sessionId'
+         app_data='applicationData'
+         rtcstats_enabled='true'
+         supports_bad_request='true'/>
+</iq>

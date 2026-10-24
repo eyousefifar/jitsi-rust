@@ -1,0 +1,25 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.kt (lines 121-184) and JibriMetricsContainer.kt (namespace "jitsi_jibri") and StatsDEvents.kt (aspect/tag constants, lines 19-38), names verbatim
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.md
+# Prometheus counters, exported as <namespace>_<name> i.e. jitsi_jibri_<name>:
+#   jitsi_jibri_sessions_started         (JibriMetrics.kt:121)
+#   jitsi_jibri_sessions_stopped         (JibriMetrics.kt:125)
+#   jitsi_jibri_errors                   (JibriMetrics.kt:129)
+#   jitsi_jibri_busy                     (JibriMetrics.kt:133, requests received while busy)
+#   jitsi_jibri_bad_requests             (JibriMetrics.kt:137)
+#   jitsi_jibri_tile_size_mismatches     (JibriMetrics.kt:141)
+#   jitsi_jibri_xmpp_connected           (JibriMetrics.kt:145)
+#   jitsi_jibri_xmpp_reconnecting        (JibriMetrics.kt:149)
+#   jitsi_jibri_xmpp_reconnection_failed (JibriMetrics.kt:153)
+#   jitsi_jibri_xmpp_ping_failed         (JibriMetrics.kt:157)
+#   jitsi_jibri_xmpp_closed              (JibriMetrics.kt:161)
+#   jitsi_jibri_xmpp_closed_on_error     (JibriMetrics.kt:165)
+#   jitsi_jibri_stopped_on_xmpp_closed   (JibriMetrics.kt:169)
+# Prometheus boolean gauges:
+#   jitsi_jibri_healthy                  (JibriMetrics.kt:173)
+#   jitsi_jibri_recording                (JibriMetrics.kt:177)
+# StatsD aspects (incremented alongside the Prometheus counters, prefix "jibri"):
+#   start stop busy error bad-request tile-size-mismatch
+#   xmpp-connected xmpp-reconnecting xmpp-reconnection-failed xmpp-ping-failed
+#   xmpp-closed xmpp-closed-on-error stopped-on-xmpp-closed
+# StatsD service tags (from RecordingSinkType.getTag()):
+#   recording live_stream sip_gateway

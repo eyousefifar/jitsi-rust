@@ -1,0 +1,4 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_reservations.lua handle_conference_already_exist (lines 505-515)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_reservations.md
+# GET {reservations_api_prefix}/conference/{conflict_id}
+# Response 200: same body as create-conference-response.json

@@ -62,5 +62,5 @@ No upstream test names this strategy. Port `CascadeTest.kt` for the mesh mechani
 
 ## Open questions
 
-1. Fact 3: should a visitor-only conference also get a core bridge? Upstream TODO. Resolve by checking visitors-mode deployments; any change alters relay topology on the wire.
-2. Fact 7: `it.first()` picks an arbitrary reconnect node within a block. Upstream TODO. Resolve by deciding a deterministic rule (for example the block's node closest to the core) before porting repair tests.
+1. Fact 3: should a visitor-only conference also get a core bridge? Upstream TODO. Resolve by checking visitors-mode deployments; any change alters relay topology on the wire. blocked: upstream TODO: whether a visitor-only conference also gets a core bridge — product call (changes relay topology on the wire)
+2. Fact 7: `it.first()` picks an arbitrary reconnect node within a block. Upstream TODO. Resolve by deciding a deterministic rule (for example the block's node closest to the core) before porting repair tests. blocked: upstream TODO: deterministic reconnect-node rule within a block — product call (record the chosen rule before repair tests)

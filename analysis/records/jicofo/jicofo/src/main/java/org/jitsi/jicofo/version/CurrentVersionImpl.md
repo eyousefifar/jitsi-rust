@@ -52,4 +52,4 @@ No upstream test. decision: port with this written reason — acceptance is a un
 
 ## Open questions
 
-1. The exact `VersionImpl.toString` output format lives in jitsi-utils; confirm it (suspected `major.minor-build`) before wiring presence.
+1. The exact `VersionImpl.toString` output format lives in jitsi-utils; confirm it (suspected `major.minor-build`) before wiring presence. blocked: jitsi-utils is not cloned under reference/ (VersionImpl.toString lives there)

@@ -1,0 +1,37 @@
+# Source: reference/jitsi-videobridge/jvb/src/main/resources/reference.conf videobridge.apis.xmpp-client block (lines 104-129), values verbatim; client entries from the verbatim config literals in jvb/src/test/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfigTest.kt (newConfigSingleXmppConnection / legacyConfigSingleXmppConnection)
+# Record: analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfig.md
+videobridge:
+  apis:
+    xmpp-client:
+      # The interval at which presence is published in the configured MUCs.
+      presence-interval: 5 seconds
+      # Controls which statistics are sent.
+      stats-filter:
+        enabled: false
+        whitelist: ["average_participant_stress", "colibri2", "current_timestamp", "drain", "graceful_shutdown",
+          "healthy", "region", "relay_id", "release", "shutting_down", "stress_level", "version"]
+      # The size of the Smack JID cache
+      jid-cache-size: 1000
+      configs:
+        shard:
+          DOMAIN: auth.some.domain.net
+          MUC_JIDS: "JvbBrewery@internal.some.domain.net"
+          MUC: "JvbBrewery@internal.some.domain.net"
+          DISABLE_CERTIFICATE_VERIFICATION: true
+          HOSTNAME: "localhost"
+          USERNAME: "jvb"
+          PASSWORD: "s3cr3t"
+          MUC_NICKNAME: "test_nick"
+          IQ_HANDLER_MODE: "sync"
+          SECURITY_MODE: "required"
+# Legacy map form (XmppClientConnectionConfigTest.kt legacyConfigSingleXmppConnection, verbatim keys):
+#   org.jitsi.videobridge.xmpp.user.shard.DOMAIN=auth.some.domain.net
+#   org.jitsi.videobridge.xmpp.user.shard.MUC_JIDS=JvbBrewery@internal.some.domain.net
+#   org.jitsi.videobridge.xmpp.user.shard.MUC=JvbBrewery@internal.some.domain.net
+#   org.jitsi.videobridge.xmpp.user.shard.DISABLE_CERTIFICATE_VERIFICATION=true
+#   org.jitsi.videobridge.xmpp.user.shard.HOSTNAME=localhost
+#   org.jitsi.videobridge.xmpp.user.shard.USERNAME=jvb
+#   org.jitsi.videobridge.xmpp.user.shard.PASSWORD=s3cr3t
+#   org.jitsi.videobridge.xmpp.user.shard.MUC_NICKNAME=test_nick
+#   org.jitsi.videobridge.xmpp.user.shard.IQ_HANDLER_MODE=sync
+# Incomplete entries are silently dropped (XmppClientConnectionConfig.md fact 1).

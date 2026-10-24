@@ -1,0 +1,7 @@
+<!-- Source: jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.java: children are absent on the wire when the sender did not include them (DefaultPacketExtensionProvider sets only what is present); per JibriStatusPacketExt.md fixture note this is a presence with only one child, isAvailable() must read false (upstream would dereference null) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.md -->
+<presence>
+  <jibri-status xmlns='http://jitsi.org/protocol/jibri'>
+    <busy-status xmlns='http://jitsi.org/protocol/jibri' status='busy'/>
+  </jibri-status>
+</presence>

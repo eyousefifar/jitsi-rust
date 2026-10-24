@@ -59,4 +59,4 @@ No upstream test for this class. Fixture (`muc/`): a MUC presence carrying `<aud
 
 ## Open questions
 
-1. Whether any client writes `<audiomuted/>` with no text; parse then yields false (fact 1). Resolve with a stock-client presence capture.
+1. Whether any client writes `<audiomuted/>` with no text; parse then yields false (fact 1). Resolve with a stock-client presence capture. blocked: needs a stock-client presence capture

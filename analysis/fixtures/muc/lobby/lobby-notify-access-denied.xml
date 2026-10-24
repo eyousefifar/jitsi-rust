@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (notify_lobby_access lines 148-168; muc-broadcast-presence 307 hook lines 498-508; broadcast_json_msg from = actor occupant.nick lines 120-137; constants lines 83-84) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 9) -->
+<!-- LOBBY-ACCESS-DENIED json-message broadcast to the MAIN room when a lobby occupant is kicked (307). -->
+<!-- from is the actor's occupant nick in the main room; value is the denied lobby occupant nick, -->
+<!-- name is their display name read from <nick xmlns='http://jabber.org/protocol/nick'/>. -->
+<message type="groupchat" from="room@conference.localhost/focus">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"event":"LOBBY-ACCESS-DENIED","value":"room@lobby.conference.localhost/waiter-nick","name":"Alice"}</json-message>
+</message>

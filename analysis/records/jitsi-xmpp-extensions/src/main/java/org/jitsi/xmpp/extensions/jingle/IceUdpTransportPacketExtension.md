@@ -83,4 +83,4 @@ No upstream unit test covers this class directly. Its behavior is gated by the t
 
 ## Open questions
 
-1. Whether any deployed client serializes `ice-generation` with a non-integer value; the upstream int parse defaults to -1 on garbage (IceUdpTransportPacketExtension.java:168, via `getAttributeAsInt`). Resolve with a captured stanza corpus test (R-pr-002).
+1. Whether any deployed client serializes `ice-generation` with a non-integer value; the upstream int parse defaults to -1 on garbage (IceUdpTransportPacketExtension.java:168, via `getAttributeAsInt`). Resolve with a captured stanza corpus test (R-pr-002). blocked: needs a captured stanza corpus (R-pr-002); nothing in the corpus sends non-integer ice-generation

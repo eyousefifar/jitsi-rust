@@ -53,4 +53,4 @@ No upstream unit test. Cover via the sctpmap round-trip fixture in the SctpMapEx
 
 ## Open questions
 
-1. Whether Smack's safe-parse drops the whole IQ or just the extension on a parse exception (fact 3). Resolve by reading jicoco's Smack setup once the xmpp crate work starts; mark the exact recovery behavior unverified until then.
+1. Whether Smack's safe-parse drops the whole IQ or just the extension on a parse exception (fact 3). Resolve by reading jicoco's Smack setup once the xmpp crate work starts; mark the exact recovery behavior unverified until then. blocked: jicoco's Smack setup is not cloned; recovery behavior stays unverified until the xmpp crate port

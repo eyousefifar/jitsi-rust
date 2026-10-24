@@ -1,0 +1,10 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (onPresenceError: authentication-required / no-main-participants / promotion-not-allowed / no-visitors-lobby children checks, lines 1906-1916) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md -->
+<!-- Unauthenticated access disabled: cancel/not-allowed carrying the jitmeet authentication-required child. -->
+<presence to="user@example.com/res" from="room@conference.localhost/user" type="error">
+    <x xmlns="http://jabber.org/protocol/muc#user"/>
+    <error type="cancel">
+        <not-allowed xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <authentication-required xmlns="http://jitsi.org/jitmeet"/>
+    </error>
+</presence>

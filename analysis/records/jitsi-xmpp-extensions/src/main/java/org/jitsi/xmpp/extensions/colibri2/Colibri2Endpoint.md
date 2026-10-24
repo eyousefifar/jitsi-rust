@@ -68,4 +68,4 @@ No dedicated test in this repo. Round-trip acceptance comes from fixtures: (a) a
 
 ## Open questions
 
-1. The exact string values Smack's `MUCRole` accepts. Resolve by reading the Smack jar sources in the build environment and record them here; the fixture in (c) depends on it.
+1. The exact string values Smack's `MUCRole` accepts. Resolve by reading the Smack jar sources in the build environment and record them here; the fixture in (c) depends on it. blocked: Smack jar is not cloned under reference/ (only the corpus repos are); the MUCRole value set needs the Smack sources or the colibri2/ fixture review at M1

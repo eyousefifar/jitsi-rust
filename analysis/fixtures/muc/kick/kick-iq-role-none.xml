@@ -1,0 +1,11 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.ts (kick(), lines 2025-2045) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.md -->
+<!-- Moderator kicks a participant: muc#admin IQ setting role=none on the occupant nick. -->
+<!-- Reason string is the upstream default in ChatRoom.ts. -->
+<iq to="room@conference.localhost" type="set">
+    <query xmlns="http://jabber.org/protocol/muc#admin">
+        <item nick="participant" role="none">
+            <reason>You have been kicked.</reason>
+        </item>
+    </query>
+</iq>

@@ -84,5 +84,5 @@ Port `jicofo/src/test/kotlin/org/jitsi/jicofo/conference/ParticipantInviteRunnab
 
 ## Open questions
 
-1. The exact ack timeout for `initiateSession`/`replaceTransport` is set inside `JingleSession` (Smack collector default), not here. Resolve when porting the Jingle session; currently unverified.
-2. Whether the `data`-content reference equality (fact 5) ever mis-fires with non-interned strings in practice; a Rust `==` compare changes behavior only in that impossible case. Resolve by writing a test with an equal-but-not-identical name.
+1. The exact ack timeout for `initiateSession`/`replaceTransport` is set inside `JingleSession` (Smack collector default), not here. Resolve when porting the Jingle session; currently unverified. resolved: the reply timeout is the connection property: reply-timeout = 15 seconds (jicofo-common/src/main/resources/reference.conf:157,186) set at XmppProvider.kt:262-263, and Util.kt:70-76 nextResult() uses it (jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt)
+2. Whether the `data`-content reference equality (fact 5) ever mis-fires with non-interned strings in practice; a Rust `==` compare changes behavior only in that impossible case. Resolve by writing a test with an equal-but-not-identical name. resolved: Rust == is safe: upstream never constructs equal-but-distinct references in this path (fact 5); pin with a port unit test on equal-content strings

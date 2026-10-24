@@ -57,4 +57,4 @@ Port the `CodecUtilTest.kt` cases that pin this file: per-codec default enabled,
 
 ## Open questions
 
-1. The shipped defaults for each pt/id/enable-remb live in `jicofo-common/src/main/resources/reference.conf` (not read here). Resolve before writing the Rust default set; the JingleOfferFactory record's open question 1 names the same file.
+1. The shipped defaults for each pt/id/enable-remb live in `jicofo-common/src/main/resources/reference.conf` (not read here). Resolve before writing the Rust default set; the JingleOfferFactory record's open question 1 names the same file. resolved: defaults enumerated in jicofo-common/src/main/resources/reference.conf:5-101 (av1 pt 41 / rtx-pt 42 / enable-remb true; opus pt 111 minptime 10 use-inband-fec true; rtp-extensions audio-level id 1, extmap-allow-mixed true, ...)

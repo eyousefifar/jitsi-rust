@@ -55,4 +55,4 @@ Port `src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQTest.
 
 ## Open questions
 
-1. Whether upstream Smack tolerates unknown root attributes silently (the provider never reads them). Confirm with a stock-component wire capture; R-pr-003 currently covers unknown children only.
+1. Whether upstream Smack tolerates unknown root attributes silently (the provider never reads them). Confirm with a stock-component wire capture; R-pr-003 currently covers unknown children only. blocked: Smack parser tolerance for unknown root attributes; needs Smack sources or a stock-component wire capture

@@ -1,0 +1,9 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.ts (onPresence, lines 262-269) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md -->
+<!-- Verbatim test stanza: muc#user presence with <flip_device/> (participant replacement). -->
+<presence to="tojid" from="fromjid">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <item jid="jid=attr" affiliation="affiliation-attr" role="role-attr"/>
+    </x>
+    <flip_device />
+</presence>

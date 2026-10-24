@@ -1,0 +1,7 @@
+<!-- Source: JibriIq.createResult(request, sessionId) (jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.java:521-530: type result, stanza id copied, to = request from, session_id set) with XmppApiTest.kt literals (from_jid@xmppDomain / to_jid@xmppDomain) and JibriSessionTest.kt pending answer shape (status = PENDING, lines 99-103, 141-147) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md -->
+<iq to='from_jid@xmppDomain' from='to_jid@xmppDomain' type='result' id='start1'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         status='pending'
+         session_id='session_id'/>
+</iq>

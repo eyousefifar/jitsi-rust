@@ -53,4 +53,4 @@ No upstream test. Fixture (`muc/`): a focus presence with `<versions>` carrying 
 
 ## Open questions
 
-1. Who reads `versions` today (client? jitsi-meet react feature? ops dashboards?). Resolve by searching the client UI tree when the client records pass covers it; currently unverified.
+1. Who reads `versions` today (client? jitsi-meet react feature? ops dashboards?). Resolve by searching the client UI tree when the client records pass covers it; currently unverified. resolved: no reader in the client trees (grep over lib-jitsi-meet and jitsi-meet/react = 0 hits); consumers are external ops tooling — the focus/bridge keep advertising for parity

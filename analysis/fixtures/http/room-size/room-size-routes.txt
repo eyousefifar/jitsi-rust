@@ -1,0 +1,9 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_size.lua (handle_get_room_size lines 161-199, handle_get_room lines 203-255, routes lines 258-265)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_size.md
+# Routes (default_path = "/"):
+#   GET /room-size?room=<name>&domain=<domain>&subdomain=<subdomain>&token=<jwt>
+#        -> 200 body: {"participants":N} (N = occupant count, focus excluded when > 1; 404 no such room; 403 bad token)
+#   GET /room?room=<name>&domain=<domain>&subdomain=<subdomain>&token=<jwt>
+#        -> 200 body: JSON array of occupants (get-room-occupants-response.json; 404/403 same rules)
+#   GET /sessions -> plain text count of prosody.full_sessions
+# get-room-size-response.json body is built by string concat: [[{"participants":]]..count..[[}]] (line 198).

@@ -57,4 +57,4 @@ No dedicated test. Fixtures: a relay create with `mesh-id`, media, and transport
 
 ## Open questions
 
-1. Whether the bridge ever reads the relay's `Sources`/`Media` children or only `mesh-id` and transport. The handler grep shows `meshId`; confirm the rest when porting `handleColibri2Relay` (Colibri2ConferenceHandler.kt:420-440).
+1. Whether the bridge ever reads the relay's `Sources`/`Media` children or only `mesh-id` and transport. The handler grep shows `meshId`; confirm the rest when porting `handleColibri2Relay` (Colibri2ConferenceHandler.kt:420-440). resolved: handleColibri2Relay reads only id, meshId, transport.iceControlling, transport.useUniquePort and transport.sctp (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.kt:420-446); the relay's Sources/Media children are never read

@@ -1,0 +1,5 @@
+{
+  "conference": "<room-jid>",
+  "passcodeProtected": "<boolean: room:get_password() ~= nil>",
+  "lobbyEnabled": "<boolean: room._data.lobbyroom ~= nil>"
+}

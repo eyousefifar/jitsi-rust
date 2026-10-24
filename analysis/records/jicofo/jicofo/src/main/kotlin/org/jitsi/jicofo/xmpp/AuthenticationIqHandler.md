@@ -57,4 +57,4 @@ No upstream test file exists for this handler. Required fixtures (`auth-iq/`): a
 
 ## Open questions
 
-1. Exact client-proxy JID format handled by `parseJidFromClientProxyJid` (defined in jicofo-common Util). Resolve by reading the Util record or `reference/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt`. Unverified here.
+1. Exact client-proxy JID format handled by `parseJidFromClientProxyJid` (defined in jicofo-common Util). Resolve by reading the Util record or `reference/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt`. Unverified here. resolved: parseJidFromClientProxyJid is defined at jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/Util.kt:37-60 (client-proxy domain + escaped localpart format)

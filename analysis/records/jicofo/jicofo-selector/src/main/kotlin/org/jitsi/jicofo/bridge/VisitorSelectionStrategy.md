@@ -55,4 +55,4 @@ Port the visitor-bridge-selection cases of `BridgeSelectorTest.kt` (the only tes
 
 ## Open questions
 
-1. Whether the mixing fallback (fact 4) should also flip the session's visitor flag downstream; upstream logs a mismatch warning at ColibriV2SessionManager.kt:637-641 and proceeds. Resolve when porting allocation; keep the warning.
+1. Whether the mixing fallback (fact 4) should also flip the session's visitor flag downstream; upstream logs a mismatch warning at ColibriV2SessionManager.kt:637-641 and proceeds. Resolve when porting allocation; keep the warning. resolved: keep the warning + proceed: ColibriV2SessionManager.kt:637-641 logs the mismatch and continues — parity preserves exactly that

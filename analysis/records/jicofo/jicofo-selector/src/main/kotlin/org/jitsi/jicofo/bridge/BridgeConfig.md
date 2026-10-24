@@ -62,4 +62,4 @@ Port `BridgeConfigTest.kt`: it covers strategy instantiation by name and legacy/
 
 ## Open questions
 
-1. Whether the Rust deployment keeps the legacy `org.jitsi.jicofo.*` key names for operator parity. Resolve during M1 config design in docs/07; the record assumes new-style `jicofo.bridge.*` keys only, with aliases optional.
+1. Whether the Rust deployment keeps the legacy `org.jitsi.jicofo.*` key names for operator parity. Resolve during M1 config design in docs/07; the record assumes new-style `jicofo.bridge.*` keys only, with aliases optional. blocked: product call at M1 config design: keep legacy org.jitsi.jicofo.* aliases or not (docs/07)

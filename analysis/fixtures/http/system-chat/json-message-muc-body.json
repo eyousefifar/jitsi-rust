@@ -1,0 +1,5 @@
+{
+  "displayName": "<sender-display-name>",
+  "type": "system_chat_message",
+  "message": "<message-text>"
+}

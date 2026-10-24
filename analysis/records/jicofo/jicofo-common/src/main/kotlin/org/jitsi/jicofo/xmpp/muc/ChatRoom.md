@@ -66,4 +66,4 @@ Interface only; no upstream test ports directly. `decision: port` needs no dedic
 
 ## Open questions
 
-1. `visitorsEnabled` is nullable (unset vs false distinction matters for visitors logic). Confirm consumers when writing the VisitorsConfig record. Currently unverified beyond the type.
+1. `visitorsEnabled` is nullable (unset vs false distinction matters for visitors logic). Confirm consumers when writing the VisitorsConfig record. Currently unverified beyond the type. resolved: consumers pinned: ConferenceIqHandler.kt:191-193 treats unset (null) as covered by the requireMucConfigFlag branch; the VisitorsConfig record documents the config side

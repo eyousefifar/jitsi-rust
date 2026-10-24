@@ -1,0 +1,8 @@
+<!-- Source: jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.java (element 'jibri-status', no own attributes, one busy-status + one health-status child) and JibriBusyStatusPacketExt.java (element 'busy-status', attr 'status', values idle|busy) and health/HealthStatusPacketExt.java (element 'health-status', attr 'status', values healthy|unhealthy, namespace http://jitsi.org/protocol/health); child order per jibri/src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.kt toJibriStatusExt (lines 49-61: busy status first, then health status); values idle/healthy are jibri's initial status per XmppApiTest.kt lines 115-118 (ComponentBusyStatus.IDLE, ComponentHealthStatus.HEALTHY); brewery presence published in the MUC per JibriDetector.kt (BaseBrewery of JibriStatusPacketExt) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.md, JibriBusyStatusPacketExt.md, health/HealthStatusPacketExt.md -->
+<presence>
+  <jibri-status xmlns='http://jitsi.org/protocol/jibri'>
+    <busy-status xmlns='http://jitsi.org/protocol/jibri' status='idle'/>
+    <health-status xmlns='http://jitsi.org/protocol/health' status='healthy'/>
+  </jibri-status>
+</presence>

@@ -1,0 +1,4 @@
+# Source: reference/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt "A warning output line" (line 22), verbatim
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.md
+# Parsed classification (OutputParser.kt): OutputLineClassification.UNKNOWN
+Past duration 0.622368 too large

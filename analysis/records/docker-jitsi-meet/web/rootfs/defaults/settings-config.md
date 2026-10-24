@@ -60,4 +60,4 @@ No upstream tests; nothing to port. Use as a fixture source: an integration test
 
 ## Open questions
 
-1. Exact `system-config.js` contents (hosts, bosh, websocket defaults) live in the sibling file, not in the worklist; resolve by adding that file to a later batch if the client-config surface matters for the Rust deployment story.
+1. Exact `system-config.js` contents (hosts, bosh, websocket defaults) live in the sibling file, not in the worklist; resolve by adding that file to a later batch if the client-config surface matters for the Rust deployment story. resolved: the sibling file exists in the clone: reference/docker-jitsi-meet/web/rootfs/defaults/system-config.js; no worklist record covers it, but the source is available for M1 deployment work

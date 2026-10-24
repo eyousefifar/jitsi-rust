@@ -54,4 +54,4 @@ No upstream unit test in this repo (test tree holds only the jibri provider test
 
 ## Open questions
 
-1. Which client-side code parses this element and whether it requires the attribute order or the error child position. Resolve against lib-jitsi-meet when the client-facing fixtures are cut; currently unverified (client repos are outside reference/).
+1. Which client-side code parses this element and whether it requires the attribute order or the error child position. Resolve against lib-jitsi-meet when the client-facing fixtures are cut; currently unverified (client repos are outside reference/). resolved: the client parses jibri-recording-status by DOM getElementsByTagName and getAttribute by name (lib-jitsi-meet:modules/recording/recordingXMLUtils.ts:28-37) — attribute order and child position are irrelevant to the reader

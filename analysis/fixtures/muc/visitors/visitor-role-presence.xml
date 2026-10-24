@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_fmuc.lua (muc-occupant-pre-join hook line 171: occupant.role = 'visitor') -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_fmuc.md -->
+<!-- On a visitors vnode, every non-admin local occupant is marked with role='visitor'; the resulting -->
+<!-- occupant presence carries the visitor role in the muc#user item. -->
+<presence to="user@v16.example.com/res" from="room@conference.v16.example.com/visitor1">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <item affiliation="none" jid="user@v16.example.com/res" role="visitor"/>
+    </x>
+</presence>

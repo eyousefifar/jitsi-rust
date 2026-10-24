@@ -70,5 +70,5 @@ No upstream tests for this file. Port acceptance: an s2s fixture pair (`s2s/`) w
 
 ## Open questions
 
-1. Which side initiates the FMUC link (shard or main) and with what address format; resolve in `mod_fmuc.lua` and `mod_visitors.lua` during the visitors feature port.
-2. `s2s_whitelist` module semantics (drop or bounce disallowed domains); resolve in `mod_s2s_whitelist.lua`.
+1. Which side initiates the FMUC link (shard or main) and with what address format; resolve in `mod_fmuc.lua` and `mod_visitors.lua` during the visitors feature port. resolved: the FMUC wiring is documented by the corpus records analysis/records/jitsi-meet/resources/prosody-plugins/mod_fmuc.md and mod_visitors_component.md (iq/host hooks on both sides, mod_fmuc.lua:571,884); the vnode side joins the main room per those records
+2. `s2s_whitelist` module semantics (drop or bounce disallowed domains); resolve in `mod_s2s_whitelist.lua`. resolved: mod_s2s_whitelist.lua is in the corpus: analysis/records/jitsi-meet/resources/prosody-plugins/mod_s2s_whitelist.md (module source at jitsi-meet:resources/prosody-plugins/mod_s2s_whitelist.lua)

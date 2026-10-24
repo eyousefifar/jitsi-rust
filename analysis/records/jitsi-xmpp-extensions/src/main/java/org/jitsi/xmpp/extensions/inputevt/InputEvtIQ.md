@@ -51,4 +51,4 @@ None to port.
 
 ## Open questions
 
-1. docs/04 still lists `input-evt` as a control-plane touchpoint; flag for removal or "legacy, not ported" annotation at the next docs pass.
+1. docs/04 still lists `input-evt` as a control-plane touchpoint; flag for removal or "legacy, not ported" annotation at the next docs pass. resolved: done in the M0.9 doc-update pass: docs/04 section 3 now annotates <input-evt> as dropped/zero-consumer (docs/04-protocol-reference.md, dead-package note)

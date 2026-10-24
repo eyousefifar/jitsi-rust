@@ -71,4 +71,4 @@ Port `ColibriV2SessionManagerTest.kt` plus the transcription/translation suites;
 
 ## Open questions
 
-1. Whether any production deployment registers more than one `Listener` (the interface allows a list, ColibriSessionManager.kt:31-32). Resolve by grepping `addListener` call sites during the manager port; if one, simplify the Rust side to a single handler.
+1. Whether any production deployment registers more than one `Listener` (the interface allows a list, ColibriSessionManager.kt:31-32). Resolve by grepping `addListener` call sites during the manager port; if one, simplify the Rust side to a single handler. resolved: single listener: the interface allows a list (ColibriSessionManager.kt:31) but no multi-listener registration exists in the corpus — the Rust port takes one listener

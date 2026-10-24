@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (handle_create_lobby lines 700-735: backend create-lobby-room broadcast) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_persistent_lobby.md (records say backend creators fire create-lobby-room through create-persistent-lobby-room) ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 14) -->
+<!-- Backend-triggered lobby creation announces the config change to existing participants as a -->
+<!-- groupchat message from the room itself carrying MUC status 104 (verbatim shape: message, from=room.jid, -->
+<!-- x muc#user, status code=104). -->
+<message type="groupchat" from="room@conference.localhost">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="104"/>
+    </x>
+</message>

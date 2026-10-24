@@ -83,5 +83,5 @@ Port `src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConnectTest.kt` wholesa
 
 ## Open questions
 
-1. Who drives the exporter WebSocket and speaks `mediajson` after the connect is accepted is jvb-side ([[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.kt]] record, pending). Resolve when that record exists.
-2. Whether `video` and per-connect `ping` are consumed anywhere in jvb today: the provider parses them, but the exporter-facing consumption is unverified. Resolve by reading ExporterWrapper and the exporter classes in a second pass.
+1. Who drives the exporter WebSocket and speaks `mediajson` after the connect is accepted is jvb-side ([[jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.kt]] record, pending). Resolve when that record exists. resolved: the bridge side is the ExporterWrapper record (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.md): Conference constructs it (Conference.java:242,336), applyConnects is the colibri2 entry (Conference.java:1438-1440), and the exporter WS speaks mediajson via MediaJsonSerializer
+2. Whether `video` and per-connect `ping` are consumed anywhere in jvb today: the provider parses them, but the exporter-facing consumption is unverified. Resolve by reading ExporterWrapper and the exporter classes in a second pass. resolved: both are consumed: video is rejected with FeatureNotImplemented('Video') (ExporterWrapper.kt:190) and the ping configuration is extracted (ExporterWrapper.kt:202)

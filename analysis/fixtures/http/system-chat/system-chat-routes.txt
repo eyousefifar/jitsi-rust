@@ -1,0 +1,9 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_system_chat_message.lua (lines 64-160, 161-166)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_system_chat_message.md
+# POST /send-system-chat-message
+#   Content-Type: application/json (400 otherwise; 400 when message/connectionJIDs/room missing)
+#   Authorization: Bearer <jwt> (401 when missing/malformed/fails verification; token verified against room_jid)
+#   Body: send-system-chat-message-request.json
+#   Success: 200, and for each entry of connectionJIDs the module routes
+#   <message from=room.jid to=...><json-message xmlns='http://jitsi.org/jitmeet'>{json-message-muc-body.json}</json-message></message>
+# Requires prosody_password_public_key_repo_url; endpoint is disabled without it (lines 61-64).

@@ -60,5 +60,5 @@ No upstream test for this class. `decision: port` needs coverage, so the fixture
 
 ## Open questions
 
-1. Does the Smack pull parser emit whitespace text between `</id>` and `<name>`? If yes, upstream corrupts earlier fields and the Rust port must decide parity versus fix. Resolve with a real presence capture (docs/08 section 8).
-2. Which component registers `IdentityPacketExtension.Provider` so jigasi's class-based lookup works? Resolve by grepping jigasi runtime dependencies (unverified).
+1. Does the Smack pull parser emit whitespace text between `</id>` and `<name>`? If yes, upstream corrupts earlier fields and the Rust port must decide parity versus fix. Resolve with a real presence capture (docs/08 section 8). blocked: needs a real presence capture (docs/08 section 8)
+2. Which component registers `IdentityPacketExtension.Provider` so jigasi's class-based lookup works? Resolve by grepping jigasi runtime dependencies (unverified). resolved: the provider is a nested ExtensionElementProvider (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IdentityPacketExtension.java:234-239) registered via ProviderManager in the consumer's Smack bootstrap; jigasi's exact bootstrap call site was not found in xmpp/ (grep) — pin it at the sip crate port

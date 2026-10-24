@@ -61,4 +61,4 @@ Port `MuteIqHandlerTest.kt`. Fixtures (`mute-iq/`): set mute audio IQ (remote), 
 
 ## Open questions
 
-1. Whether the mute notification IQ to the target must be sent before or after the result IQ; upstream sends the result first (fact 5). Preserve that order in the port.
+1. Whether the mute notification IQ to the target must be sent before or after the result IQ; upstream sends the result first (fact 5). Preserve that order in the port. resolved: order pinned by fact 5 (result IQ first, then the notification); port preserves it — no open question remains

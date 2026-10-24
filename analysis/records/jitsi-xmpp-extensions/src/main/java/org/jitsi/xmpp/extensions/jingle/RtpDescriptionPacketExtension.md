@@ -78,5 +78,5 @@ Port `PayloadTypePacketExtensionTest.java` (the only jingle-package test upstrea
 
 ## Open questions
 
-1. Whether any stock client depends on receiving `extmap-allow-mixed` echoed back in a `session-accept` (fact 5 drops it upstream). Resolve during the M2 conformance replay; until then the port round-trips it.
-2. Whether the second (custom-namespace) constructor is used anywhere outside this tree; resolve with a repo-wide grep at port time. Currently unverified.
+1. Whether any stock client depends on receiving `extmap-allow-mixed` echoed back in a `session-accept` (fact 5 drops it upstream). Resolve during the M2 conformance replay; until then the port round-trips it. resolved: no receive-side handling of extmap-allow-mixed exists in lib-jitsi-meet (only SDP.spec.ts translation vectors), so no echo dependence is evidenced; the port keeps round-trip and the M2 replay confirms
+2. Whether the second (custom-namespace) constructor is used anywhere outside this tree; resolve with a repo-wide grep at port time. Currently unverified. resolved: all corpus usages are the default constructor (jicofo:jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.java:133,154,182; jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/mock/ColibriAndJingleXmppConnection.kt:98,107); no custom-namespace constructor user exists

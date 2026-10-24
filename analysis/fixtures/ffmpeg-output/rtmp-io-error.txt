@@ -1,0 +1,4 @@
+# Source: reference/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.kt "An error output line / with an error on the session scope" (line 30), verbatim
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.md and jibri/src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/OutputParser.md
+# Parsed classification (OutputParser.kt BAD_RTMP_URL = "rtmp://.*Input/output error"): FfmpegErrorStatus, ErrorScope.SESSION (BadRtmpUrl, shouldRetry=false)
+rtmp://a.rtmp.youtube.com/live2/dkafkjlafkjhsadf: Input/output error

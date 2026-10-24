@@ -96,5 +96,5 @@ Port all four suites in `tests_to_port`: they cover allocation success and each 
 
 ## Open questions
 
-1. The exact Smack collector reply timeout (the "15 s" is a code comment, not a configured constant) must be matched by the Rust timeout. Resolve by grepping jicofo/jicoco for `StanzaCollector` timeout configuration. Currently unverified.
-2. Whether `removeParticipantInfosBySession` ordering (session removal before relay expiry, fact 4) is observable on the wire during bridge removal. Resolve while porting `ColibriV2SessionManagerTest` cascade cases.
+1. The exact Smack collector reply timeout (the "15 s" is a code comment, not a configured constant) must be matched by the Rust timeout. Resolve by grepping jicofo/jicoco for `StanzaCollector` timeout configuration. Currently unverified. resolved: the '15 s' comment corresponds to reply-timeout = 15 seconds in reference.conf:157,186 applied via XmppProvider.kt:262-263 — the Rust timeout matches the configured value
+2. Whether `removeParticipantInfosBySession` ordering (session removal before relay expiry, fact 4) is observable on the wire during bridge removal. Resolve while porting `ColibriV2SessionManagerTest` cascade cases. blocked: port-time cascade tests (ColibriV2SessionManagerTest) for the removal-order observability

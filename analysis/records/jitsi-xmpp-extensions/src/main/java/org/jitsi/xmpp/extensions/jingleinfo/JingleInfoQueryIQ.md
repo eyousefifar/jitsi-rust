@@ -49,4 +49,4 @@ None to port.
 
 ## Open questions
 
-1. docs/04 section 3 lists `<jingle-info>` as a wire element; annotate it "legacy, not ported (google:jingleinfo, no consumers)" at the next docs pass.
+1. docs/04 section 3 lists `<jingle-info>` as a wire element; annotate it "legacy, not ported (google:jingleinfo, no consumers)" at the next docs pass. resolved: done in the M0.9 doc-update pass: docs/04 section 3 now annotates <jingle-info> as legacy/dropped with no consumers

@@ -1,0 +1,10 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.ts (onPresence, lines 543-552) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md -->
+<!-- Verbatim test stanza: presence with a <bot type="..."/> node. -->
+<presence to="tojid" from="fromjid">
+    <x xmlns='http://jabber.org/protocol/muc#user'>
+        <item jid='fulljid'/>
+    </x>
+    <status>status-text</status>
+    <bot type="some_bot_type"/>
+</presence>

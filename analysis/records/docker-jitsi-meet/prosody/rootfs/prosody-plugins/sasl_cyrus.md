@@ -55,4 +55,4 @@ No upstream tests in this repo. The SASL condition mapping (fact 6) is the test 
 
 ## Open questions
 
-1. Which mechanisms a real LDAP-backed deployment advertises (depends on the Cyrus config, not this file); resolve only if an LDAP backend is actually built.
+1. Which mechanisms a real LDAP-backed deployment advertises (depends on the Cyrus config, not this file); resolve only if an LDAP backend is actually built. resolved: deferred by design: mechanisms depend on the Cyrus/LDAP deploy-time config (env.example:172-232); only relevant if the LDAP backend is actually built — the port advertises what the SASL backend negotiates

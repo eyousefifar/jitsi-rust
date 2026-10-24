@@ -1,0 +1,19 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.ts (onPresence, lines 350-367) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md -->
+<!-- Verbatim test stanza: identity with all user fields including custom ones. -->
+<presence to="tojid" from="fromjid">
+    <x xmlns='http://jabber.org/protocol/muc#user'>
+        <item jid='fulljid'/>
+    </x>
+    <identity>
+        <user>
+            <id>google-oauth2|123456</id>
+            <name>John Doe</name>
+            <avatar>https://example.com/avatar.png</avatar>
+            <email>john@example.com</email>
+            <moderator>true</moderator>
+            <customField>customValue</customField>
+        </user>
+        <group>engineering</group>
+    </identity>
+</presence>

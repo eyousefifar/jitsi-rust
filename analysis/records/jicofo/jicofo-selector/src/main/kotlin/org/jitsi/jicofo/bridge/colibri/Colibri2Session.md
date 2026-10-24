@@ -111,5 +111,5 @@ Port the four colibri test suites listed in `tests_to_port`; they cover allocati
 
 ## Open questions
 
-1. The exact response-timeout duration (`nextResult()` default) is set by Smack, not this file; the Rust timeout constant must match. Resolve by grepping jicofo/jicoco for the collector configuration. Currently unverified.
-2. Whether bridge selection depends on `recentlyAddedEndpointCount` ordering in a way tests would catch; confirm when porting `BridgeSelector` ([jicofo:.../Bridge.kt] record).
+1. The exact response-timeout duration (`nextResult()` default) is set by Smack, not this file; the Rust timeout constant must match. Resolve by grepping jicofo/jicoco for the collector configuration. Currently unverified. resolved: nextResult() uses the connection replyTimeout = 15 s (reference.conf:157,186; XmppProvider.kt:262-263) — the Rust timeout constant matches the configured value
+2. Whether bridge selection depends on `recentlyAddedEndpointCount` ordering in a way tests would catch; confirm when porting `BridgeSelector` ([jicofo:.../Bridge.kt] record). resolved: the BridgeSelector record documents recentlyAddedEndpointCount ordering (corpus complete)

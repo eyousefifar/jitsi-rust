@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (broadcast_json_msg lines 120-137; notify_lobby_enabled lines 141-146; constants lines 81-84) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 1) -->
+<!-- lobby-notify json-message broadcast to the main room when lobby is enabled/disabled. -->
+<!-- from is the actor's occupant nick in the room; json is {"event":"LOBBY-ENABLED","value":"true"|"false"}. -->
+<message type="groupchat" from="room@conference.localhost/focus">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"event":"LOBBY-ENABLED","value":"true"}</json-message>
+</message>

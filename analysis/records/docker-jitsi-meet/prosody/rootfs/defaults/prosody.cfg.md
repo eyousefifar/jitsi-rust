@@ -65,5 +65,5 @@ No upstream tests (config template). Acceptance lives in the xmpp crate listener
 
 ## Open questions
 
-1. Which module reads `trusted_proxies` to derive `session.ip` for rate limiting; resolve when porting the rate limiter and BOSH/WebSocket connection layer.
-2. Whether `PROSODY_ENABLE_S2S` without visitors is a supported path in practice (docker-compose does not expose it by default); resolve by grepping the upstream README/env examples.
+1. Which module reads `trusted_proxies` to derive `session.ip` for rate limiting; resolve when porting the rate limiter and BOSH/WebSocket connection layer. blocked: the trusted_proxies consumer was not found in the cloned Prosody core (grep core/ = 0 hits; likely the HTTP/BOSH layer or an external module); resolve when porting the rate limiter + connection layer
+2. Whether `PROSODY_ENABLE_S2S` without visitors is a supported path in practice (docker-compose does not expose it by default); resolve by grepping the upstream README/env examples. blocked: deployment-practice question; env.example does not advertise PROSODY_ENABLE_S2S for stock deployments — needs the upstream README/compose history (blocked on upstream archaeology)

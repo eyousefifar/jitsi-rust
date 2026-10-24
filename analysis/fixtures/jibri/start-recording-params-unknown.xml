@@ -1,0 +1,11 @@
+<!-- Source: jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java testParseRecordingParamsWithUnknownParams (lines 274-283), verbatim string literal -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.md -->
+<iq to='t' from='f' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri' action='start' recording_mode='file'
+         some_future_attribute='x'>
+    <recording-params xmlns='http://jitsi.org/protocol/jibri'
+                      tile-resolution='1280x720' tile-count='2' some-future-param='7'>
+      <some-future-element xmlns='http://jitsi.org/protocol/jibri' some-attribute='y'/>
+    </recording-params>
+  </jibri>
+</iq>

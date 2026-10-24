@@ -86,5 +86,5 @@ Port `ParticipantInviteRunnableTest` (jicofo/src/test/kotlin/org/jitsi/jicofo/co
 
 ## Open questions
 
-1. The exact reply timeout for `sendIqAndGetResponse` comes from the connection (`replyTimeout`, XmppProvider.kt:262-264); confirm the configured default when porting the config. Currently unverified in this record.
-2. Whether any deployed client relies on the ADDSOURCE/SOURCEREMOVE alias pair (fact 4) differing in namespace. Resolve by replaying stock-client captures (docs/08 section 8).
+1. The exact reply timeout for `sendIqAndGetResponse` comes from the connection (`replyTimeout`, XmppProvider.kt:262-264); confirm the configured default when porting the config. Currently unverified in this record. resolved: replyTimeout = 15 s from config (reference.conf:157,186 via XmppProvider.kt:262-263); Util.kt:70-76 uses the connection property
+2. Whether any deployed client relies on the ADDSOURCE/SOURCEREMOVE alias pair (fact 4) differing in namespace. Resolve by replaying stock-client captures (docs/08 section 8). blocked: needs stock-client captures (M2 replay)

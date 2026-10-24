@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.lua (muc-config-submitted hook lines 534-564: event.status_codes['104'] = true on successful enable) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md (fact 1) -->
+<!-- 2/2 of the lobby-enable config exchange: the room's self-presence announcing config change with -->
+<!-- MUC status 104 (configuration change, presence stripped of role/affiliation per XEP-0045 10.3). -->
+<presence to="user@example.com/res" from="room@conference.localhost/focus">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="104"/>
+        <status code="110"/>
+    </x>
+</presence>

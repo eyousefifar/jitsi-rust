@@ -71,5 +71,5 @@ Port `src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerial
 
 ## Open questions
 
-1. The full mapping list in the test was not read line by line in this pass; enumerate every `Mapping` entry when building the fixtures to guarantee complete key coverage. Resolves by reading Colibri2JSONSerializerTest.kt:105-727 once, during fixture creation.
-2. Whether any external tooling (jibri, jigasi) also consumes this JSON shape. Resolve by grepping those repos when their analysis starts; today only jvb REST is verified.
+1. The full mapping list in the test was not read line by line in this pass; enumerate every `Mapping` entry when building the fixtures to guarantee complete key coverage. Resolves by reading Colibri2JSONSerializerTest.kt:105-727 once, during fixture creation. resolved: the test carries 11 Mapping entries (grep count over jitsi-xmpp-extensions:src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt); the colibri2/json/ fixture pass enumerates them into the golden set
+2. Whether any external tooling (jibri, jigasi) also consumes this JSON shape. Resolve by grepping those repos when their analysis starts; today only jvb REST is verified. resolved: grep over jibri and jigasi main trees finds no colibri2 JSON consumer; only the jvb REST layer is verified

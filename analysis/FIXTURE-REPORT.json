@@ -1,0 +1,2035 @@
+{
+ "asap/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/token/util.lib.md"
+  ]
+ },
+ "audio-red/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/red/red.spec.md"
+  ]
+ },
+ "audio-translation/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_audio_translation_component.md"
+  ]
+ },
+ "audio-wedge/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/RTC/RemoteAudioWedgeDetector.spec.md"
+  ]
+ },
+ "auth-iq/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.md"
+  ]
+ },
+ "av-moderation/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/AudioModeration.md"
+  ]
+ },
+ "av1/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtensionTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/DumpAv1DependencyDescriptor.md"
+  ]
+ },
+ "bing-translate/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/BingTranslationService.md"
+  ]
+ },
+ "brewery-presence/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.md",
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/Bridge.md",
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMucDetector.md",
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeSelector.md"
+  ]
+ },
+ "brewery/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.md",
+   "jicofo/jicofo-common/src/main/java/org/jitsi/jicofo/xmpp/BaseBrewery.md"
+  ]
+ },
+ "bridge-channel/sample-messages.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpointMessageTransport.md"
+  ]
+ },
+ "clientrequirements/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.md",
+   "lib-jitsi-meet/modules/xmpp/ChatRoom.clientRequirements.spec.md"
+  ]
+ },
+ "colibri-ws/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelStringMessage.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/SsrcCache.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/message/BridgeChannelMessage.md",
+   "jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/message/BridgeChannelMessageTest.md",
+   "lib-jitsi-meet/modules/RTC/BridgeChannel.md"
+  ]
+ },
+ "colibri/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.md"
+  ]
+ },
+ "colibri2/": {
+  "extracted": false,
+  "records": [
+   "docker-jitsi-meet/prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/ConferenceTranslationManager.md",
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Colibri2Session.md",
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriAllocation.md",
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriSessionManager.md",
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/Conference.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/Videobridge.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocketServlet.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandler.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayMessageTransport.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceEntity.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/AbstractConferenceModificationIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Capability.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Endpoint.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Error.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Colibri2Relay.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifiedIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifiedIQProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/CandidatePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/DtlsFingerprintPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/IceCandidatePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/IceRtcpmuxPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/IceUdpTransportPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SourceGroupPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connects.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/InitialLastN.md",
+   "lib-jitsi-meet/JitsiConference.md",
+   "lib-jitsi-meet/modules/RTC/TPCUtils.md",
+   "lib-jitsi-meet/modules/RTC/TraceablePeerConnection.md"
+  ]
+ },
+ "colibri2/conference-modified-response": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Extensions.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.md"
+  ]
+ },
+ "colibri2/connect": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.md"
+  ]
+ },
+ "colibri2/error-responses": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Exceptions.md"
+  ]
+ },
+ "colibri2/force-mute-batch": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ForceMute.md"
+  ]
+ },
+ "colibri2/json/": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONDeserializer.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.md"
+  ]
+ },
+ "colibri2/media-audio-video": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Media.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/RTPHdrExtPacketExtension.md"
+  ]
+ },
+ "colibri2/relay-create": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/VisitorTopologyStrategy.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Endpoints.md"
+  ]
+ },
+ "colibri2/rest-create-request.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.md"
+  ]
+ },
+ "colibri2/rest-create-response.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.md"
+  ]
+ },
+ "colibri2/rest-error.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.md"
+  ]
+ },
+ "colibri2/sctp-endpoint": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.md"
+  ]
+ },
+ "colibri2/sctp-relay-role-mirror": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.md"
+  ]
+ },
+ "colibri2/sources-fid-synthetic": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/MediaSource.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Sources.md"
+  ]
+ },
+ "colibri2/transport-create": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Transport.md"
+  ]
+ },
+ "colibri2/transport-restart-refusal": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Transport.md"
+  ]
+ },
+ "colibri2/unknown-element": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/IqProviderUtils.md"
+  ]
+ },
+ "conference-iq/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/JvbConference.md",
+   "lib-jitsi-meet/modules/xmpp/moderator.spec.md"
+  ]
+ },
+ "config/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriConfig.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiConfig.md"
+  ]
+ },
+ "config/health.yaml": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/health/config/HealthConfig.md"
+  ]
+ },
+ "config/ice.yaml": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/ice/IceConfig.md"
+  ]
+ },
+ "config/xmpp-client.yaml": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfig.md"
+  ]
+ },
+ "debug/bridge-debug-short.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.md"
+  ]
+ },
+ "debug/endpoint-debug-state.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/AbstractEndpoint.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.md"
+  ]
+ },
+ "debug/ice-stats.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/root/debug/Debug.md"
+  ]
+ },
+ "disco/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_conference_duration.md",
+   "jitsi-meet/resources/prosody-plugins/mod_features_identity.md"
+  ]
+ },
+ "disco/jiconop/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_jiconop.md"
+  ]
+ },
+ "dtls/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsStack.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/DtlsUtils.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsClientImpl.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls/TlsServerImpl.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpTransformer.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannel.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/DataChannelStack.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/RemotelyOpenedDataChannel.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelPacket.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelProtocolConstants.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/DataChannelProtocolMessageParser.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/OpenChannelAckMessage.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/datachannel/protocol/OpenChannelMessage.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/dcsctp/DcSctpTransport.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/transport/dtls/DtlsTransport.md"
+  ]
+ },
+ "e2ee/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/e2ee/Context.md",
+   "lib-jitsi-meet/modules/e2ee/Context.spec.md",
+   "lib-jitsi-meet/modules/e2ee/E2EEncryption.md",
+   "lib-jitsi-meet/modules/e2ee/ManagedKeyHandler.md",
+   "lib-jitsi-meet/modules/e2ee/OlmAdapter.md",
+   "lib-jitsi-meet/modules/e2ee/SAS.md",
+   "lib-jitsi-meet/modules/e2ee/Worker.spec.md",
+   "lib-jitsi-meet/modules/e2ee/crypto-utils.md"
+  ]
+ },
+ "e2ee/olm/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/e2ee/OlmAdapter.spec.md"
+  ]
+ },
+ "ffmpeg-output/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/OutputParser.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/util/ProcessStatePublisher.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/util/RegexUtils.md",
+   "jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.md"
+  ]
+ },
+ "ffmpeg/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/Errors.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.md",
+   "jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturerTest.md"
+  ]
+ },
+ "firewall/rules/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_firewall/actions.lib.md",
+   "jitsi-meet/resources/prosody-plugins/mod_firewall/conditions.lib.md",
+   "jitsi-meet/resources/prosody-plugins/mod_firewall/definitions.lib.md",
+   "jitsi-meet/resources/prosody-plugins/mod_firewall/marks.lib.md",
+   "jitsi-meet/resources/prosody-plugins/mod_firewall/mod_firewall.md",
+   "jitsi-meet/resources/prosody-plugins/mod_firewall/test.lib.md"
+  ]
+ },
+ "focus-iq/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/AbstractAuthAuthority.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationAuthority.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationListener.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/AuthenticationSession.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/ErrorFactory.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/ExternalJWTAuthority.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/XMPPDomainAuthAuthority.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/ConferenceRequest.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/FocusManager.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/JitsiMeetConfig.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/ktor/Application.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AbstractMuteIqProvider.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIq.md",
+   "lib-jitsi-meet/modules/xmpp/moderator.md"
+  ]
+ },
+ "focus-proxy/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_client_proxy.md"
+  ]
+ },
+ "google-stt/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranscriptionService.md"
+  ]
+ },
+ "google-translate/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/GoogleCloudTranslationService.md"
+  ]
+ },
+ "healthcheck/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.md"
+  ]
+ },
+ "http/reservations/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_reservations.md"
+  ]
+ },
+ "http/room-info/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_password_check.md"
+  ]
+ },
+ "http/room-size/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_size.md"
+  ]
+ },
+ "http/system-chat/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_system_chat_message.md"
+  ]
+ },
+ "ice/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/transport/ice/IceTransport.md"
+  ]
+ },
+ "jibri-config/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/config/Config.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/config/JibriConfig.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/metrics/StatsConfig.md"
+  ]
+ },
+ "jibri-http/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/health/JibriHealth.md",
+   "jibri/src/test/kotlin/org/jitsi/jibri/api/http/HttpApiTest.md"
+  ]
+ },
+ "jibri-iq/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.md",
+   "lib-jitsi-meet/modules/recording/JibriSession.spec.md"
+  ]
+ },
+ "jibri-metrics/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/metrics/JibriMetrics.md"
+  ]
+ },
+ "jibri/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/JibriManager.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/Main.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriIqHelper.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/api/xmpp/JibriStatusExts.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.md",
+   "jibri/src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/jibri/JibriSession.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/BaseJibri.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriSipGateway.md"
+  ]
+ },
+ "jibri/recording-status-error.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/StanzaErrorPE.md"
+  ]
+ },
+ "jibri/recording-status-presence.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingStatus.md"
+  ]
+ },
+ "jibri/result-busy.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.md"
+  ]
+ },
+ "jibri/result-pending.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md"
+  ]
+ },
+ "jibri/set-on-off.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md"
+  ]
+ },
+ "jibri/sip-call-state-presence.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/SipCallState.md"
+  ]
+ },
+ "jibri/start-bad-params.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.md"
+  ]
+ },
+ "jibri/start-bad-request-async.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/BadRequestPacketExt.md"
+  ]
+ },
+ "jibri/start-bad-request-sync.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/BadRequestPacketExt.md"
+  ]
+ },
+ "jibri/start-file.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.md"
+  ]
+ },
+ "jibri/start-recording-params-empty.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.md"
+  ]
+ },
+ "jibri/start-recording-params.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/RecordingParamsPacketExt.md"
+  ]
+ },
+ "jibri/start-sipgw.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.md"
+  ]
+ },
+ "jibri/start-stream.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIqProvider.md"
+  ]
+ },
+ "jibri/status-presence-missing-children.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.md"
+  ]
+ },
+ "jibri/status-presence.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/health/HealthStatusPacketExt.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriBusyStatusPacketExt.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriStatusPacketExt.md"
+  ]
+ },
+ "jibri/stop.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md"
+  ]
+ },
+ "jigasi-stats/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/stats/Statistics.md"
+  ]
+ },
+ "jingle/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.md",
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/ParticipantInviteRunnable.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/Offer.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ConferenceUtil.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourceSignaling.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/SourcesToAddOrRemove.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/util/OfferOptionsUtil.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/InputEvtPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IceStatePacketExtension.md",
+   "lib-jitsi-meet/modules/xmpp/JingleSession.md",
+   "lib-jitsi-meet/modules/xmpp/JingleSessionPC.md"
+  ]
+ },
+ "jingle/codec-presence": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/qualitycontrol/CodecSelection.md"
+  ]
+ },
+ "jingle/content-modify/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/JingleSessionPC.spec.md"
+  ]
+ },
+ "jingle/json-sources/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/JingleHelperFunctions.md"
+  ]
+ },
+ "jingle/sdp-to-jingle-sample": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/sdp/SDP.md",
+   "lib-jitsi-meet/modules/sdp/SampleSdpStrings.md"
+  ]
+ },
+ "jingle/sdp-to-jingle/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/sdp/SDP.spec.md"
+  ]
+ },
+ "jingle/session-accept.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.md"
+  ]
+ },
+ "jingle/session-info-mute.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/MuteSessionInfoPacketExtension.md"
+  ]
+ },
+ "jingle/session-info-ringing.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.md"
+  ]
+ },
+ "jingle/session-info.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoType.md"
+  ]
+ },
+ "jingle/session-initiate.xml": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/codec/JingleOfferFactory.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/codec/CodecUtil.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JingleUtils.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/BandwidthPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/CandidatePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/CandidateType.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ContentPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/CryptoPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/DtlsFingerprintPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/EncryptionPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ExtmapAllowMixedPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/GroupPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/IceCandidatePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/IceRtcpmuxPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/IceUdpTransportPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleAction.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleRtcpmuxPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleUtils.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ParameterPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/PayloadTypePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/RTPHdrExtPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/RemoteCandidatePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/RtcpFbPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/RtpDescriptionPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SctpMapExtensionProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SourceGroupPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SourceRidGroupPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/UdpCandidatePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ZrtpHashPacketExtension.md"
+  ]
+ },
+ "jingle/session-terminate.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/Reason.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ReasonPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ReasonProvider.md"
+  ]
+ },
+ "jingle/session-transfer.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/TransferPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/TransferredPacketExtension.md"
+  ]
+ },
+ "jingle/source-add-remove/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/sdp/SDPDiffer.spec.md"
+  ]
+ },
+ "jingle/source-add.xml": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.md"
+  ]
+ },
+ "jingle/source-simulcast-rtx.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/xmpp/MediaSourceFactory.md"
+  ]
+ },
+ "jingle/transport-info.xml": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.md"
+  ]
+ },
+ "jingle/transport-replace.xml": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.md"
+  ]
+ },
+ "json-message/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.md"
+  ]
+ },
+ "jwt/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/luajwtjitsi.lib.md",
+   "jitsi-meet/resources/prosody-plugins/mod_auth_token.md",
+   "jitsi-meet/resources/prosody-plugins/mod_muc_auth_ban.md",
+   "jitsi-meet/resources/prosody-plugins/mod_short_lived_token.md",
+   "jitsi-meet/resources/prosody-plugins/mod_system_chat_message.md",
+   "jitsi-meet/resources/prosody-plugins/mod_token_verification.md",
+   "jitsi-meet/resources/prosody-plugins/token/util.lib.md"
+  ]
+ },
+ "jwt/jwk/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/token/jwk.lib.md",
+   "jitsi-meet/resources/prosody-plugins/token/util.lib.md"
+  ]
+ },
+ "jwt/system-token/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_end_meeting.md",
+   "jitsi-meet/resources/prosody-plugins/mod_muc_jigasi_invite.md",
+   "jitsi-meet/resources/prosody-plugins/mod_muc_kick_participant.md"
+  ]
+ },
+ "libre-translate/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/LibreTranslateTranslationService.md"
+  ]
+ },
+ "mediajson/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/export/Exporter.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterEventHandler.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/export/ExporterWrapper.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/export/MediaJsonSerializer.md"
+  ]
+ },
+ "metrics/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/prometheus/Prometheus.md"
+  ]
+ },
+ "metrics/colibri-stats-snapshot.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgeMetrics.md"
+  ]
+ },
+ "metrics/periodic-update-golden.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/metrics/VideobridgePeriodicMetrics.md"
+  ]
+ },
+ "muc-presence/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/Participant.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/BaseJibri.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriRecorder.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriSipGateway.md",
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManager.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/JvbConference.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/lobby/Lobby.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/xmpp/extensions/RaiseHandExtension.md"
+  ]
+ },
+ "muc/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoom.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomImpl.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomListener.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMember.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/MemberRole.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/muc/SourceInfo.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AudioMutedExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AvatarIdPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/AvatarUrl.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeNotAvailablePacketExt.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ComponentVersionsExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceProperties.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/Email.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/EtherpadPacketExt.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/FeatureExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/FeaturesExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/VideoMutedExtension.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecList.md",
+   "lib-jitsi-meet/JitsiConference.md",
+   "lib-jitsi-meet/modules/e2ee/KeyHandler.md",
+   "lib-jitsi-meet/modules/e2ee/ManagedKeyHandler.md",
+   "lib-jitsi-meet/modules/xmpp/ChatRoom.md",
+   "lib-jitsi-meet/modules/xmpp/Lobby.md",
+   "lib-jitsi-meet/modules/xmpp/Polls.md",
+   "lib-jitsi-meet/modules/xmpp/RoomMetadata.md",
+   "lib-jitsi-meet/modules/xmpp/SignalingLayerImpl.md",
+   "lib-jitsi-meet/modules/xmpp/StropheErrorHandler.md",
+   "lib-jitsi-meet/modules/xmpp/strophe.emuc.md"
+  ]
+ },
+ "muc/affiliation/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_token_affiliation.md"
+  ]
+ },
+ "muc/allowners/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_allowners.md"
+  ]
+ },
+ "muc/auth-ban/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_auth_ban.md"
+  ]
+ },
+ "muc/av-moderation/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.md",
+   "lib-jitsi-meet/modules/xmpp/AVModeration.md"
+  ]
+ },
+ "muc/breakout/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.md",
+   "lib-jitsi-meet/modules/xmpp/BreakoutRooms.md"
+  ]
+ },
+ "muc/caps/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/Caps.md"
+  ]
+ },
+ "muc/census/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_census.md"
+  ]
+ },
+ "muc/disco/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_hide_all.md"
+  ]
+ },
+ "muc/displayname/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_displayname.md"
+  ]
+ },
+ "muc/end-conference/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_end_conference.md"
+  ]
+ },
+ "muc/errors/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/ChatRoom.md"
+  ]
+ },
+ "muc/filesharing/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_filesharing_component.md",
+   "lib-jitsi-meet/modules/xmpp/FileSharing.md"
+  ]
+ },
+ "muc/filters/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_filter_direct_messages.md",
+   "jitsi-meet/resources/prosody-plugins/mod_filter_messages.md"
+  ]
+ },
+ "muc/filters/jibri/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_filter_iq_jibri.md"
+  ]
+ },
+ "muc/filters/rayo/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_filter_iq_rayo.md"
+  ]
+ },
+ "muc/filters/rayo/crlf/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_filter_iq_rayo.md"
+  ]
+ },
+ "muc/flip/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_flip.md"
+  ]
+ },
+ "muc/jibri-session/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_jibri_session.md"
+  ]
+ },
+ "muc/jid-rewrite/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/util.lib.md"
+  ]
+ },
+ "muc/join/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_token_verification.md",
+   "lib-jitsi-meet/modules/xmpp/ChatRoom.md"
+  ]
+ },
+ "muc/kick/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/ChatRoom.md"
+  ]
+ },
+ "muc/lifecycle/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_cleanup_backend_services.md",
+   "jitsi-meet/resources/prosody-plugins/mod_muc_end_meeting.md"
+  ]
+ },
+ "muc/lobby/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_lobby_rooms.md"
+  ]
+ },
+ "muc/meeting-id/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_meeting_id.md"
+  ]
+ },
+ "muc/message-moderation/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.md"
+  ]
+ },
+ "muc/moderation/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_kick_participant.md"
+  ]
+ },
+ "muc/password-whitelist/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_password_whitelist.md"
+  ]
+ },
+ "muc/permissions/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_jitsi_permissions.md"
+  ]
+ },
+ "muc/persistent-lobby/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_persistent_lobby.md"
+  ]
+ },
+ "muc/policy/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_filter_access.md",
+   "jitsi-meet/resources/prosody-plugins/mod_muc_limit_messages.md",
+   "jitsi-meet/resources/prosody-plugins/mod_muc_max_occupants.md"
+  ]
+ },
+ "muc/polls/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_polls_component.md"
+  ]
+ },
+ "muc/presence-identity/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_presence_identity.md"
+  ]
+ },
+ "muc/presence/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md",
+   "lib-jitsi-meet/modules/xmpp/SignalingLayerImpl.spec.md"
+  ]
+ },
+ "muc/rate-limit/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_rate_limit.md"
+  ]
+ },
+ "muc/resource-validate/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_resource_validate.md"
+  ]
+ },
+ "muc/room-destroy/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_room_destroy.md"
+  ]
+ },
+ "muc/room-metadata/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_room_metadata_component.md"
+  ]
+ },
+ "muc/speakerstats/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_speakerstats_component.md"
+  ]
+ },
+ "muc/time-restricted/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_time_restricted.md"
+  ]
+ },
+ "muc/visitors/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_fmuc.md"
+  ]
+ },
+ "muc/wait-for-host/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_wait_for_host.md"
+  ]
+ },
+ "mute-iq/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.md"
+  ]
+ },
+ "otlp/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_trace.md",
+   "jitsi-meet/resources/prosody-plugins/otel.lib.md"
+  ]
+ },
+ "p2p-fallback/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/JitsiConference.spec.md"
+  ]
+ },
+ "pcaps/1_incoming_participant_rtp_rtcp_sim_rtx.pcap": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/test_utils/Pcap.md"
+  ]
+ },
+ "pcaps/capture_1_incoming_participant_1_rtp_and_rtcp.pcap": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/test_utils/Pcap.md"
+  ]
+ },
+ "pcaps/capture_1_incoming_participant_1_rtp_and_rtcp_decrypted_2.pcap": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/test_utils/Pcap.md"
+  ]
+ },
+ "proc/stat-sample.txt": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/load_management/StealDetection.md"
+  ]
+ },
+ "rayo-dial/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JigasiIqHandler.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/xmpp/CallControl.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/xmpp/CallControlMucActivator.md"
+  ]
+ },
+ "rayo/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/AbstractGateway.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/AbstractGatewaySession.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/CallContext.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/JigasiBundleActivator.md"
+  ]
+ },
+ "recorder/appcallpage-probes/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.md"
+  ]
+ },
+ "recorder/join-waits/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.md"
+  ]
+ },
+ "recorder/metadata-json/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.md"
+  ]
+ },
+ "recorder/recorder-page/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.md",
+   "jibri/src/test/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPageTest.md"
+  ]
+ },
+ "recorder/selenium-lifecycle/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.md"
+  ]
+ },
+ "recorder/session-lifecycle/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.md"
+  ]
+ },
+ "recorder/state-transitions/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/service/JibriServiceStateMachine.md"
+  ]
+ },
+ "relay/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayEndpointSender.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayMessageTransport.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayedEndpoint.md"
+  ]
+ },
+ "room-metadata/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_audio_translation_component.md"
+  ]
+ },
+ "rtcp/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/NackHandler.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RembHandler.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RetransmissionRequester.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpParsers.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapter.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/stats/EndpointConnectionStats.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtcpTermination.md",
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/KeyframeRequesterTest.md",
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapterTest.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/relay/Relay.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/relay/RelayEndpointSender.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/CompoundRtcpPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpHeader.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpRrPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpSdesPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/RtcpXrPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/RtcpFbPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/UnsupportedRtcpFbPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbFirPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbPliPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/RtcpFbNackPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/ccfb/RtcpFbCcfbPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/LastChunk.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacket.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/CompoundRtcpPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpByePacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpReportBlockTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpRrPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/RtcpFbNackPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/ccfb/RtcpFbCcfbPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacketTest.md"
+  ]
+ },
+ "rtcp/transport-cc-feedback": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.md"
+  ]
+ },
+ "rtcp/transport-cc-feedback.bin": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/ClassicTransportCcEngine.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/TccGeneratorNode.md"
+  ]
+ },
+ "rtp/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/SipCallTransformer.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/SsrcRewriter.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp8/DePacketizer.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/java/org/jitsi_modified/impl/neomedia/codec/video/vp9/DePacketizer.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpReceiverImpl.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/RtpSenderImpl.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/Transceiver.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/codec/vp8/Vp8Utils.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacket.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDParser.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp8/Vp8Packet.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp8/Vp8Parser.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Packet.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9Parser.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpTransformer.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/srtp/SrtpUtil.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/Node.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/RtpParser.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/AudioLevelReader.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RemoteBandwidthEstimator.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/HeaderExtEncoder.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/HeaderExtStripper.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/MidStamper.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/ProbingDataSender.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/TccSeqNumTagger.md",
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/TransportFeedbackAdapterTest.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/Conference.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/cc/AdaptiveSourceProjection.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/cc/AdaptiveSourceProjectionContext.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionContext.md",
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/cc/vp8/VP8Frame.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/Endpoint.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/SsrcCache.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionContext.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.md",
+   "jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/SsrcCacheTest.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/Packet.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/extensions/PacketExtensions.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/RedPacketParser.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpHeader.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/RtpPacket.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/AbsSendTimeHeaderExtension.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/HeaderExtensionHelpers.md",
+   "jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/VlaExtension.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteArrayBufferTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/extensions/ByteBufferExtensionsTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/extensions/VlaExtensionTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/RedRtpPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpHeaderTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpPacketTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/AudioLevelHeaderExtensionTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtensionTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtensionTest.md",
+   "jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/util/BitReaderTest.md"
+  ]
+ },
+ "rtp/audio-red/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/AudioRedHandler.md"
+  ]
+ },
+ "rtp/av1/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDAdaptiveSourceProjectionTest.md",
+   "jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilterTest.md"
+  ]
+ },
+ "rtp/pcaps/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/AbstractPacketProducer.md",
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/EndToEndHarness.md",
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpReceiverHarness.md",
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpReceiverNoNewBufferTest.md",
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/RtpSenderHarness.md"
+  ]
+ },
+ "rtp/red-audio-packet.bin": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/RedAudioRtpPacket.md"
+  ]
+ },
+ "rtp/red-encode": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/red/red.md"
+  ]
+ },
+ "rtp/rtx-packet.bin": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/RtxPacket.md",
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/RtxHandler.md"
+  ]
+ },
+ "rtp/srtp/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/srtp_samples/SrtpSample.md"
+  ]
+ },
+ "rtp/vp8-packet-with-ext.bin": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookupTest.md"
+  ]
+ },
+ "rtp/vp8-simulcast/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoParser.md"
+  ]
+ },
+ "rtp/vp8/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.md"
+  ]
+ },
+ "rtp/vp9-packets.hex": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/vp9/Vp9PacketTest.md"
+  ]
+ },
+ "rtp/vp9/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionTest.md",
+   "jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilterTest.md"
+  ]
+ },
+ "s2s/": {
+  "extracted": false,
+  "records": [
+   "docker-jitsi-meet/prosody/rootfs/defaults/conf.d/visitors.cfg.md",
+   "jitsi-meet/resources/prosody-plugins/mod_certs_s2soutinjection.md"
+  ]
+ },
+ "sasl/": {
+  "extracted": false,
+  "records": [
+   "docker-jitsi-meet/prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.md",
+   "jitsi-meet/resources/prosody-plugins/mod_auth_jitsi-anonymous.md",
+   "jitsi-meet/resources/prosody-plugins/mod_auth_jitsi-shared-secret.md",
+   "jitsi-meet/resources/prosody-plugins/mod_auth_token.md"
+  ]
+ },
+ "sasl/session-query/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_jitsi_session.md"
+  ]
+ },
+ "sdp/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/RTC/MockClasses.md",
+   "lib-jitsi-meet/modules/sdp/LocalSdpMunger.spec.md",
+   "lib-jitsi-meet/modules/sdp/SDPUtil.spec.md"
+  ]
+ },
+ "sdp/encodings/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/RTC/TPCUtils.spec.md"
+  ]
+ },
+ "sdp/rtx/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/sdp/RtxModifier.spec.md"
+  ]
+ },
+ "sdp/simulcast/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/sdp/SDPSimulcast.spec.md"
+  ]
+ },
+ "sip-info-json/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/sip/SipInfoJsonProtocol.md"
+  ]
+ },
+ "sip-info/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/SipGatewaySession.md"
+  ]
+ },
+ "sip-sounds/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.md"
+  ]
+ },
+ "sip/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/SipGateway.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/SipGatewaySession.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.md"
+  ]
+ },
+ "sip/action-handler/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.md"
+  ]
+ },
+ "sip/json-final-transcript/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.md"
+  ]
+ },
+ "sip/json-transcript-messages/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/LocalJsonTranscriptHandler.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionAlternative.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionResult.md"
+  ]
+ },
+ "sip/metrics/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/rest/MetricsHandler.md"
+  ]
+ },
+ "sip/oracle-ws/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClient.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClientListener.md"
+  ]
+ },
+ "sip/participant-identity/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/Participant.md"
+  ]
+ },
+ "sip/rayo-dial/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_jigasi_invite.md"
+  ]
+ },
+ "sip/remote-publisher-json/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/RemotePublisherTranscriptionHandler.md"
+  ]
+ },
+ "sip/rest-json/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/rest/AbstractJSONHandler.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/rest/HandlerImpl.md"
+  ]
+ },
+ "sip/transcript-events/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/SpeechEvent.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/Transcript.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptEvent.md"
+  ]
+ },
+ "sip/transcript-json/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/Transcript.md"
+  ]
+ },
+ "sip/transcript-txt/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.md"
+  ]
+ },
+ "sip/transcription-session/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceCaptureDevice.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/PCMAudioSilenceMediaDevice.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/Participant.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/Transcriber.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscribingAudioMixerMediaDevice.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptHandler.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptPublisher.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionEventListener.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionListener.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionRequest.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionResultPublisher.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionService.md"
+  ]
+ },
+ "sip/transcripts/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.md"
+  ]
+ },
+ "sip/translation-fanout/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/TranslationManager.md"
+  ]
+ },
+ "sip/vad-segments/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/SilenceFilter.md"
+  ]
+ },
+ "sip/vosk-ws/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/VoskTranscriptionService.md"
+  ]
+ },
+ "sip/whisper-ws/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/WhisperTranscriptionService.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.md"
+  ]
+ },
+ "source-signaling/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ConferenceSourceMap.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroup.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/SsrcGroupSemantics.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/ValidatingConferenceSourceMap.md",
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/VideoType.md"
+  ]
+ },
+ "srtp/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/SrtpDecryptTest.md",
+   "jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/outgoing/SrtpEncryptTest.md"
+  ]
+ },
+ "stats/colibri-stats.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/stats/Stats.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.md"
+  ]
+ },
+ "stats/conference-packet-stats.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/ConferencePacketStats.md"
+  ]
+ },
+ "stats/queue-stats.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/QueueStats.md"
+  ]
+ },
+ "stats/rtcstats.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/root/stats/Stats.md"
+  ]
+ },
+ "stats/transit-stats.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/PacketTransitStats.md"
+  ]
+ },
+ "tests/prosody/fixtures/test-asap-public.pem": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/luajwtjitsi.lib.md"
+  ]
+ },
+ "traces/bitrate-controller/": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTraceTest.md"
+  ]
+ },
+ "track-streaming-status/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/connectivity/TrackStreamingStatus.spec.md"
+  ]
+ },
+ "transcription/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/TranscriptionGateway.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.md"
+  ]
+ },
+ "transcripts/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptPublisher.md"
+  ]
+ },
+ "visitors-iq/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.md"
+  ]
+ },
+ "visitors/": {
+  "extracted": false,
+  "records": [
+   "jigasi/src/main/java/org/jitsi/jigasi/JvbConference.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/visitor/StompUtils.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/visitor/WebsocketClient.md",
+   "jigasi/src/main/java/org/jitsi/jigasi/xmpp/extensions/VisitorsPromotionResponseExtension.md",
+   "jitsi-meet/resources/prosody-plugins/mod_visitors.md",
+   "jitsi-meet/resources/prosody-plugins/mod_visitors_component.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/BroadcastPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/ConnectVnodePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/DisconnectVnodePacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.md"
+  ]
+ },
+ "webhooks/": {
+  "extracted": false,
+  "records": [
+   "jibri/src/main/kotlin/org/jitsi/jibri/webhooks/v1/Events.md",
+   "jibri/src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.md",
+   "jibri/src/test/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClientTest.md"
+  ]
+ },
+ "xep-0215/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_short_lived_token.md",
+   "jitsi-meet/resources/prosody-plugins/mod_turncredentials_http.md"
+  ]
+ },
+ "xep0425/": {
+  "extracted": false,
+  "records": [
+   "docker-jitsi-meet/prosody/rootfs/prosody-plugins/mod_muc_moderation.md"
+  ]
+ },
+ "xmpp-debug/": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/java/org/jitsi/impl/protocol/xmpp/log/PacketDebugger.md"
+  ]
+ },
+ "xmpp/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/XmppConnection.md",
+   "lib-jitsi-meet/modules/xmpp/xmpp.md"
+  ]
+ },
+ "xmpp/caps-ver.txt": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/sha1.md"
+  ]
+ },
+ "xmpp/caps.xml": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.md"
+  ]
+ },
+ "xmpp/colibri-modify-iq.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.md"
+  ]
+ },
+ "xmpp/colibri-stats-presence.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/MucPublisher.md",
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.md"
+  ]
+ },
+ "xmpp/colibri-stats.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIqProvider.md"
+  ]
+ },
+ "xmpp/colibri2-conference-modify.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.md"
+  ]
+ },
+ "xmpp/colibri2-json-golden.json": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.md"
+  ]
+ },
+ "xmpp/colibri2-transport.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/WebSocketPacketExtension.md"
+  ]
+ },
+ "xmpp/conference-iq.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.md",
+   "lib-jitsi-meet/modules/xmpp/moderator.md"
+  ]
+ },
+ "xmpp/disco-info.xml": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.md",
+   "lib-jitsi-meet/modules/xmpp/strophe.disco.md"
+  ]
+ },
+ "xmpp/extdisco.xml": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/strophe.jingle.md"
+  ]
+ },
+ "xmpp/health-check-iq.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.md"
+  ]
+ },
+ "xmpp/healthcheck-iq.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQProvider.md"
+  ]
+ },
+ "xmpp/jid-cases.txt": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/stringprep/JitsiXmppStringprep.md"
+  ]
+ },
+ "xmpp/jingle-session-initiate.xml": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/strophe.jingle.md"
+  ]
+ },
+ "xmpp/json-message.xml": {
+  "extracted": false,
+  "records": [
+   "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.md"
+  ]
+ },
+ "xmpp/login-url.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIqProvider.md"
+  ]
+ },
+ "xmpp/logout.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIqProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SessionInvalidPacketExtension.md"
+  ]
+ },
+ "xmpp/multitenancy/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_muc_domain_mapper.md"
+  ]
+ },
+ "xmpp/ping.xml": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/strophe.ping.md"
+  ]
+ },
+ "xmpp/presence-identity.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IdentityPacketExtension.md"
+  ]
+ },
+ "xmpp/presence-region.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.md"
+  ]
+ },
+ "xmpp/presence-stats-id.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.md"
+  ]
+ },
+ "xmpp/presence-transcription.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionLanguageExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranslationLanguageExtension.md"
+  ]
+ },
+ "xmpp/presence-userinfo.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.md"
+  ]
+ },
+ "xmpp/rate-limit/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_rate_limit.md"
+  ]
+ },
+ "xmpp/rayo-dial.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/DialIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/HangUp.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/HeaderExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIq.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIqProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/RefIq.md",
+   "lib-jitsi-meet/modules/xmpp/strophe.rayo.md"
+  ]
+ },
+ "xmpp/reservation-error.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_reservations.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ReservationErrorPacketExt.md"
+  ]
+ },
+ "xmpp/s2s/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_s2s_whitelist.md",
+   "jitsi-meet/resources/prosody-plugins/mod_s2sout_override.md"
+  ]
+ },
+ "xmpp/shutdown-iq.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIqProvider.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIQ.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIqProvider.md"
+  ]
+ },
+ "xmpp/source-ssma.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/SourcePacketExtension.md"
+  ]
+ },
+ "xmpp/startmuted.xml": {
+  "extracted": false,
+  "records": [
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.md",
+   "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.md"
+  ]
+ },
+ "xmpp/tls/": {
+  "extracted": false,
+  "records": [
+   "jitsi-meet/resources/prosody-plugins/mod_secure_interfaces.md"
+  ]
+ },
+ "xmpp/xep-0198/": {
+  "extracted": false,
+  "records": [
+   "lib-jitsi-meet/modules/xmpp/strophe.stream-management.md"
+  ]
+ }
+}

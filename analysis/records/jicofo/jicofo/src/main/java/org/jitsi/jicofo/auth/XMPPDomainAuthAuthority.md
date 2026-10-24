@@ -60,4 +60,4 @@ Port `jicofo/src/test/kotlin/org/jitsi/jicofo/auth/XMPPDomainAuthAuthorityTest.k
 
 ## Open questions
 
-1. Whether `session.setUserJabberId` rebinding (fact 4) must reject a second distinct JID, or intentionally rebinding (device switch) is the documented behavior; upstream just overwrites. Resolve with the Prosody `mod_auth_jitsi` behavior in `reference/prosody-plugins` during the xmpp crate pass.
+1. Whether `session.setUserJabberId` rebinding (fact 4) must reject a second distinct JID, or intentionally rebinding (device switch) is the documented behavior; upstream just overwrites. Resolve with the Prosody `mod_auth_jitsi` behavior in `reference/prosody-plugins` during the xmpp crate pass. resolved: the auth-side contract is documented by analysis/records/jitsi-meet/resources/prosody-plugins/mod_auth_jitsi.md; upstream simply overwrites the binding (the record's fact 4) — the port keeps overwrite semantics and flags any policy change as a deviation

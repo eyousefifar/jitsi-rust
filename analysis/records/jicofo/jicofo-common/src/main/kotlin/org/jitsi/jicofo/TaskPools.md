@@ -55,4 +55,4 @@ No port of the file itself: `tokio` replaces both pools. IO submissions become `
 
 ## Open questions
 
-1. Whether any code depends on executor serialization ordering (FIFO within ioPool); tokio's multi-thread scheduler does not preserve submission order. Resolve by checking whether any user submits ordered task chains (grep at port time).
+1. Whether any code depends on executor serialization ordering (FIFO within ioPool); tokio's multi-thread scheduler does not preserve submission order. Resolve by checking whether any user submits ordered task chains (grep at port time). blocked: port-time grep: confirm no submitter relies on FIFO ordering within ioPool before choosing a multi-thread scheduler

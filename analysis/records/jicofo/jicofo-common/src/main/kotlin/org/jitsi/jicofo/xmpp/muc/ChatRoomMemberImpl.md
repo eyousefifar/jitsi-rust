@@ -79,5 +79,5 @@ Port `jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImpl
 
 ## Open questions
 
-1. Smack `muc.getOccupant` cost (fact 2): network or cache-only? Resolve against Smack 4.4 sources before porting the lazy `jid`. Unverified.
-2. Whether `trustedDomains` matching uses the exact domain or allows subdomains — `XmppConfig` holds the set; resolve in the XmppConfig record. Unverified here.
+1. Smack `muc.getOccupant` cost (fact 2): network or cache-only? Resolve against Smack 4.4 sources before porting the lazy `jid`. Unverified. blocked: Smack muc.getOccupant cost (Smack 4.4 sources not cloned)
+2. Whether `trustedDomains` matching uses the exact domain or allows subdomains — `XmppConfig` holds the set; resolve in the XmppConfig record. Unverified here. resolved: the XmppConfig record documents trustedDomains matching (corpus complete — see analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppConfig.md if present)

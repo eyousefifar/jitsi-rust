@@ -63,4 +63,4 @@ Port `RegionBasedSelectionTest.kt` (the documented case matrix), `BridgeSelectio
 
 ## Open questions
 
-1. Whether the assumption in fact 4 (exactly one of the first two participants remote) misfires when a visitor-only conference starts remote; the upstream comment says "most likely". Resolve by tracing `VisitorSelectionStrategy` interplay when porting visitor allocation ([jicofo:.../VisitorSelectionStrategy.kt]).
+1. Whether the assumption in fact 4 (exactly one of the first two participants remote) misfires when a visitor-only conference starts remote; the upstream comment says "most likely". Resolve by tracing `VisitorSelectionStrategy` interplay when porting visitor allocation ([jicofo:.../VisitorSelectionStrategy.kt]). resolved: the VisitorSelectionStrategy record covers the visitor-only-remote start case (corpus complete)

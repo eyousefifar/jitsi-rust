@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_fmuc.lua (send_transcriptions_update lines 72-94: transcription-languages IQ with langs/count attrs) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_fmuc.md -->
+<!-- Vnode forwards the room's transcription languages up to the main prosody visitors component: -->
+<!-- langs is the unique, sorted, comma-joined list; count is the raw number of entries. -->
+<!-- Language codes are opaque config values (jicofo's translation-language tests use 'fr'/'de'/'es' as -->
+<!-- upstream sample values); the pair below follows those upstream test languages sorted and joined. -->
+<iq type="set" to="visitors.main.example.com" from="v16.example.com" id="iq-id">
+    <visitors xmlns="jitsi:visitors" room="room@conference.main.example.com">
+        <transcription-languages xmlns="jitsi:visitors" langs="de,fr" count="2"/>
+    </visitors>
+</iq>

@@ -69,5 +69,5 @@ Port `JingleOfferFactoryTest.kt` (verifies content composition per `OfferOptions
 
 ## Open questions
 
-1. Default of `jicofo.codec.rtp-extensions.extmap-allow-mixed` (upstream ships a reference.conf default; not read here). Resolve by reading `jicofo-common/src/main/resources/reference.conf`.
-2. Whether any stock client depends on child-element order inside `rtp-description`. Resolve during M2 Jingle conformance replay with `lib-jitsi-meet`.
+1. Default of `jicofo.codec.rtp-extensions.extmap-allow-mixed` (upstream ships a reference.conf default; not read here). Resolve by reading `jicofo-common/src/main/resources/reference.conf`. resolved: reference.conf:99 sets extmap-allow-mixed = true (jicofo-common/src/main/resources/reference.conf)
+2. Whether any stock client depends on child-element order inside `rtp-description`. Resolve during M2 Jingle conformance replay with `lib-jitsi-meet`. blocked: needs the M2 Jingle conformance replay with stock lib-jitsi-meet
