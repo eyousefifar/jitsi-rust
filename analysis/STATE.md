@@ -164,3 +164,4 @@ Format: `<date> | batch <n> | <files in> | <files done> | <notes>`.
 2026-10-22 | batch 106 (wave 27) | 31 in | 31 done | rtp P2 tests (RtpPacketTest 982, Av1DD test 605, RTCP family; hex-vector goldmine); review PASS
 2026-10-22 | batch 107 (wave 27) | 2 in | 2 done | lib-jitsi-meet stragglers (.eslintrc drop, PreCallTest); review PASS
 2026-10-22 | note | - | - | CORPUS COMPLETE: 1668/1668 records lint-clean. Bulk normalization pass applied (section order, missing sections, subsystem fields)
+2026-10-23 | phase close | - | - | ANALYSIS LOOP COMPLETE (GOAL v1 done). Deferred work moved to new GOAL phase M0.9: (1) doc-update pass — 11 flags in analysis/DOC-UPDATE-FLAGS.json, consolidated defect ledger in docs/12; (2) fixture capture — 258 families referenced, 0 present; (3) open questions — 683 items in 711 records; (4) unverified — 611 markers in 484 records; (5) consistency close-out + README/GOAL retarget to M1. New procedure: analysis/GOAL.md (rewritten).
