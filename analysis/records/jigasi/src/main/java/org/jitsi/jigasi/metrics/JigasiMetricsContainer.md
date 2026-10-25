@@ -53,4 +53,6 @@ No upstream test exists for this class (`src/test` has no metrics test). Decisio
 
 ## Open questions
 
-1. The `jitsi-metrics` `MetricsContainer.getMetrics` content negotiation order (ascending vs descending q) is `unverified`. Resolve with one live scrape using `Accept: text/plain;q=0.5, application/openmetrics-text` before porting `MetricsHandler`.
+1. The `jitsi-metrics` `MetricsContainer.getMetrics` content negotiation order (ascending vs descending q) is `unverified`. Resolve with one live scrape using `Accept: text/plain;q=0.5, application/openmetrics-text` before porting `MetricsHandler`. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

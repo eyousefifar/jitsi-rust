@@ -52,4 +52,6 @@ No upstream test. Add a Rust round-trip test: raised (text = millis), lowered (n
 
 ## Open questions
 
-1. Whether lowering the hand must remove the element entirely versus sending it with empty text; upstream relies on Smack's null-text serialization (fact 2). Resolve from a captured stock-client presence before writing the serializer.
+1. Whether lowering the hand must remove the element entirely versus sending it with empty text; upstream relies on Smack's null-text serialization (fact 2). Resolve from a captured stock-client presence before writing the serializer. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

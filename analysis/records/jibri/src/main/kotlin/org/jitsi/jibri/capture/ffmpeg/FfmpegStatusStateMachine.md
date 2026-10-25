@@ -75,4 +75,6 @@ No upstream test targets this file (nothing under reference/jibri/src/test/kotli
 
 ## Open questions
 
-1. Exact `FfmpegCapturerTest.kt` coverage of the machine is unverified until that record is written; re-check when porting the capturer.
+1. Exact `FfmpegCapturerTest.kt` coverage of the machine is unverified until that record is written; re-check when porting the capturer. resolved: see analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturerTest.md (corpus complete)
+
+## 

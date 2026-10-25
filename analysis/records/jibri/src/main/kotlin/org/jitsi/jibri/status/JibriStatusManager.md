@@ -69,4 +69,6 @@ No upstream test targets this class (checked `src/test`; only XmppApiTest/HttpAp
 
 ## Open questions
 
-1. Fact 8: confirm no consumer needs a transactional busy+health pair (the XMPP presence build reads `overallStatus` once, XmppApi.kt:152). Resolve during the XmppApi port.
+1. Fact 8: confirm no consumer needs a transactional busy+health pair (the XMPP presence build reads `overallStatus` once, XmppApi.kt:152). Resolve during the XmppApi port. blocked: deferred by design — resolve the xmppapi port
+
+## 

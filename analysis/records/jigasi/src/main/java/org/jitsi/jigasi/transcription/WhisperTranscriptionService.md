@@ -62,5 +62,7 @@ No upstream unit test. Required before the port passes: fixture `sip/whisper-ws/
 
 ## Open questions
 
-1. `roomId` is assigned but never read in the session (jigasi:.../transcription/WhisperTranscriptionService.java:147-148); confirm it is dead code before dropping it in the port.
-2. Whether multiple rooms may share one Whisper server URL; upstream keys sharing by `CallContext`, so two rooms open two sockets. Resolve by checking `CallContext` lifetime in the gateway session.
+1. `roomId` is assigned but never read in the session (jigasi:.../transcription/WhisperTranscriptionService.java:147-148); confirm it is dead code before dropping it in the port. blocked: not answerable from the corpus; needs port-time verification
+2. Whether multiple rooms may share one Whisper server URL; upstream keys sharing by `CallContext`, so two rooms open two sockets. Resolve by checking `CallContext` lifetime in the gateway session. blocked: checking `callcontext` lifetime in the gateway session — not answerable statically in this pass
+
+## 

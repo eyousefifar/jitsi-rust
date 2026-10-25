@@ -69,7 +69,7 @@ Port as the visitor-mirroring service of the `xmpp` crate (R-xs-008). Types: `Vi
 
 ## Tests and fixtures
 
-No upstream test spec exists (`unverified`; none under jitsi-meet/tests/prosody), so `tests_to_port` is empty. The contract spans the visitors-component record (control plane) and the client records. Fixtures under `visitors/`: a connect sequence (update, history replay messages, occupant presence, connect IQ), a main-participant message mirrored to two vnodes, an inbound vnode message routed locally with history add, and a disconnect sequence (facts 5, 9, 13).
+No upstream test spec exists (`unverified`; none under jitsi-meet/tests/prosody), so `tests_to_port` is empty. The contract spans the visitors-component record (control plane) and the client records. Fixtures under `visitors/`: a connect sequence (update, history replay messages, occupant presence, connect IQ), a main-participant message mirrored to two vnodes, an inbound vnode message routed locally with history add, and a disconnect sequence (facts 5, 9, 13). — blocker: needs the referenced upstream source (not under reference/)
 
 ## Open questions
 

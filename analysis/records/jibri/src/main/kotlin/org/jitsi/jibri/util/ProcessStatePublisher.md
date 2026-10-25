@@ -72,4 +72,6 @@ No upstream test targets this file; `JibriSubprocessTest.kt` injects a publisher
 
 ## Open questions
 
-1. The timer tick can race process exit and publish `ProcessRunning` for a process that died in the same instant (fact 7). Upstream accepts this; the next tick or the subprocess layer corrects it. Confirm during the JibriSubprocess port that no consumer depends on a final guaranteed Exited publish. Resolve by reading the consumer records once written; currently unverified.
+1. The timer tick can race process exit and publish `ProcessRunning` for a process that died in the same instant (fact 7). Upstream accepts this; the next tick or the subprocess layer corrects it. Confirm during the JibriSubprocess port that no consumer depends on a final guaranteed Exited publish. Resolve by reading the consumer records once written; currently unverified. blocked: reading the consumer records once written; currently unverified — not answerable statically in this pass
+
+## 

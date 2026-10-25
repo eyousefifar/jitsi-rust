@@ -52,4 +52,6 @@ No upstream test. Acceptance: the recorder's pjsua log file exists, rotates at t
 
 ## Open questions
 
-1. Fact 3: confirm which logger name pjsua lines carry, because `PjsuaClient` passes no `processOutputLogger`. Resolve when porting `PjsuaClient` ([jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt]).
+1. Fact 3: confirm which logger name pjsua lines carry, because `PjsuaClient` passes no `processOutputLogger`. Resolve when porting `PjsuaClient` ([jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt]). blocked: deferred by design — resolve porting `pjsuaclient` ([jibri:src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/pjsuaclient
+
+## 

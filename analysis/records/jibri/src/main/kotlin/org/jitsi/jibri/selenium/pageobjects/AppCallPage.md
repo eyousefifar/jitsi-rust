@@ -80,5 +80,7 @@ No upstream unit test drives this class (it needs a live page). Required fixture
 
 ## Open questions
 
-1. `WebDriverWait` default poll interval (500 ms in Selenium) shapes how quickly a join failure is detected; unverified for this driver setup. Resolve by measuring the fixture join trace; the Rust loop should poll on a similar cadence to keep behavior comparable.
-2. The `xmpp.muc_member_joined` listener signature `(from, nick, role, hidden, statsid, status, identity)` is version-coupled to the deployed lib-jitsi-meet. Resolve by pinning the minimum supported jitsi-meet version in the fixture and re-checking on upgrades (lib-jitsi-meet:modules/xmpp/ChatRoom.ts:1009).
+1. `WebDriverWait` default poll interval (500 ms in Selenium) shapes how quickly a join failure is detected; unverified for this driver setup. Resolve by measuring the fixture join trace; the Rust loop should poll on a similar cadence to keep behavior comparable. blocked: measuring the fixture join trace; the rust loop should poll on a similar cadence to keep behavior comparable — not answerable statically in this pass
+2. The `xmpp.muc_member_joined` listener signature `(from, nick, role, hidden, statsid, status, identity)` is version-coupled to the deployed lib-jitsi-meet. Resolve by pinning the minimum supported jitsi-meet version in the fixture and re-checking on upgrades (lib-jitsi-meet:modules/xmpp/ChatRoom.ts:1009). blocked: pinning the minimum supported jitsi-meet version in the fixture and re-checking on upgrades (lib-jitsi-meet:modules/xmpp/chatroom — not answerable statically in this pass
+
+## 

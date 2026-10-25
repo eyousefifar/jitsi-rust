@@ -58,4 +58,6 @@ No dedicated upstream test; behavior is covered through `JibriStatusManager` and
 
 ## Open questions
 
-1. Whether the webhook status handler (Main.kt:80-82) blocking inside `publishStatus` ever delayed a real XMPP presence update upstream; a second pass over `JibriStatusManager` timing would answer it. Resolved for the port by making fan-out async (see the WebhookClient record).
+1. Whether the webhook status handler (Main.kt:80-82) blocking inside `publishStatus` ever delayed a real XMPP presence update upstream; a second pass over `JibriStatusManager` timing would answer it. Resolved for the port by making fan-out async (see the WebhookClient record). blocked: not answerable from the corpus; needs port-time verification
+
+## 

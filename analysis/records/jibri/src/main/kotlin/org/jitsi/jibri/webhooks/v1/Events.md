@@ -53,5 +53,7 @@ links:
 
 ## Open questions
 
-1. The exact consumer (the docker-jitsi-meet autoscaler sidecar) is not in `reference/`; its tolerances (unknown fields, enum additions) are unverified. Resolve by finding the sidecar repo or a deployment capture.
-2. Whether `error` in `JibriFailure` serializes as a string or an object depends on `JibriError.toString`/Jackson treatment; pin it when the `error/JibriError.md` payload is fixture-captured.
+1. The exact consumer (the docker-jitsi-meet autoscaler sidecar) is not in `reference/`; its tolerances (unknown fields, enum additions) are unverified. Resolve by finding the sidecar repo or a deployment capture. blocked: finding the sidecar repo or a deployment capture — not answerable statically in this pass
+2. Whether `error` in `JibriFailure` serializes as a string or an object depends on `JibriError.toString`/Jackson treatment; pin it when the `error/JibriError.md` payload is fixture-captured. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

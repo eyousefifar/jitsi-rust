@@ -72,5 +72,7 @@ Port the `CallsHandlingTest` outgoing-call path (jigasi:src/test/java/org/jitsi/
 
 ## Open questions
 
-1. `maybeDoShutdown` semantics (JigasiBundleActivator.java:391) decide process exit when both gateways idle; the exact condition (no active sessions and no XMPP connection?) is `unverified` here. Resolve when porting the `JigasiBundleActivator` equivalent lifecycle module.
-2. Whether a SIP re-REGISTER cycle can ever call `setSipProvider` again upstream (fact 1 forbids it); the activator paths at 317 and 355 suggest startup-only. Confirm with a restart log trace.
+1. `maybeDoShutdown` semantics (JigasiBundleActivator.java:391) decide process exit when both gateways idle; the exact condition (no active sessions and no XMPP connection?) is `unverified` here. Resolve when porting the `JigasiBundleActivator` equivalent lifecycle module. blocked: deferred by design — resolve porting the `jigasibundleactivator` equivalent lifecycle module
+2. Whether a SIP re-REGISTER cycle can ever call `setSipProvider` again upstream (fact 1 forbids it); the activator paths at 317 and 355 suggest startup-only. Confirm with a restart log trace. blocked: not answerable from the corpus; needs port-time verification
+
+## 

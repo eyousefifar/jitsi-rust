@@ -67,4 +67,6 @@ Fixture `jibri/`: the config-file pair (legacy config.json and new TOML) used to
 
 ## Open questions
 
-1. The autoscaler sidecar hook (`/hook/v1/shutdown`) is docker-layer, not this file; confirm the sidecar's expectations when porting deployment (docker-jitsi-meet:jibri/rootfs/opt/jitsi/shutdown.sh:1-8). Resolve during the deployment milestone.
+1. The autoscaler sidecar hook (`/hook/v1/shutdown`) is docker-layer, not this file; confirm the sidecar's expectations when porting deployment (docker-jitsi-meet:jibri/rootfs/opt/jitsi/shutdown.sh:1-8). Resolve during the deployment milestone. blocked: deferred by design — resolve the deployment milestone
+
+## 

@@ -66,7 +66,7 @@ One session actor task per call, per the `AbstractGatewaySession` design; this f
 - The three timers become `tokio` tasks with `CancellationToken`s tied to session drop: room-name wait as `sleep_until(1 s)` (fact 6), media-drop as a 2 s interval reading the media pipeline's last-input timestamp (fact 9), heartbeat as an interval with a miss counter (fact 10).
 - The JSON send queue becomes an ordered `VecDeque` owned by the actor; sends flush on the `Connected` transition (fact 11). Same ordering, no lock.
 - SIP INFO JSON wire bytes stay identical (facts 10-12); `SipInfoJsonProtocol` stays a module in `crates/sip`.
-- DTMF forwarding (fact 8) maps to a DTMF event on the JVB-leg channel and a SIP INFO or RFC 2833 send depending on the SIP stack capability; the upstream op-set picks the negotiated method (`unverified` here, see open question 3).
+- DTMF forwarding (fact 8) maps to a DTMF event on the JVB-leg channel and a SIP INFO or RFC 2833 send depending on the SIP stack capability; the upstream op-set picks the negotiated method (`unverified` here, see open question 3). — blocker: needs live observation or the referenced external source
 
 ## Performance opportunities
 
@@ -84,7 +84,9 @@ Port the `CallsHandlingTest` outgoing-call lifecycle (jigasi:src/test/java/org/j
 
 ## Open questions
 
-1. The SIP INFO content type and body encoding live in `SipInfoJsonProtocol` (jigasi:src/main/java/org/jitsi/jigasi/sip/SipInfoJsonProtocol.java:114-158) and its exact on-wire `Content-Type` is `unverified` in this pass; capture one INFO before writing the `sip-info/` fixtures.
-2. `CallManager.isHealthy` gating the dial-in hangup (fact: lines 542-548) is defined in the `CallManager` record; confirm the health flag wiring before porting the guard.
-3. Which DTMF method the SIP side negotiates (RTP telephone-event vs SIP INFO) is decided inside sip-communicator's op-set, outside `reference/`; `unverified`. Resolve from a captured DTMF exchange.
-4. Whether `CallPeerListener.thePeer` survives multi-peer SIP calls is `unverified`; upstream assumes `getCallPeers().next()` everywhere (885, 913, 1614). Confirm that jigasi never sees forked SIP calls.
+1. The SIP INFO content type and body encoding live in `SipInfoJsonProtocol` (jigasi:src/main/java/org/jitsi/jigasi/sip/SipInfoJsonProtocol.java:114-158) and its exact on-wire `Content-Type` is `unverified` in this pass; capture one INFO before writing the `sip-info/` fixtures. blocked: needs live capture or deployment survey — not statically answerable
+2. `CallManager.isHealthy` gating the dial-in hangup (fact: lines 542-548) is defined in the `CallManager` record; confirm the health flag wiring before porting the guard. blocked: not answerable from the corpus; needs port-time verification
+3. Which DTMF method the SIP side negotiates (RTP telephone-event vs SIP INFO) is decided inside sip-communicator's op-set, outside `reference/`; `unverified`. Resolve from a captured DTMF exchange. blocked: port design decision (record the choice at implementation time)
+4. Whether `CallPeerListener.thePeer` survives multi-peer SIP calls is `unverified`; upstream assumes `getCallPeers().next()` everywhere (885, 913, 1614). Confirm that jigasi never sees forked SIP calls. blocked: not answerable from the corpus; needs port-time verification
+
+## 

@@ -88,5 +88,7 @@ Port `src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt` (jibri:src/test/k
 
 ## Open questions
 
-1. `MucClientManager` lives outside the cloned repos (not under reference/); its reconnect semantics are cited only through this file's usage. Resolve by locating its source (jitsi metaconfig/xmpp utils repo) when porting the MUC client, or by deriving the contract from `MucClient` usage here (jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt:86-133). Currently unverified beyond this file.
-2. `YOUTUBE_URL` base and `isRtmpUrl` live in `service/impl/StreamingJibriService.kt`; confirm the exact constant when that record is written.
+1. `MucClientManager` lives outside the cloned repos (not under reference/); its reconnect semantics are cited only through this file's usage. Resolve by locating its source (jitsi metaconfig/xmpp utils repo) when porting the MUC client, or by deriving the contract from `MucClient` usage here (jibri:src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.kt:86-133). Currently unverified beyond this file. blocked: locating its source (jitsi metaconfig/xmpp utils repo) when porting the muc client, or by deriving the contract from `mucclient` usage here (jibri:src — not answerable statically in this pass
+2. `YOUTUBE_URL` base and `isRtmpUrl` live in `service/impl/StreamingJibriService.kt`; confirm the exact constant when that record is written. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

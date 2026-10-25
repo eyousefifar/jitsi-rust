@@ -54,4 +54,6 @@ No upstream test (`src/test` has no `JigasiBundleConfigTest`). Port-level tests:
 
 ## Open questions
 
-1. The exact libjitsi semantics behind `audiosilence` and `DROP_MUTED_AUDIO_SOURCE_IN_REVERSE_TRANSFORM` are `unverified`; they land with the `sip` crate media records. Resolve from libjitsi sources or a captured RTP trace with muted endpoints.
+1. The exact libjitsi semantics behind `audiosilence` and `DROP_MUTED_AUDIO_SOURCE_IN_REVERSE_TRANSFORM` are `unverified`; they land with the `sip` crate media records. Resolve from libjitsi sources or a captured RTP trace with muted endpoints. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

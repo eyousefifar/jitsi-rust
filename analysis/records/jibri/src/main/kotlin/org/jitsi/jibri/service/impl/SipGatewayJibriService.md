@@ -70,5 +70,7 @@ Port `src/test/kotlin/org/jitsi/jibri/service/impl/SipGatewayJibriServiceTest.kt
 
 ## Open questions
 
-1. Whether the 30-minute empty-call timeout belongs in this service or in selenium in the port (fact 3); the option is selenium-owned. Resolve when writing the `JibriSelenium` port module.
-2. The deployed finalize_sip.sh and pjsua.sh scripts live outside the tree (line 55; PjsuaClient.kt:50). Confirm their contracts from the jibri container image before M7.
+1. Whether the 30-minute empty-call timeout belongs in this service or in selenium in the port (fact 3); the option is selenium-owned. Resolve when writing the `JibriSelenium` port module. blocked: deferred by design — resolve writing the `jibriselenium` port module
+2. The deployed finalize_sip.sh and pjsua.sh scripts live outside the tree (line 55; PjsuaClient.kt:50). Confirm their contracts from the jibri container image before M7. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

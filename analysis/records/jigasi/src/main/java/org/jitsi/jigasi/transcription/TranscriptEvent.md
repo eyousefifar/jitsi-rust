@@ -56,4 +56,6 @@ No upstream unit test exists for this class. Fixture `sip/transcript-events/` (p
 
 ## Open questions
 
-1. Whether any remote-publisher consumer relies on same-instant event collapse (fact 4); resolve against a captured `RemotePublisherTranscriptionHandler` POST body before changing the keying.
+1. Whether any remote-publisher consumer relies on same-instant event collapse (fact 4); resolve against a captured `RemotePublisherTranscriptionHandler` POST body before changing the keying. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

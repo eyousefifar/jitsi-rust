@@ -56,7 +56,7 @@ links:
 7. Dial processing calls `CallControl.handleDialIq`; authorization failures map to the `forbidden` error IQ, other exceptions to `internal_server_error` with the message (626-654).
 8. Before replying, `setDialResponseAndRegisterHangUpHandler` waits up to the configured MUC-join timeout for the session to join its room (`WaitToJoinRoom` latch, fired by room join, lobby review, or conference-not-live; 670-710, 716-772).
 9. The `RefIq` URI is rewritten from the call resource to `xmpp:<room identifier>/<nickname>` so later hangups reach the participant, and a `HangUpIqHandler` is registered on that room's connection (700-705). A null room (meeting not live and no lobby) skips the rewrite and only logs (697-709).
-10. The hangup handler looks the session up by the context call resource and hangs it up with no null check; a stale hangup NPEs (783-788). Unverified: how Smack surfaces the exception to the requester.
+10. The hangup handler looks the session up by the context call resource and hangs it up with no null check; a stale hangup NPEs (783-788). Unverified: how Smack surfaces the exception to the requester. — blocker: needs live observation or the referenced external source
 11. `RayoIqHandler` builds each `CallContext` from the account properties `DOMAIN_BASE`, `BOSH_URL_PATTERN`, and `MUC_DOMAIN_PREFIX` (802-814; property names at CallContext.java:72-83).
 12. Brewery account CRUD is exposed statically for REST: `addCallControlMucAccount` (same-uid dedupe, forced reconnect flag, `loadAccount`), `removeCallControlMucAccount`, and `listCallControlMucAccounts` scanning config properties ending in `BREWERY` (428-543).
 13. `stop` unregisters every jabber provider (139-162).
@@ -81,6 +81,8 @@ Port `CallsHandlingTest` (`testOutgoingSipCall`, `testMultipleTime`, jigasi:src/
 
 ## Open questions
 
-1. The exact brewery join presence sequence (history request, max-stanzas) is sip-communicator behavior, not in `reference/`. Resolve from a captured XMPP trace before freezing `muc-presence/`.
-2. Fact 10: confirm what a stock focus sees when the hangup target vanished, to pick the right error condition for the deliberate null-check fix. Resolve by replaying the `JigasiIqHandler` hangup path against a stock focus.
-3. Whether the focus requires the initial stats presence to arrive before considering the instance selectable (fact 3) or whether the disco feature alone suffices. Resolve in `crates/focus` when porting `JigasiDetector`.
+1. The exact brewery join presence sequence (history request, max-stanzas) is sip-communicator behavior, not in `reference/`. Resolve from a captured XMPP trace before freezing `muc-presence/`. blocked: needs live capture or deployment survey — not statically answerable
+2. Fact 10: confirm what a stock focus sees when the hangup target vanished, to pick the right error condition for the deliberate null-check fix. Resolve by replaying the `JigasiIqHandler` hangup path against a stock focus. blocked: replaying the `jigasiiqhandler` hangup path against a stock focus — not answerable statically in this pass
+3. Whether the focus requires the initial stats presence to arrive before considering the instance selectable (fact 3) or whether the disco feature alone suffices. Resolve in `crates/focus` when porting `JigasiDetector`. blocked: not answerable from the corpus; needs port-time verification
+
+## 

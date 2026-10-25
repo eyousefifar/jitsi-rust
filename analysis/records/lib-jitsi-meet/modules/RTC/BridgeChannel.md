@@ -43,7 +43,7 @@ links:
 5. Outgoing message set (all JSON with `colibriClass`): `EndpointStats` (BridgeChannel.ts:225-230), `EndpointMessage` with `msgPayload` and `to` (BridgeChannel.ts:241-247), `LastNChangedEvent` (BridgeChannel.ts:253-260), `ReceiverAudioSubscription` with `all`, `exclude`, `include` defaulting to `true`/`[]`/`[]` (BridgeChannel.ts:268-281), `ReceiverVideoConstraints` spread flat into the object (BridgeChannel.ts:288-294), `SourceVideoTypeMessage` (BridgeChannel.ts:303-310).
 6. Incoming message dispatch by `colibriClass`: `ConnectionStats` (downlink BWE), `DominantSpeakerEndpointChangeEvent` (with `previousSpeakers` default `[]` and `silence`), `EndpointConnectivityStatusChangeEvent` (`active` arrives as the string `'true'`), `EndpointMessage` (drops a missing or non-object `msgPayload`), `EndpointStats`, `ForwardedSources`, `SenderSourceConstraints` (requires string `sourceName` and number `maxHeight`), `ServerHello` (logged only), `SyntheticSourceSendingChangeEvent` (validates `sourceName`, boolean `sending`, and an integer RTP timestamp in 0..2^32-1), `VideoSourcesMap`, `AudioSourcesMap` (lib-jitsi-meet:modules/RTC/BridgeChannel.ts:348-435).
 7. Unknown `colibriClass` values are re-emitted as the dynamic event name `rtc.datachannel.<colibriClass>` instead of being dropped (lib-jitsi-meet:modules/RTC/BridgeChannel.ts:436-444). This is the forward-compatibility hook.
-8. `_send` throws `Error('No opened channel')` when the channel is not open (lib-jitsi-meet:modules/RTC/BridgeChannel.ts:499-505). Callers in `RTC` catch or propagate (unverified; check `RTC.js` send paths).
+8. `_send` throws `Error('No opened channel')` when the channel is not open (lib-jitsi-meet:modules/RTC/BridgeChannel.ts:499-505). Callers in `RTC` catch or propagate (unverified; check `RTC.js` send paths). — blocker: needs live observation or the referenced external source
 9. WebSocket `onerror` logs nothing for WebSocket mode because the event carries no failure detail and holds a reference that hangs mobile (lib-jitsi-meet:modules/RTC/BridgeChannel.ts:326-332).
 10. `close()` is idempotent and marks `_closedFromClient`, so a later `onclose` counts as graceful (lib-jitsi-meet:modules/RTC/BridgeChannel.ts:197-208, 461-462).
 
@@ -67,7 +67,7 @@ Section 2 techniques do not apply (no media packets here). M6 (permessage-deflat
 
 ## Tests and fixtures
 
-Upstream has no dedicated `BridgeChannel.spec.ts` (unverified). Required fixtures, new set `colibri-ws/`: one sample JSON per `colibriClass` of facts 5-6 captured from a stock bridge (or built from `jitsi-videobridge` message classes), a malformed `EndpointMessage` without `msgPayload`, an invalid `SyntheticSourceSendingChangeEvent` with an out-of-range timestamp, a close frame 1001 with one participant (graceful), and a close frame 1006 with three participants (retry). These fixtures also gate the bridge-side serializer work.
+Upstream has no dedicated `BridgeChannel.spec.ts` (unverified). Required fixtures, new set `colibri-ws/`: one sample JSON per `colibriClass` of facts 5-6 captured from a stock bridge (or built from `jitsi-videobridge` message classes), a malformed `EndpointMessage` without `msgPayload`, an invalid `SyntheticSourceSendingChangeEvent` with an out-of-range timestamp, a close frame 1001 with one participant (graceful), and a close frame 1006 with three participants (retry). These fixtures also gate the bridge-side serializer work. — blocker: needs the referenced upstream source (not under reference/)
 
 ## Open questions
 

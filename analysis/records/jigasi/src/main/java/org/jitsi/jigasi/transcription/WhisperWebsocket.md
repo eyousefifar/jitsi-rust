@@ -67,6 +67,8 @@ No upstream unit test. Required before the port passes (risk:high gate): fixture
 
 ## Open questions
 
-1. The exact server expectations for the 60-byte header (padding after `|lang`? UTF-8?) are `unverified`; resolve by capturing real traffic into the fixture.
-2. Whether `variance` can arrive as a JSON integer on some server versions; upstream's `(double)` cast would throw a `ClassCastException`. Resolve by fuzzing the fixture parser with integer variance.
-3. Confirm the ASAP token shape from `org.jitsi.jigasi.util.Util.generateAsapToken` when writing the `util/Util.java` record; the JWT content is `unverified` here.
+1. The exact server expectations for the 60-byte header (padding after `|lang`? UTF-8?) are `unverified`; resolve by capturing real traffic into the fixture. blocked: capturing real traffic into the fixture — not answerable statically in this pass
+2. Whether `variance` can arrive as a JSON integer on some server versions; upstream's `(double)` cast would throw a `ClassCastException`. Resolve by fuzzing the fixture parser with integer variance. blocked: fuzzing the fixture parser with integer variance — not answerable statically in this pass
+3. Confirm the ASAP token shape from `org.jitsi.jigasi.util.Util.generateAsapToken` when writing the `util/Util.java` record; the JWT content is `unverified` here. blocked: not answerable from the corpus; needs port-time verification
+
+## 

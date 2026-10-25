@@ -61,4 +61,6 @@ Reason tests_to_port is empty: no upstream test targets this class. Required fix
 
 ## Open questions
 
-1. Which config key selects Bing over LibreTranslate/Google for translation (`TranscriptionHandler`/session wiring) lives outside this file; confirm in the `TranslationManager` record before wiring the port's backend selection.
+1. Which config key selects Bing over LibreTranslate/Google for translation (`TranscriptionHandler`/session wiring) lives outside this file; confirm in the `TranslationManager` record before wiring the port's backend selection. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

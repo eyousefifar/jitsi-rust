@@ -53,4 +53,6 @@ No upstream test. Fixture `sip/metrics/` (also the gate for the container record
 
 ## Open questions
 
-1. Q-value tie-breaking inside `MetricsContainer.getMetrics` is `unverified` (fact 2). One captured scrape with `Accept: application/openmetrics-text;q=0.9, text/plain;q=1.0` resolves it.
+1. Q-value tie-breaking inside `MetricsContainer.getMetrics` is `unverified` (fact 2). One captured scrape with `Accept: application/openmetrics-text;q=0.9, text/plain;q=1.0` resolves it. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

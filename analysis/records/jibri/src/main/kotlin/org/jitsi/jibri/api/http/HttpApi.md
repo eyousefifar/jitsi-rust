@@ -69,4 +69,6 @@ Port `src/test/kotlin/org/jitsi/jibri/api/http/HttpApiTest.kt` (jibri:src/test/k
 
 ## Open questions
 
-1. The `startService` route carries a TODO for `usageTimeout` support (jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt:60). Resolve by deciding whether our REST API adds it; wire-visible default stays 0 until then.
+1. The `startService` route carries a TODO for `usageTimeout` support (jibri:src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt:60). Resolve by deciding whether our REST API adds it; wire-visible default stays 0 until then. blocked: deciding whether our rest api adds it; wire-visible default stays 0 until then — not answerable statically in this pass
+
+## 

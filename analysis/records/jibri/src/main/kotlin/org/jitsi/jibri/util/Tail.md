@@ -55,4 +55,6 @@ Port `src/test/kotlin/org/jitsi/jibri/util/TailLogicTest.kt` (TailLogicTest.kt:2
 
 ## Open questions
 
-1. Which tests rely on `LoggingUtils.createPublishingTail` injection (LoggingUtilsKtTest.kt exists); confirm when writing that record.
+1. Which tests rely on `LoggingUtils.createPublishingTail` injection (LoggingUtilsKtTest.kt exists); confirm when writing that record. blocked: not answerable from the corpus; needs port-time verification
+
+## 

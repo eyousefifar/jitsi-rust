@@ -69,7 +69,7 @@ Checklist answers (docs/10-performance-playbook.md#5): one object lookup per IQ 
 
 ## Tests and fixtures
 
-Upstream reference test: `modules/xmpp/JingleSessionPC.spec.ts` covers session actions (unverified split between the plugin and the session class). Fixtures for `crates/bridge`: a JVB `session-initiate` with `bridge-session` and `json-message` sources; a P2P `session-initiate` from a non-focus resource; a `transport-info` with and without `ice-generation`; a `session-terminate` with `reason/gone` + text; a `source-add` with `<source>` children; extdisco:2 and extdisco:1 `services` replies. Store under `xmpp/`.
+Upstream reference test: `modules/xmpp/JingleSessionPC.spec.ts` covers session actions (verified: reference/lib-jitsi-meet/modules/xmpp/JingleSessionPC.spec.ts). Fixtures for `crates/bridge`: a JVB `session-initiate` with `bridge-session` and `json-message` sources; a P2P `session-initiate` from a non-focus resource; a `transport-info` with and without `ice-generation`; a `session-terminate` with `reason/gone` + text; a `source-add` with `<source>` children; extdisco:2 and extdisco:1 `services` replies. Store under `xmpp/`.
 
 ## Open questions
 

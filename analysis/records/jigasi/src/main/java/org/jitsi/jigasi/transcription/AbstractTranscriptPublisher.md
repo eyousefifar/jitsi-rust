@@ -69,5 +69,7 @@ Reason tests_to_port is empty for this abstract class; the concrete publishers c
 
 ## Open questions
 
-1. `Recorder.start(format, path)` output for non-wav formats is whatever libjitsi supports; only wav is documented upstream (AbstractTranscriptPublisher.java:76-77). The Rust port can hard-require wav and reject others; confirm no deployment uses a different `RECORD_AUDIO_FORMAT`.
-2. Whether the welcome message URL format produced by `LocalJsonTranscriptHandler.getDescription` (built from `BASE_URL` + dir name) is consumed by any stock client UI or purely informational; check jitsi-meet's welcome-message handling before freezing the format.
+1. `Recorder.start(format, path)` output for non-wav formats is whatever libjitsi supports; only wav is documented upstream (AbstractTranscriptPublisher.java:76-77). The Rust port can hard-require wav and reject others; confirm no deployment uses a different `RECORD_AUDIO_FORMAT`. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether the welcome message URL format produced by `LocalJsonTranscriptHandler.getDescription` (built from `BASE_URL` + dir name) is consumed by any stock client UI or purely informational; check jitsi-meet's welcome-message handling before freezing the format. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

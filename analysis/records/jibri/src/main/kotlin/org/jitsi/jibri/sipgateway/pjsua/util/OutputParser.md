@@ -53,4 +53,6 @@ No upstream test exists. Nothing to port; the dropping decision needs no fixture
 
 ## Open questions
 
-1. Confirm the drop with the SIP-gateway design pass: if `crates/sip` wants a `latest_line()` helper, source it from `ProcessWrapper`, not this file.
+1. Confirm the drop with the SIP-gateway design pass: if `crates/sip` wants a `latest_line()` helper, source it from `ProcessWrapper`, not this file. blocked: port design decision (record the choice at implementation time)
+
+## 

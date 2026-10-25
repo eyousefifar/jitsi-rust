@@ -70,9 +70,9 @@ Checklist answers (docs/10-performance-playbook.md#5): per stanza the cost is on
 
 ## Tests and fixtures
 
-Upstream reference tests: `modules/xmpp/ResumeTask.spec.ts` covers the resume scheduling half (unverified plugin-level coverage). Fixtures for `crates/xmpp` under `xmpp/xep-0198/`: stream features with `<sm/>`; `enable`/`enabled` with and without `resume='true'`; an `<r>`/`<a>` exchange with `h`; a drop and `resume` with `previd` answered by `resumed h` (no bind); the same answered by `failed` with a reason; an unacked-stanza replay trace; a non-monotonic `h` error case.
+Upstream reference tests: `modules/xmpp/ResumeTask.spec.ts` covers the resume scheduling half (verified: reference/lib-jitsi-meet/modules/xmpp/ResumeTask.spec.ts). Fixtures for `crates/xmpp` under `xmpp/xep-0198/`: stream features with `<sm/>`; `enable`/`enabled` with and without `resume='true'`; an `<r>`/`<a>` exchange with `h`; a drop and `resume` with `previd` answered by `resumed h` (no bind); the same answered by `failed` with a reason; an unacked-stanza replay trace; a non-monotonic `h` error case.
 
 ## Open questions
 
 1. The upstream `resume` element is sent at BINDREQUIRED using Strophe's `explicitResourceBinding` (facts 10-11); confirm the exact stanza order (stream restart, SASL, features, resume vs bind) against the bundled strophe.js build so `crates/xmpp` accepts both orderings. Resolve by reading the strophe.js fork in the client build.
-2. Whether the token-refresh resume (`_interceptDoDisconnect` with a condition argument, XmppConnection.ts:902) sends anything different on the wire. The condition appears client-internal; verify with the strophe.js source (unverified).
+2. Whether the token-refresh resume (`_interceptDoDisconnect` with a condition argument, XmppConnection.ts:902) sends anything different on the wire. The condition appears client-internal; verify with the strophe.js source (unverified). — blocker: needs live observation or the referenced external source

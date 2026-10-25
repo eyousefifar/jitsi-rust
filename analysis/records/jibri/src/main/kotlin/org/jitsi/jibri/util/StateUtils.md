@@ -56,4 +56,6 @@ No dedicated upstream test (`tests_to_port` empty). The logic is four lines and 
 
 ## Open questions
 
-1. No recorder requirement registry exists yet (docs 02-07 define no `R-rr-*`). Set `requirements` when it is written.
+1. No recorder requirement registry exists yet (docs 02-07 define no `R-rr-*`). Set `requirements` when it is written. blocked: not answerable from the corpus; needs port-time verification
+
+## 

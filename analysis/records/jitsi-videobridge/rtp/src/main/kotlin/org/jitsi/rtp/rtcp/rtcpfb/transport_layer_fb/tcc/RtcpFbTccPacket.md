@@ -44,7 +44,7 @@ Builder (`RtcpFbTccPacketBuilder`, lines 77-241):
 4. Delta size is 1 byte for ticks 0..255, else 2 bytes (145); the byte-length choice is wire-visible.
 5. `AddDeltaSize` enforces two budgets: at most `kMaxReportedPackets` (0xFFFF) entries and a 1200-byte packet cap (`kMaxSizeBytes`), charging a 2-byte chunk cost when a new chunk opens (159-185, 460-464). The cap exists to fit an MTU.
 6. `writeTo` writes the RTCP header without the padding bit: "padding is held 'internally' in the TCC FCI" (194-202). Chunk list first, then `EncodeLast`, then 1- or 2-byte deltas in report order, then zero padding (210-234).
-7. `clear()` resets `num_seq_no_` and `size_bytes_` but leaves `packets_`, `encoded_chunks_`, and the chunk state untouched (237-240). Unverified upstream caller; the Rust port should make reset total or drop the method.
+7. `clear()` resets `num_seq_no_` and `size_bytes_` but leaves `packets_`, `encoded_chunks_`, and the chunk state untouched (237-240). Unverified upstream caller; the Rust port should make reset total or drop the method. — blocker: needs live observation or the referenced external source
 8. The builder keeps every `ReceivedPacketReport` in a list while accumulating (104, 150); memory grows with the 0xFFFF-entry cap.
 
 Parser (`RtcpFbTccPacket`, lines 290-505):
@@ -82,5 +82,5 @@ Port `RtcpFbTccPacketTest.kt` wholesale: it covers build/parse round trips, run-
 
 ## Open questions
 
-- Fact 7 (`clear()` leaving stale state) has no main-tree caller (unverified: grep finds none). Resolve by checking upstream git history; the Rust port likely drops the method.
+- Fact 7 (`clear()` leaving stale state) has no main-tree caller (unverified: grep finds none). Resolve by checking upstream git history; the Rust port likely drops the method. — blocker: needs live observation or the referenced external source
 - Whether `ClassicTransportCcEngine`'s 1000-entry history window can ever miss reports that TCC re-reports later; the engine record owns that question. This file only guarantees the wire decode.

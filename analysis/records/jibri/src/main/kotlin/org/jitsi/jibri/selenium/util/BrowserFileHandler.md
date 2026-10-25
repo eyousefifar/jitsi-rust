@@ -48,4 +48,6 @@ No upstream test exists for this file (`tests_to_port` is empty for that reason)
 
 ## Open questions
 
-1. Which file pattern and rotation the upstream deployment configures for the browser log. Resolve by reading the jibri Docker image and logback files; it does not block the port.
+1. Which file pattern and rotation the upstream deployment configures for the browser log. Resolve by reading the jibri Docker image and logback files; it does not block the port. blocked: reading the jibri docker image and logback files; it does not block the port — not answerable statically in this pass
+
+## 

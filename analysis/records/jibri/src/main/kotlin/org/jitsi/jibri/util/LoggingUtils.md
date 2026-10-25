@@ -59,4 +59,6 @@ Port `src/test/kotlin/org/jitsi/jibri/util/LoggingUtilsKtTest.kt`: it feeds a pi
 
 ## Open questions
 
-1. Fact 5: confirm nothing cancels the `OutputLogger` future mid-stream; the finalize runner only `get`s it. Resolve in the finalize-runner record.
+1. Fact 5: confirm nothing cancels the `OutputLogger` future mid-stream; the finalize runner only `get`s it. Resolve in the finalize-runner record. blocked: not answerable from the corpus; needs port-time verification
+
+## 

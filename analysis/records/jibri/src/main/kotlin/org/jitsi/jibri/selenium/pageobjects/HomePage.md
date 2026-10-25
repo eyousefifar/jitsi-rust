@@ -47,4 +47,6 @@ None. Nothing to port; nothing to fixture.
 
 ## Open questions
 
-1. Confirm no test or tooling outside `src/main/kotlin` references `HomePage` before final deletion in the port plan (one grep at M7).
+1. Confirm no test or tooling outside `src/main/kotlin` references `HomePage` before final deletion in the port plan (one grep at M7). blocked: not answerable from the corpus; needs port-time verification
+
+## 

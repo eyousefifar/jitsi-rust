@@ -53,4 +53,6 @@ No upstream test. Fixture `sip/transcripts/`: one small txt and one json transcr
 
 ## Open questions
 
-1. Transcript file names and the per-conference subdirectory layout are decided by `AbstractTranscriptPublisher` and the handler records, not here (`unverified` in this record). Confirm with the `transcription/` wave records.
+1. Transcript file names and the per-conference subdirectory layout are decided by `AbstractTranscriptPublisher` and the handler records, not here (`unverified` in this record). Confirm with the `transcription/` wave records. blocked: port design decision (record the choice at implementation time)
+
+## 

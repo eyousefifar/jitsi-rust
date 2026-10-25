@@ -66,7 +66,7 @@ Preserve the wire shape of fact 11 byte for byte; the client parses `error>reser
 
 ## Tests and fixtures
 
-No upstream spec exists for this module (unverified; none found under jitsi-meet/tests/prosody), so `tests_to_port` stays empty. Fixtures: `xmpp/reservation-error.xml` (already required by the ReservationErrorPacketExt record) plus `http/reservations/` samples: a 200 conference payload (all fields), a 409 with `conflict_id`, a 500 with a JSON message, a timeout, and an expired-reservation 419 reply. Wire fixtures must show the exact error stanza of fact 11.
+No upstream spec exists for this module (none found under jitsi-meet/tests/prosody), so `tests_to_port` stays empty. Fixtures: `xmpp/reservation-error.xml` (already required by the ReservationErrorPacketExt record) plus `http/reservations/` samples: a 200 conference payload (all fields), a 409 with `conflict_id`, a 500 with a JSON message, a timeout, and an expired-reservation 419 reply. Wire fixtures must show the exact error stanza of fact 11.
 
 ## Open questions
 

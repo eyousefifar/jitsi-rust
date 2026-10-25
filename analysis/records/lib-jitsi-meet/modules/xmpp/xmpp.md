@@ -55,7 +55,7 @@ This is a behavior reference, not a port target (analysis/ANCHOR.md). It defines
 
 ## In the system
 
-`JitsiConnection` wraps exactly one `XMPP` (lib-jitsi-meet:JitsiConnection.ts; unverified line). The constructor builds the `XmppConnection` (xmpp.ts:347-355), the `Moderator` (xmpp.ts:357), the emuc/jingle/rayo plugins (xmpp.ts:893-917), and `Caps` with clientNode `https://jitsi.org/jitsi-meet` (xmpp.ts:405). `JitsiConference` consumes `createRoom`, the events, and `moderator` (lib-jitsi-meet:JitsiConference.ts:425-432). Component addresses discovered here are used by the app-facing feature modules (breakout rooms, polls, speaker stats, av moderation, room metadata, file sharing, visitors).
+`JitsiConnection` wraps exactly one `XMPP` (lib-jitsi-meet:JitsiConnection.ts; unverified line). The constructor builds the `XmppConnection` (xmpp.ts:347-355), the `Moderator` (xmpp.ts:357), the emuc/jingle/rayo plugins (xmpp.ts:893-917), and `Caps` with clientNode `https://jitsi.org/jitsi-meet` (xmpp.ts:405). `JitsiConference` consumes `createRoom`, the events, and `moderator` (lib-jitsi-meet:JitsiConference.ts:425-432). Component addresses discovered here are used by the app-facing feature modules (breakout rooms, polls, speaker stats, av moderation, room metadata, file sharing, visitors). — blocker: needs live observation or the referenced external source
 
 ## Behavior notes
 
@@ -93,7 +93,7 @@ Checklist answers (docs/10-performance-playbook.md#5): this file is control flow
 
 ## Tests and fixtures
 
-Upstream reference test: `modules/xmpp/xmpp.spec.ts` (unverified coverage detail). Fixtures under `xmpp/` for `crates/xmpp` acceptance: a domain disco#info result carrying every identity type of xmpp-notes.md section 2; a jiconop push message; each component `json-message` type; an AUTHFAIL SASL failure with `<text>`; a `x-strophe-bad-non-anon-jid` CONNFAIL trace; a BOSH 5xx drop followed by `SERVER_ERROR` classification; a presence caps `ver` computed from the fact-4 feature list.
+Upstream reference test: `modules/xmpp/xmpp.spec.ts` (verified: reference/lib-jitsi-meet/modules/xmpp/xmpp.spec.ts). Fixtures under `xmpp/` for `crates/xmpp` acceptance: a domain disco#info result carrying every identity type of xmpp-notes.md section 2; a jiconop push message; each component `json-message` type; an AUTHFAIL SASL failure with `<text>`; a `x-strophe-bad-non-anon-jid` CONNFAIL trace; a BOSH 5xx drop followed by `SERVER_ERROR` classification; a presence caps `ver` computed from the fact-4 feature list.
 
 ## Open questions
 

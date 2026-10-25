@@ -73,5 +73,7 @@ Reason tests_to_port is empty: no upstream test targets this class. Required fix
 
 ## Open questions
 
-1. The exact consumer of these messages is jitsi-meet's subtitles feature; the parsing side is `unverified` here. Confirm the tolerated field set when the client-behavior records are written.
-2. `org.json.simple` object ordering in the saved file is unspecified upstream; decide whether the Rust port guarantees insertion order and encode the choice in the `sip/json-final-transcript/` golden.
+1. The exact consumer of these messages is jitsi-meet's subtitles feature; the parsing side is `unverified` here. Confirm the tolerated field set when the client-behavior records are written. blocked: not answerable from the corpus; needs port-time verification
+2. `org.json.simple` object ordering in the saved file is unspecified upstream; decide whether the Rust port guarantees insertion order and encode the choice in the `sip/json-final-transcript/` golden. blocked: port design decision (record the choice at implementation time)
+
+## 

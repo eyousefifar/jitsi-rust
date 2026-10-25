@@ -67,4 +67,6 @@ Port `src/test/kotlin/org/jitsi/jibri/service/impl/StreamingJibriServiceTest.kt`
 
 ## Open questions
 
-1. `viewingUrl` reaches presence but nothing else in this file; confirm no other consumer exists when porting the presence writer (fact 5). Currently unverified beyond this file.
+1. `viewingUrl` reaches presence but nothing else in this file; confirm no other consumer exists when porting the presence writer (fact 5). Currently unverified beyond this file. blocked: not answerable from the corpus; needs port-time verification
+
+## 

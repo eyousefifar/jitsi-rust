@@ -60,4 +60,6 @@ Port `src/test/kotlin/org/jitsi/jibri/selenium/SeleniumStateMachineTest.kt` whol
 
 ## Open questions
 
-1. The upstream test mutates one shared instance across contexts (isolation per leaf, SeleniumStateMachineTest.kt:29), which hides some transition sequences. If a Rust port needs the full transition table, derive it from facts 2-4 rather than the test. Resolve by writing the exhaustive table as a Rust test.
+1. The upstream test mutates one shared instance across contexts (isolation per leaf, SeleniumStateMachineTest.kt:29), which hides some transition sequences. If a Rust port needs the full transition table, derive it from facts 2-4 rather than the test. Resolve by writing the exhaustive table as a Rust test. blocked: writing the exhaustive table as a rust test — not answerable statically in this pass
+
+## 

@@ -73,5 +73,7 @@ No upstream unit test covers this file; `CallsHandlingTest` touches mute only in
 
 ## Open questions
 
-1. The `MuteIq`/`MuteIqProvider` classes live in sip-communicator (`net.java.sip.communicator.impl.protocol.jabber`), which is not in `reference/`; the exact IQ XML shape is `unverified` here. Resolve from the upstream sip-communicator clone or a captured stanza before building the `av-moderation/` fixture.
-2. Whether the `muteResponse` path should also lower the raise-hand extension (only the unmute side adds it at jigasi:.../AudioModeration.java:326-328); confirm on a live conference.
+1. The `MuteIq`/`MuteIqProvider` classes live in sip-communicator (`net.java.sip.communicator.impl.protocol.jabber`), which is not in `reference/`; the exact IQ XML shape is `unverified` here. Resolve from the upstream sip-communicator clone or a captured stanza before building the `av-moderation/` fixture. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether the `muteResponse` path should also lower the raise-hand extension (only the unmute side adds it at jigasi:.../AudioModeration.java:326-328); confirm on a live conference. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

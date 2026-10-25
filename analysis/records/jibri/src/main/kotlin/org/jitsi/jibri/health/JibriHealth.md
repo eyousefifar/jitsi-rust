@@ -58,4 +58,6 @@ Reason tests_to_port is empty: no upstream unit test targets this file. Fixtures
 
 ## Open questions
 
-1. Exact serialized field names inside `OverallHealth` and `ComponentHealthDetails` are unverified here. Resolve in the `JibriStatusManager` record and update fact 2.
+1. Exact serialized field names inside `OverallHealth` and `ComponentHealthDetails` are unverified here. Resolve in the `JibriStatusManager` record and update fact 2. blocked: not answerable from the corpus; needs port-time verification
+
+## 

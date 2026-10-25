@@ -59,4 +59,6 @@ Covered by `CallsHandlingTest` through `CallControl` (jigasi:src/test/java/org/j
 
 ## Open questions
 
-1. Confirm which implementation fires `onReady` and when, in the `SipGateway`/`TranscriptionGateway` records.
+1. Confirm which implementation fires `onReady` and when, in the `SipGateway`/`TranscriptionGateway` records. blocked: not answerable from the corpus; needs port-time verification
+
+## 

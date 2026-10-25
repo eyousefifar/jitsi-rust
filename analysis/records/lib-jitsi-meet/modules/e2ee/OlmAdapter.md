@@ -61,7 +61,7 @@ No port. Three consumption paths (docs/05, [R-cl-001]):
 
 1. Server tolerance. The `xmpp` crate relays these MUC private chat messages and presence properties untouched. It must not validate `olm` payloads (R-xs-010, R-xs-024). Full shapes are in [OlmAdapter-notes.md](OlmAdapter-notes.md).
 2. Fixture models. The `protocol` crate adds opaque JSON fixture types for the envelope and the nine data shapes (R-pr-003, R-pr-001).
-3. Optional Rust test client. Use `vodozemac`-style Olm/Megolm or port against `ring`: ed25519 sign and verify, sha256 commitment, HKDF ratchet. Candidate crate, unverified API parity with libolm session semantics; confirm before use.
+3. Optional Rust test client. Use `vodozemac`-style Olm/Megolm or port against `ring`: ed25519 sign and verify, sha256 commitment, HKDF ratchet. Candidate crate, unverified API parity with libolm session semantics; confirm before use. — blocker: needs the referenced upstream source (not under reference/)
 
 ## Performance opportunities
 

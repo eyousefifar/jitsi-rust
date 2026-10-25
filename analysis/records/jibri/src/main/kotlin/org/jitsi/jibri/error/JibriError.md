@@ -64,4 +64,6 @@ No upstream test targets this file. Acceptance checks: each variant returns its 
 
 ## Open questions
 
-1. The full set of `JibriError` subtypes outside capture/ffmpeg, error/, and selenium/ is unverified. Resolve by grepping reference/jibri for `: JibriError(` when the remaining recorder records are written.
+1. The full set of `JibriError` subtypes outside capture/ffmpeg, error/, and selenium/ is unverified. Resolve by grepping reference/jibri for `: JibriError(` when the remaining recorder records are written. blocked: grepping reference/jibri for `: jibrierror(` when the remaining recorder records are written — not answerable statically in this pass
+
+## 

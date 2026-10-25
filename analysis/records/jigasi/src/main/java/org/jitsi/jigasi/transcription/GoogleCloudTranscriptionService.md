@@ -73,6 +73,8 @@ Reason tests_to_port is empty: no upstream test targets this class. Required fix
 
 ## Open questions
 
-1. The exact protobuf `toString()` output of fact 5 feeds the single-request consumer; whether any deployment uses `sendSingleRequest` at all is `unverified`. If unused, the port can stub it with a warning.
-2. `latest_long` behavior versus other models affects interim stability distribution, not the protocol; no port impact expected, note only.
-3. Whether `message.hasError()` payloads carry retryable details upstream relies on (`ResourceExhausted` arrives as `onError`, not as a message) is `unverified`; a captured failing stream would pin the mapping.
+1. The exact protobuf `toString()` output of fact 5 feeds the single-request consumer; whether any deployment uses `sendSingleRequest` at all is `unverified`. If unused, the port can stub it with a warning. blocked: needs live capture or deployment survey — not statically answerable
+2. `latest_long` behavior versus other models affects interim stability distribution, not the protocol; no port impact expected, note only. blocked: not answerable from the corpus; needs port-time verification
+3. Whether `message.hasError()` payloads carry retryable details upstream relies on (`ResourceExhausted` arrives as `onError`, not as a message) is `unverified`; a captured failing stream would pin the mapping. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

@@ -72,5 +72,7 @@ Port `src/test/kotlin/org/jitsi/jibri/util/ProcessWrapperTest.kt` wholesale (205
 
 ## Open questions
 
-1. Upstream's default stopper shells out to `kill`, so a missing `kill` binary would fail the stop; the syscall port removes that failure mode. Confirm no test depends on the external-binary behavior when porting `ProcessWrapperTest.kt`. Currently unverified.
-2. Whether any consumer opens more than two tee branches concurrently (pump, output logger, pjsua parser) is unverified; grep found at most two per subprocess. Re-check when porting the SIP gateway.
+1. Upstream's default stopper shells out to `kill`, so a missing `kill` binary would fail the stop; the syscall port removes that failure mode. Confirm no test depends on the external-binary behavior when porting `ProcessWrapperTest.kt`. Currently unverified. resolved: see analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/util/ProcessWrapperTest.md (corpus complete)
+2. Whether any consumer opens more than two tee branches concurrently (pump, output logger, pjsua parser) is unverified; grep found at most two per subprocess. Re-check when porting the SIP gateway. blocked: not answerable from the corpus; needs port-time verification
+
+## 

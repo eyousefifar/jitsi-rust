@@ -85,5 +85,7 @@ Port `src/test/kotlin/org/jitsi/jibri/JibriManagerTest.kt` (busy rejection, idle
 
 ## Open questions
 
-1. Fact 9: is streaming's `GATEWAY` stop tag intentional (statsd dashboards keyed on it)? Resolve by checking statsd dashboard definitions in docker-jitsi-meet/grafana before changing the port. Keep upstream behavior until confirmed.
-2. `Screen`/xrandr behavior is not in this batch's files (`service/Screen.kt` is). Confirm its failure modes when that record is written.
+1. Fact 9: is streaming's `GATEWAY` stop tag intentional (statsd dashboards keyed on it)? Resolve by checking statsd dashboard definitions in docker-jitsi-meet/grafana before changing the port. Keep upstream behavior until confirmed. blocked: checking statsd dashboard definitions in docker-jitsi-meet/grafana before changing the port — not answerable statically in this pass
+2. `Screen`/xrandr behavior is not in this batch's files (`service/Screen.kt` is). Confirm its failure modes when that record is written. blocked: not answerable from the corpus; needs port-time verification
+
+## 

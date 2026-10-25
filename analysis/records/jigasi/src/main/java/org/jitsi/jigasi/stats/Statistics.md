@@ -74,5 +74,7 @@ Reason tests_to_port is empty: no upstream test targets this class. Required fix
 
 ## Open questions
 
-1. The Prometheus exposition prefix lives in the `jitsi-metrics` library, which is not under `reference/`; the prometheus-side names are `unverified`. Resolve by scraping a stock jigasi `/metrics` once and freezing the names in the fixture.
-2. Whether jicofo consumes the brewery stats numerically (load balancing by stress_level) or just display-only; that decides how exact `stress_level`'s double formatting must be. Check jicofo's `JigasiSelector` upstream.
+1. The Prometheus exposition prefix lives in the `jitsi-metrics` library, which is not under `reference/`; the prometheus-side names are `unverified`. Resolve by scraping a stock jigasi `/metrics` once and freezing the names in the fixture. blocked: scraping a stock jigasi `/metrics` once and freezing the names in the fixture — not answerable statically in this pass
+2. Whether jicofo consumes the brewery stats numerically (load balancing by stress_level) or just display-only; that decides how exact `stress_level`'s double formatting must be. Check jicofo's `JigasiSelector` upstream. blocked: port design decision (record the choice at implementation time)
+
+## 

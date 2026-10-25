@@ -56,4 +56,6 @@ No upstream test (JDK forwards). Acceptance: helpers fire, cancel, and coalesce 
 
 ## Open questions
 
-1. `XmppApi`'s 200 ms delayed error IQ (XmppApi.kt:346) must not be coalesced or dropped; one-shot `schedule` has no tick semantics, so it is unaffected. Confirm when porting that record.
+1. `XmppApi`'s 200 ms delayed error IQ (XmppApi.kt:346) must not be coalesced or dropped; one-shot `schedule` has no tick semantics, so it is unaffected. Confirm when porting that record. blocked: not answerable from the corpus; needs port-time verification
+
+## 

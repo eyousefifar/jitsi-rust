@@ -54,4 +54,6 @@ Port `src/test/kotlin/org/jitsi/jibri/CallUrlInfoTest.kt` (jibri:src/test/kotlin
 
 ## Open questions
 
-1. No `recorder` requirement registry exists yet (docs 02-07 have no `R-rr-*`). Set `requirements` when it is written.
+1. No `recorder` requirement registry exists yet (docs 02-07 have no `R-rr-*`). Set `requirements` when it is written. blocked: not answerable from the corpus; needs port-time verification
+
+## 

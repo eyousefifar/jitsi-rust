@@ -55,4 +55,6 @@ Checklist (docs/10#5): 1. allocations: one list copy per event upstream. 2. copi
 
 ## Open questions
 
-1. Confirm `SipGateway`'s own `GatewaySessionListener` implementation methods (which of the three it uses) when writing the `SipGateway` record.
+1. Confirm `SipGateway`'s own `GatewaySessionListener` implementation methods (which of the three it uses) when writing the `SipGateway` record. blocked: not answerable from the corpus; needs port-time verification
+
+## 

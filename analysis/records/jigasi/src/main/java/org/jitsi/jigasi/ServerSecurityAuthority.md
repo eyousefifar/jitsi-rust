@@ -53,4 +53,6 @@ No dedicated upstream test; `src/test/java/org/jitsi/jigasi/` exercises registra
 
 ## Open questions
 
-1. Whether sip-communicator calls the two-argument `obtainCredentials` overload anywhere in the jigasi registration path is `unverified` (the class lives in sip-communicator, outside `reference/`). Resolve with a captured SIP registration trace before porting re-registration.
+1. Whether sip-communicator calls the two-argument `obtainCredentials` overload anywhere in the jigasi registration path is `unverified` (the class lives in sip-communicator, outside `reference/`). Resolve with a captured SIP registration trace before porting re-registration. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

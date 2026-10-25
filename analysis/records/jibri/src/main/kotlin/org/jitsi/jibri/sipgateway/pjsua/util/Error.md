@@ -54,4 +54,6 @@ No upstream test targets this file. Acceptance checks in the `JibriError` port: 
 
 ## Open questions
 
-1. Whether exit code 2 reliably means "remote busy" for the pinned pjsua build is unverified. Resolve by testing the pjsua.sh script's exit codes once the SIP gateway port starts.
+1. Whether exit code 2 reliably means "remote busy" for the pinned pjsua build is unverified. Resolve by testing the pjsua.sh script's exit codes once the SIP gateway port starts. blocked: testing the pjsua — not answerable statically in this pass
+
+## 

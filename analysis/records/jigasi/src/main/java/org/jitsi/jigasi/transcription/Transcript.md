@@ -64,4 +64,6 @@ No upstream unit test exists for this class. Required: fixture `sip/transcript-j
 
 ## Open questions
 
-1. `Participant.equals` is identity, so the join dedup compares references; two `Participant` objects for one identifier cannot coexist in the transcriber map, but confirm no second-construction path exists (jigasi:.../transcription/Transcriber.java:308-315 covers creation; `unverified` beyond it).
+1. `Participant.equals` is identity, so the join dedup compares references; two `Participant` objects for one identifier cannot coexist in the transcriber map, but confirm no second-construction path exists (jigasi:.../transcription/Transcriber.java:308-315 covers creation; `unverified` beyond it). blocked: not answerable from the corpus; needs port-time verification
+
+## 

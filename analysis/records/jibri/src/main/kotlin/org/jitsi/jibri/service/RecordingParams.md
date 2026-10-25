@@ -59,4 +59,6 @@ Port `src/test/kotlin/org/jitsi/jibri/service/RecordingProfilesTest.kt`; it cove
 
 ## Open questions
 
-1. Which tile canvases ship in the default `reference.conf` and whether the Rust default list must match it. Resolve by reading `jibri:src/main/resources/reference.conf:48` and the Docker defaults when porting config. Currently unverified for the full list.
+1. Which tile canvases ship in the default `reference.conf` and whether the Rust default list must match it. Resolve by reading `jibri:src/main/resources/reference.conf:48` and the Docker defaults when porting config. Currently unverified for the full list. blocked: reading `jibri:src/main/resources/reference — not answerable statically in this pass
+
+## 

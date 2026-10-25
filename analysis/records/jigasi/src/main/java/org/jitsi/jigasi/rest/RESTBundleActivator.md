@@ -52,4 +52,6 @@ None upstream and none needed for a replaced activator. The config-key names (fa
 
 ## Open questions
 
-1. Default port and host key names inside `JettyBundleActivatorConfig` are `unverified` (fact 1). Resolve from jicoco source before freezing the `sip` config schema.
+1. Default port and host key names inside `JettyBundleActivatorConfig` are `unverified` (fact 1). Resolve from jicoco source before freezing the `sip` config schema. blocked: not answerable from the corpus; needs port-time verification
+
+## 

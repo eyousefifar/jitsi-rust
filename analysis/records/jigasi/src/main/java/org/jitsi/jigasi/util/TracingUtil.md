@@ -60,4 +60,6 @@ Port `TracingUtilTest` (jigasi:src/test/java/org/jitsi/jigasi/util/TracingUtilTe
 
 ## Open questions
 
-1. The `TraceParent` extension element name and namespace are not in `reference/` (dependency newer than the clone). Resolve from a captured dial IQ before writing `crates/protocol` models.
+1. The `TraceParent` extension element name and namespace are not in `reference/` (dependency newer than the clone). Resolve from a captured dial IQ before writing `crates/protocol` models. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

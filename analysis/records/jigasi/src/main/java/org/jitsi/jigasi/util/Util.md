@@ -68,4 +68,6 @@ No upstream unit test covers `Util` (checked `reference/jigasi/src/test`). Decis
 
 ## Open questions
 
-1. Whether the trusted-domain list should be reloadable at runtime in the port; upstream caches forever (fact 8). Resolve with the deployment config story for `crates/sip`.
+1. Whether the trusted-domain list should be reloadable at runtime in the port; upstream caches forever (fact 8). Resolve with the deployment config story for `crates/sip`. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

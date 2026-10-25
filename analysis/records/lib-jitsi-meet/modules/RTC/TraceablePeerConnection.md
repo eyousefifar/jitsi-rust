@@ -86,7 +86,7 @@ No packet path exists here; no section 2 technique applies. What breaks first at
 
 ## Tests and fixtures
 
-Upstream reference tests (behavior reference, not ported): `modules/RTC/TraceablePeerConnection.spec.ts` (lib-jitsi-meet:modules/RTC/TraceablePeerConnection.spec.ts, unverified coverage detail). Decision `adapt` carries no port obligation.
+Upstream reference tests (behavior reference, not ported): `modules/RTC/TraceablePeerConnection.spec.ts` (lib-jitsi-meet:modules/RTC/TraceablePeerConnection.spec.ts, unverified coverage detail). Decision `adapt` carries no port obligation. — blocker: needs the referenced upstream source (not under reference/)
 
 Fixtures that gate our crates (`colibri2/` and focus sets), because risk is high: a client `session-accept` with SIM and FID groups, three rids, and `simulcast_03` (facts 8 to 10); a source-add that reuses an SSRC after source-remove under rewriting (facts 4 and 5); a `transport-info` carrying a changed ufrag for ICE restart (fact 8); and a P2P answer with per-count media directions (fact 7). The bridge must accept all of them (docs/02-media-plane.md#8.4; docs/03-control-plane.md#3 step 11).
 

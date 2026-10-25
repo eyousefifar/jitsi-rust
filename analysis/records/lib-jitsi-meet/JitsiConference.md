@@ -111,7 +111,7 @@ None of the section 2 packet-path techniques apply: this file never touches medi
 
 ## Tests and fixtures
 
-Upstream reference tests (behavior reference, not ported): `JitsiConference.spec.ts` covers track rules and P2P decisions (lib-jitsi-meet:JitsiConference.spec.ts, unverified coverage detail). The server-side conformance fixtures that gate our crates are: a MUC presence sequence with `jitsi_participant_*` and `SourceInfo` children; a JVB `session-initiate` with `bridge-session` region and a `content[name="data"]`; a bridge offer with `web-socket` transport; and a `CONFERENCE_PROPERTIES_CHANGED` presence payload. These belong to the focus and bridge fixture sets (`colibri2/`, muc fixtures), not to a client fixture directory.
+Upstream reference tests (behavior reference, not ported): `JitsiConference.spec.ts` covers track rules and P2P decisions (lib-jitsi-meet:JitsiConference.spec.ts, unverified coverage detail). The server-side conformance fixtures that gate our crates are: a MUC presence sequence with `jitsi_participant_*` and `SourceInfo` children; a JVB `session-initiate` with `bridge-session` region and a `content[name="data"]`; a bridge offer with `web-socket` transport; and a `CONFERENCE_PROPERTIES_CHANGED` presence payload. These belong to the focus and bridge fixture sets (`colibri2/`, muc fixtures), not to a client fixture directory. — blocker: needs the referenced upstream source (not under reference/)
 
 ## Open questions
 

@@ -54,4 +54,6 @@ No upstream unit test targets this class directly; `tests_to_port` is empty for 
 
 ## Open questions
 
-1. Upstream never surfaces the finalize exit code to the session state; confirm with the reviewer that log-only failure stays the contract (jibri:.../JibriServiceFinalizeCommandRunner.kt:62-64).
+1. Upstream never surfaces the finalize exit code to the session state; confirm with the reviewer that log-only failure stays the contract (jibri:.../JibriServiceFinalizeCommandRunner.kt:62-64). blocked: not answerable from the corpus; needs port-time verification
+
+## 

@@ -57,4 +57,6 @@ Port `src/test/kotlin/org/jitsi/jibri/util/TeeLogicTest.kt` (TeeLogicTest.kt:52-
 
 ## Open questions
 
-1. Whether the branch readers in `JibriSubprocess` and `LoggingUtils` depend on byte-level chunking or are line-oriented; confirm when porting those records ([jibri:src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt]).
+1. Whether the branch readers in `JibriSubprocess` and `LoggingUtils` depend on byte-level chunking or are line-oriented; confirm when porting those records ([jibri:src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt]). blocked: not answerable from the corpus; needs port-time verification
+
+## 

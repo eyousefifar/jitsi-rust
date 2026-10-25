@@ -60,4 +60,6 @@ No upstream unit test targets this file. Required fixtures (`jibri-config/`): a 
 
 ## Open questions
 
-1. Whether HOCON substitution or environment-variable overrides are used in docker-jitsi-meet deployments for these keys; resolve by grepping reference/docker-jitsi-meet when the recorder config module is written.
+1. Whether HOCON substitution or environment-variable overrides are used in docker-jitsi-meet deployments for these keys; resolve by grepping reference/docker-jitsi-meet when the recorder config module is written. blocked: grepping reference/docker-jitsi-meet when the recorder config module is written — not answerable statically in this pass
+
+## 

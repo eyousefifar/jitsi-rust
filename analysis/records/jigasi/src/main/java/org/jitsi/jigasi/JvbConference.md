@@ -100,6 +100,8 @@ Port `CallsHandlingTest` cases `testOutgoingSipCall`, `testMultipleTime`, `testF
 
 ## Open questions
 
-1. `ChatRoomJabberImpl`, `ProtocolProviderServiceJabberImpl`, and the reconnect plugin live in sip-communicator, not `reference/`; the exact MUC join wire sequence (history request, max-stanzas) is `unverified` here. Resolve from a captured XMPP trace before writing `muc-presence/` fixtures.
-2. Whether promotion (`VisitorIqHandler`) must keep the same XMPP resource after reconnecting to the main room; upstream injects `customusername` into the BOSH URL (2746), implying server-side session continuity. Confirm with the visitors component behavior in `crates/xmpp`.
-3. `Lobby.java` interaction details (sound notifications, password retry limits) are only sketched here; they land with the `Lobby.java` record.
+1. `ChatRoomJabberImpl`, `ProtocolProviderServiceJabberImpl`, and the reconnect plugin live in sip-communicator, not `reference/`; the exact MUC join wire sequence (history request, max-stanzas) is `unverified` here. Resolve from a captured XMPP trace before writing `muc-presence/` fixtures. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether promotion (`VisitorIqHandler`) must keep the same XMPP resource after reconnecting to the main room; upstream injects `customusername` into the BOSH URL (2746), implying server-side session continuity. Confirm with the visitors component behavior in `crates/xmpp`. blocked: not answerable from the corpus; needs port-time verification
+3. `Lobby.java` interaction details (sound notifications, password retry limits) are only sketched here; they land with the `Lobby.java` record. resolved: see analysis/records/lib-jitsi-meet/modules/xmpp/Lobby.md (corpus complete)
+
+## 

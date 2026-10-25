@@ -79,5 +79,7 @@ Checklist (docs/10#5): 1. allocations: per call, now a fixed small set. 2. copie
 
 ## Open questions
 
-1. `DataObject` equality (base class, sip-communicator, not in `reference/`) decides the map-keying semantics in `AbstractGateway`; `unverified`. Resolve from the sip-communicator source before finalizing `CallContextKey`.
-2. Whether the `RANDOM.nextInt() & 0xffff_ffff` resource generation (fact 5) can collide across concurrent calls in one JVM; upstream accepts the risk. The port should draw from a counter or CSPRNG; confirm no wire expectation on randomness.
+1. `DataObject` equality (base class, sip-communicator, not in `reference/`) decides the map-keying semantics in `AbstractGateway`; `unverified`. Resolve from the sip-communicator source before finalizing `CallContextKey`. blocked: port design decision (record the choice at implementation time)
+2. Whether the `RANDOM.nextInt() & 0xffff_ffff` resource generation (fact 5) can collide across concurrent calls in one JVM; upstream accepts the risk. The port should draw from a counter or CSPRNG; confirm no wire expectation on randomness. blocked: not answerable from the corpus; needs port-time verification
+
+## 

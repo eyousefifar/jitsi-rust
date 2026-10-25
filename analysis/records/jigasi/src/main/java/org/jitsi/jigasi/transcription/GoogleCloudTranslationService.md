@@ -57,4 +57,6 @@ Reason tests_to_port is empty: no upstream test targets this class. Required fix
 
 ## Open questions
 
-1. Which Google API version the Java SDK currently targets (v2 vs v3beta) decides the exact REST path of the fixture. Resolve by capturing one real request from a stock jigasi run.
+1. Which Google API version the Java SDK currently targets (v2 vs v3beta) decides the exact REST path of the fixture. Resolve by capturing one real request from a stock jigasi run. blocked: capturing one real request from a stock jigasi run — not answerable statically in this pass
+
+## 

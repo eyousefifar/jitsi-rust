@@ -57,4 +57,6 @@ None upstream (the file is the seam, not the tested logic). Acceptance for the p
 
 ## Open questions
 
-1. `Main` uses both pools; when porting its record, confirm no hidden assumption that recurring tasks never overlap (JDK fixed-rate already forbids overlap for one task; JDK semantics, not in reference/).
+1. `Main` uses both pools; when porting its record, confirm no hidden assumption that recurring tasks never overlap (JDK fixed-rate already forbids overlap for one task; JDK semantics, not in reference/). blocked: not answerable from the corpus; needs port-time verification
+
+## 

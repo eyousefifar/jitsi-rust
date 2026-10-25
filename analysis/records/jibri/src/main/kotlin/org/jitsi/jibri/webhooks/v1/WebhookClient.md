@@ -59,5 +59,7 @@ Port `WebhookClientTest.kt` against a local mock server (wiremock): URL paths `/
 
 ## Open questions
 
-1. `RefreshingJwt` (fact 2): which grant and refresh interval the upstream library uses. Resolve by locating jitsi-jwt sources; until then the Rust client sends no auth when `jwt-info` is absent, matching the configured default.
-2. Whether any deployment sets `jibri.webhook.subscribers` together with JWT; a docker-jitsi-meet template grep would confirm.
+1. `RefreshingJwt` (fact 2): which grant and refresh interval the upstream library uses. Resolve by locating jitsi-jwt sources; until then the Rust client sends no auth when `jwt-info` is absent, matching the configured default. blocked: locating jitsi-jwt sources; until then the rust client sends no auth when `jwt-info` is absent, matching the configured default — not answerable statically in this pass
+2. Whether any deployment sets `jibri.webhook.subscribers` together with JWT; a docker-jitsi-meet template grep would confirm. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

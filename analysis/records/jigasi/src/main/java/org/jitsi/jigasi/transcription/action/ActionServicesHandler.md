@@ -65,5 +65,7 @@ No upstream unit test. Required before the port passes: fixture `sip/action-hand
 
 ## Open questions
 
-1. `getPropertyNamesByPrefix` ordering is undefined, so with two actions matching the same text the POST order is nondeterministic upstream (fact 2 iterates a `HashMap`); confirm whether any consumer cares before freezing fixture ordering.
-2. Whether interim results can trigger actions: the Google service calls `notifyActionServices` for results that pass its final-filter (jigasi:.../transcription/GoogleCloudTranscriptionService.java:1055-1068); verify the gate and pin it in the fixture.
+1. `getPropertyNamesByPrefix` ordering is undefined, so with two actions matching the same text the POST order is nondeterministic upstream (fact 2 iterates a `HashMap`); confirm whether any consumer cares before freezing fixture ordering. blocked: not answerable from the corpus; needs port-time verification
+2. Whether interim results can trigger actions: the Google service calls `notifyActionServices` for results that pass its final-filter (jigasi:.../transcription/GoogleCloudTranscriptionService.java:1055-1068); verify the gate and pin it in the fixture. blocked: not answerable from the corpus; needs port-time verification
+
+## 

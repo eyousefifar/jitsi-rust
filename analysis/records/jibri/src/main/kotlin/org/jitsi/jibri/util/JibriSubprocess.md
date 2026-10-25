@@ -70,4 +70,6 @@ Port `src/test/kotlin/org/jitsi/jibri/util/JibriSubprocessTest.kt`: it injects a
 
 ## Open questions
 
-1. Fact 7: confirm the full caller set (grep found FfmpegCapturer.kt:58 and PjsuaClient.kt:59 (two sites; the finalize runner uses ProcessFactory directly)) so the port keeps all usage shapes. Resolve when the finalize-runner record lands.
+1. Fact 7: confirm the full caller set (grep found FfmpegCapturer.kt:58 and PjsuaClient.kt:59 (two sites; the finalize runner uses ProcessFactory directly)) so the port keeps all usage shapes. Resolve when the finalize-runner record lands. blocked: deferred by design — resolve the finalize-runner record lands
+
+## 

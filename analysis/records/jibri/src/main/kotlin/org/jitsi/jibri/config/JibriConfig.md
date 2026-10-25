@@ -65,4 +65,6 @@ Reason tests_to_port is empty: no upstream unit test targets this file. Fixtures
 
 ## Open questions
 
-1. The accepted `security-mode` strings come from Smack's `ConnectionConfiguration.SecurityMode` (`required`, `ifpossible`, `disabled`); exact serialization is unverified here. Resolve by grepping reference/jibri config examples or Smack sources when porting.
+1. The accepted `security-mode` strings come from Smack's `ConnectionConfiguration.SecurityMode` (`required`, `ifpossible`, `disabled`); exact serialization is unverified here. Resolve by grepping reference/jibri config examples or Smack sources when porting. blocked: grepping reference/jibri config examples or smack sources when porting — not answerable statically in this pass
+
+## 

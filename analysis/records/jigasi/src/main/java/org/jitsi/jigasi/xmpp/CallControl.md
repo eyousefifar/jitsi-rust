@@ -71,5 +71,7 @@ Port `CallsHandlingTest` dial cases (`testOutgoingSipCall` and friends, jigasi:s
 
 ## Open questions
 
-1. `RefIq.createResult` XML shape (uri attribute vs child) is defined in jitsi-xmpp-extensions `RefIq.java`; confirm exact attribute name when writing the `rayo-dial/` fixture.
-2. Whether the focus ever relies on this instance receiving `hangup` directly on the brewery room JID rather than the rewritten room/nickname URI (fact 9 vs CallControlMucActivator facts 8-9). Resolve by replaying the focus dial flow.
+1. `RefIq.createResult` XML shape (uri attribute vs child) is defined in jitsi-xmpp-extensions `RefIq.java`; confirm exact attribute name when writing the `rayo-dial/` fixture. resolved: see analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/RefIq.md (corpus complete)
+2. Whether the focus ever relies on this instance receiving `hangup` directly on the brewery room JID rather than the rewritten room/nickname URI (fact 9 vs CallControlMucActivator facts 8-9). Resolve by replaying the focus dial flow. blocked: replaying the focus dial flow — not answerable statically in this pass
+
+## 

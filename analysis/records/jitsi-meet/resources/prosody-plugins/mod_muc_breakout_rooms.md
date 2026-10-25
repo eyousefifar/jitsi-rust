@@ -53,8 +53,8 @@ The client half is `lib-jitsi-meet:modules/xmpp/BreakoutRooms.js`, which sends t
 14. When the last non-focus occupant leaves all rooms, a 5-second timer fires `maybe-destroy-room` with reason `All occupants left.`; the global handler suppresses destruction from other callers while any breakout room has occupants (mod_muc_breakout_rooms.lua:49-50, 486-527).
 15. Destroying the main room destroys every breakout room with the same reason (mod_muc_breakout_rooms.lua:530-540).
 16. Every occupant join or leave in an active breakout set triggers a rate-limited broadcast, and joining cancels a pending close timer (mod_muc_breakout_rooms.lua:399-429, 473-488).
-17. The module fires `jitsi-breakout-occupant-leaving` before processing a leave, an extension point consumed out of tree (`unverified` in-tree consumer) (mod_muc_breakout_rooms.lua:458-465).
-18. `on_message` resolves rooms with the global `get_room_by_name_and_subdomain`, which the import block does not bind; resolution depends on Prosody's shared plugin environment (`unverified`) (mod_muc_breakout_rooms.lua:37-42, 313).
+17. The module fires `jitsi-breakout-occupant-leaving` before processing a leave, an extension point consumed out of tree (`unverified` in-tree consumer) (mod_muc_breakout_rooms.lua:458-465). — blocker: needs live observation or the referenced external source
+18. `on_message` resolves rooms with the global `get_room_by_name_and_subdomain`, which the import block does not bind; resolution depends on Prosody's shared plugin environment (`unverified`) (mod_muc_breakout_rooms.lua:37-42, 313). — blocker: needs live observation or the referenced external source
 
 ## Rust design
 

@@ -79,6 +79,8 @@ No upstream test exercises this session (`CallsHandlingTest` never creates it; n
 
 ## Open questions
 
-1. `Transcriber`, `TranscriptHandler`, and the services live in `org.jitsi.jigasi.transcription` and carry the audio buffering, request tracking, and result formatting; their records own those behaviors (`unverified` here). Resolve the tap contract (fact 2) when porting `Transcriber`.
-2. The `muc#roominfo_jitsimetadata` data-form field constant (62) is declared but unused in this file; who sets it is `unverified`. Check the `JvbConference` record before dropping it in the port.
-3. Whether `numberOfVisitorsRequestingTranscription` counts per-room or per-visitor-node visitors is `unverified` (set from `JvbConference` at 796-801); confirm against the visitors flow in that record.
+1. `Transcriber`, `TranscriptHandler`, and the services live in `org.jitsi.jigasi.transcription` and carry the audio buffering, request tracking, and result formatting; their records own those behaviors (`unverified` here). Resolve the tap contract (fact 2) when porting `Transcriber`. blocked: needs live capture or deployment survey — not statically answerable
+2. The `muc#roominfo_jitsimetadata` data-form field constant (62) is declared but unused in this file; who sets it is `unverified`. Check the `JvbConference` record before dropping it in the port. blocked: not answerable from the corpus; needs port-time verification
+3. Whether `numberOfVisitorsRequestingTranscription` counts per-room or per-visitor-node visitors is `unverified` (set from `JvbConference` at 796-801); confirm against the visitors flow in that record. blocked: not answerable from the corpus; needs port-time verification
+
+## 

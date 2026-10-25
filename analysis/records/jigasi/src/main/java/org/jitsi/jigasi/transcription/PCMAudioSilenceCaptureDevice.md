@@ -58,5 +58,7 @@ No upstream test exists. Covered inside `sip/transcription-session/`: the mixer 
 
 ## Open questions
 
-1. Whether any code path uses `clockOnly=true` with this class (the constructor takes the flag, but the only in-repo construction passes false, jigasi:.../transcription/PCMAudioSilenceMediaDevice.java:31); `unverified` beyond a repo grep.
-2. `AbstractCodec2.validateByteArraySize` semantics (reuse vs reallocate of the buffer array) are in neomedia, outside `reference/`; `unverified` here.
+1. Whether any code path uses `clockOnly=true` with this class (the constructor takes the flag, but the only in-repo construction passes false, jigasi:.../transcription/PCMAudioSilenceMediaDevice.java:31); `unverified` beyond a repo grep. blocked: not answerable from the corpus; needs port-time verification
+2. `AbstractCodec2.validateByteArraySize` semantics (reuse vs reallocate of the buffer array) are in neomedia, outside `reference/`; `unverified` here. blocked: not answerable from the corpus; needs port-time verification
+
+## 

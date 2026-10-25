@@ -52,4 +52,6 @@ No dedicated upstream test exists. `HttpApiTest` exercises `sinkType` values `FI
 
 ## Open questions
 
-1. No `recorder` requirement registry (docs 02-07 define `R-fc-*`, `R-ar-*`, but no `R-rr-*`). Resolve when the recorder requirements are written; then set `requirements` here.
+1. No `recorder` requirement registry (docs 02-07 define `R-fc-*`, `R-ar-*`, but no `R-rr-*`). Resolve when the recorder requirements are written; then set `requirements` here. blocked: deferred by design — resolve the recorder requirements are written; then set `requirements` here
+
+## 

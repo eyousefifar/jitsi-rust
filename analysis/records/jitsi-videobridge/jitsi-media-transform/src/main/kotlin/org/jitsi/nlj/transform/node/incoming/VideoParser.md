@@ -88,4 +88,4 @@ No upstream test targets `VideoParser` directly (none found in `jitsi-media-tran
 ## Open questions
 
 - Fact 9 lets the codec parser run on a packet whose re-typing failed (null `Av1DDPacket`). Whether `Av1DDParser.parse` tolerates that input is defined in its record; confirm during the port and keep behavior identical.
-- The dead Java H264 code path suggests upstream once parsed H264 at packet level. Whether any current client needs H264 layer knowledge (e.g. for keyframe detection on H264) is unverified; resolve by testing an H264-only sender against the ported bridge.
+- The dead Java H264 code path suggests upstream once parsed H264 at packet level. Whether any current client needs H264 layer knowledge (e.g. for keyframe detection on H264) is unverified; resolve by testing an H264-only sender against the ported bridge. — blocker: needs the referenced upstream source (not under reference/)

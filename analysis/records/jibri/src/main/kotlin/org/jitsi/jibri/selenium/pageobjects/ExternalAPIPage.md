@@ -68,5 +68,7 @@ Port `src/test/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPageTest.k
 
 ## Open questions
 
-1. The page sources `external_api.js` from the deployment `baseUrl`; version skew between the bundled page and a newer deployment's API is possible. Resolve by recording an external-API trace fixture from a current release (jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt:36-38).
-2. CDP cannot navigate to a `file://` URL from a page restricted context in some configurations (unverified). If blocked, serve recorder.html from the recorder's loopback HTTP listener instead; the page's origin-independence makes this safe. Resolve by testing `Page.navigate` to a temp file in the M7 spike.
+1. The page sources `external_api.js` from the deployment `baseUrl`; version skew between the bundled page and a newer deployment's API is possible. Resolve by recording an external-API trace fixture from a current release (jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt:36-38). blocked: recording an external-api trace fixture from a current release (jibri:src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/externalapipage — not answerable statically in this pass
+2. CDP cannot navigate to a `file://` URL from a page restricted context in some configurations (unverified). If blocked, serve recorder.html from the recorder's loopback HTTP listener instead; the page's origin-independence makes this safe. Resolve by testing `Page.navigate` to a temp file in the M7 spike. blocked: testing `page — not answerable statically in this pass
+
+## 

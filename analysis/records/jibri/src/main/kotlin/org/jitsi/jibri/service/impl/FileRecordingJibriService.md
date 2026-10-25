@@ -81,5 +81,7 @@ Port `src/test/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriServiceTest
 
 ## Open questions
 
-1. `FfmpegCapturer.start(sink)` argument construction (the ffmpeg command line) is a separate record; confirm the sink handoff shape when porting capture. Currently unverified here.
-2. Whether `stop()` can run concurrently with the `whenever(Running)` callback still pending (start interrupted before Running). Upstream has no visible guard; the port's single-task ownership makes the question moot but the upstream race is unverified.
+1. `FfmpegCapturer.start(sink)` argument construction (the ffmpeg command line) is a separate record; confirm the sink handoff shape when porting capture. Currently unverified here. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether `stop()` can run concurrently with the `whenever(Running)` callback still pending (start interrupted before Running). Upstream has no visible guard; the port's single-task ownership makes the question moot but the upstream race is unverified. blocked: not answerable from the corpus; needs port-time verification
+
+## 

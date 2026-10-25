@@ -57,4 +57,6 @@ Port `src/test/kotlin/org/jitsi/jibri/service/impl/RtmpUrlValidatorTest.kt` (131
 
 ## Open questions
 
-1. Whether `url`-crate parsing differs from `java.net.URI` on inputs the tests do not cover (for example uppercase schemes with ports). Resolve by running the ported test matrix and recording deltas.
+1. Whether `url`-crate parsing differs from `java.net.URI` on inputs the tests do not cover (for example uppercase schemes with ports). Resolve by running the ported test matrix and recording deltas. blocked: running the ported test matrix and recording deltas — not answerable statically in this pass
+
+## 

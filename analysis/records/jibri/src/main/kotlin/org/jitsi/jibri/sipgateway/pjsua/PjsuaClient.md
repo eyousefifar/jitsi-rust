@@ -68,5 +68,7 @@ No upstream unit test targets this class; `tests_to_port` is empty for that reas
 
 ## Open questions
 
-1. The exact contract of the deployed `/opt/jitsi/jibri/pjsua.sh` (arg order, FIFO line format, when it opens the FIFO write end) lives outside the tree (line 50). Resolve by capturing the container image's script before M7; until then the line format `DTMF_COMMAND:<cmd>` is the only in-tree evidence (line 178).
-2. Exit code 2 is assumed to mean the remote SIP side is busy (fact 1). The constant's origin is pjsua itself; confirm against pjsua documentation when writing the sip crate's error map.
+1. The exact contract of the deployed `/opt/jitsi/jibri/pjsua.sh` (arg order, FIFO line format, when it opens the FIFO write end) lives outside the tree (line 50). Resolve by capturing the container image's script before M7; until then the line format `DTMF_COMMAND:<cmd>` is the only in-tree evidence (line 178). blocked: capturing the container image's script before m7; until then the line format `dtmf_command:<cmd>` is the only in-tree evidence (line 178) — not answerable statically in this pass
+2. Exit code 2 is assumed to mean the remote SIP side is busy (fact 1). The constant's origin is pjsua itself; confirm against pjsua documentation when writing the sip crate's error map. blocked: not answerable from the corpus; needs port-time verification
+
+## 

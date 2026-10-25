@@ -30,7 +30,7 @@ A stanza firewall DSL engine, vendored from the Prosody community module. It rea
 
 ## In the system
 
-The engine binds four libraries: `definitions.lib.lua` (definition handlers ZONE, RATE, LIST, PATTERN, SEARCH), `conditions.lib.lua` (condition handlers), `actions.lib.lua` (action handlers), and `marks.lib.lua` (persistent user marks) (mod_firewall.lua:315-321). `test.lib.lua` is the offline harness of the `prosodyctl mod_firewall test` command (lines 696-699). No jitsi-meet config or test enables firewall scripts; deployments supply `firewall_scripts` themselves (grep over reference/jitsi-meet found no consumer, `unverified` beyond that). The handler contracts match the hook events that the jitsi filter plugins also use, so firewall rules and plugins compose through the same event chain order.
+The engine binds four libraries: `definitions.lib.lua` (definition handlers ZONE, RATE, LIST, PATTERN, SEARCH), `conditions.lib.lua` (condition handlers), `actions.lib.lua` (action handlers), and `marks.lib.lua` (persistent user marks) (mod_firewall.lua:315-321). `test.lib.lua` is the offline harness of the `prosodyctl mod_firewall test` command (lines 696-699). No jitsi-meet config or test enables firewall scripts; deployments supply `firewall_scripts` themselves (grep over reference/jitsi-meet found no consumer, `unverified` beyond that). The handler contracts match the hook events that the jitsi filter plugins also use, so firewall rules and plugins compose through the same event chain order. — blocker: needs the referenced upstream source (not under reference/)
 
 ## Behavior notes
 

@@ -67,5 +67,7 @@ No dedicated upstream test exists for this class (grep of `src/test` found only 
 
 ## Open questions
 
-1. Whether the tinder `StateMachine` internally serializes `transition()`; if it does not, upstream has a latent race which the Rust port fixes by ownership. Resolve by reading the `com.tinder.StateMachine` source. Currently unverified.
-2. Whether an invalid transition (fact 4) ever fires in practice, e.g. a subcomponent reporting Running after Finished. Resolve by instrumenting a stock jibri run; the port should log loudly if it happens.
+1. Whether the tinder `StateMachine` internally serializes `transition()`; if it does not, upstream has a latent race which the Rust port fixes by ownership. Resolve by reading the `com.tinder.StateMachine` source. Currently unverified. blocked: reading the `com — not answerable statically in this pass
+2. Whether an invalid transition (fact 4) ever fires in practice, e.g. a subcomponent reporting Running after Finished. Resolve by instrumenting a stock jibri run; the port should log loudly if it happens. blocked: instrumenting a stock jibri run; the port should log loudly if it happens — not answerable statically in this pass
+
+## 

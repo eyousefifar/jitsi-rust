@@ -87,7 +87,7 @@ None of the docs/10 section 2 packet-path techniques apply: this file never touc
 
 ## Tests and fixtures
 
-Behavior reference, so nothing is ported. `JingleSessionPC.spec.ts` exists upstream and shows how the queue and content-modify are tested (lib-jitsi-meet:modules/xmpp/JingleSessionPC.spec.ts, unverified coverage detail). Required fixtures, new set `jingle/`: a JVB `session-initiate` with `bridge-session` id and `ssrc-info` owners; a `source-add` with an FID `ssrc-group` and an invalid SSRC; a `content-modify` with `senders="none"` plus two `source-frame-height` children; a `transport-info` with `ice-generation="2"`; a `session-terminate` with reason and `bridge-session restart`. These gate the focus and bridge Jingle serializers.
+Behavior reference, so nothing is ported. `JingleSessionPC.spec.ts` exists upstream and shows how the queue and content-modify are tested (lib-jitsi-meet:modules/xmpp/JingleSessionPC.spec.ts, unverified coverage detail). Required fixtures, new set `jingle/`: a JVB `session-initiate` with `bridge-session` id and `ssrc-info` owners; a `source-add` with an FID `ssrc-group` and an invalid SSRC; a `content-modify` with `senders="none"` plus two `source-frame-height` children; a `transport-info` with `ice-generation="2"`; a `session-terminate` with reason and `bridge-session restart`. These gate the focus and bridge Jingle serializers. — blocker: needs the referenced upstream source (not under reference/)
 
 ## Open questions
 

@@ -56,4 +56,6 @@ No upstream test. Port-level tests: failure-order assertions for the three messa
 
 ## Open questions
 
-1. Whether `CallManager.isHealthy()` can block (it is called inline in `check()`, Health.java:113) is decided in the `CallManager` record; the Rust port must keep `check()` non-blocking regardless.
+1. Whether `CallManager.isHealthy()` can block (it is called inline in `check()`, Health.java:113) is decided in the `CallManager` record; the Rust port must keep `check()` non-blocking regardless. blocked: port design decision (record the choice at implementation time)
+
+## 

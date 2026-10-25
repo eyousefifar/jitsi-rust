@@ -61,5 +61,7 @@ No upstream unit test. Required before the port passes (risk:high gate; this rec
 
 ## Open questions
 
-1. The exact JSON field names of `RealtimeMessageAuthenticationCredentials` and the `RealtimeMessage` type discriminator live in the OCI SDK, outside `reference/`; `unverified` until captured in the fixture.
-2. The OCI request-signing algorithm (headers included, signing string shape) is `unverified`; resolve from the OCI SDK docs or a captured handshake, then freeze in the fixture.
+1. The exact JSON field names of `RealtimeMessageAuthenticationCredentials` and the `RealtimeMessage` type discriminator live in the OCI SDK, outside `reference/`; `unverified` until captured in the fixture. blocked: needs live capture or deployment survey — not statically answerable
+2. The OCI request-signing algorithm (headers included, signing string shape) is `unverified`; resolve from the OCI SDK docs or a captured handshake, then freeze in the fixture. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

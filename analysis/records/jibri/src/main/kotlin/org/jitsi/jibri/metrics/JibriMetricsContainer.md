@@ -53,4 +53,6 @@ Reason tests_to_port is empty: no upstream unit test targets this file. Acceptan
 
 ## Open questions
 
-1. Whether upstream's `getMetrics` returns OpenMetrics when the Accept header asks for it (fact 2) — resolve by testing a stock jibri deployment or reading the jitsi-metrics library; unverified until then.
+1. Whether upstream's `getMetrics` returns OpenMetrics when the Accept header asks for it (fact 2) — resolve by testing a stock jibri deployment or reading the jitsi-metrics library; unverified until then. blocked: testing a stock jibri deployment or reading the jitsi-metrics library; unverified until then — not answerable statically in this pass
+
+## 

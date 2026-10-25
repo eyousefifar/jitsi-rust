@@ -82,5 +82,7 @@ No upstream test covers this class; `src/test/java/org/jitsi/jigasi/` holds only
 
 ## Open questions
 
-1. `ActionServicesHandler` semantics (what actions fire on START/END) sit in `org.jitsi.jigasi.transcription.action`; that package is a later record. Marked `unverified` here; resolve when writing that record.
-2. Whether `checkIfFinishedUp` can run before `stop()` set `FINISHING_UP` through a racing `completed()` from a participant (jigasi:.../Transcriber.java:801-803 guards on state, so it looks safe; confirm with a fixture replay).
+1. `ActionServicesHandler` semantics (what actions fire on START/END) sit in `org.jitsi.jigasi.transcription.action`; that package is a later record. Marked `unverified` here; resolve when writing that record. blocked: deferred by design — resolve writing that record
+2. Whether `checkIfFinishedUp` can run before `stop()` set `FINISHING_UP` through a racing `completed()` from a participant (jigasi:.../Transcriber.java:801-803 guards on state, so it looks safe; confirm with a fixture replay). blocked: not answerable from the corpus; needs port-time verification
+
+## 

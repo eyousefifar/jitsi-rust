@@ -71,4 +71,6 @@ Reason tests_to_port is empty: no upstream test targets this class. Required fix
 
 ## Open questions
 
-1. The custom-service config key `CUSTOM_TRANSLATION_SERVICE_PROP` lives in `Transcriber`; its exact property string is recorded there. Confirm during the `Transcriber` review pass.
+1. The custom-service config key `CUSTOM_TRANSLATION_SERVICE_PROP` lives in `Transcriber`; its exact property string is recorded there. Confirm during the `Transcriber` review pass. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

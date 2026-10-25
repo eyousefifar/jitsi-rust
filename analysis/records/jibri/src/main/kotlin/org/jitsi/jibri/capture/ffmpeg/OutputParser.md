@@ -67,4 +67,6 @@ Port `src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/executor/OutputParserTest.k
 
 ## Open questions
 
-1. Whether ffmpeg writes these lines to stdout or stderr in all supported versions is unverified. Upstream reads `process.getOutput()` (jibri:src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt:58), i.e. stdout only. The Rust port must merge child stderr into the parsed stream or lose error lines; resolve by testing against the pinned ffmpeg build.
+1. Whether ffmpeg writes these lines to stdout or stderr in all supported versions is unverified. Upstream reads `process.getOutput()` (jibri:src/main/kotlin/org/jitsi/jibri/util/JibriSubprocess.kt:58), i.e. stdout only. The Rust port must merge child stderr into the parsed stream or lose error lines; resolve by testing against the pinned ffmpeg build. blocked: testing against the pinned ffmpeg build — not answerable statically in this pass
+
+## 

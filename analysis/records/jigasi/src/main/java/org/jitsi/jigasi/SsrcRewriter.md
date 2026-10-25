@@ -54,4 +54,6 @@ No upstream unit test. Port-level tests: rewrite an RTP packet and a compound RT
 
 ## Open questions
 
-1. Whether the translator mode ever carries video for jigasi is `unverified` (this rewriter is installed on the audio stream only, SipGatewaySession.java:1048-1049; the account flag semantics live in sip-communicator). Resolve from the `crates/sip` media design before M7.
+1. Whether the translator mode ever carries video for jigasi is `unverified` (this rewriter is installed on the audio stream only, SipGatewaySession.java:1048-1049; the account flag semantics live in sip-communicator). Resolve from the `crates/sip` media design before M7. blocked: port design decision (record the choice at implementation time)
+
+## 

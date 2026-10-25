@@ -58,5 +58,7 @@ No upstream test. Port-level tests: no-URI disables the checker (fact 1); unregi
 
 ## Open questions
 
-1. `PeriodicRunnableWithObject`'s exact scheduling semantics (period measured between run starts or ends) are in jitsi-utils, outside `reference/`; `unverified`. Confirm before pinning the interval behavior in a test.
-2. Whether the health call reuses the gateway's registered SIP account credentials only, or can target arbitrary URIs, depends on the op-set dial path (`unverified` here); the fixture capture settles it.
+1. `PeriodicRunnableWithObject`'s exact scheduling semantics (period measured between run starts or ends) are in jitsi-utils, outside `reference/`; `unverified`. Confirm before pinning the interval behavior in a test. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether the health call reuses the gateway's registered SIP account credentials only, or can target arbitrary URIs, depends on the op-set dial path (`unverified` here); the fixture capture settles it. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

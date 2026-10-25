@@ -79,5 +79,7 @@ Port `src/test/java/org/jitsi/jigasi/CallsHandlingTest.java` cases `testCallCont
 
 ## Open questions
 
-1. Where exactly `fireGatewayReady` is called for each gateway; confirm in the `SipGateway`/`TranscriptionGateway` records before porting the readiness event.
-2. `HashMap<CallContext, T>` relies on `DataObject` identity for `equals`/`hashCode` (jigasi:.../AbstractGateway.java:88); confirm `DataObject` semantics from sip-communicator (not in `reference/`), so `unverified`. The port keys by call resource, which is behaviorally equivalent for all observed uses.
+1. Where exactly `fireGatewayReady` is called for each gateway; confirm in the `SipGateway`/`TranscriptionGateway` records before porting the readiness event. blocked: not answerable from the corpus; needs port-time verification
+2. `HashMap<CallContext, T>` relies on `DataObject` identity for `equals`/`hashCode` (jigasi:.../AbstractGateway.java:88); confirm `DataObject` semantics from sip-communicator (not in `reference/`), so `unverified`. The port keys by call resource, which is behaviorally equivalent for all observed uses. blocked: not answerable from the corpus; needs port-time verification
+
+## 

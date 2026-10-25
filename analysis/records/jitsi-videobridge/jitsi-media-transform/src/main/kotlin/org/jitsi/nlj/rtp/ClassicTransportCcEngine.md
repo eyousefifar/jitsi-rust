@@ -82,5 +82,5 @@ Port `TransportCcEngineTest.kt` wholesale: missing packet reports, duplicate rep
 
 ## Open questions
 
-- Which engine is the deployable default (`jmt.bwe.estimator.engine` config default) is not visible in this file; `unverified`. Resolve when the `BandwidthEstimatorConfig` record is written — the Rust port must default to the same engine or gate parity tests on both.
+- Which engine is the deployable default (`jmt.bwe.estimator.engine` config default) is not visible in this file; `unverified`. Resolve when the `BandwidthEstimatorConfig` record is written — the Rust port must default to the same engine or gate parity tests on both. — blocker: needs the referenced upstream source (not under reference/)
 - `RtcpFbTccPacket` chunk decoding (run-length vs status-vector chunks) is that record's scope; this record consumes its iterator only.

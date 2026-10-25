@@ -55,4 +55,6 @@ No direct upstream test file exists; `XrandrTest.kt` and `FfmpegCapturerTest.kt`
 
 ## Open questions
 
-1. The Xrandr mode-name path and the `Resolution.parse` path use different patterns (`Xrandr`'s `CURRENT_REGEX` is a loose `find`, Resolution's is strict `matchEntire`) (Xrandr.kt:88; Resolution.kt:26). Confirm when porting `Xrandr` that no config value relies on the loose form. Resolve by reading the config schema tests; currently unverified.
+1. The Xrandr mode-name path and the `Resolution.parse` path use different patterns (`Xrandr`'s `CURRENT_REGEX` is a loose `find`, Resolution's is strict `matchEntire`) (Xrandr.kt:88; Resolution.kt:26). Confirm when porting `Xrandr` that no config value relies on the loose form. Resolve by reading the config schema tests; currently unverified. blocked: reading the config schema tests; currently unverified — not answerable statically in this pass
+
+## 

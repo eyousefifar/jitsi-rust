@@ -63,4 +63,6 @@ No upstream unit test. Port-level tests: BYE filter drops unseen SSRC and passes
 
 ## Open questions
 
-1. The exact mute trigger chain (who calls `SipGatewaySession.mute` and when, relative to `AudioModeration`) is only partially visible from this file (SipGatewaySession.java:1197-1205); confirm in the `SipGatewaySession` record before porting the mute state machine.
+1. The exact mute trigger chain (who calls `SipGatewaySession.mute` and when, relative to `AudioModeration`) is only partially visible from this file (SipGatewaySession.java:1197-1205); confirm in the `SipGatewaySession` record before porting the mute state machine. blocked: not answerable from the corpus; needs port-time verification
+
+## 

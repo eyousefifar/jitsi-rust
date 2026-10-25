@@ -55,5 +55,7 @@ No upstream unit test exists. Required: fixture `sip/vad-segments/` — a PCM se
 
 ## Open questions
 
-1. `ByteSignedPcmAudioSegment` assumptions (sample width, endianness, exact 20 ms length) are in the external webrtcvadwrapper library and `unverified` here; confirm against the fixture audio before porting.
-2. Behavior when a segment is not exactly 1920 bytes (odd frame from the mixer) — `unverified`; the port must define it explicitly.
+1. `ByteSignedPcmAudioSegment` assumptions (sample width, endianness, exact 20 ms length) are in the external webrtcvadwrapper library and `unverified` here; confirm against the fixture audio before porting. blocked: not answerable from the corpus; needs port-time verification
+2. Behavior when a segment is not exactly 1920 bytes (odd frame from the mixer) — `unverified`; the port must define it explicitly. blocked: not answerable from the corpus; needs port-time verification
+
+## 

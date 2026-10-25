@@ -77,5 +77,7 @@ Checklist (docs/10#5): 1. allocations: per lifecycle event, small. 2. copies: li
 
 ## Open questions
 
-1. `onConferenceCallStarted` returns an `Exception` with an upstream FIXME "is this still needed?" (jigasi:.../AbstractGatewaySession.java:190-194); check the two subclasses before deciding the Rust signature.
-2. Whether any caller depends on `getParticipantsCount` counting the focus; `Statistics` uses it (jigasi:.../Statistics.java:493-537), confirm exact metric semantics in that record.
+1. `onConferenceCallStarted` returns an `Exception` with an upstream FIXME "is this still needed?" (jigasi:.../AbstractGatewaySession.java:190-194); check the two subclasses before deciding the Rust signature. blocked: not answerable from the corpus; needs port-time verification
+2. Whether any caller depends on `getParticipantsCount` counting the focus; `Statistics` uses it (jigasi:.../Statistics.java:493-537), confirm exact metric semantics in that record. blocked: not answerable from the corpus; needs port-time verification
+
+## 

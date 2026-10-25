@@ -62,5 +62,7 @@ Reason tests_to_port is empty: no upstream test targets this file (grep over `re
 
 ## Open questions
 
-1. Whether the `d` value of `AV_MODERATION_ENABLED` serializes as JSON `true`/`false` on the wire exactly as a bare boolean (json-simple `put` with `Boolean` does); confirm against a captured SIP INFO body before freezing the fixture.
-2. Whether any stock client depends on `i` strictly increasing or merely unique; upstream only asserts the counter behavior (SipInfoJsonProtocol.java:102-105). Resolve by reading the client SDKs if a fixture disagrees.
+1. Whether the `d` value of `AV_MODERATION_ENABLED` serializes as JSON `true`/`false` on the wire exactly as a bare boolean (json-simple `put` with `Boolean` does); confirm against a captured SIP INFO body before freezing the fixture. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether any stock client depends on `i` strictly increasing or merely unique; upstream only asserts the counter behavior (SipInfoJsonProtocol.java:102-105). Resolve by reading the client SDKs if a fixture disagrees. blocked: reading the client sdks if a fixture disagrees — not answerable statically in this pass
+
+## 

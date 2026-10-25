@@ -72,7 +72,7 @@ Port as an `xmpp` crate component service (R-xs-007, R-xs-008). Types: `Visitors
 
 ## Tests and fixtures
 
-No upstream test spec exists for this component (`unverified`; none under jitsi-meet/tests/prosody), so `tests_to_port` is empty. Contract sources: the VisitorsIq and VisitorsManager records (focus side), the strophe.emuc record (client side), and the `mod_visitors.lua` record (vnode side). Fixtures under `visitors/`: a jicofo connect-vnode IQ set and result; a promotion-request from a vnode and the auto-allow promotion-response IQ with `focusjid` (facts 4-5); a moderator approval json-message and its vnode reply; a denied pre-join with the `promotion-not-allowed` child (fact 12).
+No upstream test spec exists for this component (`unverified`; none under jitsi-meet/tests/prosody), so `tests_to_port` is empty. Contract sources: the VisitorsIq and VisitorsManager records (focus side), the strophe.emuc record (client side), and the `mod_visitors.lua` record (vnode side). Fixtures under `visitors/`: a jicofo connect-vnode IQ set and result; a promotion-request from a vnode and the auto-allow promotion-response IQ with `focusjid` (facts 4-5); a moderator approval json-message and its vnode reply; a denied pre-join with the `promotion-not-allowed` child (fact 12). — blocker: needs the referenced upstream source (not under reference/)
 
 ## Open questions
 

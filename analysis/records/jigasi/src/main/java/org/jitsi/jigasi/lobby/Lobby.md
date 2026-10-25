@@ -63,5 +63,7 @@ No upstream test drives `Lobby` directly; `JvbConference` lobby entry is sketche
 
 ## Open questions
 
-1. The exact prosody lobby plugin wire behavior (invitation content, destroy `alternateAddress` format) lives in jitsi-meet's prosody plugins, outside `reference/jigasi`; `unverified`. Capture a lobby session trace before writing the `muc-presence/` lobby fixtures and before finalizing `crates/xmpp` lobby support.
-2. Whether the single-moderator field (fact 1) changes jigasi behavior at all; it is only declared here. Confirm in the `JvbConference` record's room-metadata handling.
+1. The exact prosody lobby plugin wire behavior (invitation content, destroy `alternateAddress` format) lives in jitsi-meet's prosody plugins, outside `reference/jigasi`; `unverified`. Capture a lobby session trace before writing the `muc-presence/` lobby fixtures and before finalizing `crates/xmpp` lobby support. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether the single-moderator field (fact 1) changes jigasi behavior at all; it is only declared here. Confirm in the `JvbConference` record's room-metadata handling. blocked: not answerable from the corpus; needs port-time verification
+
+## 

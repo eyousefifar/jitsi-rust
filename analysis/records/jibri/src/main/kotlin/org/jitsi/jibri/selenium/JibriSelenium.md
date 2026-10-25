@@ -83,6 +83,8 @@ No upstream unit test covers this class; its behavior is integration-shaped. Req
 
 ## Open questions
 
-1. Which CDP client crate (`chromiumoxide`, `headless_chrome`, or hand-rolled over `tokio-tungstenite`)? Unverified; decide at M7 design time. It must support `Runtime.callFunctionOn` with `awaitPromise` because both page implementations rely on async script execution.
-2. Upstream starts chromedriver per `JibriSelenium` instance; Chrome reuse across sessions (one browser, navigated per call) would change crash isolation. Resolve by deciding whether jibri's session model keeps browser-per-session; the safe default is browser-per-session, matching upstream (jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt:218, 441).
-3. `MediaReceivedStatusCheck` and `TileSizeStatusCheck` are separate worklist items; their records must confirm the check-order contract in fact 6.
+1. Which CDP client crate (`chromiumoxide`, `headless_chrome`, or hand-rolled over `tokio-tungstenite`)? Unverified; decide at M7 design time. It must support `Runtime.callFunctionOn` with `awaitPromise` because both page implementations rely on async script execution. blocked: port design decision (record the choice at implementation time)
+2. Upstream starts chromedriver per `JibriSelenium` instance; Chrome reuse across sessions (one browser, navigated per call) would change crash isolation. Resolve by deciding whether jibri's session model keeps browser-per-session; the safe default is browser-per-session, matching upstream (jibri:src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.kt:218, 441). blocked: deciding whether jibri's session model keeps browser-per-session; the safe default is browser-per-session, matching upstream (jibri:src/main/kotlin/or — not answerable statically in this pass
+3. `MediaReceivedStatusCheck` and `TileSizeStatusCheck` are separate worklist items; their records must confirm the check-order contract in fact 6. blocked: not answerable from the corpus; needs port-time verification
+
+## 

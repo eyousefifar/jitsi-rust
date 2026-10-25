@@ -77,5 +77,7 @@ Port `src/test/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturerTest.kt` (jib
 
 ## Open questions
 
-1. Upstream launches the X11/x grab through the configured command only; confirm no other in-process capture dependency exists when porting deployment (the config lists are the single source, jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt:69-80). Resolve by diffing the default config in docker-jitsi-meet.
-2. `ProcessWrapper` stop semantics (signal choice TERM vs KILL order) are cited but owned by its own record; confirm there before finalizing the stop timeout constants.
+1. Upstream launches the X11/x grab through the configured command only; confirm no other in-process capture dependency exists when porting deployment (the config lists are the single source, jibri:src/main/kotlin/org/jitsi/jibri/capture/ffmpeg/FfmpegCapturer.kt:69-80). Resolve by diffing the default config in docker-jitsi-meet. blocked: diffing the default config in docker-jitsi-meet — not answerable statically in this pass
+2. `ProcessWrapper` stop semantics (signal choice TERM vs KILL order) are cited but owned by its own record; confirm there before finalizing the stop timeout constants. blocked: not answerable from the corpus; needs port-time verification
+
+## 

@@ -62,5 +62,7 @@ No upstream unit test exists. Required: fixture `sip/remote-publisher-json/` —
 
 ## Open questions
 
-1. The exact error handling tail of `Util.postJSON` (timeouts, exception types) is `unverified` beyond jigasi:.../Util.java:60; read the full method before fixing the port's failure semantics.
-2. Whether publishers may also arrive through `TranscriptionGateway` configuration (handler wiring at jigasi:.../TranscriptionGateway.java:84) with this class selected; resolve in the `TranscriptionGateway` record.
+1. The exact error handling tail of `Util.postJSON` (timeouts, exception types) is `unverified` beyond jigasi:.../Util.java:60; read the full method before fixing the port's failure semantics. blocked: not answerable from the corpus; needs port-time verification
+2. Whether publishers may also arrive through `TranscriptionGateway` configuration (handler wiring at jigasi:.../TranscriptionGateway.java:84) with this class selected; resolve in the `TranscriptionGateway` record. blocked: not answerable from the corpus; needs port-time verification
+
+## 

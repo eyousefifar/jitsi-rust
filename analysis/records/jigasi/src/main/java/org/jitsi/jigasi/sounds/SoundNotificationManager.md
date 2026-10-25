@@ -74,5 +74,7 @@ Reason tests_to_port is empty: no upstream test targets this class (grep over `r
 
 ## Open questions
 
-1. The 16-bit `ssrc` range (fact 4) is unusual for RTP; whether any SIP peer or recorder depends on it is `unverified`. Resolve by checking what jitsi-meet does with the SIP leg's SSRC in translator mode.
-2. `MAX_OCCUPANTS_SOUND_DURATION_SEC` is 15 s for a 10 s file (SoundNotificationManager.java:120-124); the extra 5 s covers answer time. Whether the hangup must land only after audio stops, or strictly at 15 s, is `unverified`; a SIP trace of a stock deployment would settle it.
+1. The 16-bit `ssrc` range (fact 4) is unusual for RTP; whether any SIP peer or recorder depends on it is `unverified`. Resolve by checking what jitsi-meet does with the SIP leg's SSRC in translator mode. blocked: checking what jitsi-meet does with the sip leg's ssrc in translator mode — not answerable statically in this pass
+2. `MAX_OCCUPANTS_SOUND_DURATION_SEC` is 15 s for a 10 s file (SoundNotificationManager.java:120-124); the extra 5 s covers answer time. Whether the hangup must land only after audio stops, or strictly at 15 s, is `unverified`; a SIP trace of a stock deployment would settle it. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

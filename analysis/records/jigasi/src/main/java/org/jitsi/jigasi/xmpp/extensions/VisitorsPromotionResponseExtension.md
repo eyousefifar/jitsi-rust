@@ -53,4 +53,6 @@ No upstream test. Add a Rust parse test: allow=true/false/missing, absent jid/us
 
 ## Open questions
 
-1. The exact `VisitorsIq` namespace string and whether `promotion-response` also appears in IQ results vs sets. Resolve from a captured focus-to-jigasi promotion exchange before freezing the `visitors/` fixture.
+1. The exact `VisitorsIq` namespace string and whether `promotion-response` also appears in IQ results vs sets. Resolve from a captured focus-to-jigasi promotion exchange before freezing the `visitors/` fixture. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

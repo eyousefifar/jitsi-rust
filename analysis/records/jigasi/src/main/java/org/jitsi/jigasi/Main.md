@@ -67,4 +67,6 @@ No upstream test targets `Main` directly; `CallsHandlingTest` boots through `Mai
 
 ## Open questions
 
-1. Whether `--min-port`/`--max-port` semantics must match jigasi's per-call allocation model in the Rust RTP stack; resolve when the `sip` crate media module is designed.
+1. Whether `--min-port`/`--max-port` semantics must match jigasi's per-call allocation model in the Rust RTP stack; resolve when the `sip` crate media module is designed. blocked: deferred by design — resolve the `sip` crate media module is designed
+
+## 

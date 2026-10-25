@@ -59,4 +59,6 @@ Reason tests_to_port is empty: no upstream test covers this class. Port-level te
 
 ## Open questions
 
-1. Whether `stopAtNextPlayback`'s interrupt can cut a file mid-playback upstream: `injectSoundFile` runs synchronously on the queue thread and `interrupt` targets the same thread, so a mid-file cut is possible if the inject path blocks (PlaybackQueue.java:206-211, 224-232). Confirm against `injectSoundFileInStream` (SoundNotificationManager.java:352) when porting the audio sink.
+1. Whether `stopAtNextPlayback`'s interrupt can cut a file mid-playback upstream: `injectSoundFile` runs synchronously on the queue thread and `interrupt` targets the same thread, so a mid-file cut is possible if the inject path blocks (PlaybackQueue.java:206-211, 224-232). Confirm against `injectSoundFileInStream` (SoundNotificationManager.java:352) when porting the audio sink. blocked: not answerable from the corpus; needs port-time verification
+
+## 

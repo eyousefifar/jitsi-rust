@@ -55,4 +55,6 @@ Port `src/test/kotlin/org/jitsi/jibri/util/XrandrTest.kt` (XrandrTest.kt:52-104)
 
 ## Open questions
 
-1. Whether the deployment tooling that writes the X server Modelines (docker-jitsi-meet jibri entrypoint) enumerates specific resolutions the port must support; resolve by checking docker-jitsi-meet when porting `Screen`.
+1. Whether the deployment tooling that writes the X server Modelines (docker-jitsi-meet jibri entrypoint) enumerates specific resolutions the port must support; resolve by checking docker-jitsi-meet when porting `Screen`. blocked: checking docker-jitsi-meet when porting `screen` — not answerable statically in this pass
+
+## 

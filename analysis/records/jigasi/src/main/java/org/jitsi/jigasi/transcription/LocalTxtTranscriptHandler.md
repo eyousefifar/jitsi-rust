@@ -66,5 +66,7 @@ No upstream unit test exists for this handler. Required: fixture `sip/transcript
 
 ## Open questions
 
-1. `saveTranscriptStringToFile` and `generateHardToGuessTimeString` live in `AbstractTranscriptPublisher`; their exact file-creation semantics (permissions, collision behavior) are `unverified` here and belong to that record.
-2. Whether the welcome-message advertisement depends on `ADVERTISE_URL` config (jigasi:.../transcription/AbstractTranscriptPublisher.java:118-121); resolve in the `AbstractTranscriptPublisher` record.
+1. `saveTranscriptStringToFile` and `generateHardToGuessTimeString` live in `AbstractTranscriptPublisher`; their exact file-creation semantics (permissions, collision behavior) are `unverified` here and belong to that record. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether the welcome-message advertisement depends on `ADVERTISE_URL` config (jigasi:.../transcription/AbstractTranscriptPublisher.java:118-121); resolve in the `AbstractTranscriptPublisher` record. blocked: not answerable from the corpus; needs port-time verification
+
+## 

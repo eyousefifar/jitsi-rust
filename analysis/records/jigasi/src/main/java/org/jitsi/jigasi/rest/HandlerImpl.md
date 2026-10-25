@@ -67,5 +67,7 @@ No `HandlerImplTest` upstream (`src/test/java/org/jitsi/jigasi/rest/` holds only
 
 ## Open questions
 
-1. The prompt context mentions a `/dial` REST route in this file. The current source has no dial endpoint (grep over `reference/jigasi/src/main/java/org/jitsi/jigasi/rest/` finds none); SIP dial-out arrives via the XMPP call-control IQs instead. Confirm against an older jigasi tag if a `/dial` API parity item exists.
-2. `enableGracefulShutdownMode` runs on a detached thread (fact 4); whether it is idempotent under double-POST is decided in the `JigasiBundleActivator` record. Resolve there before porting the shutdown flag.
+1. The prompt context mentions a `/dial` REST route in this file. The current source has no dial endpoint (grep over `reference/jigasi/src/main/java/org/jitsi/jigasi/rest/` finds none); SIP dial-out arrives via the XMPP call-control IQs instead. Confirm against an older jigasi tag if a `/dial` API parity item exists. blocked: not answerable from the corpus; needs port-time verification
+2. `enableGracefulShutdownMode` runs on a detached thread (fact 4); whether it is idempotent under double-POST is decided in the `JigasiBundleActivator` record. Resolve there before porting the shutdown flag. blocked: port design decision (record the choice at implementation time)
+
+## 

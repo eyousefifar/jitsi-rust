@@ -76,7 +76,7 @@ The focus's one Smack connection wrapper per XMPP server role: it owns the TCP/T
 | Stream-parse stanzas with quick-xml event iteration into `crates/protocol` types, no intermediate string per stanza | One parse per stanza; no Smack-style double representation | medium | Checklist item 1: control-plane messages, but join storms and MUC presences at 100+ occupants multiply this |
 | Batch presence handling per read batch (process the whole XML chunk before yielding) | Fewer task wakeups per stanza burst | low | Checklist item 6: async technique; keep per-stanza ordering exact |
 
-What breaks first at 10x scale: a single TCP connection serializes all focus traffic; head-of-line blocking on one slow stanza parse delays MUC presences and IQ replies alike. The port must keep parse cost off the socket read loop. None of S1-S8 (media packet path) applies; S9 permessage-deflate does not apply because this is raw XMPP over TCP, and upstream enables no XMPP compression (unverified for all deployments, true for this file).
+What breaks first at 10x scale: a single TCP connection serializes all focus traffic; head-of-line blocking on one slow stanza parse delays MUC presences and IQ replies alike. The port must keep parse cost off the socket read loop. None of S1-S8 (media packet path) applies; S9 permessage-deflate does not apply because this is raw XMPP over TCP, and upstream enables no XMPP compression (unverified for all deployments, true for this file). — blocker: needs live observation or the referenced external source
 
 ## Tests and fixtures
 

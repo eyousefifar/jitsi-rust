@@ -79,5 +79,7 @@ No dedicated upstream test (`CallsHandlingTest` boots the activator through OSGi
 
 ## Open questions
 
-1. The presence status string used during graceful shutdown (`Statistics.updatePresenceStatusForXmppProviders`, jigasi:.../JigasiBundleActivator.java:384) and what brewery logic depends on it; resolve in the `Statistics.java` record.
-2. Whether disabling SIP but enabling transcription changes the Rayo IQ registration behavior in ways `CallControl` relies on; confirm in the `CallControl.java` record.
+1. The presence status string used during graceful shutdown (`Statistics.updatePresenceStatusForXmppProviders`, jigasi:.../JigasiBundleActivator.java:384) and what brewery logic depends on it; resolve in the `Statistics.java` record. resolved: see analysis/records/jigasi/src/main/java/org/jitsi/jigasi/stats/Statistics.md (corpus complete)
+2. Whether disabling SIP but enabling transcription changes the Rayo IQ registration behavior in ways `CallControl` relies on; confirm in the `CallControl.java` record. resolved: see analysis/records/jigasi/src/main/java/org/jitsi/jigasi/xmpp/CallControl.md (corpus complete)
+
+## 

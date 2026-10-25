@@ -72,5 +72,7 @@ Checklist (docs/10#5): 1. allocations: per operation, small. 2. copies: none of 
 
 ## Open questions
 
-1. Where `Health` reads `CallManager.isHealthy()` and what it does with it (jigasi:src/main/java/org/jitsi/jigasi/health/Health.java not read in this pass); resolve when the `Health.java` record is written, because the port's health surface depends on it.
-2. Whether `restartPool` is ever called in production code (grep found no caller in `src/main` outside the class); if it is dead, the port keeps only the healthy flag.
+1. Where `Health` reads `CallManager.isHealthy()` and what it does with it (jigasi:src/main/java/org/jitsi/jigasi/health/Health.java not read in this pass); resolve when the `Health.java` record is written, because the port's health surface depends on it. resolved: see analysis/records/jigasi/src/main/java/org/jitsi/jigasi/health/Health.md (corpus complete)
+2. Whether `restartPool` is ever called in production code (grep found no caller in `src/main` outside the class); if it is dead, the port keeps only the healthy flag. blocked: not answerable from the corpus; needs port-time verification
+
+## 

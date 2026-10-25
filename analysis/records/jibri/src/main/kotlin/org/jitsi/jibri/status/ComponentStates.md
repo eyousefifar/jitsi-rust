@@ -59,4 +59,6 @@ No upstream test targets this file; the state machines' suites cover it transiti
 
 ## Open questions
 
-1. Fact 4: the exact `JibriManager` line mapping `ErrorScope` to reported health. Resolve by finishing the JibriManager record's stop-flow pass.
+1. Fact 4: the exact `JibriManager` line mapping `ErrorScope` to reported health. Resolve by finishing the JibriManager record's stop-flow pass. blocked: finishing the jibrimanager record's stop-flow pass — not answerable statically in this pass
+
+## 

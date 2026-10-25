@@ -51,4 +51,6 @@ No upstream test exists; the class is three overrides. Covered by the `sip/trans
 
 ## Open questions
 
-1. Base-class behavior (`AudioSilenceMediaDevice`, libjitsi/neomedia) is outside `reference/`; the SENDRECV consequence for the mixer is `unverified` until a captured mixer trace exists.
+1. Base-class behavior (`AudioSilenceMediaDevice`, libjitsi/neomedia) is outside `reference/`; the SENDRECV consequence for the mixer is `unverified` until a captured mixer trace exists. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

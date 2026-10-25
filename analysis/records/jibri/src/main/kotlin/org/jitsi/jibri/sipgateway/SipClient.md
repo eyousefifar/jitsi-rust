@@ -54,4 +54,6 @@ No upstream unit test covers this file; `tests_to_port` is empty for that reason
 
 ## Open questions
 
-1. `autoAnswerTimer` defaults to 30 even when `autoAnswer` is false (fact 1); the value is only used by pjsua in auto-answer mode. Confirm no other reader exists when porting the params struct. Currently unverified beyond these two files.
+1. `autoAnswerTimer` defaults to 30 even when `autoAnswer` is false (fact 1); the value is only used by pjsua in auto-answer mode. Confirm no other reader exists when porting the params struct. Currently unverified beyond these two files. blocked: not answerable from the corpus; needs port-time verification
+
+## 

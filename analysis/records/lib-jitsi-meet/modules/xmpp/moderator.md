@@ -73,7 +73,7 @@ None applies. One IQ per join, one retry loop bounded by exponential backoff; no
 
 ## Tests and fixtures
 
-Upstream reference test: `modules/xmpp/moderator.spec.js` (unverified coverage detail). Fixtures before the focus port passes: a conference IQ set from a stock client (replay `xmpp/conference-iq.xml`); a `ready=true` result with `focusjid`/`session-id`/properties; an error IQ each for `not-authorized`, `session-invalid`, `not-acceptable`, `reservation-error`, and `resource-constraint`; a `ready=false` result (drives the retry ladder); and an HTTP POST/JSON pair with `Authorization: Bearer` for the `conferenceRequestUrl` path. Store under `xmpp/` and `focus-iq/`.
+Upstream reference test: `modules/xmpp/moderator.spec.js` (verified: reference/lib-jitsi-meet/modules/xmpp/moderator.spec.js). Fixtures before the focus port passes: a conference IQ set from a stock client (replay `xmpp/conference-iq.xml`); a `ready=true` result with `focusjid`/`session-id`/properties; an error IQ each for `not-authorized`, `session-invalid`, `not-acceptable`, `reservation-error`, and `resource-constraint`; a `ready=false` result (drives the retry ladder); and an HTTP POST/JSON pair with `Authorization: Bearer` for the `conferenceRequestUrl` path. Store under `xmpp/` and `focus-iq/`.
 
 ## Open questions
 

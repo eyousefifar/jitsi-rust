@@ -58,5 +58,7 @@ No upstream test boots `AbstractJettyBundleActivator` directly. Port-level accep
 
 ## Open questions
 
-1. `JettyBundleActivatorConfig` property names and defaults (host key, TLS port key, keystore password key) are `unverified` — the class lives in jicoco-jetty, not `reference/`. Resolve from the jicoco GitHub source or a running jigasi's config dump before fixing the `sip` config schema.
-2. Whether `needClientAuth=true` deployments exist in the wild (docker-jitsi-meet). `unverified`; check the docker templates in `reference/docker-jitsi-meet`.
+1. `JettyBundleActivatorConfig` property names and defaults (host key, TLS port key, keystore password key) are `unverified` — the class lives in jicoco-jetty, not `reference/`. Resolve from the jicoco GitHub source or a running jigasi's config dump before fixing the `sip` config schema. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether `needClientAuth=true` deployments exist in the wild (docker-jitsi-meet). `unverified`; check the docker templates in `reference/docker-jitsi-meet`. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

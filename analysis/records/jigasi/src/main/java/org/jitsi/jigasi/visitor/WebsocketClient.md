@@ -64,5 +64,7 @@ No upstream test covers the visitor client. Port-level tests: CONNECT/SUBSCRIBE 
 
 ## Open questions
 
-1. Fact 7: confirm the queue service sends heartbeats as text frames; if binary, upstream's `lastServerActivity` goes stale and the ponger reconnects every 2x interval. Resolve with a captured STOMP session (`visitors/` fixture) before porting the heartbeat logic.
-2. Whether `randomDelayMs` can be absent in the live message; the code would then schedule at delay 0 (`(long)(Math.random() * null-unbox)` throws). `unverified`. Resolve from the visitors component spec in `crates/xmpp`.
+1. Fact 7: confirm the queue service sends heartbeats as text frames; if binary, upstream's `lastServerActivity` goes stale and the ponger reconnects every 2x interval. Resolve with a captured STOMP session (`visitors/` fixture) before porting the heartbeat logic. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether `randomDelayMs` can be absent in the live message; the code would then schedule at delay 0 (`(long)(Math.random() * null-unbox)` throws). `unverified`. Resolve from the visitors component spec in `crates/xmpp`. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

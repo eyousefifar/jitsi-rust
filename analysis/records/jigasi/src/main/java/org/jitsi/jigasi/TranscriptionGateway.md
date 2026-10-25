@@ -63,4 +63,6 @@ No upstream test touches this gateway: `CallsHandlingTest` only notes its absenc
 
 ## Open questions
 
-1. The remote config contract (`transcriberType` values beyond the four static names) is deployment-specific and `unverified`; confirm from the deployment's config service before M7.
+1. The remote config contract (`transcriberType` values beyond the four static names) is deployment-specific and `unverified`; confirm from the deployment's config service before M7. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

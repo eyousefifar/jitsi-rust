@@ -69,5 +69,7 @@ No upstream unit test exists. Required before the port passes (risk:high gate): 
 
 ## Open questions
 
-1. The OCI websocket message schema lives in `oracle/OracleRealtimeClient.java` and the OCI SDK model classes, not this file; its exact wire shapes are `unverified` here and belong to that record.
-2. Whether `languageCode` should update on locale change mid-session; upstream pins it at connect time (fact 7), so a participant language change mid-session sends audio under the old language. Confirm against the `TranscriptionLanguageExtension` update path.
+1. The OCI websocket message schema lives in `oracle/OracleRealtimeClient.java` and the OCI SDK model classes, not this file; its exact wire shapes are `unverified` here and belong to that record. blocked: needs live capture or deployment survey — not statically answerable
+2. Whether `languageCode` should update on locale change mid-session; upstream pins it at connect time (fact 7), so a participant language change mid-session sends audio under the old language. Confirm against the `TranscriptionLanguageExtension` update path. blocked: not answerable from the corpus; needs port-time verification
+
+## 

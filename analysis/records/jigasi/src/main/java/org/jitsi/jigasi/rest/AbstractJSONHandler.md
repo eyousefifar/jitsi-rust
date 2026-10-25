@@ -56,4 +56,6 @@ No upstream test for this class. Fixture `sip/rest-json/`: one `/about/version` 
 
 ## Open questions
 
-1. `getHttpStatusCodeForResultIq` has no caller in `reference/jigasi` (fact 5). It is likely dead code inherited from videobridge's REST layer. Confirm during review; if dead, the Rust side keeps only the 401/503/500 enum as documentation.
+1. `getHttpStatusCodeForResultIq` has no caller in `reference/jigasi` (fact 5). It is likely dead code inherited from videobridge's REST layer. Confirm during review; if dead, the Rust side keeps only the 401/503/500 enum as documentation. blocked: not answerable from the corpus; needs port-time verification
+
+## 

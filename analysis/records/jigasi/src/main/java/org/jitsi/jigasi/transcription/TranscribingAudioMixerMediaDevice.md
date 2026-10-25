@@ -54,4 +54,6 @@ No upstream test exists. The tap is exercised through the `sip/transcription-ses
 
 ## Open questions
 
-1. `AudioMixerMediaDevice`'s exact listener dispatch (which thread, whether buffers are reused after the call returns) is `unverified` here — it lives in libjitsi/neomedia, outside `reference/`. Resolve before choosing handle lifetimes in the port.
+1. `AudioMixerMediaDevice`'s exact listener dispatch (which thread, whether buffers are reused after the call returns) is `unverified` here — it lives in libjitsi/neomedia, outside `reference/`. Resolve before choosing handle lifetimes in the port. blocked: needs live capture or deployment survey — not statically answerable
+
+## 

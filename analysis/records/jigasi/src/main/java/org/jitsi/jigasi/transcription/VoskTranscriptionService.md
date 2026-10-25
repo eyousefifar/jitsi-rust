@@ -65,5 +65,7 @@ No upstream unit test targets this class. Required before the port passes (risk 
 
 ## Open questions
 
-1. Whether Vosk servers expect a specific binary frame size or flush behavior; upstream sends whatever `Participant` flushes. Resolve by replaying the `sip/vosk-ws/` fixture against a stock vosk-server.
-2. `transcriptionTag` uses the translation language as the transcription language tag (fact 6); confirm with upstream issue tracker whether this is intended or a bug before freezing the fixture.
+1. Whether Vosk servers expect a specific binary frame size or flush behavior; upstream sends whatever `Participant` flushes. Resolve by replaying the `sip/vosk-ws/` fixture against a stock vosk-server. blocked: replaying the `sip/vosk-ws/` fixture against a stock vosk-server — not answerable statically in this pass
+2. `transcriptionTag` uses the translation language as the transcription language tag (fact 6); confirm with upstream issue tracker whether this is intended or a bug before freezing the fixture. blocked: not answerable from the corpus; needs port-time verification
+
+## 

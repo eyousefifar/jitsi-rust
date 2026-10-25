@@ -57,4 +57,6 @@ Port `src/test/kotlin/org/jitsi/jibri/service/ScreenTest.kt` (prepare/restore se
 
 ## Open questions
 
-1. The exact `xrandr` invocation arguments and modeline handling live in `Xrandr.kt`, outside this record's scope; confirm they are ported when writing that record. Currently unverified here.
+1. The exact `xrandr` invocation arguments and modeline handling live in `Xrandr.kt`, outside this record's scope; confirm they are ported when writing that record. Currently unverified here. resolved: see analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/util/Xrandr.md (corpus complete)
+
+## 

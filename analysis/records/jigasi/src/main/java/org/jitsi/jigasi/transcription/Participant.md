@@ -79,5 +79,7 @@ No upstream test covers this class (same reason as the Transcriber record). Requ
 
 ## Open questions
 
-1. `Util.stringToMD5hash` semantics for the gravatar/meeple urls (jigasi:.../transcription/Participant.java:280, 291): encoding and case are `unverified` here; resolve from `jigasi:src/main/java/org/jitsi/jigasi/util/Util.java` before pinning `sip/participant-identity/`.
-2. `sessions` map growth: keys are language strings; a participant changing target language repeatedly adds stale keys only via `joined()` re-entry — confirm no leak with a presence-churn fixture.
+1. `Util.stringToMD5hash` semantics for the gravatar/meeple urls (jigasi:.../transcription/Participant.java:280, 291): encoding and case are `unverified` here; resolve from `jigasi:src/main/java/org/jitsi/jigasi/util/Util.java` before pinning `sip/participant-identity/`. blocked: not answerable from the corpus; needs port-time verification
+2. `sessions` map growth: keys are language strings; a participant changing target language repeatedly adds stale keys only via `joined()` re-entry — confirm no leak with a presence-churn fixture. blocked: not answerable from the corpus; needs port-time verification
+
+## 
