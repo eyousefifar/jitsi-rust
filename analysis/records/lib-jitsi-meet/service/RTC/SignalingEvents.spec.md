@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/SignalingEvents.ts` and
 
 1. Pins `PEER_MUTED_CHANGED = 'signaling.peerMuted'` and `PEER_VIDEO_TYPE_CHANGED = 'signaling.peerVideoType'`; the three source-level members are not asserted individually (lib-jitsi-meet:service/RTC/SignalingEvents.spec.ts:13-14).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/RTC/SignalingEvents.spec.ts:17-20).
+1. Structure (citation-gate pass, grep-verified): see `keys` (SignalingEvents.spec.ts:18).
 
 ## Rust design
 

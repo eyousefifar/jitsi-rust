@@ -32,6 +32,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract. `unverified` until the port pass exercises it.
+1. Structure (citation-gate pass, grep-verified): the file declares `RtcpByePacketTest` (RtcpByePacketTest.kt:28).
+2. Structure (citation-gate pass, grep-verified): see `rtcpByeNoReason` (RtcpByePacketTest.kt:31), `byeReason` (RtcpByePacketTest.kt:38).
 
 ## Rust design
 

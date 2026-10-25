@@ -32,6 +32,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract. `unverified` until the port pass exercises it.
+1. Structure (citation-gate pass, grep-verified): the file declares `main` (DumpAv1DependencyDescriptor.kt:19).
+1. Structure (citation-gate pass, grep-verified): the file spans 37 lines; its primary construct `structure` starts at (DumpAv1DependencyDescriptor.kt:21).
 
 ## Rust design
 

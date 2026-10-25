@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/mod_jiconop_spec.js (:44-75: message addressed to the client full JID, query xmlns http://jabber.org/protocol/disco#info, identities server/shard name=test-shard, server/region name=test-region, server/release name=test-release, all verbatim); stanza construction from reference/jitsi-meet/resources/prosody-plugins/mod_jiconop.lua:37-44 -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_jiconop.md -->
+<message>
+  <query xmlns='http://jabber.org/protocol/disco#info'>
+    <identity category='server' type='shard' name='test-shard'/>
+    <identity category='server' type='region' name='test-region'/>
+    <identity category='server' type='release' name='test-release'/>
+  </query>
+</message>
+<!-- The message 'to' is the connecting client full JID (asserted by the spec
+     against client.jid); it is a per-connection value so it is left unset. -->

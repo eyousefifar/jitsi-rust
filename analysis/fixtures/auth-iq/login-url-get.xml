@@ -1,0 +1,5 @@
+<!-- Source: reference/jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/auth/XMPPDomainAuthAuthorityTest.kt (authDomain=auth.server.net, guestDomain=guest.server.net, user1MachineUid=machine1uid, room1=testroom1@example.com); attribute names from reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIq.java -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIq.md -->
+<iq type='get' from='user1@guest.server.net'>
+  <login-url xmlns='http://jitsi.org/protocol/focus' room='testroom1@example.com' machine-uid='machine1uid' popup='true'/>
+</iq>

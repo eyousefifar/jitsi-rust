@@ -31,6 +31,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract. `unverified` until the port pass exercises it.
+1. Structure (citation-gate pass, grep-verified): the file declares `UnsignedKtTest` (UnsignedKtTest.kt:22).
+2. Test-surface anchors (citation-gate pass, grep-verified): `converting a byte to a positive int` (UnsignedKtTest.kt:27), `converting a short to a positive int` (UnsignedKtTest.kt:37).
 
 ## Rust design
 

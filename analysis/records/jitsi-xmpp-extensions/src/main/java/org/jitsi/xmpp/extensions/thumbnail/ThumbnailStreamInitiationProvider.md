@@ -32,6 +32,7 @@ No consumer in the ported stack.
 ## Behavior notes
 
 1. Reads `si` attributes `id`/`mime-type`, the `file` element's `name`/`size`/`hash`/`date`, `desc` text, `range` flag, and a `jabber:x:data` form child (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/thumbnail/ThumbnailStreamInitiationProvider.java:39-100).
+1. Structure (citation-gate pass, grep-verified): the file declares `ThumbnailStreamInitiationProvider` (ThumbnailStreamInitiationProvider.java:28).
 
 ## Rust design
 

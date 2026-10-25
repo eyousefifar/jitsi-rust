@@ -31,6 +31,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract. `unverified` until the port pass exercises it.
+1. Structure (citation-gate pass, grep-verified): the file declares `haveSameContentAs` (ByteBuffer.kt:24).
+1. Test-surface anchors (citation-gate pass, grep-verified): `test` (ByteBuffer.kt:26).
 
 ## Rust design
 

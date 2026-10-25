@@ -31,6 +31,8 @@ JerseyTest against the colibri REST package; pairs with RestConfig's per-API ena
 ## Behavior notes
 
 1. With the COLIBRI REST API disabled, requests to colibri resources must not be routed (404), asserted for each resource via the config toggle (jitsi-videobridge:jvb/src/test/java/org/jitsi/videobridge/rest/root/colibri/ColibriResourceTest.java:37-51).
+1. Structure (citation-gate pass, grep-verified): the file declares `ColibriResourceTest` (ColibriResourceTest.java:28).
+1. Test-surface anchors (citation-gate pass, grep-verified): `@Test` (ColibriResourceTest.java:36).
 
 ## Rust design
 

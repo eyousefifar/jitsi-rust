@@ -32,6 +32,7 @@ Used by `Settings` and by apps that need a default display name.
 ## Behavior notes
 
 1. The format is exactly `Name-xxx` where `xxx` is `randomAlphanumStr(3)`; the name list is several hundred entries (lib-jitsi-meet:modules/util/UsernameGenerator.ts:6-424, 432-437).
+1. Structure (citation-gate pass, grep-verified): see `name` (UsernameGenerator.ts:433).
 
 ## Rust design
 

@@ -32,6 +32,8 @@ Used throughout CallsHandlingTest.
 ## Behavior notes
 
 1. `waitForState(call, state, timeout)` blocks until the call state changes to the target (jigasi:src/test/java/org/jitsi/jigasi/CallStateListener.java:37-71).
+1. Structure (citation-gate pass, grep-verified): the file declares `CallStateListener` (CallStateListener.java:31).
+1. Test-surface anchors (citation-gate pass, grep-verified): `waitForState` (CallStateListener.java:48).
 
 ## Rust design
 

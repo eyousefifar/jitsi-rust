@@ -31,6 +31,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract. `unverified` until the port pass exercises it.
+1. Structure (citation-gate pass, grep-verified): the file declares `ByteExtensionsTest` (ByteExtensionsTest.kt:21).
+2. Test-surface anchors (citation-gate pass, grep-verified): `Byte.getBit` (ByteExtensionsTest.kt:26), `Byte.putBit` (ByteExtensionsTest.kt:39).
 
 ## Rust design
 

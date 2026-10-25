@@ -33,6 +33,7 @@ Karma unit test. It imports every export of `JitsiMediaDevicesEvents.ts` and pin
 
 1. Pins 3 device event strings: `DEVICE_LIST_CHANGED = 'mediaDevices.devicechange'`, `PERMISSIONS_CHANGED = 'rtc.permissions_changed'`, `PERMISSION_PROMPT_IS_SHOWN = 'mediaDevices.permissionPromptIsShown'` (lib-jitsi-meet:JitsiMediaDevicesEvents.spec.ts:14-16).
 2. The unknown-members test closes the export set (lib-jitsi-meet:JitsiMediaDevicesEvents.spec.ts:19-22).
+1. Structure (citation-gate pass, grep-verified): see `keys` (JitsiMediaDevicesEvents.spec.ts:20).
 
 ## Rust design
 

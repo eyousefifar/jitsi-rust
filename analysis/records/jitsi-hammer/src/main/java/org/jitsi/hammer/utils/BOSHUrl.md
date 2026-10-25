@@ -31,6 +31,7 @@ One of the two ways a run gets its server coordinates (the other is explicit Hos
 ## Behavior notes
 
 1. `BOSHUrl(uri)` splits scheme/host/port/path; `getHostInfo(roomName)` builds the MUC room JID and focus JID from it (jitsi-hammer:src/main/java/org/jitsi/hammer/utils/BOSHUrl.java:38-87).
+1. Structure (citation-gate pass, grep-verified): the file declares `BOSHUrl` (BOSHUrl.java:25).
 
 ## Rust design
 

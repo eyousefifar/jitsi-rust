@@ -1,0 +1,8 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/Caps.ts (node default http://jitsi.org/jitsimeet at :99, hash sha-1 via b64_sha1 at :46-59); xmlns http://jabber.org/protocol/caps registered in Caps.ts:126 -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.md; analysis/records/lib-jitsi-meet/modules/xmpp/sha1.md -->
+<presence>
+  <c xmlns='http://jabber.org/protocol/caps' hash='sha-1' node='http://jitsi.org/jitsimeet' ver=''/>
+</presence>
+<!-- ver is the base64 SHA-1 over sorted identities and features, computed at
+     runtime (Caps.ts:46-59); no known-answer ver string exists in the cited
+     upstream sources, so the attribute value is left empty rather than invented. -->

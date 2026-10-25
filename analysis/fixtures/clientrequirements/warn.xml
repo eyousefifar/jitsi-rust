@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIqTest.kt (validXml and the warn/invalid-action cases, verbatim) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.md; analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/MissingFeatureExtension.md; analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.md -->
+<iq to='t' from='f' type='set'>
+    <client-requirements xmlns='jitsi:client-requirements' action='warn'/>
+</iq>

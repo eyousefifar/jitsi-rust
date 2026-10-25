@@ -34,6 +34,7 @@ Carrier of call state in the protocol fakes; `hangup` ends the call and disconne
 
 1. `isConferenceFocus` is always false and sound-level listeners are ignored (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockCall.java:19-33).
 2. `hangup` sets `CALL_ENDED` and disconnects all peers (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockCall.java:43-49).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockCall` (MockCall.java:27).
 
 ## Rust design
 

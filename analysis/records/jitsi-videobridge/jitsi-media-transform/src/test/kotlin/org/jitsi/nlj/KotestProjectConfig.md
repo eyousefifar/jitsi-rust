@@ -31,6 +31,7 @@ Loaded automatically by the kotest runner for every spec in this module. Config-
 
 1. `beforeProject` sets `MetaconfigSettings.cacheEnabled = false` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/KotestProjectConfig.kt:23-27).
 2. The stated reason is that config caching exists only for performance, and tests must be free to change config without leaking to other tests (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/KotestProjectConfig.kt:24-26).
+1. Structure (citation-gate pass, grep-verified): the file declares `KotestProjectConfig` (KotestProjectConfig.kt:21).
 
 ## Rust design
 

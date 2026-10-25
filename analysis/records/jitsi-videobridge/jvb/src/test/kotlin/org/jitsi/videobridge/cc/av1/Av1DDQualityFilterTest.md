@@ -33,6 +33,7 @@ AV1 dependency-descriptor quality filter conformance: frame acceptance for non-s
 1. Non-scalable: every frame accepted (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/av1/Av1DDQualityFilterTest.kt:31-44).
 2. Temporal and spatial scalability: acceptance honors the target layer and descriptor dependencies (contexts at lines 46-215).
 3. K-SVC with a temporal shift and single/multi-encoding simulcast pin the descriptor-driven accept matrix (contexts at lines 216-678).
+2. Structure (citation-gate pass, grep-verified): the file declares `Av1DDQualityFilterTest` (Av1DDQualityFilterTest.kt:28), `testGenerator` (Av1DDQualityFilterTest.kt:679).
 
 ## Rust design
 

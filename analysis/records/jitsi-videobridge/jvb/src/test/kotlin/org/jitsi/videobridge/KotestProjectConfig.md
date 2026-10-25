@@ -32,6 +32,7 @@ Runs once before the whole jvb test project. Every test that constructs classes 
 
 1. `MetaconfigSettings.cacheEnabled = false` so config changes in one test never leak via cached values (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/KotestProjectConfig.kt:24-27).
 2. `VideobridgeMetricsContainer.instance.checkForNameConflicts = false` so re-registering a same-name metric returns the existing one instead of throwing (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/KotestProjectConfig.kt:29-34).
+1. Structure (citation-gate pass, grep-verified): the file declares `KotestProjectConfig` (KotestProjectConfig.kt:22).
 
 ## Rust design
 

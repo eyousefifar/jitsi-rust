@@ -35,6 +35,7 @@ Sent by [[jitsi-hammer:src/main/java/org/jitsi/hammer/FakeUser.java]] after join
 
 1. Element `conference`, namespace `http://jitsi.org/protocol/focus` (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/ConferenceInitiationIQ.java:37-42).
 2. Holds a list of `ConferencePropertyPacketExtension` parameters (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/ConferenceInitiationIQ.java:60-100).
+1. Structure (citation-gate pass, grep-verified): the file declares `ConferenceInitiationIQ` (ConferenceInitiationIQ.java:31).
 
 ## Rust design
 

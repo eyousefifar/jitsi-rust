@@ -35,6 +35,7 @@ Uses a fake `AgentFactory` recording created agents (`agents.created`), a mock l
 2. After establishment, `requestIceRestart()` returns `STARTED`, creates a new Agent, and `describe()` reports the new ufrag/password with `iceGeneration == 1` (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/transport/ice/IceTransportRestartTest.kt:84-101).
 3. The old Agent keeps sending until the new one connects; connectivity checks do not start before peer credentials arrive; a repeated request re-describes the pending agent without creating a third (lines 103-129, 176-200).
 4. Failure and config paths: new-agent failure, stop(), disabled restarts (`With ICE restarts disabled`) and a non-positive restart timeout are all rejected/di-graceful (lines 202-330).
+2. Structure (citation-gate pass, grep-verified): the file declares `IceTransportRestartTest` (IceTransportRestartTest.kt:42), `createTransport` (IceTransportRestartTest.kt:51).
 
 ## Rust design
 

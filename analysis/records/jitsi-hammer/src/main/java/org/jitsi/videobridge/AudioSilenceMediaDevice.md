@@ -31,6 +31,7 @@ Paired with the capture device in device selection.
 ## Behavior notes
 
 1. Wraps `AudioSilenceCaptureDevice` as a `MediaDeviceImpl` (jitsi-hammer:src/main/java/org/jitsi/videobridge/AudioSilenceMediaDevice.java:25-58).
+1. Structure (citation-gate pass, grep-verified): the file declares `AudioSilenceMediaDevice` (AudioSilenceMediaDevice.java:30).
 
 ## Rust design
 

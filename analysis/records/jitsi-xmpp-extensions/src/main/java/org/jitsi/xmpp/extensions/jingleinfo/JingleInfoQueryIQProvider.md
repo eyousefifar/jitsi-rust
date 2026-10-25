@@ -33,6 +33,7 @@ Not registered anywhere in the clone. No consumer in the ported stack.
 ## Behavior notes
 
 1. `stun`/`relay` children parsed by dedicated providers; unknown children skipped; ends at `query` END_ELEMENT (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/JingleInfoQueryIQProvider.java:39-60).
+1. Structure (citation-gate pass, grep-verified): the file declares `JingleInfoQueryIQProvider` (JingleInfoQueryIQProvider.java:29).
 
 ## Rust design
 

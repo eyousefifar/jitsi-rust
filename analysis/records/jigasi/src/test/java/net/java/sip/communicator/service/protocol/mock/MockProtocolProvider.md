@@ -35,6 +35,7 @@ Central fake: registration state, protocol name, and opt-in operation sets per p
 
 1. Registration is a state flip with events (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProvider.java:43-80).
 2. The `include*` methods register operation-set implementations on demand (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProvider.java:117-144).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockProtocolProvider` (MockProtocolProvider.java:29).
 
 ## Rust design
 

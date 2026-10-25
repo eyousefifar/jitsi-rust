@@ -32,6 +32,7 @@ Extends ConfigTest; feeds `getLastNLimit(conferenceSize)` used by load managemen
 
 1. With the table {40:10, 20:20, 30:15, 50:5} given out of order: size 19 → -1 (no limit), 20-29 → 20, 30-39 → 15, 40-49 → 10, 50+ → 5 (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/ConferenceSizeLastNLimitsTest.kt:23-48).
 2. With no limits configured, every size returns -1 (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/ConferenceSizeLastNLimitsTest.kt:52-59).
+1. Structure (citation-gate pass, grep-verified): the file declares `ConferenceSizeLastNLimitsTest` (ConferenceSizeLastNLimitsTest.kt:21).
 
 ## Rust design
 

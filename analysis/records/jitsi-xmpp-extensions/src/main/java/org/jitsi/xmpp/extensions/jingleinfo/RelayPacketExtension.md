@@ -31,6 +31,7 @@ Parsed by `RelayProvider`. No consumer in the ported stack.
 ## Behavior notes
 
 1. Custom `toXML`: `<relay>` with optional `<token>` then children — a hand-rolled serializer that bypasses the attribute map (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/RelayPacketExtension.java:46-64).
+1. Structure (citation-gate pass, grep-verified): the file declares `RelayPacketExtension` (RelayPacketExtension.java:28).
 
 ## Rust design
 

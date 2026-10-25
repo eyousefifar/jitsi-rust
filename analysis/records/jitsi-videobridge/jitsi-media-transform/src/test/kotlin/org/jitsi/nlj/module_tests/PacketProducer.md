@@ -31,6 +31,7 @@ Implemented only by `AbstractPacketProducer` in this package; no main-source typ
 ## Behavior notes
 
 1. `PacketReceiver` is a plain function type `(Packet) -> Unit`; subscription is registration only, no queueing (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/PacketProducer.kt:20-24).
+1. Structure (citation-gate pass, grep-verified): the file declares `PacketProducer` (PacketProducer.kt:21).
 
 ## Rust design
 

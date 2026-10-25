@@ -32,6 +32,7 @@ Satisfies the `CallPeerMediaHandler` contract without media for the fakes.
 ## Behavior notes
 
 1. Transport managers are null; the error helper rethrows `OperationFailedException` (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockPeerMediaHandler.java:22-42).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockPeerMediaHandler` (MockPeerMediaHandler.java:27).
 
 ## Rust design
 

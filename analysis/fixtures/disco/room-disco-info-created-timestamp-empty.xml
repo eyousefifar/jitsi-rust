@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_conference_duration.lua (field var/label verbatim, value = room.created_timestamp or "" (:16-20)); two-occupant rule from the record text -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_conference_duration.md -->
+<iq type='result'>
+  <query xmlns='http://jabber.org/protocol/disco#info'>
+    <x xmlns='jabber:x:data' type='result'>
+      <field var='muc#roominfo_created_timestamp' label='The meeting created_timestamp.'>
+        <value></value>
+      </field>
+    </x>
+  </query>
+</iq>

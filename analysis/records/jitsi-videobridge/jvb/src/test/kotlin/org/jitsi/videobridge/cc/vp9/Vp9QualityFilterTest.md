@@ -33,6 +33,7 @@ VP9 layer-acceptance conformance for `Vp9QualityFilter` across stream shapes: no
 1. Non-scalable streams: all frames accepted (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilterTest.kt:28-40).
 2. Temporal/spatial scalability: frames above the target layer are dropped and keyframes reset the filter state (contexts at lines 42-192).
 3. K-SVC and simulcast: acceptance follows the target spatial layer per encoding, including flexibility/dependency descriptors (contexts at lines 194-400, generator at 402+).
+2. Structure (citation-gate pass, grep-verified): the file declares `Vp9QualityFilterTest` (Vp9QualityFilterTest.kt:25), `testGenerator` (Vp9QualityFilterTest.kt:401).
 
 ## Rust design
 

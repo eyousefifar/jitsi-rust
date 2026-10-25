@@ -32,6 +32,7 @@ Source record for the factory is the Java test's record (linked). The Kotlin fil
 ## Behavior notes
 
 1. `createMediaSources(listOf(createSource(1)), emptyList())` with a nameless source throws `IllegalArgumentException` with message exactly "The 'name' is missing in the source description" (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/MediaSourceFactoryTest.kt:35-41).
+2. Structure (citation-gate pass, grep-verified): the file declares `createSource` (MediaSourceFactoryTest.kt:25), `MediaSourceFactoryTest` (MediaSourceFactoryTest.kt:29).
 
 ## Rust design
 

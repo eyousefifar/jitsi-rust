@@ -33,6 +33,7 @@ Covers `AutoOwnerRoleManager` and `AuthenticationRoleManager` join/leave/authent
 
 1. AutoOwner elects the first eligible participant; skips jibri, jigasi, and visitors; a second owner is not elected while one exists; the owner is re-elected when they leave, not when others leave (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManagerTest.kt:49-93).
 2. AuthenticationRoleManager grants ownership to authenticated joins, on later authentication, and via explicit grantOwnership; unauthenticated users get nothing; the auth listener is removed when stopped (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomRoleManagerTest.kt:94-145).
+1. Structure (citation-gate pass, grep-verified): the file declares `ChatRoomRoleManagerTest` (ChatRoomRoleManagerTest.kt:33).
 
 ## Rust design
 

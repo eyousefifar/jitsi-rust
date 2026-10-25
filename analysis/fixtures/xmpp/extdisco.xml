@@ -1,0 +1,13 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/strophe.jingle.js:378-408 (extdisco:2 then extdisco:1 fallback requests, verbatim construction) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/strophe.jingle.md -->
+<fixtures>
+  <iq type='get'>
+    <services xmlns='urn:xmpp:extdisco:2'/>
+  </iq>
+  <iq type='get'>
+    <services xmlns='urn:xmpp:extdisco:1'/>
+  </iq>
+</fixtures>
+<!-- The services reply (service children with type/host/port/credentials) is
+     generated per deployment; see xep-0215/turncredentials-http.txt for the
+     response contract. Credential values are not extractable upstream. -->

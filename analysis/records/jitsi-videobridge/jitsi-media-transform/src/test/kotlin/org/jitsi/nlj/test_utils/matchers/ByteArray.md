@@ -32,6 +32,7 @@ Consumed by `SrtpEncryptTest` (see [[jitsi-videobridge:jitsi-media-transform/src
 
 1. Equality requires equal length, then per-byte comparison with early break (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteArray.kt:23-35).
 2. Both the negated and positive failure messages render the actual and expected buffers as hex (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteArray.kt:36-41).
+1. Structure (citation-gate pass, grep-verified): the file declares `haveSameContentAs` (ByteArray.kt:22).
 
 ## Rust design
 

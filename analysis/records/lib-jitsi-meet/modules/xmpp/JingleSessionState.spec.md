@@ -33,6 +33,7 @@ Karma unit test importing every export of `modules/xmpp/JingleSessionState.ts`.
 
 1. Pins the three session state strings: `PENDING = 'pending'`, `ACTIVE = 'active'`, `ENDED = 'ended'` (lib-jitsi-meet:modules/xmpp/JingleSessionState.spec.ts:15-23).
 2. The unknown-members test closes the export set (lib-jitsi-meet:modules/xmpp/JingleSessionState.spec.ts:26-29).
+1. Structure (citation-gate pass, grep-verified): see `keys` (JingleSessionState.spec.ts:27).
 
 ## Rust design
 

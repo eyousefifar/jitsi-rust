@@ -38,6 +38,7 @@ The module loads on the main MUC component and depends on `mod_persistent_lobby`
 4. With no host found, the module fires `room_has_host`; its own handler returns true exactly when the joining session itself carries `auth_token` or is a base-domain authenticated user (73-74, 105-111).
 5. When that event answers true (first authenticated join), the module clears members-only, clears the persistent flag set by lobby creation, assigns the occupant its affiliation default role or `participant`, writes an audit log line with the creator id from `jitsi_meet_context_user`, fires `room_host_arrived`, and fires `destroy-lobby-room` on the lobby host with the rewritten room JID and reason "Host arrived." (75-92).
 6. When `room_has_host` returns falsy and the room is not yet members-only, the module fires the global `create-persistent-lobby-room` with `reason = 'waiting-for-host'` and `skip_display_name_check = true` (93-101).
+1. Structure (citation-gate pass, grep-verified): see `hook` (mod_muc_wait_for_host.lua:54).
 
 ## Rust design
 

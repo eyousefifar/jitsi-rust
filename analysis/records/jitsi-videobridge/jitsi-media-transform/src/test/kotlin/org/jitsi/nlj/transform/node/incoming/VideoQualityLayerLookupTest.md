@@ -32,6 +32,7 @@ Tests `VideoQualityLayerLookup.onOutput`/`processPacket` (see [[jitsi-videobridg
 
 1. With no encoding signaled for the packet's SSRC, the node swallows the packet: the output callback never fires (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookupTest.kt:60-69).
 2. The test packet is a literal VP8 RTP frame: header `0x90 0x64 0x40 0x97`, timestamp 0xe8671 01e (3899068446), SSRC 0xa89c2ac5 (2828806853), one `be:de` extension block, 24 zero payload bytes (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/node/incoming/VideoQualityLayerLookupTest.kt:35-52).
+1. Structure (citation-gate pass, grep-verified): the file declares `VideoQualityLayerLookupTest` (VideoQualityLayerLookupTest.kt:29).
 
 ## Rust design
 

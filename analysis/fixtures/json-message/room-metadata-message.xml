@@ -1,0 +1,5 @@
+<!-- Source: reference/jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandlerTest.kt (JSON and room attribute verbatim) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.md -->
+<message from='metadata.example.com'>
+  <json-message xmlns='http://jitsi.org/jitmeet' room='conf1@conference.example.com'>{"type":"room_metadata", "metadata": {"visitors": {"live": true}, "participantsSoftLimit": 50, "moderators": ["m1"]}}</json-message>
+</message>

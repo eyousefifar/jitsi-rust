@@ -36,6 +36,7 @@ Consumed by `JitsiMeetJS.ts`, `JitsiConferenceEventManager.ts`, `JitsiConnection
 1. The constants pin the analytics taxonomy: types (`operational`, `page`, `track`, `ui`), jingle actions (`ice-restart.requested`, `session-accept.timeout`, `quality.fallback`), and event names (`ice.duration`, `remote.video.decoding`, `track.no-bytes-sent`) (lib-jitsi-meet:service/statistics/AnalyticsEvents.ts:30-246).
 2. Factory functions like `createRtpStatsEvent`, `createTransportStatsEvent`, `createTrackStreamingStatusEvent`, and `createAudioWedgeRecoveryEvent` assemble named-field event objects consumed by `modules/statistics/AnalyticsAdapter.ts` (lib-jitsi-meet:service/statistics/AnalyticsEvents.ts; count from the spec's export list).
 3. The events are client telemetry only; they reach the analytics backend through the adapter, never through the Jitsi wire protocols (docs/04 has no analytics namespace).
+2. Structure (citation-gate pass, grep-verified): see `createBridgeDownEvent` (AnalyticsEvents.ts:253), `createConnectionFailedEvent` (AnalyticsEvents.ts:267).
 
 ## Rust design
 

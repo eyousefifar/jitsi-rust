@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtensionTest.java (string stat name=value and int stat 13, verbatim); IQ wrapper from ColibriStatsIQ.java (ELEMENT/NAMESPACE = stats / http://jitsi.org/protocol/colibri) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIQ.md -->
+<iq type='result'>
+  <stats xmlns='http://jitsi.org/protocol/colibri'>
+    <stat name='name' value='value'/>
+    <stat name='int' value='13'/>
+  </stats>
+</iq>

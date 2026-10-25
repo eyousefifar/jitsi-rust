@@ -33,6 +33,7 @@ Not registered anywhere in the clone. No consumer in the ported stack.
 
 1. All root attributes copied verbatim (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/condesc/ConferenceDescriptionExtensionProvider.java:28-34).
 2. `transport` children capture only the element's namespace into a `TransportExtension`; other children ignored; ends at `conference` END_ELEMENT (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/condesc/ConferenceDescriptionExtensionProvider.java:40-62).
+1. Structure (citation-gate pass, grep-verified): the file declares `ConferenceDescriptionExtensionProvider` (ConferenceDescriptionExtensionProvider.java:29).
 
 ## Rust design
 

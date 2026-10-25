@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/BridgeVideoType.ts` and
 
 1. Pins `CAMERA = 'camera'`, `DESKTOP = 'desktop'`, `DESKTOP_HIGH_FPS = 'desktop_high_fps'`, `NONE = 'none'` (lib-jitsi-meet:service/RTC/BridgeVideoType.spec.ts:14-17).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/RTC/BridgeVideoType.spec.ts:20-23).
+1. Structure (citation-gate pass, grep-verified): see `keys` (BridgeVideoType.spec.ts:21).
 
 ## Rust design
 

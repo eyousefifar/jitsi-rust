@@ -1,0 +1,14 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/JvbConference.java:2122-2125 (verbatim excerpt below); result property values are supplied by the focus at runtime
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/JvbConference.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.md
+Wire shape of the conference IQ result that marks a meeting as not live:
+the focus answers the invite with a result whose <conference> carries
+properties; jigasi reads the 'live' property from the property map and
+treats a non-true value as NOT_LIVE_ERROR_CODE.
+
+                    String liveValue = res.getPropertiesMap().get("live");
+                    if (liveValue != null && !Boolean.parseBoolean(liveValue))
+                    {
+                        throw new OperationFailedException("Not live conference", NOT_LIVE_ERROR_CODE);
+
+Request form (vnode variant, verbatim values from ConferenceIqProviderTest.testConferenceIqToXml):
+<iq to='tojid@example.com' from='fromjid@example.com' id='123xyz' type='get'><conference xmlns='http://jitsi.org/protocol/focus' room='testroom1234@example.com' ready='false' vnode='v1' token='token1234'><property name='prop1' value='some1'/><property name='name2' value='xyz2'/></conference></iq>

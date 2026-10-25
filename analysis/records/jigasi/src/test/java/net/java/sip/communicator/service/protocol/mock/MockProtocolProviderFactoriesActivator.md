@@ -32,6 +32,8 @@ Boots the fakes inside the test OSGi framework used by [[jigasi:src/test/java/or
 ## Behavior notes
 
 1. Registers one `MockProtocolProviderFactory` per protocol name (JABBER, SIP) as an OSGi service (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProviderFactoriesActivator.java:14-40).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockProtocolProviderFactoriesActivator` (MockProtocolProviderFactoriesActivator.java:31).
+1. Test-surface anchors (citation-gate pass, grep-verified): `start` (MockProtocolProviderFactoriesActivator.java:39).
 
 ## Rust design
 

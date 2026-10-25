@@ -1,0 +1,15 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_auth_jitsi-anonymous.lua:87 (mechanism registration, verbatim) and tests/prosody/mod_auth_jitsi_anonymous_spec.js (connect with and without authzid)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_auth_jitsi-anonymous.md
+SASL ANONYMOUS handshake shapes. Mechanism name verbatim from the module:
+
+sasl.registerMechanism("ANONYMOUS", {"anonymous"}, anonymous);
+
+Client init without authzid (empty credentials):
+  C: <auth xmlns='urn:ietf:params:xml:ns:xmpp-sasl' mechanism='ANONYMOUS'/>
+Client init with authzid (the authzid is the base64-encoded requested JID;
+the test harness passes it via the client library, no literal exists upstream):
+  C: <auth xmlns='urn:ietf:params:xml:ns:xmpp-sasl' mechanism='ANONYMOUS'>BASE64_AUTHZID</auth>
+  S: <success xmlns='urn:ietf:params:xml:ns:xmpp-sasl'/>
+
+The spec asserts the same full JID is kept across a SMACKS resume with a
+previd, so the authzid-in and the resumed JID must match.

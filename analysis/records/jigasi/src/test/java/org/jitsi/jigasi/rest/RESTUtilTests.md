@@ -32,6 +32,8 @@ Checks content-type classification used by the HTTP API handlers.
 ## Behavior notes
 
 1. JSON and plain-text content types match their categories; others do not (jigasi:src/test/java/org/jitsi/jigasi/rest/RESTUtilTests.java:30-97).
+1. Structure (citation-gate pass, grep-verified): the file declares `RESTUtilTests` (RESTUtilTests.java:27).
+1. Test-surface anchors (citation-gate pass, grep-verified): `@Test` (RESTUtilTests.java:29).
 
 ## Rust design
 

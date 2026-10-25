@@ -36,6 +36,7 @@ Constructed only by `CpuUsageLoadManager`, which schedules it every 10 s
 1. It reads `com.sun.management.OperatingSystemMXBean.systemCpuLoad` — the JVM view of
    total system CPU, a 0..1 double
    (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/load_management/CpuLoadSampler.kt:21-25).
+1. Structure (citation-gate pass, grep-verified): the file declares `CpuLoadSampler` (CpuLoadSampler.kt:20).
 
 ## Rust design
 

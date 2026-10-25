@@ -34,6 +34,7 @@ Companion to the av_moderation handler; captures `setRoomMetadata` calls.
 
 1. A valid message applies visitors.live, participantsSoftLimit, and moderators to the room (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandlerTest.kt:60-74).
 2. Messages from other addresses, without a room attribute, for unknown rooms, or with invalid/foreign JSON are ignored (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandlerTest.kt:75-93).
+1. Structure (citation-gate pass, grep-verified): the file declares `RoomMetadataHandlerTest` (RoomMetadataHandlerTest.kt:31).
 
 ## Rust design
 

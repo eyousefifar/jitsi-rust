@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProviderTest.java testParseLoginUrlIq (:113-117); url is URLEncoder.encode("somesdf23454$%12!://", "UTF8") from :109 -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIq.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIqProvider.md -->
+<iq to='to1' from='from3' type='result'>
+  <login-url xmlns='http://jitsi.org/protocol/focus' url='somesdf23454%24%2512%21%3A%2F%2F' room='someroom1234@example.com' />
+</iq>

@@ -1,0 +1,117 @@
+# Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/JidTest.kt (validJids, invalidJids, idns, invalidIdns lists, verbatim)
+# Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/stringprep/JitsiXmppStringprep.md
+Format: valid=<jid> | invalid=<jid> | idn-group=<encodings, first is normalized>
+All strings verbatim from JidTest.kt. \uXXXX escapes are Kotlin source escapes.
+
+# valid JIDs
+valid=juliet@example.com
+valid=juliet@example.com/foo
+valid=juliet@example.com/foo bar
+valid=juliet@example.com/foo@bar
+valid=foo\\20bar@example.com
+valid=foo%bar@example.com/f%b
+valid=fussball@example.com
+valid=fußball@example.com
+valid=π@example.com
+valid=Σ@example.com
+valid=ς@example.com
+valid=king@example.com/♚
+valid=example.com
+valid=example.com/foobar
+valid=a.example.com/b@example.net
+valid=server/resource@foo
+valid=server/resource@foo/bar
+valid=user@CaSe-InSeNsItIvE
+valid=user@192.168.1.1
+valid=long-conference-name-1245c711a15e466687b6333577d83e0b@conference.vpaas-magic-cookie-a32a0c3311ee432eab711fa1fdf34793.8x8.vc
+valid=user@example.org/🍺
+valid=do_main.com
+valid=u_s_e_r@_do_main_.com
+valid=user@do_ma-in.com
+valid=do%main.com
+valid=u%s%e%r@%do%main%.com
+valid=user@do%ma-in.com
+
+# invalid JIDs
+invalid=jul\u0001iet@example.c
+invalid="juliet"@example.com
+invalid=foo bar@example.com
+invalid=example.com
+invalid=@example.com/
+invalid=henryⅣ@example.com
+invalid=♚@example.com
+invalid=juliet@
+invalid=/foobar
+invalid=node@/server
+invalid=@server
+invalid=@server/resource
+invalid=@/resource
+invalid=@/
+invalid=/
+invalid=@
+invalid=user@
+invalid=user@@
+invalid=user@@host
+invalid=user@@host/resource
+invalid=user@@host/
+invalid=xsf@muc.xmpp.org/؜x
+invalid=username@example.org@example.org
+invalid=foo\u0000bar@example.org
+invalid=foobar@ex\u0000ample.org
+invalid=user@-do-main.com
+invalid=user@do-main-.com
+invalid=user@conference..example.org
+invalid=user@[2001:638:a000:4134::ffff:40]
+invalid=user@[2001:638:a000:4134::ffff:40%eno1]
+invalid=user@averylongdomainpartisstillvalideventhoughitexceedsthesixtyfourbytelimitofdnslabels
+
+# IDN groups (first entry is the normalized form)
+idn-group=إختبار|XN--KGBECHTV|xn--KGBEchtv
+idn-group=آزمایشی|XN--HGBK6AJ7F53BBA|xn--hgbK6AJ7F53BBA
+idn-group=测试|XN--0ZWM56D|Xn--0Zwm56D
+idn-group=測試|XN--G6W251D|Xn--G6W251d
+idn-group=испытание|XN--80AKHBYKNJ4F|XN--80AKHBYKNJ4f|испытаНИЕ
+idn-group=испыта-ние|испыта-НИЕ|xn----7sbqjc3alpk3g
+idn-group=abc-испытание-def|ABc-испытаНИЕ-DeF|xn--abc--def-46g4c5ab8d0a3ar6m
+idn-group=испытание.com|XN--80AKHBYKNJ4F\u3002com|XN--80AKHBYKNJ4f\uFF0Ecom|испытаНИЕ\uFF61com
+idn-group=испыта-ние.com|испыта-НИЕ\u3002com|xn----7sbqjc3alpk3g\uFF0Ecom|XN----7SBQJC3ALPK3G\uFF61com
+idn-group=abc-испытание-def.com|ABc-испытаНИЕ-DeF\u3002com|xn--abc--def-46g4c5ab8d0a3ar6m\uFF0Ecom|ABc-испытаНИЕ-DeF\uFF61com
+idn-group=abc.испытание-def.com|ABc.испытаНИЕ-DeF\u3002com|ABc.испытаНИЕ-DeF\uFF61com
+idn-group=परीक्षा|XN--11B5BS3A9AJ6G|xn--11B5bs3A9AJ6G
+idn-group=δοκιμή|XN--JXALPDLP
+idn-group=테스트|XN--9T4B11YI5A
+idn-group=טעסט|XN--DEBA0AD
+idn-group=テスト|XN--ZCKZAH
+idn-group=பரிட்சை|XN--HLCJ6AYA9ESC7A
+idn-group=bücher.de|xn--bcher-kva.de
+idn-group=büchxr.de|xn--bchxr-kva.de
+idn-group=büch_r.de|xn--bch_r-kva.de
+idn-group=buch_ü
+idn-group=__б__
+idn-group=büch%r.de|xn--bch%r-kva.de
+idn-group=buch%ü
+idn-group=_%б%_
+
+# invalid IDNs
+invalid=buch?r
+invalid=büch?r
+invalid=büch[r
+invalid=-bücher
+invalid=-bücher.com
+invalid=sub.-bücher.com
+invalid=sub\u3002-bücher\uFF61com
+invalid=sub\uFF0E-bücher.com
+invalid=sub\uFF61-bücher\uFF61com
+invalid=bücher-
+invalid=bücher-.com
+invalid=sub-.bücher.com
+invalid=bücher-\u3002com
+invalid=bücher-\uFF0Ecom
+invalid=bücher-\uFF61com
+invalid=example..com
+invalid=example\uFF0E\u3002com
+invalid=example.com..
+invalid=example.com...
+invalid=example\uFF61com\uFF0E\u3002
+invalid=\u3002\uFF61example.com
+invalid=.example.com

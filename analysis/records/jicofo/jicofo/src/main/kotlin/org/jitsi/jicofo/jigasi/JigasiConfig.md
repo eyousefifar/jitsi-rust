@@ -36,6 +36,7 @@ A singleton (`JigasiConfig.config`). `XmppServices` reads `breweryJid` and `xmpp
 1. `breweryJid` is optional (nullable): legacy key `org.jitsi.jicofo.jigasi.BREWERY`, new key `jicofo.jigasi.brewery-jid` (jicofo:.../JigasiConfig.kt:29-36). Absent means jigasi support is disabled.
 2. `xmppConnectionName` (`XmppConnectionEnum`) selects the client connection (lines 38-40); the redundant `xmppConnectionName()` function re-exposes it (line 46).
 3. `privateAddressConnectivity` mirrors the jibri flag of the same name (lines 42-44).
+1. Structure (citation-gate pass, grep-verified): the file declares `JigasiConfig` (JigasiConfig.kt:27).
 
 ## Rust design
 

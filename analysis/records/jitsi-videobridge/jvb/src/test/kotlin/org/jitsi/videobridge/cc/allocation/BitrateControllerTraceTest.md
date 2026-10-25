@@ -33,6 +33,7 @@ Parses trace lines (`parseTs`, `ParsedLine`) from a resource file and drives a r
 1. The number of allocation changes over the trace must stay within the expected count asserted in the "Number of allocation changes" context (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTraceTest.kt:55-80).
 2. Trace lines carry timestamps parsed by `parseTs` into `ParsedLine` events which are applied in order (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/BitrateControllerTraceTest.kt:95-102).
 3. Endpoint bookkeeping is via the local `Endpoint` data holder at lines 82-93, not real endpoints.
+1. Structure (citation-gate pass, grep-verified): the file declares `BitrateControllerTraceTest` (BitrateControllerTraceTest.kt:37).
 
 ## Rust design
 

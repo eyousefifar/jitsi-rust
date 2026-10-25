@@ -31,6 +31,7 @@ No consumer in the ported stack.
 ## Behavior notes
 
 1. Removes any existing extension with the same element/namespace, then adds the current one — a per-stanza interception hook (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/vcardavatar/VCardTempXUpdateInterceptor.java:33-38).
+1. Structure (citation-gate pass, grep-verified): the file declares `VCardTempXUpdateInterceptor` (VCardTempXUpdateInterceptor.java:20).
 
 ## Rust design
 

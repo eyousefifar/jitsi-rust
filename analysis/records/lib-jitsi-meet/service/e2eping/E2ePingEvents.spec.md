@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/e2eping/E2ePingEvents.ts` a
 
 1. Pins `E2E_RTT_CHANGED = 'e2eping.e2e_rtt_changed'` (lib-jitsi-meet:service/e2eping/E2ePingEvents.spec.ts:13).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/e2eping/E2ePingEvents.spec.ts:16-19).
+1. Structure (citation-gate pass, grep-verified): see `keys` (E2ePingEvents.spec.ts:17).
 
 ## Rust design
 

@@ -1,0 +1,18 @@
+<!-- Source: reference/jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandlerTest.kt (bad_request for missing jid/mute, item_not_found for unknown conference, all verbatim) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.md -->
+<fixtures>
+  <iq from='conf1@conference.example.com/muter' type='set'>
+    <mute xmlns='http://jitsi.org/jitmeet/audio'>true</mute>
+  </iq>
+  <iq type='error' to='conf1@conference.example.com/muter'>
+    <mute xmlns='http://jitsi.org/jitmeet/audio'>true</mute>
+    <error type='modify'><bad-request xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/></error>
+  </iq>
+  <iq from='other@conference.example.com/muter' type='set'>
+    <mute xmlns='http://jitsi.org/jitmeet/audio' jid='conf1@conference.example.com/mutee'>true</mute>
+  </iq>
+  <iq type='error' to='other@conference.example.com/muter'>
+    <mute xmlns='http://jitsi.org/jitmeet/audio' jid='conf1@conference.example.com/mutee'>true</mute>
+    <error type='cancel'><item-not-found xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/></error>
+  </iq>
+</fixtures>

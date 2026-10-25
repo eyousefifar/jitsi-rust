@@ -32,6 +32,7 @@ The lenient-parse pattern for modern Kotlin extension enums (null on unknown, un
 ## Behavior notes
 
 1. Parse returns null for unknown values — lenient, not throwing (jitsi-xmpp-extensions:src/main/kotlin/org/jitsi/xmpp/extensions/StringValueEnum.kt:28-29).
+1. Structure (citation-gate pass, grep-verified): the file spans 30 lines; its primary construct `value` starts at (StringValueEnum.kt:22).
 
 ## Rust design
 

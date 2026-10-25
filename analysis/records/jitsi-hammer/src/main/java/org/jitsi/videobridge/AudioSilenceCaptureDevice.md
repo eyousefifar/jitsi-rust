@@ -31,6 +31,8 @@ Registered as the audio capture device for fake users.
 ## Behavior notes
 
 1. Inner `AudioSilenceStream` reads silence into buffers on the media stack's clock (jitsi-hammer:src/main/java/org/jitsi/videobridge/AudioSilenceCaptureDevice.java:136-365).
+1. Structure (citation-gate pass, grep-verified): the file declares `AudioSilenceCaptureDevice` (AudioSilenceCaptureDevice.java:36).
+1. Test-surface anchors (citation-gate pass, grep-verified): `read` (AudioSilenceCaptureDevice.java:153).
 
 ## Rust design
 

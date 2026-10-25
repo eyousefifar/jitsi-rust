@@ -33,6 +33,7 @@ Karma unit test. It imports every export of `modules/videosipgw/VideoSIPGWConsta
 
 1. Pins 3 status strings (`available`, `undefined`, `busy`), 5 state strings (`on`, `off`, `pending`, `retrying`, `failed`), and 2 error strings (`error_no_connection`, `error_session_already_exists`) (lib-jitsi-meet:modules/videosipgw/VideoSIPGWConstants.spec.ts:24-48).
 2. The unknown-members test closes the export set (lib-jitsi-meet:modules/videosipgw/VideoSIPGWConstants.spec.ts:51-54).
+1. Structure (citation-gate pass, grep-verified): see `keys` (VideoSIPGWConstants.spec.ts:52).
 
 ## Rust design
 

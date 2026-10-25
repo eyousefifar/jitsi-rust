@@ -31,6 +31,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract — the suite lives at jitsi-videobridge:rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacketTest.kt:24. The Rust port pass replays them.
+1. Structure (citation-gate pass, grep-verified): the file declares `RtcpFbRembPacketTest` (RtcpFbRembPacketTest.kt:23).
+1. Test-surface anchors (citation-gate pass, grep-verified): `Creating an RtcpFbRembPacket` (RtcpFbRembPacketTest.kt:57).
 
 ## Rust design
 

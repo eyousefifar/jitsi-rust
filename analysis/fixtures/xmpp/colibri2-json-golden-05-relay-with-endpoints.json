@@ -1,0 +1,28 @@
+{
+  "meeting-id":"cbccc2bd-c3c7-4880-acb8-cdb7accc4073",
+  "relays": [
+    {
+      "id":"10.44.106.218:4096",
+      "mesh-id":"2",
+      "endpoints": [
+        {
+          "id":"6f14308e",
+          "sources": [
+            {
+              "type": "video",
+              "id": "6f14308e-v0",
+              "sources": [ 215028838, 300407142, 443647824, 604327257, 1827691320, 2580436281 ],
+              "ssrc-groups": [
+                { "semantics": "FID", "sources": [ 1827691320, 300407142 ] },
+                { "semantics": "SIM", "sources": [ 1827691320, 2580436281, 604327257 ] },
+                { "semantics": "FID", "sources": [ 2580436281, 443647824 ] },
+                { "semantics": "FID", "sources": [ 604327257, 215028838 ] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+        

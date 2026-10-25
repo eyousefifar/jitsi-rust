@@ -33,6 +33,7 @@ Runs with `videobridge.relay.enabled=true` config (set in the context); compleme
 
 1. When the conference expires while adding a relay's remote endpoints, the response is an error IQ with `item_not_found` and a `Colibri2Error` of reason `CONFERENCE_NOT_FOUND` (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt:39-72).
 2. The handler must roll back: the endpoints it already added to the relay are removed (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/colibri2/Colibri2ConferenceHandlerTest.kt:74-78).
+1. Structure (citation-gate pass, grep-verified): the file declares `Colibri2ConferenceHandlerTest` (Colibri2ConferenceHandlerTest.kt:36).
 
 ## Rust design
 

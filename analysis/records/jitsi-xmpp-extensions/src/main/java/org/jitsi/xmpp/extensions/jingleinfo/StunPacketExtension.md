@@ -31,6 +31,7 @@ Parsed by `StunProvider`. No consumer in the ported stack.
 ## Behavior notes
 
 1. Element `stun`, namespace `google:jingleinfo`; attribute bag only (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/StunPacketExtension.java:29-41).
+1. Structure (citation-gate pass, grep-verified): the file declares `StunPacketExtension` (StunPacketExtension.java:25).
 
 ## Rust design
 

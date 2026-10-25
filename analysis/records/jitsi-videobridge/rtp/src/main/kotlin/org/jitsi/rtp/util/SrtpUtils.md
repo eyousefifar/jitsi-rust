@@ -34,6 +34,7 @@ A grep over `reference/jitsi-videobridge` finds no caller of this class. The SRT
 1. The index word is read big-endian at `packet.offset + packet.length - (4 + authTagLen)`, that is, the 4 bytes directly before the auth tag (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/util/SrtpUtils.kt:24-25).
 2. The function returns the raw signed `Int`, so bit 31 (the RFC 3711 E flag) comes back as the sign bit; it does not mask or split the E bit. Callers must separate the flag from the index themselves. This interpretation of the return contract is inferred from the code shape and is `unverified` against a caller.
 3. The location math assumes the packet is a complete encrypted SRTCP compound packet with the tag at the end and no extra trailer; a wrong `authTagLen` silently reads the wrong word (fact 1).
+1. Structure (citation-gate pass, grep-verified): the file declares `SrtpUtils` (SrtpUtils.kt:21).
 
 ## Rust design
 

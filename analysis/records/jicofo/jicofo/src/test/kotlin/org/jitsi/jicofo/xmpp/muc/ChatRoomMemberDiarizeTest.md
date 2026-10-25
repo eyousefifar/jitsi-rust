@@ -33,6 +33,7 @@ Tiny spec over `ChatRoomMemberImpl.processPresence`.
 
 1. Absent element defaults to false (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberDiarizeTest.kt:49-51).
 2. `true` parses true; `false` and any non-boolean text parse false (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberDiarizeTest.kt:52-60).
+1. Structure (citation-gate pass, grep-verified): the file declares `ChatRoomMemberDiarizeTest` (ChatRoomMemberDiarizeTest.kt:32).
 
 ## Rust design
 

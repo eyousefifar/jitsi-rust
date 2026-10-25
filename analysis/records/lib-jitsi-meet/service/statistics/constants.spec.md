@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/statistics/constants.ts` an
 
 1. Pins `LOCAL_JID = 'local'` (lib-jitsi-meet:service/statistics/constants.spec.ts:12).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/statistics/constants.spec.ts:15-18).
+1. Structure (citation-gate pass, grep-verified): see `keys` (constants.spec.ts:16).
 
 ## Rust design
 

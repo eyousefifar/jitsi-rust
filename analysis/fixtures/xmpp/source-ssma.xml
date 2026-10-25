@@ -1,0 +1,17 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.java (ssrc-only source) and reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt (named sources, parameters, ssrc-groups; verbatim) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/SourcePacketExtension.md -->
+<fixtures>
+  <source xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' ssrc='803354056'/>
+  <source xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' ssrc='411312308' name='jvb-a0'>
+    <parameter xmlns='urn:xmpp:jingle:apps:rtp:1' name='msid' value='mixedmslabel mixedlabelaudio0'/>
+  </source>
+  <media-source type='audio' id='79f0273e-a0'>
+    <source xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' name='79f0273e-a0' ssrc='3166599606'/>
+  </media-source>
+  <ssrc-group xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' semantics='FID'>
+    <source ssrc='437485591'/>
+    <source ssrc='2958490935'/>
+  </ssrc-group>
+</fixtures>
+<!-- The rid-only and both-absent variants named by the record have no literal
+     upstream example (rid attr exists in SourcePacketExtension.java). -->

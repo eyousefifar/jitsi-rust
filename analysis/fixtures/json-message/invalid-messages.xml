@@ -1,0 +1,19 @@
+<!-- Source: reference/jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandlerTest.kt and AvModerationHandlerTest.kt ("not json", {"type":"unknown_type"}, wrong component address, all verbatim) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.md; analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.md -->
+<fixtures>
+  <message from='metadata.example.com'>
+    <json-message xmlns='http://jitsi.org/jitmeet' room='conf1@conference.example.com'>not json</json-message>
+  </message>
+  <message from='metadata.example.com'>
+    <json-message xmlns='http://jitsi.org/jitmeet' room='conf1@conference.example.com'>{"type":"unknown_type"}</json-message>
+  </message>
+  <message from='metadata.example.com'>
+    <json-message xmlns='http://jitsi.org/jitmeet'>{"type":"room_metadata", "metadata": {}}</json-message>
+  </message>
+  <message from='metadata.example.com'>
+    <json-message xmlns='http://jitsi.org/jitmeet' room='other@conference.example.com'>{"type":"room_metadata", "metadata": {}}</json-message>
+  </message>
+  <message from='attacker.example.com'>
+    <json-message xmlns='http://jitsi.org/jitmeet' room='conf1@conference.example.com'>{"type":"av_moderation", "room":"conf1@conference.example.com", "enabled":true, "mediaType":"audio"}</json-message>
+  </message>
+</fixtures>

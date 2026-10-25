@@ -34,6 +34,7 @@ One of the jingle extension classes copied into hammer (prefixed `New`) from jit
 
 1. Element `jingle`, namespace `urn:xmpp:jingle:1` (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewJingleIQ.java:35-40).
 2. Carries action, initiator/responder, sid, and content children (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewJingleIQ.java:80-188).
+1. Structure (citation-gate pass, grep-verified): the file declares `NewJingleIQ` (NewJingleIQ.java:30).
 
 ## Rust design
 

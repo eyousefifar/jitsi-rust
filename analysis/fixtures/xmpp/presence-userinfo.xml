@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.java (element userinfo, namespace http://jitsi.org/jitmeet/userinfo, attr robot); robot=true/false/absent variants named by the record -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.md -->
+<fixtures>
+  <presence><userinfo xmlns='http://jitsi.org/jitmeet/userinfo' robot='true'/></presence>
+  <presence><userinfo xmlns='http://jitsi.org/jitmeet/userinfo' robot='false'/></presence>
+  <presence><userinfo xmlns='http://jitsi.org/jitmeet/userinfo'/></presence>
+</fixtures>

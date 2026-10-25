@@ -1,0 +1,5 @@
+<!-- Source: reference/jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandlerTest.kt (JSON verbatim, whitelist variant) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.md; analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.md -->
+<message from='avmoderation.example.com'>
+  <json-message xmlns='http://jitsi.org/jitmeet'>{"type":"av_moderation", "room":"conf1@conference.example.com", "whitelists":{"audio":["a","b"],"video":["c"]}}</json-message>
+</message>

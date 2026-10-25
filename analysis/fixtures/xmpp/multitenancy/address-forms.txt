@@ -1,0 +1,20 @@
+# Source: reference/jitsi-meet/tests/prosody/mod_muc_domain_mapper_spec.js:7-19 (verbatim header comment and address builders)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_domain_mapper.md
+Tenant (subdomain) room addressing. External vs internal forms (verbatim):
+
+//   external: room@conference.subdomain.localhost  (what clients send/receive)
+//   internal: [subdomain]room@conference.localhost (what Prosody routes)
+const CONFERENCE_SUB = 'conference.subdomain.localhost';
+const CONFERENCE = 'conference.localhost';
+
+let _roomCounter = 0;
+const subRoom = () => `mapper-${++_roomCounter}@${CONFERENCE_SUB}`;
+const baseRoom = () => `mapper-base-${++_roomCounter}@${CONFERENCE}`;
+
+Covered behaviors (spec cases): focus joins a subdomain room; plain
+conference.localhost join still works; same-subdomain clients see each other,
+different subdomain rooms do not; disco#info to a subdomain room JID returns
+a result. A conference IQ for a tenant room carries
+room='mapper-1@conference.subdomain.localhost' (spec room builder verbatim);
+the internal [subdomain]room form is Prosody-internal and asserted via join
+success, not a literal stanza.

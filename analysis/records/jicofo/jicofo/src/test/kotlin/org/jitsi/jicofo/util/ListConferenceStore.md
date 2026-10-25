@@ -32,6 +32,7 @@ Implements lookup by room JID; pin/unpin are no-ops (jicofo:jicofo/src/test/kotl
 ## Behavior notes
 
 1. `getConference` finds by roomName; `getPinnedConferences` is always empty; pin/unpin do nothing (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/util/ListConferenceStore.kt:27-31).
+1. Structure (citation-gate pass, grep-verified): the file declares `ListConferenceStore` (ListConferenceStore.kt:25).
 
 ## Rust design
 

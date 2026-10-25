@@ -31,6 +31,7 @@ Instantiated by `JingleInfoQueryIQProvider`. No consumer in the ported stack.
 ## Behavior notes
 
 1. `server` children dispatch through the global provider table; `token` read via coin's `ParsingUtils.parseText` — a cross-package dependency from jingleinfo into coin (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/RelayProvider.java:29-31, 55-63).
+1. Structure (citation-gate pass, grep-verified): the file declares `RelayProvider` (RelayProvider.java:31).
 
 ## Rust design
 

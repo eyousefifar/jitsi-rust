@@ -1,0 +1,19 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/rayo/DialIqProviderTest.java (testParseHeaders and testDialToString, verbatim), RefIqProviderTest.java (testRefToString shape, verbatim); hangup element from reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/HangUp.java; client hangup from reference/lib-jitsi-meet/modules/xmpp/strophe.rayo.ts -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/DialIq.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/RefIq.md; analysis/records/lib-jitsi-meet/modules/xmpp/strophe.rayo.md -->
+<fixtures>
+  <iq id='123' type='set' from='fromJid' to='toJid'>
+    <dial xmlns='urn:xmpp:rayo:1' from='source' to='dest'>
+      <header name='h1' value='v1' />
+      <header name='h2' value='v2' />
+    </dial>
+  </iq>
+  <iq id="1" type="set" xmlns="jabber:client">
+    <dial xmlns='urn:xmpp:rayo:1' from='from23dfsr' to='to123213' />
+  </iq>
+  <iq id='1' type='result' from='to@example.org' to='from@example.org'>
+    <ref xmlns='urn:xmpp:rayo:1' uri='from23dfsr' />
+  </iq>
+  <iq type='set'>
+    <hangup xmlns='urn:xmpp:rayo:1'/>
+  </iq>
+</fixtures>

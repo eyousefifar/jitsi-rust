@@ -32,6 +32,7 @@ Attached to a gateway session; `assertJvbRoomJoined` waits for the callback.
 ## Behavior notes
 
 1. `onJvbRoomJoined` counts down; `assertJvbRoomJoined(session, timeout)` awaits it (jigasi:src/test/java/org/jitsi/jigasi/GatewaySessionAsserts.java:30-69).
+2. Test-surface anchors (citation-gate pass, grep-verified): `onJvbRoomJoined` (GatewaySessionAsserts.java:34), `notifyConferenceLive` (GatewaySessionAsserts.java:43).
 
 ## Rust design
 

@@ -1,0 +1,18 @@
+{
+  "meeting-id": "test-meeting-id",
+  "create": true,
+  "connects": [
+    {
+      "id": "c-webhook",
+      "url": "wss://example.com/webhook",
+      "protocol": "mediajson",
+      "type": "recorder",
+      "video": true,
+      "ping": {
+        "interval": 1234,
+        "timeout": 5678
+      }
+    }
+  ]
+}
+        

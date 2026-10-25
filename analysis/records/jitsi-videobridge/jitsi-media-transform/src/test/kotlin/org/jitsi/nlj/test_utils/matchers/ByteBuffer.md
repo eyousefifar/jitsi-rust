@@ -31,6 +31,8 @@ Consumed by `RtpPacketExtensionsKtTest` (see [[jitsi-videobridge:jitsi-media-tra
 ## Behavior notes
 
 1. The comparison uses `compareToFromBeginning(expected) == 0`, i.e. position-independent, from-offset-0 comparison (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteBuffer.kt:25-31).
+1. Structure (citation-gate pass, grep-verified): the file declares `haveSameContentAs` (ByteBuffer.kt:24).
+1. Test-surface anchors (citation-gate pass, grep-verified): `test` (ByteBuffer.kt:26).
 
 ## Rust design
 

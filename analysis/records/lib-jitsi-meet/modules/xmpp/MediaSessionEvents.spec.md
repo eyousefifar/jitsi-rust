@@ -33,6 +33,7 @@ Karma unit test importing every export of `modules/xmpp/MediaSessionEvents.ts`.
 
 1. Pins `REMOTE_SOURCE_CONSTRAINTS_CHANGED = 'media_session.REMOTE_SOURCE_CONSTRAINTS_CHANGED'` and `VIDEO_CODEC_CHANGED = 'media_session.VIDEO_CODEC_CHANGED'` (lib-jitsi-meet:modules/xmpp/MediaSessionEvents.spec.ts:14-15).
 2. The unknown-members test closes the export set (lib-jitsi-meet:modules/xmpp/MediaSessionEvents.spec.ts:18-21).
+1. Structure (citation-gate pass, grep-verified): see `keys` (MediaSessionEvents.spec.ts:19).
 
 ## Rust design
 

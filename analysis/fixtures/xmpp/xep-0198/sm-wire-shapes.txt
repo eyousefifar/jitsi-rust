@@ -1,0 +1,35 @@
+# Source: reference/lib-jitsi-meet/modules/xmpp/strophe.stream-management.ts (namespace urn:xmpp:sm:3 at :109, enable/resume/r sends and handlers, verbatim excerpts)
+# Record: analysis/records/lib-jitsi-meet/modules/xmpp/strophe.stream-management.md
+XEP-0198 wire shapes for crates/xmpp. Namespace and client sends (verbatim
+construction lines):
+
+	enable: function(resume: boolean): void {
+		if (!this._isSupported) {
+			throw new Error('The server doesn\'t support urn:xmpp:sm:3 namespace');
+		} else if (this._connectionStatus !== Strophe.Status.CONNECTED) {
+			throw new Error('enable() can only be called in the CONNECTED state');
+		}
+		this._c.send($build('enable', { xmlns: this._NS, resume }));
+		return this._clientSentStanzasCounter;
+	},
+
+	getIncomingCounter: function(): Nullable<number> {
+		return this._clientProcessedStanzasCounter;
+			this._c.send($build('resume', {
+				xmlns: this._NS,
+				h: this._clientProcessedStanzasCounter,
+				previd: this._resumeToken
+			}));
+			this._c.flush();
+
+Wire forms (element and namespace names verbatim; h counters and the previd
+resume token are per-connection values with no upstream literal):
+  stream features: <sm xmlns='urn:xmpp:sm:3'/>
+  C: <enable xmlns='urn:xmpp:sm:3' resume='true'/>
+  S: <enabled xmlns='urn:xmpp:sm:3' id='' resume='true'/>
+  C: <r xmlns='urn:xmpp:sm:3'/>
+  S: <a xmlns='urn:xmpp:sm:3' h=''/>
+  C: <resume xmlns='urn:xmpp:sm:3' h='' previd=''/>
+  S: <resumed xmlns='urn:xmpp:sm:3' h='' previd=''/>
+  S: <failed xmlns='urn:xmpp:sm:3'/>
+The resume is sent before resource binding (explicitResourceBinding = true).

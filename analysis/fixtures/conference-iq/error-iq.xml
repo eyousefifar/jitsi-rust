@@ -1,0 +1,16 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/moderator.spec.js errorIq() builder and the three error cases (:16-24, 38-52, verbatim) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/moderator.spec.md -->
+<fixtures>
+  <iq type='error' from='focus.example.com' to='user@example.com/res' xmlns='jabber:client'>
+    <conference xmlns='http://jitsi.org/protocol/focus' room='room@muc.example.com'/>
+    <error type='cancel'><resource-constraint xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/></error>
+  </iq>
+  <iq type='error' from='focus.example.com' to='user@example.com/res' xmlns='jabber:client'>
+    <conference xmlns='http://jitsi.org/protocol/focus' room='room@muc.example.com'/>
+    <error type='cancel'><text>XMPPError: resource-constraint - cancel</text></error>
+  </iq>
+  <iq type='error' from='focus.example.com' to='user@example.com/res' xmlns='jabber:client'>
+    <conference xmlns='http://jitsi.org/protocol/focus' room='room@muc.example.com'/>
+    <error type='cancel'><service-unavailable xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/></error>
+  </iq>
+</fixtures>

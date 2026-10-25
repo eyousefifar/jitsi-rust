@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.java (element jitsi_participant_region) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.md -->
+<fixtures>
+  <presence>
+    <jitsi_participant_region></jitsi_participant_region>
+  </presence>
+  <presence/>
+</fixtures>
+<!-- The region value is deployment configuration (no upstream literal); the
+     record requires the element-set and element-absent variants. -->

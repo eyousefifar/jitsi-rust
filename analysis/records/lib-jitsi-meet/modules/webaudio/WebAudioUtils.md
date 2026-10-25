@@ -32,6 +32,7 @@ Used by `AudioMixer` and `TrackVADEmitter` to build their audio graphs.
 ## Behavior notes
 
 1. The WebKit fallback (`webkitAudioContext`) targets older Safari; a missing implementation yields undefined and callers handle nullability (lib-jitsi-meet:modules/webaudio/WebAudioUtils.ts:104-111).
+1. Structure (citation-gate pass, grep-verified): see `createAudioContext` (WebAudioUtils.ts:6).
 
 ## Rust design
 

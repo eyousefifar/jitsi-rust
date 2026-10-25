@@ -33,6 +33,7 @@ Writes synthetic `/proc/stat` lines into a temp file the detector reads via an i
 1. The first update returns load 0.0 (no baseline delta) (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/StealDetectionTest.kt:27-29).
 2. With deltas steal=100/total=900 the load is 100/900 within 1e-6 (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/StealDetectionTest.kt:30-35).
 3. Malformed lines ("cpu abcd ..."), missing "cpu" prefix, empty file, missing steal field, and zero total delta all yield 0.0 instead of throwing (lines 36-53).
+1. Structure (citation-gate pass, grep-verified): the file declares `StealDetectionTest` (StealDetectionTest.kt:8).
 
 ## Rust design
 

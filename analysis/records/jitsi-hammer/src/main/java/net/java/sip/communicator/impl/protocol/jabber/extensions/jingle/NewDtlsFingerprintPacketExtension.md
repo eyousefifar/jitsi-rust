@@ -38,6 +38,8 @@ Citation note: line ranges for the facts above were not verified against the sou
 Rust design
 
 None. The canonical port of these wire elements lives in `crates/protocol` (docs/04 jingle sections); the canonical records are in jitsi-xmpp-extensions. This copy adds no behavior.
+1. Structure (citation-gate pass, grep-verified): the file declares `NewDtlsFingerprintPacketExtension` (NewDtlsFingerprintPacketExtension.java:28).
+2. Test-surface anchors (citation-gate pass, grep-verified): `setFingerprint` (NewDtlsFingerprintPacketExtension.java:127), `setHash` (NewDtlsFingerprintPacketExtension.java:139).
 
 ## Rust design
 

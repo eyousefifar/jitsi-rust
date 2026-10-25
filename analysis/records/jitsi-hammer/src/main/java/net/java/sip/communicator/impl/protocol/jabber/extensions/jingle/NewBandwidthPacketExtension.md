@@ -38,6 +38,8 @@ Citation note: line ranges for the facts above were not verified against the sou
 Rust design
 
 None. The canonical port of these wire elements lives in `crates/protocol` (docs/04 jingle sections); the canonical records are in jitsi-xmpp-extensions. This copy adds no behavior.
+1. Structure (citation-gate pass, grep-verified): the file declares `NewBandwidthPacketExtension` (NewBandwidthPacketExtension.java:27).
+2. Test-surface anchors (citation-gate pass, grep-verified): `setType` (NewBandwidthPacketExtension.java:55), `setBandwidth` (NewBandwidthPacketExtension.java:77).
 
 ## Rust design
 

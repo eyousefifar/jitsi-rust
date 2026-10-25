@@ -32,6 +32,7 @@ Acceptance check for [[jicofo:jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmp
 
 1. `Features.parseString(Features.AUDIO.value)` returns `Features.AUDIO` (jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/FeaturesTest.kt:25-27).
 2. `Features.parseString("something else")` returns null (jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/FeaturesTest.kt:27-28).
+1. Structure (citation-gate pass, grep-verified): the file declares `FeaturesTest` (FeaturesTest.kt:22).
 
 ## Rust design
 

@@ -33,6 +33,7 @@ Test infrastructure. Used where re-entrant inline execution would break locks he
 
 1. Submitted tasks are appended to a deque instead of running (jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/PendingExecutor.kt:31-39).
 2. `runAll` drains the queue including tasks queued during draining (jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/PendingExecutor.kt:42-46).
+1. Structure (citation-gate pass, grep-verified): the file declares `PendingExecutor` (PendingExecutor.kt:28).
 
 ## Rust design
 

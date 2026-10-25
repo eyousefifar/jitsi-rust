@@ -33,6 +33,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract — the suite lives at jitsi-videobridge:rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtensionTest.kt:26 onward. The Rust port pass replays them.
+1. Structure (citation-gate pass, grep-verified): the file declares `Av1DependencyDescriptorHeaderExtensionTest` (Av1DependencyDescriptorHeaderExtensionTest.kt:25).
+1. Test-surface anchors (citation-gate pass, grep-verified): `AV1 Dependency Descriptors` (Av1DependencyDescriptorHeaderExtensionTest.kt:72).
 
 ## Rust design
 

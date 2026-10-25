@@ -32,6 +32,7 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract — the suite lives at jitsi-videobridge:rtp/src/test/kotlin/org/jitsi/rtp/rtp/RedRtpPacketTest.kt:17-363 (class and helper assertions). The Rust port pass replays them.
+2. Structure (citation-gate pass, grep-verified): the file declares `RedRtpPacketTest` (RedRtpPacketTest.kt:16), `RtpPacket` (RedRtpPacketTest.kt:362).
 
 ## Rust design
 

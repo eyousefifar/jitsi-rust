@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.java (expireConferenceExpectedXml, verbatim) and reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQTest.kt (legacy namespace case, verbatim) -->
+<!-- Record: analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.md -->
+<fixtures>
+  <iq xmlns='jabber:client' id='id' type='get'>
+    <conference-modify xmlns='jitsi:colibri2' meeting-id='88ff288c-5eeb-4ea9-bc2f-93ea38c43b78' expire='true'/>
+  </iq>
+  <iq type='get' from='example.com' to='example.com'>
+    <conference-modify xmlns='http://jitsi.org/protocol/colibri2' meeting-id='abc'/>
+  </iq>
+</fixtures>

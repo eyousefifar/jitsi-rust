@@ -1,0 +1,17 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProviderTest.java (result and serialization cases, verbatim; encoded urls are URLEncoder.encode of the verbatim originals); get/error shapes from LoginUrlIq.java + AuthenticationIqHandler facts -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIq.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIqProvider.md -->
+<fixtures>
+  <iq type='get' from='user1@guest.server.net'>
+    <login-url xmlns='http://jitsi.org/protocol/focus' room='testroom1@example.com' machine-uid='machine1uid' popup='true'/>
+  </iq>
+  <iq to='to1' from='from3' type='result'>
+    <login-url xmlns='http://jitsi.org/protocol/focus' url='somesdf23454%24%2512%21%3A%2F%2F' room='someroom1234@example.com' />
+  </iq>
+  <iq to='to657@example.com' from='23from2134#@1' id='1df:234sadf' type='result'>
+    <login-url xmlns='http://jitsi.org/protocol/focus' url='url%3A%2F%2Fdsf78645%21%21%403fsd%26' room='room@sdaf.dsf.dsf'/>
+  </iq>
+  <iq type='error' to='user1@guest.server.net'>
+    <login-url xmlns='http://jitsi.org/protocol/focus' machine-uid='machine1uid'/>
+    <error type='cancel'><not-acceptable xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/></error>
+  </iq>
+</fixtures>

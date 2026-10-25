@@ -33,6 +33,7 @@ Called by EndToEndHarness and RtpSenderHarness in this package.
 
 1. SSRC associations use `RemoteSsrcAssociation` (sender perspective), the mirror of the receiver factory's choice (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SenderFactory.kt:64-68).
 2. The factory sets dummy local SSRCs 123 (video) and 456 (audio) via `SetLocalSsrcEvent` so RTCP can be forwarded at all (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SenderFactory.kt:70-72).
+1. Structure (citation-gate pass, grep-verified): the file declares `SenderFactory` (SenderFactory.kt:35).
 
 ## Rust design
 

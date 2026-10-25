@@ -32,6 +32,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract. `unverified` until the port pass exercises it.
+2. Structure (citation-gate pass, grep-verified): the file declares `CompoundRtcpPacketTest` (CompoundRtcpPacketTest.kt:26), `DummyPacket` (CompoundRtcpPacketTest.kt:73).
+1. Structure (citation-gate pass, grep-verified): see `invalidRtcpData` (CompoundRtcpPacketTest.kt:58).
 
 ## Rust design
 

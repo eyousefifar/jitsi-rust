@@ -1,0 +1,28 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.java (expectedXml and expireConferenceExpectedXml, verbatim) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.md -->
+<fixtures>
+  <iq xmlns='jabber:client' id='id' type='get'>
+    <conference-modify xmlns='jitsi:colibri2' meeting-id='88ff288c-5eeb-4ea9-bc2f-93ea38c43b78' expire='true'/>
+  </iq>
+  <iq xmlns='jabber:client' id='id' type='get'>
+    <conference-modify xmlns='jitsi:colibri2' meeting-id='88ff288c-5eeb-4ea9-bc2f-93ea38c43b78' name='myconference@jitsi.example' create='true'>
+      <endpoint xmlns='jitsi:colibri2' id='bd9b6765' stats-id='Jayme-Clv'>
+        <media type='audio'>
+          <payload-type xmlns='urn:xmpp:jingle:apps:rtp:1' name='opus' clockrate='48000' channels='2'/>
+        </media>
+        <transport ice-controlling='true'>
+          <sctp/>
+        </transport>
+        <sources>
+          <media-source type='video' id='bd9b6765-v1'>
+            <source xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' ssrc='803354056'/>
+          </media-source>
+        </sources>
+        <force-mute audio='true' video='true'/>
+        <capability name='cap1'/>
+        <capability name='cap2'/>
+        <initial-last-n value='13'/>
+      </endpoint>
+    </conference-modify>
+  </iq>
+</fixtures>

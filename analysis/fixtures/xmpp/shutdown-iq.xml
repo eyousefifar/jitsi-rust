@@ -1,0 +1,12 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIQ.java and ForcefulShutdownIQ.java (elements graceful-shutdown / force-shutdown, namespace http://jitsi.org/protocol/colibri) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIQ.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIQ.md -->
+<fixtures>
+  <iq type='set'>
+    <graceful-shutdown xmlns='http://jitsi.org/protocol/colibri'/>
+  </iq>
+  <iq type='result'/>
+  <iq type='set'>
+    <force-shutdown xmlns='http://jitsi.org/protocol/colibri'/>
+  </iq>
+  <iq type='result'/>
+</fixtures>

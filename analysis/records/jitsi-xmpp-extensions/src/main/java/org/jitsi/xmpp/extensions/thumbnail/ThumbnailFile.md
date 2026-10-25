@@ -31,6 +31,7 @@ No consumer in the ported stack.
 ## Behavior notes
 
 1. Custom `toXML` emits `size` only when > 0, `date` via XEP-0082 formatting, optional `hash`, and closes as an empty element when there is no desc/range/thumbnail (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/thumbnail/ThumbnailFile.java:42-100).
+1. Structure (citation-gate pass, grep-verified): the file declares `ThumbnailFile` (ThumbnailFile.java:29).
 
 ## Rust design
 

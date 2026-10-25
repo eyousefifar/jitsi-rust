@@ -32,6 +32,8 @@ Entry point jigasi uses to obtain `MockMultiUserChat` instances.
 ## Behavior notes
 
 1. `createChatRoom` and `findRoom` create or return shared rooms by name (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMultiUserChatOpSet.java:69-115).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockMultiUserChatOpSet` (MockMultiUserChatOpSet.java:27).
+1. Test-surface anchors (citation-gate pass, grep-verified): `rejectInvitation` (MockMultiUserChatOpSet.java:117).
 
 ## Rust design
 

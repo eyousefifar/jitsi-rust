@@ -1,0 +1,22 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/mod_presence_identity_spec.js (user id u1, name Alice, group mygroup asserted on the wire); element/namespace from reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IdentityPacketExtension.java -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IdentityPacketExtension.md -->
+<fixtures>
+  <presence>
+    <identity>
+      <user>
+        <id>u1</id>
+        <name>Alice</name>
+      </user>
+      <group>mygroup</group>
+    </identity>
+  </presence>
+  <presence>
+    <identity>
+      <user>
+        <id>u2</id>
+      </user>
+    </identity>
+  </presence>
+</fixtures>
+<!-- avatar URL is a per-user runtime value (no upstream literal); the
+     extension namespace constant is the stream default jabber:client. -->

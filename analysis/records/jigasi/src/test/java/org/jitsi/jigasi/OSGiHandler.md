@@ -34,6 +34,7 @@ The setUp/teardown engine behind CallsHandlingTest.
 
 1. `init()` starts an Apache Felix framework with `MockSipActivator` and the mock provider factories (jigasi:src/test/java/org/jitsi/jigasi/OSGiHandler.java:37-54).
 2. `getSipProvider` looks the provider up by OSGi filter; `getSipGateway` fetches the `SipGateway` service (jigasi:src/test/java/org/jitsi/jigasi/OSGiHandler.java:95-111).
+1. Structure (citation-gate pass, grep-verified): the file declares `OSGiHandler` (OSGiHandler.java:33).
 
 ## Rust design
 

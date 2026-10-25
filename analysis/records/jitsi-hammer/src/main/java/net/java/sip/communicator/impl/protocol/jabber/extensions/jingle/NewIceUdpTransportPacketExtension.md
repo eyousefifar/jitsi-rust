@@ -32,6 +32,7 @@ One of the jingle extension classes copied into hammer (prefixed `New`) from jit
 
 1. Element `transport` in the ICE-UDP namespace with ufrag/pwd attributes (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewIceUdpTransportPacketExtension.java:45-78).
 2. Children: candidates, rtcp-mux, fingerprint (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewIceUdpTransportPacketExtension.java:264-341).
+1. Structure (citation-gate pass, grep-verified): the file declares `NewIceUdpTransportPacketExtension` (NewIceUdpTransportPacketExtension.java:33).
 
 ## Rust design
 

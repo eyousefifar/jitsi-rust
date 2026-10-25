@@ -32,6 +32,7 @@ Consumed by `SrtpDecryptTest` and `SrtpEncryptTest` (see [[jitsi-videobridge:jit
 
 1. Compares logical lengths first (`expected.length != value.length`), then bytes within the window, honoring each side's own offset (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteArrayBuffer/ByteArrayBuffer.kt:24-35).
 2. Failure messages hex-dump the whole logical window via `toHex()` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/test_utils/matchers/ByteArrayBuffer/ByteArrayBuffer.kt:37-42).
+1. Structure (citation-gate pass, grep-verified): the file declares `haveSameContentAs` (ByteArrayBuffer.kt:23).
 
 ## Rust design
 

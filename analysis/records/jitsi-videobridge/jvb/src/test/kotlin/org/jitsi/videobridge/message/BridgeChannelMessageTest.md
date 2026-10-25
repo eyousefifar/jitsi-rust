@@ -34,6 +34,7 @@ Serializes each `BridgeChannelMessage` subtype to JSON strings and parses fixtur
 2. EndpointMessage, DominantSpeakerMessage, SyntheticSourceSendingChangeEvent, ServerHello/ClientHello, EndpointConnectionStatusMessage, ForwardedSourcesMessage, VideoConstraints, Sender/Source constraints, AddReceiver/RemoveReceiver, VideoType/SourceVideoType, and Video/AudioSourceMap each have serialize + parse contexts (lines 125-465).
 3. SyntheticSourceSendingChangeEvent's "wire format" context pins the exact JSON shape lib-jitsi-meet accepts (lines 195-216).
 4. ReceiverVideoConstraints parsing covers all-fields-present and fields-missing shapes (lines 466-500+).
+2. Structure (citation-gate pass, grep-verified): the file declares `BridgeChannelMessageTest` (BridgeChannelMessageTest.kt:40), `toJsonJackson` (BridgeChannelMessageTest.kt:666).
 
 ## Rust design
 

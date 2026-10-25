@@ -32,6 +32,7 @@ Builds start events via a SSRC->diarize resolver lambda; JSON field presence is 
 
 1. Resolver returning true yields `startEvent.start.diarize == true` (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/export/MediaJsonSerializerTest.kt:31-34).
 2. Resolver returning false yields `diarize == null`, i.e. the field is omitted from the JSON rather than written as false (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/export/MediaJsonSerializerTest.kt:36-39).
+1. Structure (citation-gate pass, grep-verified): the file declares `MediaJsonSerializerTest` (MediaJsonSerializerTest.kt:27).
 
 ## Rust design
 

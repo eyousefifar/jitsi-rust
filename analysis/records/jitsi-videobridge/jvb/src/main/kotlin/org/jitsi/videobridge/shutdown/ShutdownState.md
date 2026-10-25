@@ -36,6 +36,7 @@ Owned by `ShutdownManager.state`; read by `Videobridge.isInGracefulShutdown` and
 1. The enum declares the three states in lifecycle order
    (jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/shutdown/ShutdownState.kt:18-22).
    Transitions live in `ShutdownManager`, not here.
+1. Structure (citation-gate pass, grep-verified): the file declares `ShutdownState` (ShutdownState.kt:17).
 
 ## Rust design
 

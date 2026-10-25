@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/Resolutions.ts` and pin
 
 1. Pins all 13 resolution entries, for example `R2160 = { width: 3840, height: 2160 }`, `qhd = { width: 960, height: 540 }`, `vga = { width: 640, height: 480 }`, `R180 = { width: 320, height: 180 }` (lib-jitsi-meet:service/RTC/Resolutions.spec.ts:24-36).
 2. The unknown-members test closes the key set (lib-jitsi-meet:service/RTC/Resolutions.spec.ts:39-42).
+1. Structure (citation-gate pass, grep-verified): see `keys` (Resolutions.spec.ts:40).
 
 ## Rust design
 

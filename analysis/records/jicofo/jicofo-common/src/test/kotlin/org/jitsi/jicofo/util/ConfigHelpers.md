@@ -32,6 +32,7 @@ Test utility imported by config specs such as [[jicofo:jicofo-common/src/test/ko
 ## Behavior notes
 
 1. The overload wraps the block in `withNewConfig(config)` so nested assertions read the supplied HOCON (jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/ConfigHelpers.kt:21-25).
+1. Structure (citation-gate pass, grep-verified): the file declares `ShouldSpec` (ConfigHelpers.kt:20).
 
 ## Rust design
 

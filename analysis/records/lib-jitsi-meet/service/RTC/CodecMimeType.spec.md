@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/CodecMimeType.ts` and p
 
 1. Pins `AV1 = 'av1'`, `H264 = 'h264'`, `OPUS = 'opus'`, `ULPFEC = 'ulpfec'`, `VP8 = 'vp8'`, `VP9 = 'vp9'` (lib-jitsi-meet:service/RTC/CodecMimeType.spec.ts:14-19).
 2. The `RED` member exists in the enum but the spec does not pin it; the unknown-members test still closes the export set (lib-jitsi-meet:service/RTC/CodecMimeType.spec.ts:11-25).
+1. Structure (citation-gate pass, grep-verified): see `keys` (CodecMimeType.spec.ts:23).
 
 ## Rust design
 

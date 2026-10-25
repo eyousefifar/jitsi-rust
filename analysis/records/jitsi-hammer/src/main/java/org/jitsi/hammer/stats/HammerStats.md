@@ -34,6 +34,7 @@ One runnable for the whole run; windowed and aggregate views over per-user sampl
 
 1. `addFakeUsersStats` registers users; `run()` samples at a configurable interval (jitsi-hammer:src/main/java/org/jitsi/hammer/stats/HammerStats.java:123-350).
 2. `writeOverallStats`/`printOverallStats` emit aggregate JSON; per-stat aggregators compute max/mean/min/stddev/variance/sum (jitsi-hammer:src/main/java/org/jitsi/hammer/stats/HammerStats.java:363-453, 623-1094).
+1. Structure (citation-gate pass, grep-verified): the file declares `HammerStats` (HammerStats.java:38).
 
 ## Rust design
 

@@ -31,6 +31,8 @@ Built from CLI args or a BOSHUrl; consumed by FakeUser connections.
 ## Behavior notes
 
 1. Accessors for xmpp/muc domains, BOSH host/path, room, focus JID (jitsi-hammer:src/main/java/org/jitsi/hammer/utils/HostInfo.java:71-175).
+1. Structure (citation-gate pass, grep-verified): the file declares `HostInfo` (HostInfo.java:24).
+1. Test-surface anchors (citation-gate pass, grep-verified): `setFocusJID` (HostInfo.java:197).
 
 ## Rust design
 

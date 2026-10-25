@@ -32,6 +32,7 @@ Extends ConfigTest; configs feed XmppConnection construction for the MUC client 
 
 1. A legacy block parses to id "shard", mucNickname "test_nick", disableCertificateVerification true, domain "auth.some.domain.net", hostname "localhost", username "jvb", password "s3cr3t", iqHandlerMode "sync", and null securityMode (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfigTest.kt:30-46).
 2. With multiple legacy blocks where one is incomplete, only the complete one is parsed (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/xmpp/config/XmppClientConnectionConfigTest.kt:50-60).
+1. Structure (citation-gate pass, grep-verified): the file declares `XmppClientConnectionConfigTest` (XmppClientConnectionConfigTest.kt:26).
 
 ## Rust design
 

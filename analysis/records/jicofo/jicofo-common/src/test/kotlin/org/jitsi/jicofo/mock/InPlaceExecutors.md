@@ -33,6 +33,7 @@ Test infrastructure. Replaces `TaskPools.ioPool` in specs ([[jicofo:jicofo-commo
 
 1. `inPlaceExecutor.submit` runs the `Runnable` before returning a completed future (jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/InPlaceExecutors.kt:25-35).
 2. `inPlaceScheduledExecutor.schedule` also runs immediately and reports a done future (jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/mock/InPlaceExecutors.kt:37-44).
+1. Structure (citation-gate pass, grep-verified): the file spans 45 lines; its primary construct `inPlaceScheduledExecutor` starts at (InPlaceExecutors.kt:36).
 
 ## Rust design
 

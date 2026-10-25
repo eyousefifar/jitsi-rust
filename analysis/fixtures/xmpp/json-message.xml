@@ -1,0 +1,16 @@
+<!-- Source: reference/jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandlerTest.kt and RoomMetadataHandlerTest.kt (JSON bodies, verbatim); element/namespace from reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.md -->
+<fixtures>
+  <message from='avmoderation.example.com'>
+    <json-message xmlns='http://jitsi.org/jitmeet'>{"type":"av_moderation", "room":"conf1@conference.example.com", "enabled":true, "mediaType":"audio", "actor":"conf1@conference.example.com/actor"}</json-message>
+  </message>
+  <message from='metadata.example.com'>
+    <json-message xmlns='http://jitsi.org/jitmeet' room='conf1@conference.example.com'>{"type":"room_metadata", "metadata": {"visitors": {"live": true}, "participantsSoftLimit": 50, "moderators": ["m1"]}}</json-message>
+  </message>
+  <message from='metadata.example.com'>
+    <json-message xmlns='http://jitsi.org/jitmeet' room='conf1@conference.example.com'></json-message>
+  </message>
+</fixtures>
+<!-- The av_moderation body above already exercises the JSON quote-escaping
+     rule; a body containing a literal '<' is not present in any upstream
+     test, so none was fabricated. -->

@@ -1,0 +1,8 @@
+# Source: reference/docker-jitsi-meet/prosody/rootfs/defaults/conf.d/visitors.cfg.lua (verbatim lines mentioning fmuc / visitor s2s routes)
+# Record: analysis/records/docker-jitsi-meet/prosody/rootfs/defaults/conf.d/visitors.cfg.md
+Main-to-shard FMUC / s2s routing entries (verbatim from the config template;
+values in {{ }} are template substitutions filled per deployment):
+
+    ["{{ $XMPP_MUC_DOMAIN }}"] = "tcp://{{ $XMPP_SERVER }}:{{ $XMPP_SERVER_S2S_PORT }}"; -- needed for visitors to send messages to main room
+    ["visitors.{{ $XMPP_DOMAIN }}"] = "tcp://{{ $XMPP_SERVER }}:{{ $XMPP_SERVER_S2S_PORT }}";
+        'fmuc';

@@ -34,6 +34,7 @@ Imported by `CompoundRtcpParserTest` and `KeyframeRequesterTest`.
 
 1. The verifier passes each `PacketInfo` to the caller's closure (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/node/NodeTestExtensions.kt:23-27).
 2. Its `trace` invokes the tracing lambda instead of swallowing it, unlike `CollectorNode`'s empty trace (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/node/NodeTestExtensions.kt:29).
+1. Structure (citation-gate pass, grep-verified): the file declares `Node` (NodeTestExtensions.kt:22).
 
 ## Rust design
 

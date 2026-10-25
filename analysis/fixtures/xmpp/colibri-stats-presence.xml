@@ -1,0 +1,12 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtensionTest.java (stat name/value and int 13, verbatim); element/namespace from reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java; brewery JID and supports_sip/stress_level stats from reference/jitsi-meet/tests/prosody/helpers/xmpp_client.js (joinWithJigasi) -->
+<!-- Record: analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/MucPublisher.md; analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.md -->
+<presence to='jigasibrewery@internal.auth.localhost'>
+  <stats xmlns='http://jitsi.org/protocol/colibri'>
+    <stat name='name' value='value'/>
+    <stat name='int' value='13'/>
+    <stat name='supports_sip' value='true'/>
+    <stat name='stress_level' value='0.1'/>
+  </stats>
+</presence>
+<!-- Whitelist filtering (statsFilterEnabled) reduces this to the configured
+     stats-filter.whitelist keys; the key list is deployment config. -->

@@ -32,6 +32,7 @@ Binds to telephony and exposes `getOutgoingCall(timeout)`.
 ## Behavior notes
 
 1. `outgoingCallCreated` stores the call and completes a latch (jigasi:src/test/java/org/jitsi/jigasi/OutCallListener.java:29-73).
+2. Test-surface anchors (citation-gate pass, grep-verified): `bind` (OutCallListener.java:35), `incomingCallReceived` (OutCallListener.java:57).
 
 ## Rust design
 

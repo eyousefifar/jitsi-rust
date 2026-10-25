@@ -33,6 +33,7 @@ Karma unit test. It imports every export of `JitsiTrackEvents.ts` and pins each 
 
 1. Pins 9 track event strings, for example `LOCAL_TRACK_STOPPED = 'track.stopped'`, `TRACK_MUTE_CHANGED = 'track.trackMuteChanged'`, and `TRACK_STREAMING_STATUS_CHANGED = 'track.streaming_status_changed'` (lib-jitsi-meet:JitsiTrackEvents.spec.ts:14-22).
 2. The unknown-members test closes the export set (lib-jitsi-meet:JitsiTrackEvents.spec.ts:25-28).
+1. Structure (citation-gate pass, grep-verified): see `keys` (JitsiTrackEvents.spec.ts:26).
 
 ## Rust design
 

@@ -33,6 +33,7 @@ Called by both factories in this package; consumes `SrtpData` from test_utils.
 ## Behavior notes
 
 1. All harness runs use `cryptex = false`; the upstream TODO says the cryptex case still has no tests (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/module_tests/SrtpTransformerFactory.kt:26-33).
+1. Structure (citation-gate pass, grep-verified): the file declares `SrtpTransformerFactory` (SrtpTransformerFactory.kt:23).
 
 ## Rust design
 

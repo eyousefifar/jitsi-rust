@@ -1,0 +1,12 @@
+# Source: reference/jitsi-meet/tests/prosody/lua/mod_certs_s2soutinjection_spec.lua (config entries and expected session outcomes, verbatim)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_certs_s2soutinjection.md
+Config entries exercised by the spec (verbatim values):
+  s2s_connect_overrides = { ["bridge.example.com"] = "10.0.0.1:5269" }
+  s2sout_override       = { ["legacy.example.com"] = "10.0.0.2:5269" }
+
+Expected session outcomes:
+  host in s2s_connect_overrides:   session.cert_chain_status = "valid", session.cert_identity_status = "valid"
+  host not in any override:        session.cert_chain_status = nil, session.cert_identity_status = nil
+  no overrides configured at all:  hook returns falsy, cert fields stay nil
+  fallback to s2sout_override:     cert_chain_status = "valid", cert_identity_status = "valid"
+  both maps set:                   s2s_connect_overrides wins; s2sout_override hosts are ignored

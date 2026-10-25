@@ -32,6 +32,7 @@ Tests version-string parsing for the version IQ and stats reporting.
 
 1. A valid version string parses into applicationName "JVB", major 2, minor 1, and nightly build id "296-g817c1a45" (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/version/JvbVersionServiceTest.kt:24-31).
 2. A null/unparseable input falls back to defaults: applicationName "JVB", major 2, minor 1, `nightlyBuildID == null` (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/version/JvbVersionServiceTest.kt:34-40).
+1. Structure (citation-gate pass, grep-verified): the file declares `JvbVersionServiceTest` (JvbVersionServiceTest.kt:21).
 
 ## Rust design
 

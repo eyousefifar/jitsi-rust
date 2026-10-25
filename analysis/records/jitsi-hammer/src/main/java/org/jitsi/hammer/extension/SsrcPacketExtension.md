@@ -33,6 +33,7 @@ Sent in presence so the bridge can correlate SSRCs for a fake user; serialized m
 
 1. Attributes: namespace, cname, msid, mslabel, label, ssrc (jitsi-hammer:src/main/java/org/jitsi/hammer/extension/SsrcPacketExtension.java:28-80).
 2. Hand-rolled `toXML` string building (jitsi-hammer:src/main/java/org/jitsi/hammer/extension/SsrcPacketExtension.java:191-200).
+1. Test-surface anchors (citation-gate pass, grep-verified): `setNamespace` (SsrcPacketExtension.java:131).
 
 ## Rust design
 

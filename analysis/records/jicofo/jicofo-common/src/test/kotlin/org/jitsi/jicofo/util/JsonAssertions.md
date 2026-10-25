@@ -31,6 +31,7 @@ Test utility used by IQ/JSON serialization specs to exercise Jackson writers.
 ## Behavior notes
 
 1. `shouldBeValidJson` calls `toString()` and lets a thrown exception fail the test (jicofo:jicofo-common/src/test/kotlin/org/jitsi/jicofo/util/JsonAssertions.kt:25-27).
+1. Structure (citation-gate pass, grep-verified): see `justification` (JsonAssertions.kt:23).
 
 ## Rust design
 

@@ -1,0 +1,20 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.java (element/attrs) and SessionInvalidPacketExtension.java; response shape from reference/jicofo/jicofo/src/main/java/org/jitsi/jicofo/auth/ErrorFactory.java:55-66 (not_acceptable, text invalid session, session-invalid extension) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIqProvider.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SessionInvalidPacketExtension.md -->
+<fixtures>
+  <iq type='set' from='user1@auth.server.net'>
+    <logout xmlns='http://jitsi.org/protocol/focus' session-id=''/>
+  </iq>
+  <iq type='result' to='user1@auth.server.net'>
+    <logout xmlns='http://jitsi.org/protocol/focus' logout-url=''/>
+  </iq>
+  <iq type='error' to='user1@auth.server.net'>
+    <logout xmlns='http://jitsi.org/protocol/focus' session-id=''/>
+    <error type='cancel'>
+      <not-acceptable xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/>
+      <text xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'>invalid session</text>
+      <session-invalid xmlns='http://jitsi.org/protocol/focus'/>
+    </error>
+  </iq>
+</fixtures>
+<!-- session-id is minted by the authority and logout-url by the backend at
+     runtime; no literal values exist in the cited sources. -->

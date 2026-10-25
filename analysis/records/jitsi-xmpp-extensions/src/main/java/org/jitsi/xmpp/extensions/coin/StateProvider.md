@@ -33,6 +33,7 @@ Instantiated as a field of `CoinIQProvider`. No consumer in the ported stack.
 
 1. `active`/`locked` parse through `Boolean.parseBoolean` (junk text silently false, stored as 0) then `user-count` through `Integer.parseInt` (junk text crashes the parse) (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/StateProvider.java:63-78).
 2. Unknown children skipped; ends at `conference-state` END_ELEMENT (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/StateProvider.java:80-88).
+1. Structure (citation-gate pass, grep-verified): the file declares `StateProvider` (StateProvider.java:30).
 
 ## Rust design
 

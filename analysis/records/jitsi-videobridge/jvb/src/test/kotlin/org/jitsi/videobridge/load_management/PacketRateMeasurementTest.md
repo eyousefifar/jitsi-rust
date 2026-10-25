@@ -32,6 +32,8 @@ Tiny arithmetic spec; no mocks.
 
 1. `PacketRateMeasurement(10) / PacketRateMeasurement(2) == 5.0` (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/PacketRateMeasurementTest.kt:26-28).
 2. Dividing by a different measurement type throws (operator restricted to same type) (lines 30-33).
+1. Structure (citation-gate pass, grep-verified): the file declares `PacketRateMeasurementTest` (PacketRateMeasurementTest.kt:22).
+1. Test-surface anchors (citation-gate pass, grep-verified): `division` (PacketRateMeasurementTest.kt:24).
 
 ## Rust design
 

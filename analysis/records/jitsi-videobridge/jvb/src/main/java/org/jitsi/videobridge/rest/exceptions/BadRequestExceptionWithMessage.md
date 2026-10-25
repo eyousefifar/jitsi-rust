@@ -31,6 +31,7 @@ Standalone convenience; the REST resources pair it with its 500 sibling ([[jitsi
 ## Behavior notes
 
 1. Constructor builds `Response.status(400, message).build()` (BadRequestExceptionWithMessage.java:31-34). The message travels as the HTTP reason phrase, not a JSON body.
+1. Structure (citation-gate pass, grep-verified): the file declares `BadRequestExceptionWithMessage` (BadRequestExceptionWithMessage.java:29).
 
 ## Rust design
 

@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.java (STATS_ID Jayme-Clv, verbatim); element from reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.java -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.md -->
+<fixtures>
+  <presence>
+    <stats-id>Jayme-Clv</stats-id>
+  </presence>
+  <presence>
+    <stats-id></stats-id>
+  </presence>
+</fixtures>

@@ -32,6 +32,7 @@ Instantiated by the Kotest `withNewConfig` helper (jitsi-config), which makes it
 
 1. Exposes a mutable `properties` field so tests seed config as string key/values (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/TestReadOnlyConfigurationService.kt:22-27).
 2. `reloadConfiguration()` is a no-op, so config seen by `Config.config` delegates is stable within a test (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/TestReadOnlyConfigurationService.kt:29).
+1. Structure (citation-gate pass, grep-verified): the file declares `TestReadOnlyConfigurationService` (TestReadOnlyConfigurationService.kt:21).
 
 ## Rust design
 

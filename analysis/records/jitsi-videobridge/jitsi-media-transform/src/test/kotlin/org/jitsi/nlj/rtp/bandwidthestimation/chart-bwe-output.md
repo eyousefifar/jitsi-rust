@@ -32,6 +32,7 @@ Companion to [[jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi
 
 1. The chart maps the `bw` column to a "Bandwidth (bps)" axis and the `rtt`/`delay` columns to a shared "ms" axis, drawing lines with interpolated nulls and zero-size points (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/chart-bwe-output.js:29-48).
 2. `drawCharts` iterates a page-global `charts` object and renders each entry into a new div under `#chart_div`; loading depends on the Google Visualization API (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation/chart-bwe-output.js:1-5, 50-61).
+1. Structure (citation-gate pass, grep-verified): see `drawChart` (chart-bwe-output.js:10).
 
 ## Rust design
 

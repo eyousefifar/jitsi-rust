@@ -31,6 +31,8 @@ Test utility.
 ## Behavior notes
 
 1. All three callbacks (incoming, outgoing, ended) are empty overrides (jigasi:src/test/java/org/jitsi/jigasi/CallListenerAdapter.java:14-37).
+1. Structure (citation-gate pass, grep-verified): the file declares `CallListenerAdapter` (CallListenerAdapter.java:28).
+1. Test-surface anchors (citation-gate pass, grep-verified): `incomingCallReceived` (CallListenerAdapter.java:32).
 
 ## Rust design
 

@@ -32,6 +32,7 @@ Extended by ConferenceTest, ConferenceColibriQueueTest, VideobridgeConfig-adjace
 
 1. `isolationMode()` is `InstancePerLeaf`, giving every `context` a fresh spec instance and thus fresh `withNewConfig` state (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/ConfigTest.kt:25-27).
 2. It adds no assertions of its own; its port value is the isolation contract the other tests rely on (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/ConfigTest.kt:25-27).
+1. Test-surface anchors (citation-gate pass, grep-verified): `isolationMode` (ConfigTest.kt:26).
 
 ## Rust design
 

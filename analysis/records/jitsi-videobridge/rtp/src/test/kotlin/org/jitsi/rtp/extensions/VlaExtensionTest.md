@@ -32,6 +32,7 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract — the suite lives at jitsi-videobridge:rtp/src/test/kotlin/org/jitsi/rtp/extensions/VlaExtensionTest.kt:30. The Rust port pass replays them.
+2. Structure (citation-gate pass, grep-verified): the file declares `parse` (VlaExtensionTest.kt:363), `RawHeaderExtension` (VlaExtensionTest.kt:367).
 
 ## Rust design
 

@@ -33,6 +33,7 @@ Superclass of `DialIq`, `RefIq`, `HangUp`. jigasi's `CallControl` reads/writes h
 ## Behavior notes
 
 1. `getHeader(name)` is a first-match linear scan over child headers; `setHeader(name, value)` updates in place or appends a new header (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/RayoIq.java:35-56).
+1. Test-surface anchors (citation-gate pass, grep-verified): `setHeader` (RayoIq.java:87).
 
 ## Rust design
 

@@ -32,6 +32,7 @@ Instantiated by `JingleInfoQueryIQProvider`. No consumer in the ported stack.
 ## Behavior notes
 
 1. `server` children dispatch through the global provider table; unknown children skipped; ends at `stun` END_ELEMENT (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/StunProvider.java:29-53).
+1. Structure (citation-gate pass, grep-verified): the file declares `StunProvider` (StunProvider.java:30).
 
 ## Rust design
 

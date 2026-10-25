@@ -1,0 +1,18 @@
+<!-- Source: elements from reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.java, TranscriptionLanguageExtension.java, TranscriptionStatusExtension.java, TranslationLanguageExtension.java; status values ON/OFF and languages en/es/fr verbatim from the records and JsonMessageTest.kt -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionLanguageExtension.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranslationLanguageExtension.md -->
+<fixtures>
+  <presence>
+    <jitsi_participant_requestingTranscription/>
+    <jitsi_participant_transcription_language>en</jitsi_participant_transcription_language>
+  </presence>
+  <presence>
+    <jitsi_participant_translation_language>es</jitsi_participant_translation_language>
+  </presence>
+  <presence>
+    <transcription-status>ON</transcription-status>
+  </presence>
+  <presence>
+    <transcription-status>OFF</transcription-status>
+  </presence>
+  <presence/>
+</fixtures>

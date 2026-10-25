@@ -1,0 +1,28 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/xmpp.ts:464-530 and XMPPExtensioProtocols.ts (feature strings, verbatim); reply echo shape from reference/lib-jitsi-meet/modules/xmpp/strophe.disco.js:184-213; jicofo feature from reference/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.kt:371 -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/strophe.disco.md; analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.md -->
+<fixtures>
+  <iq type='get'>
+    <query xmlns='http://jabber.org/protocol/disco#info'/>
+  </iq>
+  <iq type='result'>
+    <query xmlns='http://jabber.org/protocol/disco#info'>
+      <feature var='urn:xmpp:jingle:1'/>
+      <feature var='urn:xmpp:jingle:apps:rtp:1'/>
+      <feature var='urn:xmpp:jingle:transports:ice-udp:1'/>
+      <feature var='urn:xmpp:jingle:apps:dtls:0'/>
+      <feature var='urn:xmpp:jingle:transports:dtls-sctp:1'/>
+      <feature var='urn:xmpp:jingle:apps:rtp:audio'/>
+      <feature var='urn:xmpp:jingle:apps:rtp:video'/>
+      <feature var='http://jitsi.org/json-encoded-sources'/>
+      <feature var='http://jitsi.org/source-name'/>
+      <feature var='http://jitsi.org/receive-multiple-video-streams'/>
+      <feature var='http://jitsi.org/visitors-1'/>
+      <feature var='http://jitsi.org/start-muted-room-metadata'/>
+      <feature var='http://jitsi.org/client-requirements-1'/>
+      <feature var='https://jitsi.org/meet/jicofo/terminate-restart'/>
+    </query>
+  </iq>
+</fixtures>
+<!-- xmpp.ts adds further features conditionally (rtx, opus-red, remb, tcc,
+     rayo:client:1, e2ee, ssrc-rewriting-1, rtp-mid-demux, audio translation);
+     the reply echoes only registered identities/features (strophe.disco.js). -->

@@ -34,6 +34,7 @@ VP9 projection conformance: single-packet, in-order, and out-of-order projection
 1. A single accepted packet is rewritten (first case at lines 54-74) with the generator's expected sequence number and timestamp.
 2. In-order runs assert accept/rewrite per frame for each target layer (`simpleNonScalableTest` through `largerKsvcTest`, lines 304+).
 3. Out-of-order runs assert that reordered packets are accepted only when their frame is still valid, with `initialOrderedCount` controlling the warm-up (Vp9AdaptiveSourceProjectionTest.kt:173-302).
+2. Structure (citation-gate pass, grep-verified): the file declares `Vp9AdaptiveSourceProjectionTest` (Vp9AdaptiveSourceProjectionTest.kt:49), `singlePacketProjectionTest` (Vp9AdaptiveSourceProjectionTest.kt:54).
 
 ## Rust design
 

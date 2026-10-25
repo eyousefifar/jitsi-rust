@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIqTest.kt (set IQ verbatim); namespaces from reference/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIq.kt (http://jitsi.org/jitmeet/audio); result is an empty IQ result per MuteIqHandler (jicofo MuteIqHandlerTest: sentStanzas[0].type == result) -->
+<!-- Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/AudioModeration.md; analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.md -->
+<fixtures>
+  <iq to='t' from='f' type='set'>
+    <mute xmlns='http://jitsi.org/jitmeet/audio' jid='somejid'>true</mute>
+  </iq>
+  <iq from='t' to='f' type='result'/>
+</fixtures>

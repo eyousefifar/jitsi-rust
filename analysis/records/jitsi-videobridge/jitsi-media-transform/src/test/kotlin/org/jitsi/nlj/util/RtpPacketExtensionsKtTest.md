@@ -32,6 +32,7 @@ Tests the extension function in `RtpPacketExtensions.kt` (see [[jitsi-videobridg
 
 1. Input is a literal 12-byte header (V=2, PT=111, seq 5807, ts 1710483662, SSRC 0x320f223a) plus a 12-byte payload `01..0c` with no extra room in the buffer (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RtpPacketExtensionsKtTest.kt:32-47).
 2. After `shiftPayloadRight(2)`, every header field is unchanged and the payload reads `01 02` followed by the original 12 bytes — the shift leaves stale bytes before the original payload start (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RtpPacketExtensionsKtTest.kt:50-73).
+1. Structure (citation-gate pass, grep-verified): the file declares `RtpPacketExtensionsKtTest` (RtpPacketExtensionsKtTest.kt:28).
 
 ## Rust design
 

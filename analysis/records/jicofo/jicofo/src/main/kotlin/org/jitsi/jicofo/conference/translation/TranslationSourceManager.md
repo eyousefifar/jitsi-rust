@@ -40,6 +40,7 @@ Owned by [jicofo:jicofo/src/main/kotlin/org/jitsi/jicofo/conference/translation/
 5. `mintSsrc` retries up to 1000 times for a nonzero candidate that is unused by real conference sources, by already-allocated synthetics, and by sources minted in the current pass; exhaustion throws `IllegalStateException` (lines 113-123, 127).
 6. Candidates are masked to 32 bits (lines 117, 126); the default generator is a random long below 2^32.
 7. `allocatedSsrcs` exposes all allocated synthetic SSRCs (lines 110-111).
+1. Structure (citation-gate pass, grep-verified): the file declares `TranslationSourceManager` (TranslationSourceManager.kt:51).
 
 ## Rust design
 

@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `JitsiTranscriptionStatus.ts` and pi
 
 1. Pins the two transcription status strings: `ON = 'ON'` and `OFF = 'OFF'`, uppercase with no namespace prefix (lib-jitsi-meet:JitsiTranscriptionStatus.spec.ts:14-20).
 2. The unknown-members test closes the export set (lib-jitsi-meet:JitsiTranscriptionStatus.spec.ts:23-26).
+1. Structure (citation-gate pass, grep-verified): see `keys` (JitsiTranscriptionStatus.spec.ts:24).
 
 ## Rust design
 

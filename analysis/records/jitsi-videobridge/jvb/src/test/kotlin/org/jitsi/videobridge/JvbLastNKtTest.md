@@ -32,6 +32,7 @@ Tests the free function `calculateLastN` in `JvbLastN.kt` (source record: JvbLas
 
 1. Any `-1` input means "unset"; two unset inputs yield -1, and one unset input yields the other value (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/JvbLastNKtTest.kt:25-31).
 2. When both are set the minimum wins: `calculateLastN(2, 3) == 2`, and the three-argument form behaves the same for the extra limit (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/JvbLastNKtTest.kt:28-32).
+1. Structure (citation-gate pass, grep-verified): the file declares `JvbLastNKtTest` (JvbLastNKtTest.kt:21).
 
 ## Rust design
 

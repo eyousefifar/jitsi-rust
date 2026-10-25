@@ -34,6 +34,7 @@ JerseyTest with a mocked conference "foo", endpoint "bar", relay "baz"; routes b
 2. Unknown feature names are rejected (routes with "blah"/"nonexistent" return errors, lines 126-135, 172-190).
 3. Endpoint-level PCAP dump: enabling, reading `isFeatureEnabled`, and disabling round-trip through the endpoint mock (lines 144-167).
 4. Relay-level feature routes behave symmetrically to endpoint routes (lines 199-217).
+2. Structure (citation-gate pass, grep-verified): the file declares `DebugTest` (DebugTest.kt:49), `testAllResourcesAreBehindConfig` (DebugTest.kt:91).
 
 ## Rust design
 

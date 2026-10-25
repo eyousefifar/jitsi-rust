@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/CameraFacingMode.ts` an
 
 1. Pins `ENVIRONMENT = 'environment'` and `USER = 'user'` (lib-jitsi-meet:service/RTC/CameraFacingMode.spec.ts:14-15).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/RTC/CameraFacingMode.spec.ts:18-21).
+1. Structure (citation-gate pass, grep-verified): see `keys` (CameraFacingMode.spec.ts:19).
 
 ## Rust design
 

@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIqTest.kt (parse MuteVideoIq case, namespace http://jitsi.org/jitmeet/video from MuteIq.kt) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.md -->
+<iq to='t' from='f' type='set'>
+  <mute xmlns='http://jitsi.org/jitmeet/video' jid='somejid'>true</mute>
+</iq>

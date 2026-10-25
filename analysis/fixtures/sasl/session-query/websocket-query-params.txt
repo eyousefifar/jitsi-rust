@@ -1,0 +1,33 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_jitsi_session.lua (param names and header handling, verbatim excerpts) and tests/prosody/mod_jitsi_session_spec.js (values testprevid/myroom/tenant1/alice/notavalidjwt, verbatim)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_jitsi_session.md
+Session fields set from the WebSocket/BOSH request (param names verbatim):
+
+--   session.previd              -- ?previd=   for smacks session resumption; lets
+--                               --            mod_auth_jitsi-anonymous re-use the same
+--                               --            anonymous JID after a reconnect
+--   session.customusername      -- ?customusername=  pre-set JID, used with the
+--                               --                   "pre-jitsi-authentication" event
+--   session.jitsi_web_query_room   -- ?room=   Jitsi conference room name
+--   session.jitsi_web_query_prefix -- ?prefix= optional tenant prefix (defaults to "")
+--   session.auth_token          -- ?token= or Authorization: Bearer <token> header;
+--                               --         populated without validation — downstream
+--                               --         modules (mod_auth_token, etc.) validate it
+--   session.user_region         -- value of the configurable proxy header
+--                               --   (region_header_name option, default x_proxy_region)
+--   session.user_agent_header   -- User-Agent request header
+
+Token from the Authorization header (verbatim):
+
+    -- extract token from Authorization header
+    if request.headers["authorization"] then
+        -- assumes the header value starts with "Bearer "
+        token = request.headers["authorization"]:sub(8,#request.headers["authorization"])
+
+Spec values (verbatim): previd=testprevid, room=myroom, prefix=tenant1,
+customusername=alice, token=notavalidjwt (rejected with not-allowed before
+resource-bind under RS256/ASAP auth).
+
+Example request lines assembled from those verbatim names and values:
+  GET /xmpp-websocket?room=myroom&prefix=tenant1&previd=testprevid&customusername=alice
+  GET /http-bind?room=myroom  with header: Authorization: Bearer <token>
+  region header: x_proxy_region (default of region_header_name)

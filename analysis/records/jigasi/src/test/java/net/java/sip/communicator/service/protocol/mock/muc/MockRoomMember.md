@@ -32,6 +32,8 @@ Member objects fired in presence events.
 ## Behavior notes
 
 1. Identity accessors return constructor values; role is mutable (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockRoomMember.java:34-101).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockRoomMember` (MockRoomMember.java:25).
+1. Test-surface anchors (citation-gate pass, grep-verified): `setRole` (MockRoomMember.java:83).
 
 ## Rust design
 

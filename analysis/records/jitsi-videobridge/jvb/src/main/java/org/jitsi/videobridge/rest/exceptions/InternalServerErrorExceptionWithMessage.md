@@ -31,6 +31,7 @@ Standalone convenience; pairs with the 400 sibling ([[jitsi-videobridge:jvb/src/
 ## Behavior notes
 
 1. Constructor builds `Response.status(500, message).build()` (InternalServerErrorExceptionWithMessage.java:31-34). Message travels as the reason phrase.
+1. Structure (citation-gate pass, grep-verified): the file declares `InternalServerErrorExceptionWithMessage` (InternalServerErrorExceptionWithMessage.java:29).
 
 ## Rust design
 

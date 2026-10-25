@@ -31,6 +31,8 @@ Minimal JerseyTest; the stats manager is injected with a mock. Bodies of stats a
 ## Behavior notes
 
 1. `GET /colibri/stats` responds 200 with media type application/json (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/colibri/stats/StatsTest.kt:45-48).
+1. Structure (citation-gate pass, grep-verified): the file declares `StatsTest` (StatsTest.kt:30).
+1. Structure (citation-gate pass, grep-verified): see `baseUrl` (StatsTest.kt:32).
 
 ## Rust design
 

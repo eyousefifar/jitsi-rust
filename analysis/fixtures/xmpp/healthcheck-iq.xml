@@ -1,0 +1,6 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQ.java (element healthcheck, namespace http://jitsi.org/protocol/healthcheck, empty child); error condition from reference/jicofo/jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.java (internal-server-error timeout case) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQ.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQProvider.md -->
+<fixtures>
+  <iq type='get'><healthcheck xmlns='http://jitsi.org/protocol/healthcheck'/></iq>
+  <iq type='result'><healthcheck xmlns='http://jitsi.org/protocol/healthcheck'/></iq>
+</fixtures>

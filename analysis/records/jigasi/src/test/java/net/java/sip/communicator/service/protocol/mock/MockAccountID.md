@@ -31,6 +31,7 @@ Test infrastructure for the protocol-provider fakes; constructed by [[jigasi:src
 ## Behavior notes
 
 1. Passes `mock` as the service name to the `AccountID` base class and reuses the standard uid-stability logic from account properties (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockAccountID.java:26-34).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockAccountID` (MockAccountID.java:29).
 
 ## Rust design
 

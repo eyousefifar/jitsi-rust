@@ -32,6 +32,7 @@ Same flow as the graceful variant; jicofo marks the bridge dead on receipt.
 ## Behavior notes
 
 1. Element `force-shutdown`, namespace `http://jitsi.org/protocol/colibri`, empty element serialization (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIQ.java:27-39).
+1. Structure (citation-gate pass, grep-verified): the file declares `ForcefulShutdownIQ` (ForcefulShutdownIQ.java:26).
 
 ## Rust design
 

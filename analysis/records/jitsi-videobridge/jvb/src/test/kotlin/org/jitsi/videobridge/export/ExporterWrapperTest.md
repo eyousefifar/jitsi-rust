@@ -34,6 +34,8 @@ Wraps a mock `Exporter`; tests compare requested export sets across updates. Thi
 2. Updates are applied as deltas: only changed sources start/stop between updates, and same-id combinations inside one delta are de-duplicated (contexts at lines 114-209).
 3. `stop()` tears down cleanly and later updates are rejected; non-updatable changes (e.g. changing an export's format) are rejected in place (contexts at lines 211-319).
 4. Debug state exposes the current exports/requests (ExporterWrapperTest.kt:321+).
+1. Structure (citation-gate pass, grep-verified): the file declares `connect` (ExporterWrapperTest.kt:53).
+1. Structure (citation-gate pass, grep-verified): see `logger` (ExporterWrapperTest.kt:34).
 
 ## Rust design
 

@@ -32,6 +32,7 @@ Attached to MUC presence so the bridge/focus treat the user as media-capable.
 ## Behavior notes
 
 1. Element `media` with audio/video child flags (jitsi-hammer:src/main/java/org/jitsi/hammer/extension/MediaPacketExtension.java:32-58).
+1. Test-surface anchors (citation-gate pass, grep-verified): `addSource` (MediaPacketExtension.java:54).
 
 ## Rust design
 

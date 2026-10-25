@@ -34,6 +34,7 @@ Peer half of the fakes; its `setState` fires the change events jigasi's state li
 
 1. Identity accessors return fixed values; state changes fire `CallPeerChangeEvent`s (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockCallPeer.java:124-131).
 2. Hold/hold-off and direction are no-ops or fixed values (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockCallPeer.java:138-158).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockCallPeer` (MockCallPeer.java:30).
 
 ## Rust design
 

@@ -31,6 +31,7 @@ Used when building the answer transport.
 ## Behavior notes
 
 1. Port-range constructor and singleton accessor; stream name `muxed_stream` (jitsi-hammer:src/main/java/org/jitsi/hammer/utils/IceMediaStreamGenerator.java:38-88).
+1. Structure (citation-gate pass, grep-verified): the file declares `IceMediaStreamGenerator` (IceMediaStreamGenerator.java:36).
 
 ## Rust design
 

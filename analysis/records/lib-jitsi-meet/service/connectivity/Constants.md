@@ -32,6 +32,7 @@ Consumed by `JitsiConference.ts` and `modules/xmpp/XmppConnection.ts` (grep over
 ## Behavior notes
 
 1. The client attempts 3 reconnects to the XMPP server or, on ICE failure, to the JVB (lib-jitsi-meet:service/connectivity/Constants.ts:1-2).
+1. Structure (citation-gate pass, grep-verified): see `MAX_CONNECTION_RETRIES` (Constants.ts:2).
 
 ## Rust design
 

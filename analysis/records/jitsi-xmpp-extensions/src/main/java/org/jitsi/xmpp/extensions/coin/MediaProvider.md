@@ -33,6 +33,7 @@ Called from `EndpointProvider`. No consumer in the ported stack.
 
 1. `id` attribute required; missing throws `RequiredAttributeMissingException` with a message mentioning "src-id element" (stale message; the check is the `id` attribute) (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/MediaProvider.java:53-61).
 2. Children `display-text`, `label`, `src-id`, `status`, `type` read via `ParsingUtils.parseText`; unknown children skipped; ends at `media` END_ELEMENT (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/MediaProvider.java:71-100).
+1. Structure (citation-gate pass, grep-verified): the file declares `MediaProvider` (MediaProvider.java:30).
 
 ## Rust design
 

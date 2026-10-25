@@ -31,6 +31,7 @@ Called once at startup so the copied extension classes parse; see the New* exten
 ## Behavior notes
 
 1. Registers provider classes for the jingle and conference extensions through the Smack provider manager (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/SmackV4InteroperabilityLayer.java:26-78).
+2. Test-surface anchors (citation-gate pass, grep-verified): `addExtensionProvider` (SmackV4InteroperabilityLayer.java:39), `addIQProvider` (SmackV4InteroperabilityLayer.java:55).
 
 ## Rust design
 

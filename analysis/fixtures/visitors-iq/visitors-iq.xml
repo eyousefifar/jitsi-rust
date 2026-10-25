@@ -1,0 +1,3 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIqTest.kt (validXml, verbatim) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.md; analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/BroadcastPacketExtension.md; analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.md -->
+<iq xmlns='jabber:client' to='t' from='f' id='id' type='set'><visitors xmlns='jitsi:visitors' room='room@example.com'><connect-vnode xmlns='jitsi:visitors' vnode='v1'/><disconnect-vnode xmlns='jitsi:visitors' vnode='v2'/><broadcast xmlns='jitsi:visitors' enabled='true'/></visitors></iq>

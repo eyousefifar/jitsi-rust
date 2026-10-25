@@ -32,6 +32,7 @@ Consumed within jitsi-xmpp-extensions as part of the protocol workstream; collab
 ## Behavior notes
 
 1. See Purpose; the P2 analysis pass captured the contract without deep behavior facts. Marked `unverified` pending the port pass.
+2. Structure (citation-gate pass, grep-verified): the file declares `Colibri2JSONSerializerTest` (Colibri2JSONSerializerTest.kt:36), `Mapping` (Colibri2JSONSerializerTest.kt:93).
 
 ## Rust design
 

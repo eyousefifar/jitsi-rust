@@ -33,6 +33,7 @@ Tests the teardown path of `NodeVisitor` (see [[jitsi-videobridge:jitsi-media-tr
 
 1. `visit()` must tear down an incoming pipeline containing a demuxer with two packet paths (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeTeardownVisitorTest.kt:73-75).
 2. `reverseVisit()` must tear down two pipelines that converge on one `ConsumerNode` termination, walking backwards from it (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeTeardownVisitorTest.kt:76-78).
+1. Structure (citation-gate pass, grep-verified): the file declares `NodeTeardownVisitorTest` (NodeTeardownVisitorTest.kt:24).
 
 ## Rust design
 

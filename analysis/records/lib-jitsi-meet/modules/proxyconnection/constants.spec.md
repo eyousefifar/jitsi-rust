@@ -34,6 +34,7 @@ Karma unit test. It imports every export of `modules/proxyconnection/constants.t
 1. Pins the 6 Jingle action strings of the proxy connection session: `INITIATE = 'session-initiate'`, `ACCEPT = 'session-accept'`, `TERMINATE = 'session-terminate'`, `TRANSPORT_INFO = 'transport-info'`, `CONNECTION_ERROR = 'connection-error-encountered'`, `UNAVAILABLE = 'unavailable'` (lib-jitsi-meet:modules/proxyconnection/constants.spec.ts:17-22).
 2. The first four are standard XEP-0166 Jingle actions; the last two are jitsi extensions used over the proxy channel.
 3. The unknown-members test closes the export set (lib-jitsi-meet:modules/proxyconnection/constants.spec.ts:25-28).
+1. Structure (citation-gate pass, grep-verified): see `keys` (constants.spec.ts:26).
 
 ## Rust design
 

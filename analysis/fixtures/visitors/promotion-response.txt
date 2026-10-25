@@ -1,0 +1,28 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_visitors_component.lua:136-149 (verbatim excerpt); attr names also in VisitorsIq/ConferenceIq sources (room, focusjid, promotion-response, jid, username, allow)
+# Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/visitors/VisitorsIq.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/visitors/VisitorsPromotionResponseExtension.md; analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors_component.md
+Component-to-client visitors IQ set carrying promotion-response (auto-allow
+path). The room JID and requester jid/username are per-connection values:
+
+            module:send(st.iq({
+                    type='set', to = req_from, from = module.host, id = iq_id })
+                :tag('visitors', {
+                    xmlns='jitsi:visitors',
+                    room = jid.join(node, muc_domain_prefix..'.'..req_from),
+                    focusjid = focus_jid })
+                 :tag('promotion-response', {
+                    xmlns='jitsi:visitors',
+                    jid = req_jid,
+                    username = username ,
+                    allow = 'true' }):up());
+            return true;
+        else
+            -- send promotion request to all moderators
+
+Wire shape assembled from the construction above:
+  <iq type='set' from='visitors.example.com'>
+    <visitors xmlns='jitsi:visitors' room='' focusjid=''>
+      <promotion-response xmlns='jitsi:visitors' jid='' username='' allow='true'/>
+    </visitors>
+  </iq>
+(room/focusjid/jid/username are runtime values; no literal example exists in
+the cited sources. The denied pre-join variant uses allow='false'.)

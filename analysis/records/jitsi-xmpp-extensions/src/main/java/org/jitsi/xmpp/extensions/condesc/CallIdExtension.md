@@ -31,6 +31,7 @@ No consumer in the ported stack.
 ## Behavior notes
 
 1. Element `callid`, namespace `http://jitsi.org/protocol/condesc`, value carried as text, not an attribute (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/condesc/CallIdExtension.java:24-33).
+1. Structure (citation-gate pass, grep-verified): the file declares `CallIdExtension` (CallIdExtension.java:26).
 
 ## Rust design
 

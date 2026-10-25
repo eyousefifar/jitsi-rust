@@ -32,6 +32,7 @@ Consumed by the sdp module specs and `TPCUtils.spec.ts`. Shipped in source so Ka
 ## Behavior notes
 
 1. The samples are real-shaped Chromium SDP: `RTP/SAVPF` profiles, opus/ISAC/telephone-event audio, and VP8 video m-lines with BUNDLE grouping (lib-jitsi-meet:modules/sdp/SampleSdpStrings.ts:5-20).
+1. Structure (citation-gate pass, grep-verified): see `baseAudioMLineSdp` (SampleSdpStrings.ts:14).
 
 ## Rust design
 

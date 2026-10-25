@@ -41,6 +41,7 @@ Consumed within the jitsi-videobridge P2 workstream; collaborator records link t
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract. `unverified` until the port pass exercises it.
+3. Structure (citation-gate pass, grep-verified): the file declares `SrtpData` (Pcap.kt:29), `SourceAssociation` (Pcap.kt:35), `PcapInformation` (Pcap.kt:41).
 
 ## Rust design
 

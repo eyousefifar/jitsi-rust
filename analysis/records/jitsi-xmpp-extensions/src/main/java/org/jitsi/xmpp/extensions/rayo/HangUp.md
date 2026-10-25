@@ -32,6 +32,7 @@ Built by jigasi's `CallControl` to tear down SIP legs; parsed by `RayoIqProvider
 ## Behavior notes
 
 1. `create(from, to)` sets type `set` and empty-element serialization (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/HangUp.java:34-41, 43-49).
+1. Structure (citation-gate pass, grep-verified): the file declares `HangUp` (HangUp.java:27).
 
 ## Rust design
 

@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/VideoType.ts` and pins 
 
 1. Pins `CAMERA = 'camera'` and `DESKTOP = 'desktop'`; `DESKTOP_HIGH_FPS` exists but is not asserted (lib-jitsi-meet:service/RTC/VideoType.spec.ts:14-15).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/RTC/VideoType.spec.ts:18-21).
+1. Structure (citation-gate pass, grep-verified): see `keys` (VideoType.spec.ts:19).
 
 ## Rust design
 

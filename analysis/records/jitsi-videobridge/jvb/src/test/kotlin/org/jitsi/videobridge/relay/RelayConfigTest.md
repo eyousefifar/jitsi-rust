@@ -33,6 +33,7 @@ Extends ConfigTest with `withNewConfig` blocks. RelayConfig gates Relay/RelayEnd
 1. `enabled` defaults to false; either the legacy or the new property name alone enables it (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/relay/RelayConfigTest.kt:24-45).
 2. When both property names are present with conflicting values, the test pins which one wins (lines 38-45).
 3. `relayId` reads from either namespace, "abc" then "xyz" (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/relay/RelayConfigTest.kt:47-55).
+1. Structure (citation-gate pass, grep-verified): the file declares `RelayConfigTest` (RelayConfigTest.kt:21).
 
 ## Rust design
 

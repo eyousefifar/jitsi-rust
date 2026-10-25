@@ -31,6 +31,7 @@ Parsed by `UserLanguagesProvider`. No consumer in the ported stack.
 ## Behavior notes
 
 1. Element `languages`, namespace `urn:ietf:params:xml:ns:conference-info`; child element is `stringvalues` despite the constant prefix `ELEMENT_LANGUAGES` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserLanguagesPacketExtension.java:33-43, 83-90).
+1. Structure (citation-gate pass, grep-verified): the file declares `UserLanguagesPacketExtension` (UserLanguagesPacketExtension.java:27).
 
 ## Rust design
 

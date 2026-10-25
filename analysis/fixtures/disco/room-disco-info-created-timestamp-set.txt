@@ -1,0 +1,25 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_conference_duration.lua:13-31 (verbatim excerpt); value is a millisecond epoch string set when the second occupant joins, asserted numeric by tests/prosody/mod_conference_duration_spec.js:60-70
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_conference_duration.md
+The populated reply is identical to room-disco-info-created-timestamp-empty.xml
+except the field carries one <value> with the room creation time. The value is
+generated at runtime, so no literal example exists in the cited sources:
+
+-- Returns the meeting created timestamp form data.
+function getMeetingCreatedTSConfig(room)
+    return {
+        name = "muc#roominfo_created_timestamp";
+        type = "text-single";
+        label = "The meeting created_timestamp.";
+        value = room.created_timestamp or "";
+    };
+end
+
+function occupant_joined(event)
+    local room = event.room;
+    local occupant = event.occupant;
+
+    local participant_count = it.count(room:each_occupant());
+
+    if participant_count > 1 then
+        if room.created_timestamp == nil then
+            room.created_timestamp = string.format('%i', os.time() * 1000); -- Lua provides UTC time in seconds, so convert to milliseconds

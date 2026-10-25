@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/authentication/Authenticati
 
 1. Pins the single value `IDENTITY_UPDATED = 'authentication.identity_updated'` (lib-jitsi-meet:service/authentication/AuthenticationEvents.spec.ts:13).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/authentication/AuthenticationEvents.spec.ts:16-19).
+1. Structure (citation-gate pass, grep-verified): see `keys` (AuthenticationEvents.spec.ts:17).
 
 ## Rust design
 

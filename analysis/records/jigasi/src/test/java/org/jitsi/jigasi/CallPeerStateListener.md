@@ -33,6 +33,7 @@ Used by CallsHandlingTest to await CONNECTED on specific peers.
 
 1. `peerStateChanged` records states and counts down a latch on match (jigasi:src/test/java/org/jitsi/jigasi/CallPeerStateListener.java:33-51).
 2. `waitForState(call, peerIndex, state, timeout)` blocks with a timeout and asserts (jigasi:src/test/java/org/jitsi/jigasi/CallPeerStateListener.java:53-95).
+1. Test-surface anchors (citation-gate pass, grep-verified): `peerStateChanged` (CallPeerStateListener.java:39).
 
 ## Rust design
 

@@ -33,6 +33,7 @@ Builds `MediaSourceDesc`s with encoding lists directly and asserts the selected 
 1. Bandwidth steps move the selection up the encoding ladder; insufficient bandwidth keeps or drops the current layer rather than jumping (behavior pinned by the expectation tables in the "allocation" contexts).
 2. Simulcast sources select among independent encodings by bitrate; SVC sources walk dependency layers so a selected layer implies all lower ones (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocationTest.kt:25-90 fixture builders, expectations throughout).
 3. Improvement/degradation steps follow the ordered encoding list; the test pins monotonic behavior across repeated calls (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/allocation/SingleSourceAllocationTest.kt:100-420).
+1. Structure (citation-gate pass, grep-verified): the file declares `SingleSourceAllocationTest` (SingleSourceAllocationTest.kt:34).
 
 ## Rust design
 

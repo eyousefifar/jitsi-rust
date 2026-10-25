@@ -1,0 +1,23 @@
+# Source: reference/lib-jitsi-meet/modules/xmpp/XmppConnection.ts:105-107, 631-658 (keep-alive GET and x-jitsi-shard header, verbatim excerpts); SASL failure shapes per the sasl/ fixtures
+# Record: analysis/records/lib-jitsi-meet/modules/xmpp/XmppConnection.md; analysis/records/lib-jitsi-meet/modules/xmpp/xmpp.md
+Connection-level wire items named by the records:
+
+1. WebSocket keep-alive: a plain HTTP GET on the websocket URL; the response
+   must carry the same x-jitsi-shard header value or the shard mismatch is
+   detected (verbatim excerpts):
+                    return;
+                }
+
+                const responseShard = response.headers.get('x-jitsi-shard');
+
+                !responseShard && logger.warn('No x-jitsi-shard header present in keep-alive response');
+
+2. SASL failure (xmpp.md): an xmpp-sasl <failure> carrying <not-authorized/>
+   and <text>; see sasl/sasl-anonymous.txt and sasl/sasl-plain.txt. The exact
+   failure text for AUTHFAIL is emitted by the server at runtime.
+
+3. BOSH 5xx drop and SERVER_ERROR classification, and the token_refresh resume
+   sequence, require a live capture; no literal exists in the cited sources.
+
+Sub-families covering the rest of the xmpp/ set: xmpp/xep-0198/, xmpp/sasl
+handshakes under sasl/, disco under disco/, json-message under json-message/.

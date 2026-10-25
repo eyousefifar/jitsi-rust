@@ -32,6 +32,7 @@ Not registered anywhere in the clone — instantiated by no other class. Dead ev
 ## Behavior notes
 
 1. Only the `stringvalues` child is read via `ParsingUtils.parseText`; unknown children skipped; ends at `languages` END_ELEMENT (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserLanguagesProvider.java:62-78).
+1. Structure (citation-gate pass, grep-verified): the file declares `UserLanguagesProvider` (UserLanguagesProvider.java:30).
 
 ## Rust design
 

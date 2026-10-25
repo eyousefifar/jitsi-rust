@@ -33,6 +33,7 @@ Karma unit test over a mocked conference and RTC; the source-name signaling path
 ## Behavior notes
 
 1. `setReceiverVideoConstraints` passes `{ onStageSources: ['A_camera_1', ...], selectedSources: ['A_camera_1'] }` through to `rtc.setReceiverVideoConstraints` unchanged (lib-jitsi-meet:modules/qualitycontrol/ReceiveVideoController.spec.ts:80-89).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockConference` (ReceiveVideoController.spec.ts:21).
 
 ## Rust design
 

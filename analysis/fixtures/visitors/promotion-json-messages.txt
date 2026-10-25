@@ -1,0 +1,28 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_visitors_component.lua:151-168 (promotion-request json-message) and :652 (demote-response action), verbatim excerpts
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors_component.md; analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors.md
+Promotion request broadcast to moderators as a json-message body (verbatim
+construction):
+
+            body_json.type = 'visitors';
+            body_json.room = internal_room_jid_match_rewrite(room.jid);
+            body_json.action = 'promotion-request';
+            body_json.nick = nick;
+            body_json.from = from_jid;
+
+            if time and time > 0 then
+                -- raise hand
+                body_json.on = true;
+            else
+                -- lower hand, we want to inform interested parties that
+                -- the visitor is no longer interested in joining the main call
+                body_json.on = false;
+            end
+
+            local msg_to_send, error = json.encode(body_json);
+
+            if not msg_to_send then
+
+Moderator replies and demotion use the same json-message channel; the
+component accepts only these body actions (verbatim):
+
+            or (data.action ~= "promotion-response" and data.action ~= "demote-request") then

@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProviderTest.java (both parse cases, verbatim); namespace from StartMutedPacketExtension -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.md -->
+<fixtures>
+  <startmuted xmlns='http://jitsi.org/jitmeet/start-muted' audio='true' video='false'/>
+  <startmuted xmlns='http://jitsi.org/jitmeet/start-muted'><x></x></startmuted>
+  <startmuted xmlns='http://jitsi.org/jitmeet/start-muted'/>
+</fixtures>

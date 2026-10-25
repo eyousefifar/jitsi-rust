@@ -1,0 +1,5 @@
+<!-- Source: reference/jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandlerTest.kt (JSON bodies verbatim, component address avmoderation.example.com); envelope element/namespace from reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.java -->
+<!-- Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/AudioModeration.md; analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.md -->
+<message from='avmoderation.example.com'>
+  <json-message xmlns='http://jitsi.org/jitmeet'>{"type":"av_moderation", "room":"conf1@conference.example.com", "enabled":true, "mediaType":"audio", "actor":"conf1@conference.example.com/actor"}</json-message>
+</message>

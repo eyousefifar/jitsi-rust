@@ -33,6 +33,7 @@ Called from `UsersProvider`. No consumer in the ported stack.
 
 1. `entity` attribute is required — missing throws `RequiredAttributeMissingException` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserProvider.java:65-69); `state` optional with `full` default (lines 56-63).
 2. Children `display-text` and nested `endpoint` handled; unknown children skipped (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserProvider.java:79-97).
+1. Structure (citation-gate pass, grep-verified): the file declares `UserProvider` (UserProvider.java:30).
 
 ## Rust design
 

@@ -33,6 +33,7 @@ Sent by jvb, observed in the bridge MUC by jicofo's `BridgeMucDetector` to stop 
 ## Behavior notes
 
 1. Element `graceful-shutdown`, namespace `http://jitsi.org/protocol/colibri`, serialized as an empty element with no attributes or children (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/colibri/GracefulShutdownIQ.java:27-39).
+1. Structure (citation-gate pass, grep-verified): the file declares `GracefulShutdownIQ` (GracefulShutdownIQ.java:26).
 
 ## Rust design
 

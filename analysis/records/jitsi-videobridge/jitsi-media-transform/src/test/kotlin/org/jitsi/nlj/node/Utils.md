@@ -33,6 +33,7 @@ Used by `PacketLossTest` here; the same package pattern (`onOutput` in `resource
 
 1. `CollectorNode` accumulates every received packet cast to `RtpPacket` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/Utils.kt:23-30).
 2. `processPackets` attaches the collector as the node's next, pushes each packet, then detaches — so the helper is reusable per call (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/node/Utils.kt:32-38).
+1. Structure (citation-gate pass, grep-verified): the file declares `CollectorNode` (Utils.kt:22).
 
 ## Rust design
 

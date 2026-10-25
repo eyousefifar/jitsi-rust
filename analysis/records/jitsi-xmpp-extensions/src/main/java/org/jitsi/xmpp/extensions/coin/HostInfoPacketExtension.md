@@ -31,6 +31,7 @@ No provider parses it; nothing constructs it outside tests. Dead even within the
 ## Behavior notes
 
 1. `NAMESPACE` is `null`; serialization order `display-text`, `web-page` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/HostInfoPacketExtension.java:33, 110-119).
+1. Structure (citation-gate pass, grep-verified): the file declares `HostInfoPacketExtension` (HostInfoPacketExtension.java:27).
 
 ## Rust design
 

@@ -1,0 +1,23 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIqTest.kt (invalid IQ cases, verbatim) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/VisitorsIq.md; analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/visitors/BroadcastPacketExtension.md; analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.md -->
+<fixtures>
+  <iq to='t' from='f' type='set'>
+    <visitors xmlns='jitsi:visitors' room='not-a-good-entity-bare-jid'/>
+  </iq>
+  <iq to='t' from='f' type='set'>
+    <visitors xmlns='jitsi:visitors' room='room@example.com'>
+      <connect-vnode/>
+    </visitors>
+  </iq>
+  <iq to='t' from='f' type='set'>
+    <visitors xmlns='jitsi:visitors' room='room@example.com'>
+      <broadcast/>
+    </visitors>
+  </iq>
+  <iq to='t' from='f' type='set'>
+    <visitors xmlns='jitsi:visitors' room='room@example.com'>
+      <broadcast enabled='true'/>
+      <broadcast enabled='true'/>
+    </visitors>
+  </iq>
+</fixtures>

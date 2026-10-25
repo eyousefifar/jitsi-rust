@@ -1,0 +1,13 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_reservations.lua:354-371 reply_with_error (verbatim construction); error-code 409 named in the mod_reservations record (409 conflict case) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_reservations.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ReservationErrorPacketExt.md -->
+<iq type='error' id='resv1'>
+  <error type='cancel'>
+    <service-unavailable xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/>
+    <text xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'></text>
+    <reservation-error xmlns='http://jitsi.org/protocol/focus' error-code='409'/>
+  </error>
+</iq>
+<!-- error_code and error_text are backend values (the 419/500/timeout cases
+     live with the http/reservations fixtures); id attr echoes the request.
+     A reservation-error without the error-code attribute is the fact-2 case
+     (error_code = nil). -->

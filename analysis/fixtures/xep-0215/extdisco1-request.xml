@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/helpers/xmpp_utils.js assertExtdiscoServices (services xmlns urn:xmpp:extdisco:1, domain localhost, port 3479); request construction from reference/lib-jitsi-meet/modules/xmpp/strophe.jingle.js:386-401 -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_turncredentials_http.md; analysis/records/jitsi-meet/resources/prosody-plugins/mod_short_lived_token.md -->
+<iq type='get' to='localhost'>
+  <services xmlns='urn:xmpp:extdisco:1'/>
+</iq>

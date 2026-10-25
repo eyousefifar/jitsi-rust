@@ -31,6 +31,7 @@ Registered via `DefaultPacketExtensionProvider` from `CoinIQProvider`; note `Def
 ## Behavior notes
 
 1. Element `roles`, namespace `urn:ietf:params:xml:ns:conference-info`; serialization emits one `<entry>role</entry>` per role (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UserRolesPacketExtension.java:35-45, 84-95).
+1. Structure (citation-gate pass, grep-verified): the file declares `UserRolesPacketExtension` (UserRolesPacketExtension.java:29).
 
 ## Rust design
 

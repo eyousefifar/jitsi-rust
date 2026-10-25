@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/statistics/Events.ts` and p
 
 1. Pins `AUDIO_LEVEL = 'statistics.audioLevel'`, `BEFORE_DISPOSED = 'statistics.before_disposed'`, `BYTE_SENT_STATS = 'statistics.byte_sent_stats'`, `CONNECTION_STATS = 'statistics.connectionstats'`, `ENCODE_TIME_STATS = 'statistics.encode_time_stats'` (lib-jitsi-meet:service/statistics/Events.spec.ts:14-18).
 2. `INBOUND_VIDEO_STATS` is not pinned by name; the unknown-members test still closes the export set (lib-jitsi-meet:service/statistics/Events.spec.ts:21-24).
+1. Structure (citation-gate pass, grep-verified): see `keys` (Events.spec.ts:22).
 
 ## Rust design
 

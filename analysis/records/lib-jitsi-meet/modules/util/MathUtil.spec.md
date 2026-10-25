@@ -31,6 +31,7 @@ Karma unit test for `modules/util/MathUtil.ts`. `RunningAverage` backs rolling a
 ## Behavior notes
 
 1. The vector 1, 3, 2, 6, 8 yields averages 1, 2, 2, 3, 4 after each `addNext`, that is a plain cumulative mean (lib-jitsi-meet:modules/util/MathUtil.spec.ts:4-26).
+1. Structure (citation-gate pass, grep-verified): see `rAvg` (MathUtil.spec.ts:5).
 
 ## Rust design
 

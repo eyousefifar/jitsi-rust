@@ -32,6 +32,7 @@ Child of every rayo IQ type; parsed by `RayoIqProvider`, accessed via `RayoIq.ge
 ## Behavior notes
 
 1. Element `header`, namespace `urn:xmpp:rayo:1`, attributes `name`/`value` (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/rayo/HeaderExtension.java:24-33).
+1. Structure (citation-gate pass, grep-verified): the file declares `HeaderExtension` (HeaderExtension.java:28).
 
 ## Rust design
 

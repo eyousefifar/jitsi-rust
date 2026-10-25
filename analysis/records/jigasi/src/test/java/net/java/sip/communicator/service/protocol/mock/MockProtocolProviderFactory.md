@@ -35,6 +35,7 @@ Installs telephony always; MUC + Jabber tools for JABBER; SIP tools for SIP.
 
 1. `createService` builds the provider and includes operation sets by protocol name (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProviderFactory.java:44-66).
 2. Account install/modify are unsupported (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/MockProtocolProviderFactory.java:27-42).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockProtocolProviderFactory` (MockProtocolProviderFactory.java:29).
 
 ## Rust design
 

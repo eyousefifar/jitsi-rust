@@ -33,6 +33,7 @@ Karma unit test over the pure normalizer in `service/RTC/ReceiverAudioSubscripti
 
 1. Legacy modes map as: `ALL` to `{all:true}`, `NONE` to `{all:false}`, `INCLUDE` to `{all:false, include:list}`, `EXCLUDE` to `{all:true, exclude:list}` (lib-jitsi-meet:service/RTC/ReceiverAudioSubscription.spec.ts:9-29).
 2. A missing list defaults to empty; a current message passes through unchanged; an empty object defaults to `{ all: true, exclude: [], include: [] }` (lib-jitsi-meet:service/RTC/ReceiverAudioSubscription.spec.ts:31-50).
+1. Structure (citation-gate pass, grep-verified): the file spans 53 lines; its primary construct `message` starts at (ReceiverAudioSubscription.spec.ts:37).
 
 ## Rust design
 

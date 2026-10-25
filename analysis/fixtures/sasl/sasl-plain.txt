@@ -1,0 +1,19 @@
+# Source: reference/jitsi-meet/tests/prosody/mod_auth_jitsi_shared_secret_spec.js (DOMAIN shared-secret.localhost, SECRET topsecret, PREV_SECRET oldsecret, users alice/bob/anyusernamehere, wrongsecret; all verbatim); PLAIN mechanism from reference/jitsi-meet/resources/prosody-plugins/mod_auth_jitsi-shared-secret.lua
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_auth_jitsi-shared-secret.md
+SASL PLAIN (shared secret auth on vhost shared-secret.localhost). Payload is
+authzid NUL authcid NUL passwd, base64-encoded (RFC 4616; values below are the
+verbatim spec credentials):
+
+  correct secret, alice:           <auth xmlns='urn:ietf:params:xml:ns:xmpp-sasl' mechanism='PLAIN'>AGFsaWNlAHRvcHNlY3JldA==</auth>
+  correct secret, bob:             <auth xmlns='urn:ietf:params:xml:ns:xmpp-sasl' mechanism='PLAIN'>AGJvYgB0b3BzZWNyZXQ=</auth>
+  correct secret, anyusernamehere: <auth xmlns='urn:ietf:params:xml:ns:xmpp-sasl' mechanism='PLAIN'>AGFueXVzZXJuYW1laGVyZQB0b3BzZWNyZXQ=</auth>
+  wrong secret, alice:             <auth xmlns='urn:ietf:params:xml:ns:xmpp-sasl' mechanism='PLAIN'>AGFsaWNlAHdyb25nc2VjcmV0</auth>
+
+Success/failure: the correct secret must authenticate; wrongsecret is rejected.
+shared_secret_prev = "oldsecret" is accepted only by provider.test_password,
+which is NOT reached in the PLAIN SASL flow (module comment, verbatim):
+
+-- TODO: shared_secret_prev is probably broken. get_sasl_handler() returns shared_secret
+-- from its plain callback, so Prosody rejects any password other than the current secret.
+-- provider.test_password() handles shared_secret_prev correctly but is not called in the
+-- PLAIN SASL flow. To fix, get_sasl_handler() should use a plain_test profile instead.

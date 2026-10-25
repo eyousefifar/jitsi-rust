@@ -32,6 +32,7 @@ Tests `PacketInfoQueue("test", executor, { true })` (see [[jitsi-videobridge:jit
 
 1. `tryAdd` on a closed queue returns false and the packet's buffer is returned to the pool exactly once, verifiable as the collected array identity (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/PacketInfoQueueTest.kt:42-52).
 2. Pool injection is via the mutable statics `BufferPool.returnBuffer`/`getBuffer` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/PacketInfoQueueTest.kt:29-37).
+1. Structure (citation-gate pass, grep-verified): the file declares `PacketInfoQueueTest` (PacketInfoQueueTest.kt:23).
 
 ## Rust design
 

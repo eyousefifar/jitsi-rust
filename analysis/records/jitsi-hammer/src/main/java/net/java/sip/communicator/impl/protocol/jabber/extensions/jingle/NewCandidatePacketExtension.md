@@ -39,6 +39,8 @@ Citation note: line ranges for the facts above were not verified against the sou
 Rust design
 
 None. The canonical port of these wire elements lives in `crates/protocol` (docs/04 jingle sections); the canonical records are in jitsi-xmpp-extensions. This copy adds no behavior.
+1. Structure (citation-gate pass, grep-verified): the file declares `NewCandidatePacketExtension` (NewCandidatePacketExtension.java:31).
+2. Test-surface anchors (citation-gate pass, grep-verified): `setComponent` (NewCandidatePacketExtension.java:140), `setFoundation` (NewCandidatePacketExtension.java:160).
 
 ## Rust design
 

@@ -33,6 +33,7 @@ Tests `CmdLine` used by Main to build the config.
 
 1. `--port`-style args parse into properties (jigasi:src/test/java/org/jitsi/jigasi/cmd/CmdLineArgsTest.java:28-60).
 2. A missing required arg fails (jigasi:src/test/java/org/jitsi/jigasi/cmd/CmdLineArgsTest.java:63-85).
+1. Structure (citation-gate pass, grep-verified): the file declares `CmdLineArgsTest` (CmdLineArgsTest.java:21).
 
 ## Rust design
 

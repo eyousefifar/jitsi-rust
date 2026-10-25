@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/MuteIqTest.kt (set verbatim, namespace http://jitsi.org/jitmeet/audio from MuteIq.kt); actor notification values from reference/jicofo/jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandlerTest.kt (roomJid=conf1@conference.example.com, muter/mutee resources, actor attribute from MuteIq) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.md -->
+<fixtures>
+  <iq to='t' from='f' type='set'>
+    <mute xmlns='http://jitsi.org/jitmeet/audio' jid='somejid'>true</mute>
+  </iq>
+  <iq from='t' to='f' type='result'/>
+  <iq to='conf1@conference.example.com/mutee' type='set'>
+    <mute xmlns='http://jitsi.org/jitmeet/audio' jid='conf1@conference.example.com/mutee' actor='conf1@conference.example.com/muter'>true</mute>
+  </iq>
+</fixtures>

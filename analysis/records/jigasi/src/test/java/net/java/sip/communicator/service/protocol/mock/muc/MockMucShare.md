@@ -33,6 +33,7 @@ Lets a test simulate the focus and the gateway in the same room.
 
 1. `nextRoomCreated` registers a chat and replays existing members to it (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMucShare.java:48-63).
 2. Presence changes broadcast joined/left to the other grouped chats (jigasi:src/test/java/net/java/sip/communicator/service/protocol/mock/muc/MockMucShare.java:65-108).
+1. Structure (citation-gate pass, grep-verified): the file declares `MockMucShare` (MockMucShare.java:33).
 
 ## Rust design
 

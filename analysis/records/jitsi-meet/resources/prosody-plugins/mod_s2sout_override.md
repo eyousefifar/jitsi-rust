@@ -37,6 +37,7 @@ This is the community module with no local logic added; deployments use it to pi
 2. A `tcp://host:port` override resolves a plain TCP connection to that host, port defaulting to 5269 (11-15).
 3. A `tls://host:port` override resolves a connection to that host, port defaulting to 5270, keeping the original destination as the TLS server name and the session's existing TLS context (16-18).
 4. Any other value leaves the normal resolver in place (implicit; only the two matched shapes act).
+1. Structure (citation-gate pass, grep-verified): see `url` (mod_s2sout_override.lua:3).
 
 ## Rust design
 

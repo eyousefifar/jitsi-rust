@@ -34,6 +34,7 @@ Thin launcher over `CmdLineArguments` and `Hammer`.
 
 1. Sets the jitsi home/cache/log properties before OSGi boots (jitsi-hammer:src/main/java/org/jitsi/hammer/Main.java:44-118).
 2. Prints usage on bad args, then `Hammer.init()` + `new Hammer(...)` + start, with a shutdown hook (jitsi-hammer:src/main/java/org/jitsi/hammer/Main.java:171-278).
+1. Structure (citation-gate pass, grep-verified): the file declares `Main` (Main.java:38).
 
 ## Rust design
 

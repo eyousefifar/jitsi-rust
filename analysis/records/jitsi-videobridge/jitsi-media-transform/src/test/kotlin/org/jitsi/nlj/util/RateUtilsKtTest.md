@@ -32,6 +32,7 @@ Tests `RateUtils.kt` (see [[jitsi-videobridge:jitsi-media-transform/src/main/kot
 
 1. `1.megabytes atRate 1.mbps == 8.secs` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RateUtilsKtTest.kt:27-30).
 2. `howMuchCanISendAtRate(1.mbps).in(8.secs) == 1.megabytes`, and the fractional case `.in(800.ms) == 100.kilobytes` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/util/RateUtilsKtTest.kt:32-41).
+1. Structure (citation-gate pass, grep-verified): the file declares `RateUtilsKtTest` (RateUtilsKtTest.kt:23).
 
 ## Rust design
 

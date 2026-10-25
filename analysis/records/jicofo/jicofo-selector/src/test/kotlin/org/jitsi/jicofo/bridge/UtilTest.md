@@ -32,6 +32,7 @@ Tests the bridge stats helper in [[jicofo:jicofo-selector/src/main/kotlin/org/ji
 ## Behavior notes
 
 1. `getDouble` coerces int, double, and numeric-string stats to double; a non-numeric string or missing key returns null (jicofo:jicofo-selector/src/test/kotlin/org/jitsi/jicofo/bridge/UtilTest.kt:26-38).
+1. Structure (citation-gate pass, grep-verified): the file declares `UtilTest` (UtilTest.kt:23).
 
 ## Rust design
 

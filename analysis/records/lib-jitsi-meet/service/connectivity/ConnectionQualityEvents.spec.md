@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/connectivity/ConnectionQual
 
 1. Pins `LOCAL_STATS_UPDATED = 'cq.local_stats_updated'` and `REMOTE_STATS_UPDATED = 'cq.remote_stats_updated'` (lib-jitsi-meet:service/connectivity/ConnectionQualityEvents.spec.ts:13-14).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/connectivity/ConnectionQualityEvents.spec.ts:17-20).
+1. Structure (citation-gate pass, grep-verified): see `keys` (ConnectionQualityEvents.spec.ts:18).
 
 ## Rust design
 

@@ -1,0 +1,21 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProviderTest.java (testParseConferenceIq, testParseConferenceIqWithWrongRoom, testConferenceIqToXml expected XML; all verbatim) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.md; analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.md -->
+<fixtures>
+  <iq to='t' from='f' type='set'>
+    <conference xmlns='http://jitsi.org/protocol/focus' room='someroom@example.com' ready='true'>
+      <property xmlns='http://jitsi.org/protocol/focus' name='name1' value='value1'/>
+      <property name='name2' value='value2'/>
+    </conference>
+  </iq>
+  <iq to='tojid@example.com' from='fromjid@example.com' id='123xyz' type='get'>
+    <conference xmlns='http://jitsi.org/protocol/focus' room='testroom1234@example.com' ready='false' vnode='v1' token='token1234'>
+      <property name='prop1' value='some1'/>
+      <property name='name2' value='xyz2'/>
+    </conference>
+  </iq>
+  <iq to='t' from='f' type='set'>
+    <conference xmlns='http://jitsi.org/protocol/focus' room='somename@email.com@example.com' ready='true'></conference>
+  </iq>
+</fixtures>
+<!-- The ready=true result IQ (focusjid + authentication properties) named by the
+     record is answered at runtime; no literal example exists upstream. -->

@@ -33,6 +33,7 @@ Instantiated as a field of `CoinIQProvider`. No consumer in the ported stack.
 
 1. Reads the `state` attribute (using `UserPacketExtension.STATE_ATTR_NAME`, same string) with `full` default and sets it back on the extension (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UsersProvider.java:58-70).
 2. Each `user` child parses via a fresh `UserProvider`; unknown children skipped; ends at `users` END_ELEMENT (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/coin/UsersProvider.java:72-91).
+1. Structure (citation-gate pass, grep-verified): the file declares `UsersProvider` (UsersProvider.java:30).
 
 ## Rust design
 

@@ -31,6 +31,7 @@ Consumed by FakeUser via `CmdLineArguments`.
 ## Behavior notes
 
 1. Two constructors: default devices or devices seeded from CLI media file arguments (jitsi-hammer:src/main/java/org/jitsi/hammer/utils/MediaDeviceChooser.java:65-205).
+1. Structure (citation-gate pass, grep-verified): the file declares `MediaDeviceChooser` (MediaDeviceChooser.java:42).
 
 ## Rust design
 

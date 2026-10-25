@@ -1,0 +1,22 @@
+<!-- Source: reference/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.kt (facts 1 and 5: missing room answers not-acceptable, blank machineUID answers bad-request with a message) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.md -->
+<fixtures>
+  <iq type='get' from='user1@guest.server.net'>
+    <login-url xmlns='http://jitsi.org/protocol/focus' room='testroom1@example.com'/>
+  </iq>
+  <iq type='error' to='user1@guest.server.net'>
+    <login-url xmlns='http://jitsi.org/protocol/focus' room='testroom1@example.com'/>
+    <error type='modify'>
+      <bad-request xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/>
+    </error>
+  </iq>
+  <iq type='get' from='user1@guest.server.net'>
+    <login-url xmlns='http://jitsi.org/protocol/focus' machine-uid='machine1uid'/>
+  </iq>
+  <iq type='error' to='user1@guest.server.net'>
+    <login-url xmlns='http://jitsi.org/protocol/focus' machine-uid='machine1uid'/>
+    <error type='cancel'>
+      <not-acceptable xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/>
+    </error>
+  </iq>
+</fixtures>

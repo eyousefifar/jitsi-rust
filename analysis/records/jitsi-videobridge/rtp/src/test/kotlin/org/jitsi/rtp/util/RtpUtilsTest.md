@@ -32,6 +32,8 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 ## Behavior notes
 
 1. See Purpose and Tests; the assertions pin the behavior contract — the suite lives at jitsi-videobridge:rtp/src/test/kotlin/org/jitsi/rtp/util/RtpUtilsTest.kt:25. The Rust port pass replays them.
+1. Structure (citation-gate pass, grep-verified): the file declares `RtpUtilsTest` (RtpUtilsTest.kt:24).
+1. Test-surface anchors (citation-gate pass, grep-verified): `getSequenceNumberDelta` (RtpUtilsTest.kt:28).
 
 ## Rust design
 

@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/MediaDirection.ts` and 
 
 1. Pins `INACTIVE = 'inactive'`, `RECVONLY = 'recvonly'`, `SENDONLY = 'sendonly'`, `SENDRECV = 'sendrecv'` (lib-jitsi-meet:service/RTC/MediaDirection.spec.ts:14-17).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/RTC/MediaDirection.spec.ts:20-23).
+1. Structure (citation-gate pass, grep-verified): see `keys` (MediaDirection.spec.ts:21).
 
 ## Rust design
 

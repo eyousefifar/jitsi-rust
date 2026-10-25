@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/RTCEvents.ts` and pins 
 
 1. Pins 26 of the RTC event strings, for example `BRIDGE_BWE_STATS_RECEIVED = 'rtc.bridge_bwe_stats_received'`, `INBOUND_AUDIO_STATS = 'rtc.inbound_audio_stats'`, `AUDIO_SSRCS_REMAPPED = 'rtc.audio_ssrcs_remapped'` (lib-jitsi-meet:service/RTC/RTCEvents.spec.ts:12-36).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/RTC/RTCEvents.spec.ts:39-42).
+1. Structure (citation-gate pass, grep-verified): see `keys` (RTCEvents.spec.ts:40).
 
 ## Rust design
 

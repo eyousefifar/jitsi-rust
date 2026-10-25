@@ -34,6 +34,7 @@ Gated by `@EnabledByConfig(RestApis.COLIBRI)`; delegates everything to `XmppConn
 
 1. The body is parsed by hand into an `ObjectNode` because `MucClientConfiguration` is not a compliant bean (comment at 46-49). A non-object body, a parse failure, or a false return from the connection layer all yield bare 400s; success is a bare 200 (MucClient.java:50-91).
 2. Semantics of add/remove (dedup, reconnect) live in `XmppConnection`/jicoco `MucClientManager`, not here.
+1. Structure (citation-gate pass, grep-verified): the file declares `MucClient` (MucClient.java:36).
 
 ## Rust design
 

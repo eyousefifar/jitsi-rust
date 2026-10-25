@@ -34,6 +34,7 @@ Extends ConfigTest; observes `reduceLoad`/recovery calls on a recorder. LastNRed
 1. An update below the overloaded threshold triggers no action (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/load_management/JvbLoadManagerTest.kt:47-52).
 2. An overloaded update triggers exactly one reduce-load call; a second overloaded update inside the impact window triggers nothing, but after the impact time elapses it triggers again (lines 54-75).
 3. Overloaded-but-below-recovery-threshold updates do not trigger new calls; only a load below the recovery threshold allows recovery (lines 76-95+).
+2. Structure (citation-gate pass, grep-verified): the file declares `JvbLoadManagerTest` (JvbLoadManagerTest.kt:29), `MockLoadMeasurement` (JvbLoadManagerTest.kt:122).
 
 ## Rust design
 

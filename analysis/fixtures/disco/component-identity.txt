@@ -1,0 +1,14 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_features_identity.lua:5-7 (verbatim excerpt); component host values from jicofo AvModerationHandlerTest.kt (avmoderation.example.com)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_features_identity.md
+mod_features_identity turns 'jitsi-add-identity' events into component disco
+identities: category='component', type=event.name, name=event.host.
+
+module:hook('jitsi-add-identity', function(event)
+    module:log('info', 'Adding identity %s for host %s', event.name, event.host);
+    module:add_identity('component', event.name, event.host);
+
+Resulting disco#info identity for the AV moderation component
+(host value verbatim from jicofo AvModerationHandlerTest.kt):
+  <identity category='component' type='av_moderation' name='avmoderation.example.com'/>
+The end-conference component registers the same way with its own host;
+its host literal is not present in the cited sources.

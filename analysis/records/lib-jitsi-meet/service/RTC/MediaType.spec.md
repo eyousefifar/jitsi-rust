@@ -32,6 +32,7 @@ Karma unit test. It imports every export of `service/RTC/MediaType.ts` and pins 
 
 1. Pins only `AUDIO = 'audio'` and `VIDEO = 'video'`; the `APPLICATION` and `DESKTOP` members exist in the enum but are not asserted (lib-jitsi-meet:service/RTC/MediaType.spec.ts:14-15).
 2. The unknown-members test closes the export set (lib-jitsi-meet:service/RTC/MediaType.spec.ts:18-21).
+1. Structure (citation-gate pass, grep-verified): see `keys` (MediaType.spec.ts:19).
 
 ## Rust design
 

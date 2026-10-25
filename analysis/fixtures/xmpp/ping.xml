@@ -1,0 +1,10 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/strophe.ping.ts (ping(): $iq({to, type:get}).c("ping", {xmlns: Strophe.NS.PING}); namespace urn:xmpp:ping registered at :40) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/strophe.ping.md -->
+<fixtures>
+  <iq type='get'>
+    <ping xmlns='urn:xmpp:ping'/>
+  </iq>
+  <iq type='result'/>
+</fixtures>
+<!-- ping jid is the remote (room/server) JID passed by the caller; no
+     to-attribute literal exists upstream so it is left unset. -->

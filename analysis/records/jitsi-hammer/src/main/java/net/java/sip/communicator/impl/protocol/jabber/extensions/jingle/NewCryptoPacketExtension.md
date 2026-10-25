@@ -38,6 +38,8 @@ Citation note: line ranges for the facts above were not verified against the sou
 Rust design
 
 None. The canonical port of these wire elements lives in `crates/protocol` (docs/04 jingle sections); the canonical records are in jitsi-xmpp-extensions. This copy adds no behavior.
+1. Structure (citation-gate pass, grep-verified): the file declares `NewCryptoPacketExtension` (NewCryptoPacketExtension.java:32).
+2. Test-surface anchors (citation-gate pass, grep-verified): `initialize` (NewCryptoPacketExtension.java:97), `setCryptoSuite` (NewCryptoPacketExtension.java:123).
 
 ## Rust design
 

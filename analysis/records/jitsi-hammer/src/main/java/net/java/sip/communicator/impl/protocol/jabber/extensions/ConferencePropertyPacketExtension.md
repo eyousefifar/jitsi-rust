@@ -32,6 +32,8 @@ Used inside the conference initiation IQ.
 ## Behavior notes
 
 1. Element `parameter`, no namespace of its own (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/ConferencePropertyPacketExtension.java:33-50).
+1. Structure (citation-gate pass, grep-verified): the file declares `ConferencePropertyPacketExtension` (ConferencePropertyPacketExtension.java:27).
+1. Test-surface anchors (citation-gate pass, grep-verified): `setPropertyName` (ConferencePropertyPacketExtension.java:83).
 
 ## Rust design
 

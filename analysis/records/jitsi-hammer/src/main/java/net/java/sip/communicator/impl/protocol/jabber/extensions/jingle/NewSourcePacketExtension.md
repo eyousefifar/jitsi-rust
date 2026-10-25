@@ -32,6 +32,7 @@ One of the jingle extension classes copied into hammer (prefixed `New`) from jit
 
 1. Element `source`, namespace `urn:xmpp:jingle:apps:rtp:ssma:0` (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewSourcePacketExtension.java:44-50).
 2. ssrc attribute plus child rtp-hdrext and ssrc-info elements (jitsi-hammer:src/main/java/net/java/sip/communicator/impl/protocol/jabber/extensions/jingle/NewSourcePacketExtension.java:61-140).
+1. Structure (citation-gate pass, grep-verified): the file declares `NewSourcePacketExtension` (NewSourcePacketExtension.java:34).
 
 ## Rust design
 

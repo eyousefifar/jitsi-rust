@@ -1,0 +1,14 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_jiconop.lua:56-63 (verbatim excerpt)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_jiconop.md
+After the pushed message the module fires host-disco-info-node on the lobby and
+breakout room components, so a disco#info with node='lobbyrooms' (and
+node='breakout_rooms') is answered by those components:
+
+    module:context(lobby_muc_component_config):fire_event('host-disco-info-node',
+            {origin = session; reply = query; node = 'lobbyrooms';});
+
+    -- will add a rename feature for breakout rooms.
+    local breakout_rooms_muc_component_config = module:get_option_string('breakout_rooms_muc');
+    if breakout_rooms_muc_component_config then
+        module:context(breakout_rooms_muc_component_config):fire_event('host-disco-info-node',
+                {origin = session; reply = query; node = 'breakout_rooms';});

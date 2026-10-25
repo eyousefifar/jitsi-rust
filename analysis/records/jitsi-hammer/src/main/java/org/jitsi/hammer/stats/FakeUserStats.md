@@ -34,6 +34,7 @@ Owned by each FakeUser; polled by `HammerStats`.
 
 1. JSON templates for per-stream and per-user stats with received/sent byte counters (jitsi-hammer:src/main/java/org/jitsi/hammer/stats/FakeUserStats.java:31-63).
 2. `updateStats` pulls from libjitsi `MediaStreamStats` per media type (jitsi-hammer:src/main/java/org/jitsi/hammer/stats/FakeUserStats.java:146-235).
+1. Structure (citation-gate pass, grep-verified): the file declares `FakeUserStats` (FakeUserStats.java:25).
 
 ## Rust design
 

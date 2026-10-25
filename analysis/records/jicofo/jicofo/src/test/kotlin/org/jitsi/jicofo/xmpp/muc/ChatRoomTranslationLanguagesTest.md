@@ -33,6 +33,7 @@ Tests `ChatRoomImpl` language aggregation with member doubles and a visitor room
 
 1. Empty when nobody requested; member languages are de-duplicated; members without a request are ignored (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomTranslationLanguagesTest.kt:38-50).
 2. Visitor languages join the union and de-duplicate against members'; visitors-only requests still produce the set; no requests at all yields empty (jicofo:jicofo/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomTranslationLanguagesTest.kt:51-62).
+1. Structure (citation-gate pass, grep-verified): the file declares `ChatRoomTranslationLanguagesTest` (ChatRoomTranslationLanguagesTest.kt:29).
 
 ## Rust design
 

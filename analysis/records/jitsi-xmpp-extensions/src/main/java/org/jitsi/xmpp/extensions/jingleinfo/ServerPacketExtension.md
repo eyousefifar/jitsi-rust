@@ -32,6 +32,7 @@ Child of `stun`/`relay`. No consumer in the ported stack.
 ## Behavior notes
 
 1. Port getters use raw `Integer.parseInt` on the attribute string — junk or missing text throws `NumberFormatException` ("null") (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/jingleinfo/ServerPacketExtension.java:46-62).
+1. Structure (citation-gate pass, grep-verified): the file declares `ServerPacketExtension` (ServerPacketExtension.java:25).
 
 ## Rust design
 

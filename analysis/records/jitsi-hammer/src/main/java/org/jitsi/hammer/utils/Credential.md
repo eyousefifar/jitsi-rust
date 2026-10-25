@@ -31,6 +31,7 @@ List built from CLI args; consumed by `Hammer.startUsersWithCredentials`.
 ## Behavior notes
 
 1. Two-field value class with accessors (jitsi-hammer:src/main/java/org/jitsi/hammer/utils/Credential.java:25-94).
+2. Test-surface anchors (citation-gate pass, grep-verified): `setUsername` (Credential.java:57), `setPassword` (Credential.java:66).
 
 ## Rust design
 

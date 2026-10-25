@@ -31,6 +31,7 @@ Child of the condesc `conference` element. No consumer in the ported stack.
 ## Behavior notes
 
 1. Element `transport`; namespace is a constructor parameter, not a constant (jitsi-xmpp-extensions:src/main/java/org/jitsi/xmpp/extensions/condesc/TransportExtension.java:24-32). Unrelated to the jingle/colibri2 `transport` elements despite the shared name.
+1. Structure (citation-gate pass, grep-verified): the file declares `TransportExtension` (TransportExtension.java:23).
 
 ## Rust design
 

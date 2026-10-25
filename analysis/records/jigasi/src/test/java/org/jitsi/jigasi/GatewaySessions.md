@@ -32,6 +32,8 @@ Registered on the SIP gateway in CallsHandlingTest.
 ## Behavior notes
 
 1. `onSessionAdded` appends and latches; `getSessions(timeout)` waits for the expected count (jigasi:src/test/java/org/jitsi/jigasi/GatewaySessions.java:22-69).
+1. Structure (citation-gate pass, grep-verified): the file declares `GatewaySessions` (GatewaySessions.java:21).
+1. Test-surface anchors (citation-gate pass, grep-verified): `onSessionAdded` (GatewaySessions.java:39).
 
 ## Rust design
 

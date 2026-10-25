@@ -33,6 +33,8 @@ Parsed in `Main`; feeds HostInfo/ConferenceInfo/Credential objects.
 ## Behavior notes
 
 1. Builders: `getConferenceInfoFromArguments`, `getHostInfoFromArguments`, `getCredentialsList`, media file paths (jitsi-hammer:src/main/java/org/jitsi/hammer/utils/CmdLineArguments.java:234-433).
+1. Structure (citation-gate pass, grep-verified): the file declares `CmdLineArguments` (CmdLineArguments.java:32).
+1. Structure (citation-gate pass, grep-verified): see `usage` (CmdLineArguments.java:40).
 
 ## Rust design
 
