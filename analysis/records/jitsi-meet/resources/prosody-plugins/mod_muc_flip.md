@@ -57,4 +57,4 @@ Port `tests/prosody/mod_muc_flip_spec.js` (jitsi-meet:tests/prosody/mod_muc_flip
 
 ## Open questions
 
-1. Does the web client send `<flip_device/>` today, or is this only for mobile SDK joins. Resolve by grepping lib-jitsi-meet and the RN SDK.
+1. Does the web client send `<flip_device/>` today, or is this only for mobile SDK joins. Resolve by grepping lib-jitsi-meet and the RN SDK. blocked: flip_device sender survey (lib-jitsi-meet + RN SDK grep) — resolve at the client workstream

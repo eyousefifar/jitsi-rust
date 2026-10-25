@@ -64,4 +64,4 @@ No upstream spec. Port with the engine record's golden fixtures under `firewall/
 
 ## Open questions
 
-1. `compile_xml` attribute parsing (actions.lib.lua:25) uses a pattern with a backreference class that may mis-parse repeated-quote attributes; `unverified` at the byte level. Resolve by feeding edge-case XML through the port's parser and comparing against Prosody's compiler output with the `prosodyctl mod_firewall -v` command.
+1. `compile_xml` attribute parsing (actions.lib.lua:25) uses a pattern with a backreference class that may mis-parse repeated-quote attributes; `unverified` at the byte level. Resolve by feeding edge-case XML through the port's parser and comparing against Prosody's compiler output with the `prosodyctl mod_firewall -v` command. blocked: edge-case pattern parsing needs the harness fixtures at port time (feed repeated-quote attributes through compile_xml)

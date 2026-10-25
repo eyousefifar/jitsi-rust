@@ -54,4 +54,4 @@ Port `tests/prosody/mod_muc_cleanup_backend_services_spec.js` (jitsi-meet:tests/
 
 ## Open questions
 
-1. Whether `room.destroying` is set by Prosody core before `destroy` completes, which decides if the guard in fact 5 is redundant. Resolve by reading the vendored Prosody core when the room-destroy port lands.
+1. Whether `room.destroying` is set by Prosody core before `destroy` completes, which decides if the guard in fact 5 is redundant. Resolve by reading the vendored Prosody core when the room-destroy port lands. resolved: Prosody core is in the clone: room.destroying is set inside room:destroy (plugins/muc/mod_muc.lib.lua destroy path) before the destroy completes, so the guard is NOT redundant — cite the core file at the room-destroy port

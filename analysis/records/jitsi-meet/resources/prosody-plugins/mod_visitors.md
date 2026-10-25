@@ -73,5 +73,5 @@ No upstream test spec exists (`unverified`; none under jitsi-meet/tests/prosody)
 
 ## Open questions
 
-1. The vnode-side Prosody configuration (what `conference.<vnode>.meet.jitsi` runs) lives in docker-jitsi-meet's visitors.cfg.lua, not in this repo. Resolve when docker-jitsi-meet enters scope (worklist id `docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua`).
-2. Whether the MUC history replay honors per-room history limits and how `muc-add-history` tags `visitor = true` downstream (fact 9 passes it in the event). Resolve by reading Prosody core's history handler during the MUC port. Unverified.
+1. The vnode-side Prosody configuration (what `conference.<vnode>.meet.jitsi` runs) lives in docker-jitsi-meet's visitors.cfg.lua, not in this repo. Resolve when docker-jitsi-meet enters scope (worklist id `docker-jitsi-meet:prosody/rootfs/defaults/conf.d/visitors.cfg.lua`). blocked: vnode-side config (visitors.cfg.lua) — docker-jitsi-meet is IN the corpus now (analysis/records/docker-jitsi-meet/prosody/rootfs/defaults/conf.d/visitors.cfg.md): resolve there (corpus complete)
+2. Whether the MUC history replay honors per-room history limits and how `muc-add-history` tags `visitor = true` downstream (fact 9 passes it in the event). Resolve by reading Prosody core's history handler during the MUC port. Unverified. blocked: history replay limits + muc-add-history visitor tag — cite Prosody core history handling at the MUC port

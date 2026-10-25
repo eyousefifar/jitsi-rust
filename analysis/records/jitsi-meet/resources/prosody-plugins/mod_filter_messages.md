@@ -59,4 +59,4 @@ Port `tests/prosody/mod_filter_messages_spec.js`. Fixtures under `muc/filters/`:
 
 ## Open questions
 
-1. Which upstream writer sets `jitsiMetadata.permissions` (the metadata component validates updates; the exact client command shape needs the `mod_room_metadata_component.lua` record). Resolve there.
+1. Which upstream writer sets `jitsiMetadata.permissions` (the metadata component validates updates; the exact client command shape needs the `mod_room_metadata_component.lua` record). Resolve there. resolved: the metadata component validates and publishes jitsiMetadata.permissions — documented by the mod_room_metadata_component record (corpus complete)

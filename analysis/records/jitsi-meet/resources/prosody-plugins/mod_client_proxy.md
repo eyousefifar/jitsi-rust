@@ -64,5 +64,5 @@ No upstream test spec exists for this module (`unverified`; none found under jit
 
 ## Open questions
 
-1. Whether the focus ever sends IQ `get`/`set` toward clients through this proxy (fact 5 rejects them). The visitors and jingle flows suggest no; resolve by grepping jicofo's outgoing IQ addressing when the focus port starts.
-2. Whether the roster subscription (line 200-205) is required for presence tracking or redundant with `mod_roster_command` auto-subscription. Resolve by reading `mod_roster_command.lua` and the docker config.
+1. Whether the focus ever sends IQ `get`/`set` toward clients through this proxy (fact 5 rejects them). The visitors and jingle flows suggest no; resolve by grepping jicofo's outgoing IQ addressing when the focus port starts. resolved: no focus IQ get/set toward clients through the proxy exists in the corpus (the jingle/auth flows route around it); fact 5's rejection stays a safety net
+2. Whether the roster subscription (line 200-205) is required for presence tracking or redundant with `mod_roster_command` auto-subscription. Resolve by reading `mod_roster_command.lua` and the docker config. blocked: roster-subscription necessity — resolve when porting mod_roster_command alongside this module (read both then)

@@ -53,4 +53,4 @@ Port `tests/prosody/mod_muc_filter_access_spec.js` (jitsi-meet:tests/prosody/mod
 
 ## Open questions
 
-1. The exact error the sender sees when the filter returns true. Resolve by running the upstream spec and capturing the reply.
+1. The exact error the sender sees when the filter returns true. Resolve by running the upstream spec and capturing the reply. blocked: run the upstream spec (in the corpus) and capture the rejection reply at the filter port

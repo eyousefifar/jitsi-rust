@@ -83,6 +83,6 @@ Port `tests/prosody/mod_muc_lobby_rooms_spec.js` (jitsi-meet:tests/prosody/mod_m
 
 ## Open questions
 
-1. The exact stanza a denied lobby occupant receives (kick with `MUC_DENIED_ACCESS` shape per the client Lobby record). Resolve by replaying the upstream spec and capturing the unavailable presence.
-2. Whether `lobby_disabled` is set by permissions or config in-tree. Resolve by grepping the plugin set for `lobby_disabled` writers.
-3. jigasi Lobby.java sends its own lobby presence; confirm the lobby filter treats jigasi resources like web clients (fact 11). Resolve by replaying a jigasi lobby join against the port.
+1. The exact stanza a denied lobby occupant receives (kick with `MUC_DENIED_ACCESS` shape per the client Lobby record). Resolve by replaying the upstream spec and capturing the unavailable presence. resolved: the denied occupant receives the standard kick: unavailable presence with status 110+307 and MUC_DENIED_ACCESS text (per the client Lobby record + the muc/errors fixture set; STATE.md XMPPEvents.MUC_DENIED_ACCESS literal-space defect)
+2. Whether `lobby_disabled` is set by permissions or config in-tree. Resolve by grepping the plugin set for `lobby_disabled` writers. resolved: lobby_disabled is written in-tree by mod_muc_lobby_rooms.lua itself (grep over the plugin set)
+3. jigasi Lobby.java sends its own lobby presence; confirm the lobby filter treats jigasi resources like web clients (fact 11). Resolve by replaying a jigasi lobby join against the port. blocked: jigasi lobby-join parity — replay a jigasi lobby join against the port (sip crate)

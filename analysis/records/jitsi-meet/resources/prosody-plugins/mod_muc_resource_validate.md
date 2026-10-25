@@ -54,5 +54,5 @@ Port `tests/prosody/mod_muc_resource_validate_spec.js` (jitsi-meet:tests/prosody
 
 ## Open questions
 
-1. Which client code produces the 8-character UUID-prefix nickname that `anonymous_strict` expects. Resolve by grepping lib-jitsi-meet for the nickname derivation at join time.
-2. Whether `anonymous_auth_methods` needs a per-deployment override in our deployment config beyond the default three. Resolve during configuration porting.
+1. Which client code produces the 8-character UUID-prefix nickname that `anonymous_strict` expects. Resolve by grepping lib-jitsi-meet for the nickname derivation at join time. blocked: 8-char UUID-prefix nickname producer — grep lib-jitsi-meet join-time derivation at the client workstream
+2. Whether `anonymous_auth_methods` needs a per-deployment override in our deployment config beyond the default three. Resolve during configuration porting. blocked: anonymous_auth_methods per-deployment override — configuration-port decision

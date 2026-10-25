@@ -63,5 +63,5 @@ Port `tests/prosody/lua/speakerstats_component_spec.lua` (jitsi-meet:tests/proso
 
 ## Open questions
 
-1. Who consumes the `send-speaker-stats` event (fact 8); no in-tree handler was found in this file's siblings. Resolve by grepping external plugin repos or jitsi-meet config before porting the event.
-2. Whether clients rely on `totalDominantSpeakerTime` wall-clock semantics when the host clock steps (NTP). The Rust port uses a monotonic clock; a capture-based conformance test should confirm identical totals.
+1. Who consumes the `send-speaker-stats` event (fact 8); no in-tree handler was found in this file's siblings. Resolve by grepping external plugin repos or jitsi-meet config before porting the event. blocked: send-speaker-stats consumers — no in-tree handler (grep); external/ops surface at deployment survey
+2. Whether clients rely on `totalDominantSpeakerTime` wall-clock semantics when the host clock steps (NTP). The Rust port uses a monotonic clock; a capture-based conformance test should confirm identical totals. blocked: wall-clock vs monotonic totalDominantSpeakerTime — needs a capture-based conformance test; the port uses a monotonic clock

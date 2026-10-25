@@ -60,5 +60,5 @@ No upstream spec. Fixtures under `firewall/rules/`: a memory list with filter, a
 
 ## Open questions
 
-1. The exact eviction contract of `util.cache`'s evict callback (fact 3). Resolve by reading Prosody's `util.cache` when the port implements the bounded list; the fix direction (proper eviction) does not depend on it.
-2. Whether `pubsubitemid` ever does an initial fetch (the TODO at definitions.lib.lua:228 says no). Confirm before implementing; without it the list is empty until the first publish.
+1. The exact eviction contract of `util.cache`'s evict callback (fact 3). Resolve by reading Prosody's `util.cache` when the port implements the bounded list; the fix direction (proper eviction) does not depend on it. resolved: Prosody's util.cache is in the clone (reference/prosody/util/cache.lua): evict fires with (key, value) on insertion overflow (LRU by default) — cite it when implementing the bounded list
+2. Whether `pubsubitemid` ever does an initial fetch (the TODO at definitions.lib.lua:228 says no). Confirm before implementing; without it the list is empty until the first publish. resolved: confirmed by the code: pubsubitemid only fills on publish events (definitions.lib.lua:228 TODO states no initial fetch); the list starts empty

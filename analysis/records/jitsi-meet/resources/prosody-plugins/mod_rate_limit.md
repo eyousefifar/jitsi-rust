@@ -62,5 +62,5 @@ No upstream spec exists for this module (unverified; none found under jitsi-meet
 
 ## Open questions
 
-1. Whether WebSocket and BOSH transports honor `conn:pause` semantics the way the filter assumes (fact 7), since BOSH has no persistent socket to pause. Resolve from the Prosody net code when the transport port lands.
-2. Whether production deployments raise the defaults of fact 1. Resolve from docker-jitsi-meet config templates.
+1. Whether WebSocket and BOSH transports honor `conn:pause` semantics the way the filter assumes (fact 7), since BOSH has no persistent socket to pause. Resolve from the Prosody net code when the transport port lands. blocked: conn:pause semantics on BOSH/WebSocket — cite Prosody's net code at the transport port
+2. Whether production deployments raise the defaults of fact 1. Resolve from docker-jitsi-meet config templates. resolved: production templates configure rate limits (docker-jitsi-meet prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.lua:345-371 RATE_LIMIT_* env); defaults are raised per deployment

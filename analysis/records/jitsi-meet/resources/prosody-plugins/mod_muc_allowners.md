@@ -60,5 +60,5 @@ Port `tests/prosody/mod_muc_allowners_spec.js` (jitsi-meet:tests/prosody/mod_muc
 
 ## Open questions
 
-1. Whether any deployment sets `allowner_issuers`, which changes fact 5 into a hard failure. Resolve by grepping deployment configs.
-2. The exact client-visible presence order in a mixed allowners plus AV-moderation room. Resolve by capturing a real two-client join.
+1. Whether any deployment sets `allowner_issuers`, which changes fact 5 into a hard failure. Resolve by grepping deployment configs. blocked: deployment survey: any allowner_issuers users (docker-jitsi-meet templates)
+2. The exact client-visible presence order in a mixed allowners plus AV-moderation room. Resolve by capturing a real two-client join. blocked: needs a two-client join capture for presence order in mixed allowners+AV-moderation rooms

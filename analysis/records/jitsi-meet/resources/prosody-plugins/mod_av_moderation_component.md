@@ -67,5 +67,5 @@ No upstream test spec exists for this component (`unverified`; none found under 
 
 ## Open questions
 
-1. What error stanza a dropped command produces (fact 2 returns false; Prosody's default bounce condition for an unhandled host message needs confirming when the router port lands).
-2. Whether duplicates in `whitelists` reach clients in practice (fact 12 push path). Resolve by capturing a real broadcast after an owner grant.
+1. What error stanza a dropped command produces (fact 2 returns false; Prosody's default bounce condition for an unhandled host message needs confirming when the router port lands). blocked: Prosody's default bounce for an unhandled host message (service-unavailable) — confirm when the component-router error semantics of the xmpp crate land, then capture in a fixture
+2. Whether duplicates in `whitelists` reach clients in practice (fact 12 push path). Resolve by capturing a real broadcast after an owner grant. blocked: needs a live capture of a broadcast after an owner grant (duplicate-whitelist question)

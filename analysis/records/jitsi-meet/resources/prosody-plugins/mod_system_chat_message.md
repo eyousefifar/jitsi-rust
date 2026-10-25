@@ -53,4 +53,4 @@ Port `tests/prosody/mod_system_chat_message_spec.js` (jitsi-meet:tests/prosody/m
 
 ## Open questions
 
-1. Whether the emitted stanza should carry `type='chat'`; upstream sends an untyped message, and clients may render untyped room messages differently. Resolve by observing a real delivery in the integration test before porting. Unverified.
+1. Whether the emitted stanza should carry `type='chat'`; upstream sends an untyped message, and clients may render untyped room messages differently. Resolve by observing a real delivery in the integration test before porting. Unverified. blocked: untyped vs type='chat' delivery — observe a real delivery in the integration environment

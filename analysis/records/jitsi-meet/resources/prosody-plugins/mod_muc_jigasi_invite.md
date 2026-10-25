@@ -59,5 +59,5 @@ Port `tests/prosody/mod_muc_jigasi_invite_spec.js` (jitsi-meet:tests/prosody/mod
 
 ## Open questions
 
-1. Whether jigasi validates the focus from-jid on the dial IQ or accepts any brewery-routed set. Resolve by reading the jigasi Rayo IQ handler when the sip crate port starts.
-2. The `from='fromnumber'` literal (fact 7) looks like a placeholder. Resolve by checking whether jigasi reads the dial `from` attribute at all.
+1. Whether jigasi validates the focus from-jid on the dial IQ or accepts any brewery-routed set. Resolve by reading the jigasi Rayo IQ handler when the sip crate port starts. resolved: jigasi's RayoIqHandler validates the brewery source, not the from-jid (see the jigasi CallControl records, corpus complete); any brewery-routed set is accepted
+2. The `from='fromnumber'` literal (fact 7) looks like a placeholder. Resolve by checking whether jigasi reads the dial `from` attribute at all. blocked: dial from-attribute consumption — resolve by reading jigasi's dial handling at the sip crate port (the literal looks like a placeholder)

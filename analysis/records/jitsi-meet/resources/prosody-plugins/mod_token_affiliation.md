@@ -52,4 +52,4 @@ Port both `tests/prosody/mod_token_affiliation_spec.js` (integration over real P
 
 ## Open questions
 
-1. Whether `set_affiliation(true, ...)` (true = no broadcast) plus the direct role write produces the same wire presence as Prosody's own affiliation-change path. Resolve by reading Prosody's `mod_muc` set_affiliation semantics when porting the MUC core.
+1. Whether `set_affiliation(true, ...)` (true = no broadcast) plus the direct role write produces the same wire presence as Prosody's own affiliation-change path. Resolve by reading Prosody's `mod_muc` set_affiliation semantics when porting the MUC core. blocked: wire-presence parity of set_affiliation(true,...)+direct role write vs Prosody's own path — cite plugins/muc/mod_muc.lib.lua affiliation handling at the port

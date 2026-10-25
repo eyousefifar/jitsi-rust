@@ -55,4 +55,4 @@ Port `tests/prosody/mod_muc_end_meeting_spec.js` (jitsi-meet:tests/prosody/mod_m
 
 ## Open questions
 
-1. Which backend services call `/end-meeting` in production and whether they rely on the 404 body shape. Resolve by checking jitsi-meet-prosody-provisioning or sibling repos.
+1. Which backend services call `/end-meeting` in production and whether they rely on the 404 body shape. Resolve by checking jitsi-meet-prosody-provisioning or sibling repos. blocked: backend /end-meeting consumers — jitsi-meet-prosody-provisioning is a missing clone; resolve at deployment survey

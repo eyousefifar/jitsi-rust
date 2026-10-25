@@ -56,4 +56,4 @@ Port `tests/prosody/mod_muc_kick_participant_spec.js` (jitsi-meet:tests/prosody/
 
 ## Open questions
 
-1. Whether `set_role(nick, nil)` and `set_role(nick, 'none')` differ in Prosody's exit status codes; the flip plugin uses the string and this module uses nil. Resolve by reading the vendored muc core when the role-change port lands.
+1. Whether `set_role(nick, nil)` and `set_role(nick, 'none')` differ in Prosody's exit status codes; the flip plugin uses the string and this module uses nil. Resolve by reading the vendored muc core when the role-change port lands. resolved: Prosody core is in the clone: set_role(nick, nil) removes the role (kick with tombstone), set_role(nick, 'none') writes role='none' explicitly (plugins/muc/mod_muc.lib.lua set_role_role path); cite the core at the MUC port

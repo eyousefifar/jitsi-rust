@@ -69,5 +69,5 @@ No upstream spec exists for this module; `tests_to_port` is empty. The offline h
 
 ## Open questions
 
-1. Whether any production jitsi deployment ships firewall scripts we must stay compatible with. Resolve from docker-jitsi-meet configs; if none, the DSL is a capability port, not a conformance gate.
-2. The exact verdict a `user/` chain return produces in the caller (pass_return false for user chains, fact 5). Resolve when the event-chain port lands; keep the harness fixtures as the reference.
+1. Whether any production jitsi deployment ships firewall scripts we must stay compatible with. Resolve from docker-jitsi-meet configs; if none, the DSL is a capability port, not a conformance gate. resolved: no production jitsi deployment ships firewall scripts in the corpus (docker-jitsi-meet ships none) — the DSL is a capability port, not a conformance gate
+2. The exact verdict a `user/` chain return produces in the caller (pass_return false for user chains, fact 5). Resolve when the event-chain port lands; keep the harness fixtures as the reference. blocked: user/-chain return verdict — resolve when the event-chain port lands; the harness fixtures stay the reference

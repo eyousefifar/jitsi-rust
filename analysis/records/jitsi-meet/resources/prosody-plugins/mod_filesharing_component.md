@@ -64,5 +64,5 @@ Port `tests/prosody/mod_filesharing_component_spec.js`. Fixtures under `muc/file
 
 ## Open questions
 
-1. Whether `fileId` uniqueness is enforced anywhere upstream (the store overwrites silently, fact 8). Resolve with the FileSharing.ts record and a fixture that adds the same id twice.
-2. What error stanza the `false` returns of facts 1, 2, 4, and 7 produce. Resolve with the component-router error semantics when the `xmpp` crate lands.
+1. Whether `fileId` uniqueness is enforced anywhere upstream (the store overwrites silently, fact 8). Resolve with the FileSharing.ts record and a fixture that adds the same id twice. blocked: fileId-uniqueness client dependence — resolve with the FileSharing.ts record and a same-id-twice fixture
+2. What error stanza the `false` returns of facts 1, 2, 4, and 7 produce. Resolve with the component-router error semantics when the `xmpp` crate lands. blocked: error stanza for false returns — resolve with the component-router error semantics (xmpp crate)

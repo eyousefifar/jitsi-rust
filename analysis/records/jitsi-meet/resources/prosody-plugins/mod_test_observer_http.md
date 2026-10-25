@@ -59,4 +59,4 @@ This module is itself test infrastructure; it backs `tests/prosody/mod_auth_toke
 
 ## Open questions
 
-1. Whether any spec depends on 404-vs-error-body details of the mutation routes. Resolve by diffing the spec expectations while porting the harness. Unverified.
+1. Whether any spec depends on 404-vs-error-body details of the mutation routes. Resolve by diffing the spec expectations while porting the harness. Unverified. blocked: 404-vs-error-body spec expectations — diff the spec while porting the harness (spec in corpus)

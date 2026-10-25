@@ -70,5 +70,5 @@ Port `tests/prosody/mod_room_metadata_component_spec.js` (jitsi-meet:tests/proso
 
 ## Open questions
 
-1. Who consumes `muc#roominfo_jitsimetadata` (fact 14). Resolve by grepping the clones for the form key; if nothing does, drop the constant in the port and note it.
-2. The exact client behavior when the initial metadata push races the 110 presence on lossy WebSocket reconnects. Resolve with a reconnect fixture against RoomMetadata.ts.
+1. Who consumes `muc#roominfo_jitsimetadata` (fact 14). Resolve by grepping the clones for the form key; if nothing does, drop the constant in the port and note it. resolved: muc#roominfo_jitsimetadata IS consumed: jigasi TranscriptionGatewaySession.java reads it (grep) — keep the form key
+2. The exact client behavior when the initial metadata push races the 110 presence on lossy WebSocket reconnects. Resolve with a reconnect fixture against RoomMetadata.ts. blocked: metadata-vs-110 race on reconnect — needs a reconnect fixture against RoomMetadata.ts

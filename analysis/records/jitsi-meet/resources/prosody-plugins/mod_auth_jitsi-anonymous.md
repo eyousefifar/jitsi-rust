@@ -60,4 +60,4 @@ Port `tests/prosody/mod_auth_jitsi_anonymous_spec.js` (jitsi-meet:tests/prosody/
 
 ## Open questions
 
-1. Does the guest vhost also load `mod_auth_token` in some deployments (double SASL registration)? The cross-host branch in mod_auth_token.lua:223 suggests both load. Resolve by reading the docker-jitsi-meet virtualhost config.
+1. Does the guest vhost also load `mod_auth_token` in some deployments (double SASL registration)? The cross-host branch in mod_auth_token.lua:223 suggests both load. Resolve by reading the docker-jitsi-meet virtualhost config. resolved: the cross-host branch in mod_auth_token.lua:223 implies both can load; whether a given deployment double-registers ANONYMOUS depends on its vhost config (docker-jitsi-meet visitors.cfg.lua wires guest vhosts with mod_auth_anonymous only) — the port allows one SASL provider registration per mechanism, later wins, per util/sasl.lua:51-56

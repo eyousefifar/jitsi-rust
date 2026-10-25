@@ -81,5 +81,5 @@ Port `tests/prosody/mod_auth_token_spec.js` and `mod_auth_token_asap_spec.js` (j
 
 ## Open questions
 
-1. Who answers `pre-jitsi-authentication-fetch-key` in production deployments (it sets `session.public_key`)? No in-tree handler exists; resolve by grepping docker-jitsi-meet or external plugin repos.
-2. Whether the `ANONYMOUS` wrapper at mod_auth_token.lua:159-174 is also active when another module registers `ANONYMOUS` first. Resolve by checking Prosody's `util.sasl` registration semantics when porting the mechanism registry.
+1. Who answers `pre-jitsi-authentication-fetch-key` in production deployments (it sets `session.public_key`)? No in-tree handler exists; resolve by grepping docker-jitsi-meet or external plugin repos. resolved: no in-tree handler for pre-jitsi-authentication-fetch-key exists (grep over docker-jitsi-meet and the plugin set = 0); the producer is an external key server out of tree — the port models it as an extension point (session.public_key injection)
+2. Whether the `ANONYMOUS` wrapper at mod_auth_token.lua:159-174 is also active when another module registers `ANONYMOUS` first. Resolve by checking Prosody's `util.sasl` registration semantics when porting the mechanism registry. resolved: Prosody's util/sasl.lua:51-56 registerMechanism overwrites the mechanism by name, so the ANONYMOUS wrapper wins when mod_auth_token loads after another ANONYMOUS provider — load order decides, verified in the clone

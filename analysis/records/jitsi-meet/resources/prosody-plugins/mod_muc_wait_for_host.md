@@ -53,5 +53,5 @@ Port `tests/prosody/mod_muc_wait_for_host_spec.js` (jitsi-meet:tests/prosody/mod
 
 ## Open questions
 
-1. Who else consumes `room_host_arrived` and `create-persistent-lobby-room` across deployments. Resolve by grepping external plugin repos; in-tree the consumer is the persistent-lobby record.
-2. Whether the moderated-room exclusion of fact 1 also applies on visitor nodes, where `is_moderated` reads a different room namespace. Resolve when porting the visitors topology.
+1. Who else consumes `room_host_arrived` and `create-persistent-lobby-room` across deployments. Resolve by grepping external plugin repos; in-tree the consumer is the persistent-lobby record. blocked: room_host_arrived/create-persistent-lobby-room external consumers — in-tree consumer is the persistent-lobby record (corpus complete); external survey at deployment time
+2. Whether the moderated-room exclusion of fact 1 also applies on visitor nodes, where `is_moderated` reads a different room namespace. Resolve when porting the visitors topology. blocked: moderated-room exclusion on visitor nodes — resolve when porting the visitors topology

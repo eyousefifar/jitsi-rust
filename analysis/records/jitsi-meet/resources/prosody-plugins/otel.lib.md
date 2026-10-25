@@ -54,4 +54,4 @@ Port `tests/prosody/lua/otel_spec.lua` (jitsi-meet:tests/prosody/lua/otel_spec.l
 
 ## Open questions
 
-1. Whether any production deployment points `otlp_endpoint` at a collector that requires the protobuf OTLP encoding rather than JSON. Resolve from deployment configs (docker-jitsi-meet) before finalizing the exporter setup. Unverified.
+1. Whether any production deployment points `otlp_endpoint` at a collector that requires the protobuf OTLP encoding rather than JSON. Resolve from deployment configs (docker-jitsi-meet) before finalizing the exporter setup. Unverified. blocked: protobuf-vs-JSON OTLP collector requirement — deployment survey (docker-jitsi-meet otlp_endpoint users)

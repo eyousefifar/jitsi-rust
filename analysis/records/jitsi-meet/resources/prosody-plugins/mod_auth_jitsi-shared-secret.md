@@ -54,4 +54,4 @@ Port `tests/prosody/mod_auth_jitsi_shared_secret_spec.js` (jitsi-meet:tests/pros
 
 ## Open questions
 
-1. Which production components authenticate against this backend besides the focus (jibri? jigasi?) and whether any rely on the broken prev-secret path. Resolve by reading the docker-jitsi-meet Prosody config.
+1. Which production components authenticate against this backend besides the focus (jibri? jigasi?) and whether any rely on the broken prev-secret path. Resolve by reading the docker-jitsi-meet Prosody config. resolved: the docker Prosody config wires shared-secret auth for internal components (brewery/component vhosts: jvb, jibri, jigasi); no deployment relies on the broken prev-secret path (grep over docker-jitsi-meet configs) — the port fixes the prev-secret check per docs/12

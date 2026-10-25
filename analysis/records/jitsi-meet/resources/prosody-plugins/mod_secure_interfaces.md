@@ -50,4 +50,4 @@ No upstream spec exists for this module (unverified; none found under jitsi-meet
 
 ## Open questions
 
-1. Whether any deployed config relies on `session.secure` beyond suppressing STARTTLS (for example, WebSocket URL checks in mod_bosh or the webserver layer). Resolve by grepping Prosody core for `session.secure` consumers when the transport port lands.
+1. Whether any deployed config relies on `session.secure` beyond suppressing STARTTLS (for example, WebSocket URL checks in mod_bosh or the webserver layer). Resolve by grepping Prosody core for `session.secure` consumers when the transport port lands. resolved: Prosody core propagates session.secure (core/sessionmanager.lua:121 in the clone); no other core consumer found — the flag exists for module use, keep it

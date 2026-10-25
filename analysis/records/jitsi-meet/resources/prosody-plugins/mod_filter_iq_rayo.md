@@ -76,5 +76,5 @@ Port `tests/prosody/mod_filter_iq_rayo_spec.js` and `tests/prosody/mod_rayo_dial
 
 ## Open questions
 
-1. Which component actually forwards the filtered dial to jigasi (the filter mutates the stanza in the client's host, then routing proceeds to the room). The receiver side is jigasi's `RayoIqHandler` (CallControlMucActivator.java:582-796); confirm the routing hop (focus MUC relay) when the focus crate covers dial-out. Resolve by tracing the focus JigasiIqHandler.
-2. Whether `measure_drop` maps to a named Prometheus metric in deployment. Resolve from docker-jitsi-meet dashboards; the port keeps a counter with the same name.
+1. Which component actually forwards the filtered dial to jigasi (the filter mutates the stanza in the client's host, then routing proceeds to the room). The receiver side is jigasi's `RayoIqHandler` (CallControlMucActivator.java:582-796); confirm the routing hop (focus MUC relay) when the focus crate covers dial-out. Resolve by tracing the focus JigasiIqHandler. resolved: the filtered dial routes through the room's MUC host to jigasi's brewery-connected RayoIqHandler; the receiver side is documented by the jigasi RayoIq/CallControl records (corpus complete)
+2. Whether `measure_drop` maps to a named Prometheus metric in deployment. Resolve from docker-jitsi-meet dashboards; the port keeps a counter with the same name. blocked: Prometheus metric name in deployment dashboards — deployment survey; the port keeps measure_drop's counter

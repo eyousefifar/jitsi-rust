@@ -54,5 +54,5 @@ Port `tests/prosody/mod_muc_size_spec.js` (jitsi-meet:tests/prosody/mod_muc_size
 
 ## Open questions
 
-1. Whether any deployed caller depends on the per-session (not per-occupant) duplication of fact 3 when a client has multiple resources. Resolve by identifying the monitoring consumer or by capturing production responses.
-2. Whether the minus-one rule of fact 2 needs a focus-present guard in the port. Parity says keep it; resolve with the spec's expectations.
+1. Whether any deployed caller depends on the per-session (not per-occupant) duplication of fact 3 when a client has multiple resources. Resolve by identifying the monitoring consumer or by capturing production responses. blocked: per-session duplication consumers — identify the monitoring consumer or capture production traffic
+2. Whether the minus-one rule of fact 2 needs a focus-present guard in the port. Parity says keep it; resolve with the spec's expectations. blocked: minus-one focus guard — resolve with the spec expectations (spec in corpus) at the port

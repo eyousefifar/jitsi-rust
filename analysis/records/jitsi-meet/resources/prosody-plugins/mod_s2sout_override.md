@@ -52,4 +52,4 @@ No upstream spec exists for this module (unverified; none found under jitsi-meet
 
 ## Open questions
 
-1. Which production deployments set `mod_s2sout_override` and for which domains. Resolve from docker-jitsi-meet templates when the visitors port plans s2s.
+1. Which production deployments set `mod_s2sout_override` and for which domains. Resolve from docker-jitsi-meet templates when the visitors port plans s2s. blocked: deployment survey: s2sout_override users (docker-jitsi-meet visitors templates) at the visitors s2s port

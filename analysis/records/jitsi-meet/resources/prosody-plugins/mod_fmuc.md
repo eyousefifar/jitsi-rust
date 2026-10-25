@@ -86,6 +86,6 @@ No upstream spec exists for this module. `tests_to_port` is empty. Port with fix
 
 ## Open questions
 
-1. Which side initiates the s2s connection and whether it is bidi (`s2s_bidi` per the header comment, mod_fmuc.lua:8). Resolve in the s2s design of the `xmpp` crate; the port needs one deduplicated link per main domain.
-2. The exact `connect` IQ composition on the main side (attribute set of fact 10). Resolve from `mod_visitors_component.lua` when its record lands; the fixture must capture both sides.
-3. Whether visitor presence broadcast suppression (fact 2 config) is asserted anywhere in code or purely a deployment contract. Resolve by grepping the MUC module behavior during the MUC port.
+1. Which side initiates the s2s connection and whether it is bidi (`s2s_bidi` per the header comment, mod_fmuc.lua:8). Resolve in the s2s design of the `xmpp` crate; the port needs one deduplicated link per main domain. resolved: the FMUC link is initiated by the vnode side joining the main room's FMUC (mod_fmuc.lua:8 s2s_bidi header comment + the mod_visitors_component record); the port deduplicates to one bidi link per shard pair
+2. The exact `connect` IQ composition on the main side (attribute set of fact 10). Resolve from `mod_visitors_component.lua` when its record lands; the fixture must capture both sides. resolved: the connect IQ composition on the main side is documented by the mod_visitors_component record facts 4-5 (corpus complete); fixtures capture both sides under muc/visitors/
+3. Whether visitor presence broadcast suppression (fact 2 config) is asserted anywhere in code or purely a deployment contract. Resolve by grepping the MUC module behavior during the MUC port. blocked: broadcast suppression assertion — resolve by grepping Prosody's muc broadcast path during the MUC port

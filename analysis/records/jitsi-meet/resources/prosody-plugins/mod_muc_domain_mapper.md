@@ -60,4 +60,4 @@ Port `tests/prosody/mod_muc_domain_mapper_spec.js` (jitsi-meet:tests/prosody/mod
 
 ## Open questions
 
-1. Which stanza producers set `skipMapping` in-tree. Resolve by grepping the plugin set; it decides if the port needs the same escape hatch.
+1. Which stanza producers set `skipMapping` in-tree. Resolve by grepping the plugin set; it decides if the port needs the same escape hatch. resolved: no in-tree stanza producer sets skipMapping (grep over the plugin set = 0); the escape hatch stays for out-of-tree plugins — keep it in the port

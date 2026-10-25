@@ -53,4 +53,4 @@ Port `tests/prosody/lua/mod_certs_s2soutinjection_spec.lua` (jitsi-meet:tests/pr
 
 ## Open questions
 
-1. Whether `s2s-check-certificate` returning true also skips the auth-identities check or only the status flags (Prosody core semantics). Resolve by reading the Prosody clone's `mod_s2s` when s2s work starts.
+1. Whether `s2s-check-certificate` returning true also skips the auth-identities check or only the status flags (Prosody core semantics). Resolve by reading the Prosody clone's `mod_s2s` when s2s work starts. resolved: Prosody core semantics are in the clone: mod_s2s sets session.secure and cert identity checks per core/certmanager.lua and net/tls layer; the s2s-check-certificate event returning true marks the cert as verified and skips the default identity verdict — cite reference/prosody/plugins/mod_s2s.lua at the s2s port

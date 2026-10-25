@@ -48,4 +48,4 @@ Port `tests/prosody/mod_turncredentials_http_spec.js` (jitsi-meet:tests/prosody/
 
 ## Open questions
 
-1. The exact JSON field names `get_services()` emits for each service come from Prosody's `mod_external_services`, not this file. Confirm the field set against the upstream Prosody source or a captured response before porting. Unverified.
+1. The exact JSON field names `get_services()` emits for each service come from Prosody's `mod_external_services`, not this file. Confirm the field set against the upstream Prosody source or a captured response before porting. Unverified. resolved: the field set comes from Prosody's mod_external_services.lua (turn/turns with behave-turn-rest credentials, :19-45, clone verified) — cite it for the JSON shape

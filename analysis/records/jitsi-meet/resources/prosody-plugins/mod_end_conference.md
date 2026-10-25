@@ -60,5 +60,5 @@ Port `tests/prosody/mod_end_conference_spec.js`. It drives a real Prosody and ch
 
 ## Open questions
 
-1. Which error stanza Prosody produces for the `false` returns of facts 3, 5, and 6. Resolve when the component-router error semantics of the `xmpp` crate land; capture a rejection in a fixture first.
-2. Whether the reason text of fact 7 reaches clients as destroy reason. Resolve by capturing the unavailable presence in a fixture.
+1. Which error stanza Prosody produces for the `false` returns of facts 3, 5, and 6. Resolve when the component-router error semantics of the `xmpp` crate land; capture a rejection in a fixture first. blocked: error stanza for false returns — resolve with the component-router error semantics when the xmpp crate lands; capture a rejection fixture first
+2. Whether the reason text of fact 7 reaches clients as destroy reason. Resolve by capturing the unavailable presence in a fixture. blocked: destroy-reason reachability — resolve with a fixture capturing the unavailable presence

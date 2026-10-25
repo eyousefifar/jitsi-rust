@@ -102,5 +102,5 @@ Port `tests/prosody/lua/util_spec.lua` (jitsi-meet:tests/prosody/lua/util_spec.l
 
 ## Open questions
 
-1. Whether any deployment sets `muc_mapper_domain_prefix` to something with regex metacharacters; the escape of both prefix and base at util.lib.lua:28-29 suggests it is supported. Resolve by checking docker-jitsi-meet configs. Unverified.
-2. Does anything consume `cache_for` (fact 13) besides token/util's key refresh scheduling? Resolve with a grep during the xmpp crate port.
+1. Whether any deployment sets `muc_mapper_domain_prefix` to something with regex metacharacters; the escape of both prefix and base at util.lib.lua:28-29 suggests it is supported. Resolve by checking docker-jitsi-meet configs. Unverified. blocked: regex-metacharacter prefixes in muc_mapper_domain_prefix — deployment survey (docker-jitsi-meet templates)
+2. Does anything consume `cache_for` (fact 13) besides token/util's key refresh scheduling? Resolve with a grep during the xmpp crate port. resolved: cache_for has no consumers besides token/util's key refresh (grep over the plugin set = 0)

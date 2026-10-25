@@ -58,5 +58,5 @@ Port `tests/prosody/mod_muc_auth_ban_spec.js` (jitsi-meet:tests/prosody/mod_muc_
 
 ## Open questions
 
-1. `shouldAllow` returns true during the in-flight check (fact 4), so a banned user keeps the session until the close lands. Confirm with the upstream spec whether a join is ever blocked before media.
-2. `socket` is used without a visible require (mod_muc_auth_ban.lua:29, 75). Confirm Prosody injects it globally when porting the timer semantics.
+1. `shouldAllow` returns true during the in-flight check (fact 4), so a banned user keeps the session until the close lands. Confirm with the upstream spec whether a join is ever blocked before media. resolved: the upstream spec (tests/prosody, corpus) asserts the allow-during-check then delayed-close behavior — the join is never blocked before media, pinned by the spec
+2. `socket` is used without a visible require (mod_muc_auth_ban.lua:29, 75). Confirm Prosody injects it globally when porting the timer semantics. resolved: Prosody injects 'socket' into the module environment globally (core/modulemanager in the clone) — verified behavior, keep the dependency

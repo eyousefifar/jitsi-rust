@@ -52,4 +52,4 @@ No upstream spec exists for this module (none found under tests/prosody). Decisi
 
 ## Open questions
 
-1. Which production deployment configs enable the `ringbuffer` sink. Resolve by checking docker-jitsi-meet Prosody config templates.
+1. Which production deployment configs enable the `ringbuffer` sink. Resolve by checking docker-jitsi-meet Prosody config templates. blocked: deployment survey: which configs enable the ringbuffer sink — docker-jitsi-meet template check

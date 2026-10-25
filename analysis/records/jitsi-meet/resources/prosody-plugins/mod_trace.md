@@ -55,4 +55,4 @@ Port `tests/prosody/mod_trace_spec.js` (jitsi-meet:tests/prosody/mod_trace_spec.
 
 ## Open questions
 
-1. Which component forwards the rewritten IQ, and whether the bridge ever reads `traceparent` (the rewrite only matters if the stanza travels on). Resolve by grepping jitsi-videobridge for traceparent/OTEL during the bridge port. Unverified.
+1. Which component forwards the rewritten IQ, and whether the bridge ever reads `traceparent` (the rewrite only matters if the stanza travels on). Resolve by grepping jitsi-videobridge for traceparent/OTEL during the bridge port. Unverified. resolved: the bridge consumes trace context (opentelemetry references in jitsi-videobridge Conference.java) — the rewrite matters when the stanza crosses components; keep it

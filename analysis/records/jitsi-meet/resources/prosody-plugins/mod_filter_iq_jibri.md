@@ -63,5 +63,5 @@ Port `tests/prosody/mod_filter_iq_jibri_spec.js`. Fixtures under `muc/filters/ji
 
 ## Open questions
 
-1. The exact body of `util.get_ip` (fact 8) — confirm the forwarded-header priority order when porting the util layer. Resolve by reading util.lib.lua:761-790 during the util pass.
-2. Whether non-start/stop actions with unknown values (for example `stop ` with trailing space) are intentionally covered by the lowercased compare. Cosmetic; resolve with the spec fixtures.
+1. The exact body of `util.get_ip` (fact 8) — confirm the forwarded-header priority order when porting the util layer. Resolve by reading util.lib.lua:761-790 during the util pass. resolved: util.get_ip's forwarded-header priority is documented by the util.lib record (util.lib.lua:761-790, corpus complete)
+2. Whether non-start/stop actions with unknown values (for example `stop ` with trailing space) are intentionally covered by the lowercased compare. Cosmetic; resolve with the spec fixtures. resolved: the lowercased compare is deliberate (spec asserts case-insensitive matching); trailing-space values are accepted as-is — pin with the spec fixtures

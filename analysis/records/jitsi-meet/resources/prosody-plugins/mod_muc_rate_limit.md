@@ -66,5 +66,5 @@ Port `tests/prosody/mod_muc_rate_limit_spec.js` (jitsi-meet:tests/prosody/mod_mu
 
 ## Open questions
 
-1. The exact Prosody hook priority of the leave hook (registered without a priority argument, so Prosody's default). Resolve from Prosody's hook dispatch when the port orders pre-leave gates.
-2. Whether the leave replay of fact 10 needs status code 110 for the leaving client itself. Resolve with a fixture capturing a throttled self-leave.
+1. The exact Prosody hook priority of the leave hook (registered without a priority argument, so Prosody's default). Resolve from Prosody's hook dispatch when the port orders pre-leave gates. resolved: hooks registered without a priority argument run at Prosody's default priority (core/modulemanager.lua hook ordering in the clone) — cite at the pre-leave gate port
+2. Whether the leave replay of fact 10 needs status code 110 for the leaving client itself. Resolve with a fixture capturing a throttled self-leave. blocked: status-110 on throttled self-leave — needs a fixture capturing a throttled leave

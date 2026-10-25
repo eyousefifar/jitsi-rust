@@ -70,6 +70,6 @@ No upstream spec exists for this module (unverified; none found under jitsi-meet
 
 ## Open questions
 
-1. Which real reservation backends exist against this API contract, and whether any depends on the form-encoded POST of fact 3. Resolve from the jicofo reservation.md contract and deployment integrations.
-2. Whether the LIFO drain of fact 10 is observable to clients when several clients race the first join. Resolve with a multi-client race fixture.
-3. Whether `room:destroy` on expiry (fact 12) must use a specific XMPP destroy reason for client display parity. Resolve against the client's destroy-reason handling.
+1. Which real reservation backends exist against this API contract, and whether any depends on the form-encoded POST of fact 3. Resolve from the jicofo reservation.md contract and deployment integrations. blocked: real reservation backends — jicofo reservation contract (docs/03) + deployment integrations survey
+2. Whether the LIFO drain of fact 10 is observable to clients when several clients race the first join. Resolve with a multi-client race fixture. blocked: LIFO drain observability — needs a multi-client race fixture
+3. Whether `room:destroy` on expiry (fact 12) must use a specific XMPP destroy reason for client display parity. Resolve against the client's destroy-reason handling. blocked: destroy-reason parity — resolve against the client's destroy-reason handling (ChatRoom records, corpus)

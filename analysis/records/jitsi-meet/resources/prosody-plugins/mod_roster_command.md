@@ -51,4 +51,4 @@ No upstream test exists (unverified; the community module ships none), so `tests
 
 ## Open questions
 
-1. Whether the Prosody 13+ replacement for this tool changes the deployment contract we must keep. Resolve from the Prosody 13 release notes when the provisioning port is planned.
+1. Whether the Prosody 13+ replacement for this tool changes the deployment contract we must keep. Resolve from the Prosody 13 release notes when the provisioning port is planned. blocked: Prosody 13 replacement contract — resolve from the Prosody 13 release notes at provisioning-port planning

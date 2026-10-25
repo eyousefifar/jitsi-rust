@@ -55,4 +55,4 @@ Port `tests/prosody/lua/mod_short_lived_token_spec.lua` (jitsi-meet:tests/prosod
 
 ## Open questions
 
-1. Which backend service consumes and verifies these tokens (the file-sharing service is the known audience) and what claim subset it enforces. Resolve against the file-sharing service deployment docs or docker-jitsi-meet config when that repo enters scope. Unverified.
+1. Which backend service consumes and verifies these tokens (the file-sharing service is the known audience) and what claim subset it enforces. Resolve against the file-sharing service deployment docs or docker-jitsi-meet config when that repo enters scope. Unverified. blocked: file-sharing service token verification contract — deployment docs / external repo (missing clone)

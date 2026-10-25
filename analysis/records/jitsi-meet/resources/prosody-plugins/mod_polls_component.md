@@ -69,5 +69,5 @@ Port `tests/prosody/mod_polls_component_spec.js` (jitsi-meet:tests/prosody/mod_p
 
 ## Open questions
 
-1. The exact `is_feature_allowed` semantics for moderator bypass (util.lib.lua:295). Resolve from that function when the permission port lands.
-2. Whether the visitor `find_updated_poll` diff of fact 13 can misattribute when two voters change in one update batch. Upstream picks the last sender found. Resolve with a multi-voter fixture.
+1. The exact `is_feature_allowed` semantics for moderator bypass (util.lib.lua:295). Resolve from that function when the permission port lands. resolved: is_feature_allowed = features[ft]=='true' or features[ft]==true, else is_moderator (util.lib.lua:295-300, clone verified)
+2. Whether the visitor `find_updated_poll` diff of fact 13 can misattribute when two voters change in one update batch. Upstream picks the last sender found. Resolve with a multi-voter fixture. blocked: multi-voter find_updated_poll misattribution — needs a two-voter fixture (upstream picks the last sender)

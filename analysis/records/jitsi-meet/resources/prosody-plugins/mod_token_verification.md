@@ -59,4 +59,4 @@ Port `tests/prosody/mod_token_verification_spec.js` (jitsi-meet:tests/prosody/mo
 
 ## Open questions
 
-1. Does any deployment rely on the `session.type == 's2sin'` exemption (fact 2) with visitors disabled? Resolve by checking docker-jitsi-meet's visitors.cfg.lua wiring when that repo enters scope. Unverified.
+1. Does any deployment rely on the `session.type == 's2sin'` exemption (fact 2) with visitors disabled? Resolve by checking docker-jitsi-meet's visitors.cfg.lua wiring when that repo enters scope. Unverified. blocked: s2sin exemption with visitors disabled — docker-jitsi-meet visitors.cfg.lua wiring check at the xmpp crate gate

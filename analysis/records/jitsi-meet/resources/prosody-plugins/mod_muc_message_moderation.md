@@ -65,5 +65,5 @@ Port `tests/prosody/lua/mod_muc_message_moderation_spec.lua` (jitsi-meet:tests/p
 
 ## Open questions
 
-1. The exact Prosody history cap that bounds `room._history` (facts 4-5 depend on "aged out"). Resolve from the Prosody MUC module config when the history port lands.
-2. Whether `broadcast_message` orders the moderation broadcast against in-flight corrections deterministically. Resolve with a fixture capturing edit-then-moderate in the same tick.
+1. The exact Prosody history cap that bounds `room._history` (facts 4-5 depend on "aged out"). Resolve from the Prosody MUC module config when the history port lands. resolved: the history cap is the room history length: Prosody muc/mod_muc.lua:310 (muc_room_default_history_length) via plugins/muc/history.lib.lua get/set_length (clone verified)
+2. Whether `broadcast_message` orders the moderation broadcast against in-flight corrections deterministically. Resolve with a fixture capturing edit-then-moderate in the same tick. blocked: moderation-vs-correction ordering — needs a fixture capturing edit-then-moderate in one tick

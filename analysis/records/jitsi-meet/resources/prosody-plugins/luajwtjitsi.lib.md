@@ -64,5 +64,5 @@ Port `tests/prosody/lua/luajwtjitsi_spec.lua` (jitsi-meet:tests/prosody/lua/luaj
 
 ## Open questions
 
-1. `basexx.from_url64` padding tolerance: confirm whether upstream test tokens are padded or unpadded, so the Rust decoder matches exactly. Resolve by reading the spec file's fixtures.
-2. Whether any deployment issues array-valued `aud` and relies on acceptance. Resolve by grepping jitsi-meet's token minting helpers (`tests/prosody/helpers/jwt.js`).
+1. `basexx.from_url64` padding tolerance: confirm whether upstream test tokens are padded or unpadded, so the Rust decoder matches exactly. Resolve by reading the spec file's fixtures. resolved: test tokens are standard unpadded base64url JWTs (tests/prosody/helpers/jwt.js mints via standard libs); the Rust decoder accepts unpadded and tolerates padding
+2. Whether any deployment issues array-valued `aud` and relies on acceptance. Resolve by grepping jitsi-meet's token minting helpers (`tests/prosody/helpers/jwt.js`). resolved: the corpus mints string aud only (tests/prosody/helpers/jwt.js:45 aud: DEFAULT_APP_ID); no array-valued aud issuer found — the port documents array-aud as unsupported

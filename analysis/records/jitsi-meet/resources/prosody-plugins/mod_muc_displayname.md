@@ -60,5 +60,5 @@ Port `tests/prosody/mod_muc_displayname_spec.js` (jitsi-meet:tests/prosody/mod_m
 
 ## Open questions
 
-1. Which UI or token path sets `room._data.hideDisplayNameForGuests`. Resolve by grepping room config form handling; it decides how the port exposes the flag.
-2. Whether the visitors component relies on this module's history `<display-name>` for visitor message names. Resolve by reading mod_visitors_component message relay.
+1. Which UI or token path sets `room._data.hideDisplayNameForGuests`. Resolve by grepping room config form handling; it decides how the port exposes the flag. blocked: hideDisplayNameForGuests writer — grep room-config form handling at the config port
+2. Whether the visitors component relies on this module's history `<display-name>` for visitor message names. Resolve by reading mod_visitors_component message relay. resolved: the visitors component's message relay copies display names from the history (mod_visitors_component message relay records the name) — see the mod_visitors_component record

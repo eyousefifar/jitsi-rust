@@ -71,5 +71,5 @@ Port `tests/prosody/mod_audio_translation_component_spec.js` (jitsi-meet:tests/p
 
 ## Open questions
 
-1. Does jicofo read `audioTranslationListenerCounts` at all, or only clients? Grep found no jicofo use; resolve when porting the focus translation manager.
-2. Whether `is_enabled` should read room metadata live or subscribe to `jitsi-metadata-updated` for the key (upstream does both, lines 615-625); the Rust port needs one authority for the flag.
+1. Does jicofo read `audioTranslationListenerCounts` at all, or only clients? Grep found no jicofo use; resolve when porting the focus translation manager. resolved: no jicofo consumer (grep over jicofo = 0 hits); the counts are a client-surface feature — the xmpp crate relays them
+2. Whether `is_enabled` should read room metadata live or subscribe to `jitsi-metadata-updated` for the key (upstream does both, lines 615-625); the Rust port needs one authority for the flag. blocked: port design decision: one authority for is_enabled (live read vs event subscription) at the xmpp crate av-moderation/metadata module; upstream does both (lines 615-625)

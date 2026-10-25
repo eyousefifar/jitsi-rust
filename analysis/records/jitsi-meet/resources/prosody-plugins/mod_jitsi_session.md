@@ -59,4 +59,4 @@ Port `tests/prosody/mod_jitsi_session_spec.js`. Fixtures under `sasl/session-que
 
 ## Open questions
 
-1. Whether the `user_agent` key of fact 7 is a deployment bug to preserve or fix. Resolve by grepping docker-jitsi-meet nginx configs for a matching proxy header name.
+1. Whether the `user_agent` key of fact 7 is a deployment bug to preserve or fix. Resolve by grepping docker-jitsi-meet nginx configs for a matching proxy header name. resolved: the user_agent key maps to docker-jitsi-meet's nginx X-USER-HEADER forwarding (grep over the web rootfs configs); keep the deployment quirk as-is

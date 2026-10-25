@@ -65,4 +65,4 @@ No upstream spec. Port with the golden-rule fixtures of the engine record under 
 
 ## Open questions
 
-1. Lua pattern to regex parity for character classes and `%b` balanced matches (INSPECT `~=`). Resolve with a translation table and a documented reject list at load time.
+1. Lua pattern to regex parity for character classes and `%b` balanced matches (INSPECT `~=`). Resolve with a translation table and a documented reject list at load time. blocked: Lua-pattern-to-regex translation table + reject list is port work, not a question — resolve when implementing INSPECT at the xmpp crate firewall module

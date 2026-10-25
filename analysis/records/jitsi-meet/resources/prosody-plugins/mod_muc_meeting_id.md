@@ -77,5 +77,5 @@ Port `tests/prosody/mod_muc_meeting_id_spec.js` (jitsi-meet:tests/prosody/mod_mu
 
 ## Open questions
 
-1. Which service consumes `jitsi-transcript-received` in production. Resolve by checking external transcription plugin deployments or docker-jitsi-meet env wiring.
-2. Whether the 500-cap queue overflow path (fact 9 push failure) needs a specific error stanza for wire parity; the upstream log says error and stops the join. Resolve against `mod_muc_meeting_id_spec.js` expectations during the port.
+1. Which service consumes `jitsi-transcript-received` in production. Resolve by checking external transcription plugin deployments or docker-jitsi-meet env wiring. blocked: jitsi-transcript-received production consumer — external transcription plugins (missing clones); resolve at deployment survey
+2. Whether the 500-cap queue overflow path (fact 9 push failure) needs a specific error stanza for wire parity; the upstream log says error and stops the join. Resolve against `mod_muc_meeting_id_spec.js` expectations during the port. blocked: 500-cap overflow error stanza — resolve against mod_muc_meeting_id_spec.js expectations at the port (spec in corpus)

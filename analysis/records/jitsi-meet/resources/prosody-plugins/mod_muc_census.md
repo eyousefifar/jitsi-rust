@@ -56,4 +56,4 @@ Port `tests/prosody/mod_muc_census_spec.js` (jitsi-meet:tests/prosody/mod_muc_ce
 
 ## Open questions
 
-1. Whether monitoring in docker-jitsi-meet parses the `leaked` field. Resolve by checking the exporter configs; it decides if the field is contract or debug.
+1. Whether monitoring in docker-jitsi-meet parses the `leaked` field. Resolve by checking the exporter configs; it decides if the field is contract or debug. blocked: monitoring consumer survey for the leaked field (docker-jitsi-meet exporter configs)

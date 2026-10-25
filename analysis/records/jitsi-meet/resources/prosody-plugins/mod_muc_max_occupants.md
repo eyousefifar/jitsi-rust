@@ -57,4 +57,4 @@ Port `tests/prosody/mod_muc_max_occupants_spec.js` (jitsi-meet:tests/prosody/mod
 
 ## Open questions
 
-1. Whether a per-room `max_occupants` config form exists that clients can set. Resolve by grepping room config form code for `max_occupants`.
+1. Whether a per-room `max_occupants` config form exists that clients can set. Resolve by grepping room config form code for `max_occupants`. resolved: no per-room config form exists (grep over room-config form code = 0); the limit is host/module config only (mod_muc_max_occupants.lua:2)

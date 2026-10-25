@@ -64,4 +64,4 @@ Port `tests/prosody/mod_jitsi_permissions_spec.js`. Fixtures under `muc/permissi
 
 ## Open questions
 
-1. Whether the room's breakout rooms share the `send_default_permissions_to` marks (fact 5 says occupant resolution includes own breakout rooms through `get_occupant_by_real_jid`). Resolve against `mod_muc_breakout_rooms.lua` during the breakout pass.
+1. Whether the room's breakout rooms share the `send_default_permissions_to` marks (fact 5 says occupant resolution includes own breakout rooms through `get_occupant_by_real_jid`). Resolve against `mod_muc_breakout_rooms.lua` during the breakout pass. blocked: breakout-room permission sharing — resolve against mod_muc_breakout_rooms at the permissions port

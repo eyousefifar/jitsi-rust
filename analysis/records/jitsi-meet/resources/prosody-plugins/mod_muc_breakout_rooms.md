@@ -75,6 +75,6 @@ Port `tests/prosody/mod_muc_breakout_rooms_spec.js` (jitsi-meet:tests/prosody/mo
 
 ## Open questions
 
-1. The global resolution of `get_room_by_name_and_subdomain` in fact 18; if Prosody does not share environments, this line would error on first command. Resolve by running the upstream spec with a stock Prosody and watching for the nil-call, then mirror the working semantics explicitly.
-2. Whether clients rely on receiving their own `move-to-room` message only, or also on the follow-up update broadcast ordering (facts 5, 7). Resolve by replaying the upstream spec capture to a stock client.
-3. Which component consumes `jitsi-breakout-occupant-leaving` (fact 17). Resolve by grepping jitsi-meet-prosody-provisioning and visitor plugins.
+1. The global resolution of `get_room_by_name_and_subdomain` in fact 18; if Prosody does not share environments, this line would error on first command. Resolve by running the upstream spec with a stock Prosody and watching for the nil-call, then mirror the working semantics explicitly. blocked: global get_room_by_name_and_subdomain resolution — run the upstream spec against stock Prosody at the MUC port (spec exists in the corpus)
+2. Whether clients rely on receiving their own `move-to-room` message only, or also on the follow-up update broadcast ordering (facts 5, 7). Resolve by replaying the upstream spec capture to a stock client. blocked: client move-to-room ordering — replay the upstream spec capture to a stock client (M2 replay)
+3. Which component consumes `jitsi-breakout-occupant-leaving` (fact 17). Resolve by grepping jitsi-meet-prosody-provisioning and visitor plugins. blocked: jitsi-breakout-occupant-leaving consumer — grep jitsi-meet-prosody-provisioning (external repo, missing clone)

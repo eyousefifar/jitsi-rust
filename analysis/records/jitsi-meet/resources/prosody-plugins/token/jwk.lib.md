@@ -52,4 +52,4 @@ Port `tests/prosody/lua/jwk_spec.lua` (jitsi-meet:tests/prosody/lua/jwk_spec.lua
 
 ## Open questions
 
-1. Whether any deployment feeds an EC JWK here and silently gets nil. Upstream returns nil for anything without `n`/`e` (fact 1); confirm no EC-only JWKS exists in supported deployments. Unverified.
+1. Whether any deployment feeds an EC JWK here and silently gets nil. Upstream returns nil for anything without `n`/`e` (fact 1); confirm no EC-only JWKS exists in supported deployments. Unverified. blocked: EC-only JWKS deployments — survey supported deployments; upstream returns nil for non-RSA keys (fact 1)

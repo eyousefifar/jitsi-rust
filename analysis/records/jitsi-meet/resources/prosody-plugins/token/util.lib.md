@@ -70,5 +70,5 @@ The library has no dedicated busted spec; the behavior contract lives in `tests/
 
 ## Open questions
 
-1. Who sets `session.public_key` in production (fact 4's first branch)? No in-tree producer; same open question as the `mod_auth_token` record. Resolve together.
-2. Exact `ssl.loadcertificate(v):pubkey()` output shape for the Firebase certificate branch (fact 11's converter path) so the Rust JWKS loader accepts the same inputs. Resolve against a captured Firebase JWKS during porting. Unverified.
+1. Who sets `session.public_key` in production (fact 4's first branch)? No in-tree producer; same open question as the `mod_auth_token` record. Resolve together. resolved: same answer as mod_auth_token #1: no in-tree producer of session.public_key (grep = 0); external key server is the producer — extension point
+2. Exact `ssl.loadcertificate(v):pubkey()` output shape for the Firebase certificate branch (fact 11's converter path) so the Rust JWKS loader accepts the same inputs. Resolve against a captured Firebase JWKS during porting. Unverified. blocked: Firebase cert branch output shape — needs a captured Firebase JWKS to freeze the converter contract

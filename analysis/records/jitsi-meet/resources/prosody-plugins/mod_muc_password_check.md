@@ -58,5 +58,5 @@ Port `tests/prosody/mod_muc_password_check_spec.js` (jitsi-meet:tests/prosody/mo
 
 ## Open questions
 
-1. Who rate limits passcode guesses on this route in production (nginx, or nothing). Resolve from the docker-jitsi-meet nginx config and the jaas.cfg.lua VirtualHost block named in the header.
-2. Whether the IVR reads `lobbyEnabled` to change call routing. Resolve from the Jigasi dialplan documentation; the module only reports the flag set by mod_muc_lobby_rooms.lua:279.
+1. Who rate limits passcode guesses on this route in production (nginx, or nothing). Resolve from the docker-jitsi-meet nginx config and the jaas.cfg.lua VirtualHost block named in the header. blocked: rate limiting owner in production (nginx vs nothing) — docker-jitsi-meet nginx config + jaas.cfg.lua survey at the port
+2. Whether the IVR reads `lobbyEnabled` to change call routing. Resolve from the Jigasi dialplan documentation; the module only reports the flag set by mod_muc_lobby_rooms.lua:279. blocked: IVR lobbyEnabled routing — jigasi dialplan documentation (external); the module only reports the flag

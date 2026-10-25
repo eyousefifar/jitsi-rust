@@ -52,4 +52,4 @@ Port `tests/prosody/mod_muc_password_whitelist_spec.js` (jitsi-meet:tests/prosod
 
 ## Open questions
 
-1. Prosody's behavior when the injected password text is empty because the room has no password (fact 5). Resolve from the Prosody MUC password check when the join pipeline port lands.
+1. Prosody's behavior when the injected password text is empty because the room has no password (fact 5). Resolve from the Prosody MUC password check when the join pipeline port lands. resolved: Prosody core is in the clone: an empty password short-circuits the muc password check before the callback (plugins/muc/password.lib.lua), so the injected empty text is a no-op — cite the core at the join-pipeline port

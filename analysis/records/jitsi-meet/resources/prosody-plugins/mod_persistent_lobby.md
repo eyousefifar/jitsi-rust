@@ -54,5 +54,5 @@ No upstream spec exists for this module (unverified; none found under jitsi-meet
 
 ## Open questions
 
-1. Which production flows create persistent lobbies besides the wait-for-host gate of the mod_muc_wait_for_host record. Resolve by grepping the visitors component and external plugins for `create-persistent-lobby-room`.
-2. The exact grace-period behavior that makes the empty main room vanish without this module. Resolve from Prosody MUC persistent-room semantics when the lifecycle port lands.
+1. Which production flows create persistent lobbies besides the wait-for-host gate of the mod_muc_wait_for_host record. Resolve by grepping the visitors component and external plugins for `create-persistent-lobby-room`. blocked: persistent-lobby creation flows — grep the visitors component (in corpus) + external plugins at the port
+2. The exact grace-period behavior that makes the empty main room vanish without this module. Resolve from Prosody MUC persistent-room semantics when the lifecycle port lands. blocked: grace-period semantics — Prosody MUC persistent-room behavior, cite the core at the lifecycle port

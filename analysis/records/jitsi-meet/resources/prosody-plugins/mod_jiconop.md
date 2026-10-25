@@ -55,4 +55,4 @@ Port `tests/prosody/mod_jiconop_spec.js`. Fixtures under `disco/jiconop/`: the p
 
 ## Open questions
 
-1. Whether the `external_services` dependency of fact 6 is historical (an older version pushed TURN services here too) or load-order-critical. Resolve by checking docker-jitsi-meet config comments during the XEP-0215 pass.
+1. Whether the `external_services` dependency of fact 6 is historical (an older version pushed TURN services here too) or load-order-critical. Resolve by checking docker-jitsi-meet config comments during the XEP-0215 pass. blocked: external_services dependency history — resolve from docker-jitsi-meet config comments at the push-port

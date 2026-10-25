@@ -56,4 +56,4 @@ No upstream spec exists (none under tests/prosody). Fixtures: a destroyed-room J
 
 ## Open questions
 
-1. Does the module load on the lobby or visitors components anywhere, and does `poll-created` ever fire off the polls component. Resolve by grepping deployment configs for `measure_message_count`.
+1. Does the module load on the lobby or visitors components anywhere, and does `poll-created` ever fire off the polls component. Resolve by grepping deployment configs for `measure_message_count`. blocked: deployment survey: measure_message_count placement across components (docker-jitsi-meet templates)

@@ -53,4 +53,4 @@ Port the signal path of `tests/prosody/lua/mod_debug_traceback_spec.lua` (jitsi-
 
 ## Open questions
 
-1. Whether deployments rely on the `debug_traceback/triggered` event (any in-tree consumer?). A grep found none; resolve before dropping the event surface in the Rust port.
+1. Whether deployments rely on the `debug_traceback/triggered` event (any in-tree consumer?). A grep found none; resolve before dropping the event surface in the Rust port. resolved: no in-tree consumer of debug_traceback/triggered (grep = 0); the port can drop the event surface and keep the log sink
