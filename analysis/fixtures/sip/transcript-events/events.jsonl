@@ -1,0 +1,7 @@
+{"event":"START","timestamp":0}
+{"event":"JOIN","timestamp":1,"participant":{"name":"","id":""}}
+{"event":"SPEECH","timestamp":2,"participant":{"name":"","id":""},"transcript":[{"text":"","confidence":1.0}],"language":"en-US","is_interim":false,"message_id":"00000000-0000-0000-0000-000000000000","stability":0.0}
+{"event":"RAISE_HAND","timestamp":3,"participant":{"name":"","id":""}}
+{"event":"WILL_END","timestamp":4}
+{"event":"LEAVE","timestamp":5,"participant":{"name":"","id":""}}
+{"event":"END","timestamp":6}

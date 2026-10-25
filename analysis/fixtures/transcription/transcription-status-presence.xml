@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionStatusExtension.java -->
+<!-- Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.md -->
+<fixtures>
+  <presence>
+    <transcription-status xmlns='jabber:client' status='ON'/>
+  </presence>
+  <presence>
+    <transcription-status xmlns='jabber:client' status='OFF'/>
+  </presence>
+</fixtures>

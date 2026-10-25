@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.md -->
+<!-- Note: golden mapping name='Expire conference' (verbatim raw string; round-trip paired with the JSON file) -->
+
+<iq xmlns="jabber:client" id="id" type="get">
+  <conference-modify xmlns="jitsi:colibri2" meeting-id="cbccc2bd-c3c7-4880-acb8-cdb7accc4073" expire="true"/>
+</iq>

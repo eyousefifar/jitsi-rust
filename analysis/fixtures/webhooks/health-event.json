@@ -1,0 +1,10 @@
+{
+  "jibriId": "test",
+  "status": {
+    "busyStatus": "IDLE",
+    "health": {
+      "healthStatus": "HEALTHY",
+      "details": {}
+    }
+  }
+}

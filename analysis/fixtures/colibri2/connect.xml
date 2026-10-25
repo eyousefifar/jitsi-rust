@@ -1,0 +1,41 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConnectTest.kt -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.md; analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ConnectSpec.md -->
+<!-- Note: verbatim trimIndent raw strings from ConnectTest.kt with $url expanded to its literal test value 'ws://example.com' (test line 30); covers recorder/translator/transcriber/agent types, create/expire, single+multiple http-header, ping, ping+headers, exports/requests and empty containers. Elements bind to namespace jitsi:colibri2 via the <fixtures> root, as ConnectProvider parses them. -->
+<fixtures xmlns='jitsi:colibri2'>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'/>
+<connect id='c1' url='ws://example.com' protocol='mediajson' type='translator' create='true'/>
+<connect id='c2' url='ws://example.com' protocol='mediajson' type='translator' expire='true'/>
+<connect id='agent-a1' url='ws://example.com' protocol='mediajson' type='agent'/>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder' audio='true'/>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='transcriber' video='true'/>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'>
+                            <http-header name='Authorization' value='Bearer token123'/>
+                        </connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'>
+                            <http-header name='Authorization' value='Bearer token123'/>
+                            <http-header name='Content-Type' value='application/json'/>
+                            <http-header name='User-Agent' value='blabla'/>
+                        </connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'>
+                            <ping interval='1234' timeout='5678'/>
+                        </connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'>
+                            <http-header name='Authorization' value='Bearer token123'/>
+                            <ping interval='1000' timeout='2000'/>
+                        </connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='translator'>
+                            <exports>
+                                <export name='523834112-a0'/>
+                                <export name='2394a3432-a0'/>
+                            </exports>
+                            <requests>
+                                <request name='523834112-a0.en'/>
+                                <request name='2394a3432-a0.hi'/>
+                            </requests>
+                        </connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='translator'>
+                            <exports/>
+                            <requests/>
+                        </connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='translator'/>
+</fixtures>

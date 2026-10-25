@@ -1,0 +1,12 @@
+{
+  "event": "SPEECH",
+  "timestamp": 2,
+  "participant": {
+    "name": "",
+    "id": ""
+  },
+  "type": "translation-result",
+  "language": "",
+  "text": "",
+  "message_id": "00000000-0000-0000-0000-000000000000"
+}

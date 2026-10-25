@@ -1,0 +1,16 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClient.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.md
+Server text frames are deserialized into the OCI SDK RealtimeMessage hierarchy and
+dispatched in exactly this order (OracleRealtimeClient.onMessage):
+
+  RealtimeMessageAckAudio   -> listener.onAckMessage
+  RealtimeMessageConnect    -> listener.onConnectMessage
+  RealtimeMessageResult     -> listener.onResult
+  RealtimeMessageError      -> listener.onError(new ConnectException(message))
+
+The SDK jar is not under reference/, so the exact JSON bodies of these frames are not
+captured here; the subtype names above are the verbatim dispatch contract. Client -> server
+audio is raw binary frames (sendBinary of the request's audio bytes). Close: client close
+sets isClosureClientInitiated before session.close(); onClose logs "Session closed by
+client|server". Session defaults: isAckEnabled(false), partialSilenceThresholdInMs and
+finalSilenceThresholdInMs from the 500 ms defaults, languageCode from the request locale.

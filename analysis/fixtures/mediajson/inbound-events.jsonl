@@ -1,0 +1,28 @@
+# Source: reference/jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/export/ExporterTest.kt
+# Record: analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/export/Exporter.md
+# Record: analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/export/MediaJsonSerializer.md
+# Verbatim inbound mediajson events (ExporterTest.kt handleIncomingMessage inputs).
+# Multi-line Kotlin raw strings joined with "" exactly as the test's
+# .trimIndent().replace("\n", "") does, so each line is the exact runtime string.
+
+# start with talk timestamp (sending=true)
+{"event":"start","sequenceNumber":1,"start":{"tag":"55555555-a0.hi","mediaFormat":{"encoding":"opus","sampleRate":48000,"channels":1},"timestamp":384000}}
+
+# stop with talk timestamp (sending=false)
+{"event":"stop","sequenceNumber":2,"stop":{"tag":"55555555-a0.hi","timestamp":960000}}
+
+# start without timestamp (plain stream start)
+{"event":"start","sequenceNumber":3,"start":{"tag":"55555555-a0.hi","mediaFormat":{"encoding":"opus","sampleRate":48000,"channels":1}}}
+
+# stop without timestamp (plain stop)
+{"event":"stop","sequenceNumber":4,"stop":{"tag":"55555555-a0.hi"}}
+
+# pong matching pending ping id
+{"event":"pong","id":10}
+
+# pong outdated id
+{"event":"pong","id":9}
+
+# pong higher id
+{"event":"pong","id":11}
+

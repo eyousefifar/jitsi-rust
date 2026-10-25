@@ -1,0 +1,7 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.md
+pjsua process exit code -> published state (verbatim mapping):
+  0        -> Finished                    (remote side hung up)
+  2        -> Error(RemoteSipClientBusy)
+  other    -> Error(PjsuaExitedPrematurely(code))
+non-exited -> Running

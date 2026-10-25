@@ -1,0 +1,24 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/SilenceFilter.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/SilenceFilter.md
+SilenceFilter constants (verbatim):
+
+  VAD_MODE           = 1      (WebRTC VAD aggressiveness mode)
+  VAD_AUDIO_HZ       = 48000
+  VAD_SEGMENT_SIZE_MS = 20    (each consecutive segment given to the VAD)
+  VAD_WINDOW_SIZE_MS = 200    (10 segments of 20 ms)
+  VAD_THRESHOLD      = 8      (silent when 8 of the 10 previous segments are not speech)
+
+Derived verdict rules (SilenceFilter methods):
+  giveSegment(byte[])  - feeds one segment; updates isCurrentlySpeech/previousSegmentWasSpeech
+  shouldFilter()       - true while audio is currently silent
+  newSpeech()          - true exactly on the rising edge (!previous && current)
+  getSpeechWindow()    - merge of the latest segments retained by the SpeechDetector window
+
+Symbolic segment sequence pinned by the record (speech/silence labels are the scenario the
+record specifies; actual PCM bytes are not present upstream and are not synthesized here):
+
+  10 x silence segment            -> shouldFilter=true,  newSpeech=false
+  1 x speech segment (onset)      -> shouldFilter=false, newSpeech=true
+  9 x speech segment              -> shouldFilter=false, newSpeech=false
+  1 x silence segment             -> shouldFilter=false, newSpeech=false
+  ... 8 of last 10 silent         -> shouldFilter=true,  newSpeech=false

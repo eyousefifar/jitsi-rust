@@ -1,0 +1,19 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.java
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/WhisperTranscriptionService.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.md
+# One room-wide Whisper streaming websocket. "->" client -> server, "<-" server -> client.
+# Connect URL: <websocket_url>/<connectionId>; websocket_url default ws://localhost:8000/ws
+# (trailing slash stripped), connectionId is a fresh UUID per WhisperWebsocket instance.
+# Headers on connect: Authorization: Bearer <ASAP token> only when whisper.private_key and
+# whisper.private_key_name are configured (token value never appears upstream; not captured).
+# Timeouts: 15 s connect, 300 s idle; retry up to 3 attempts, 1.5x backoff from 1 s.
+-> binary: [60-byte header "participantId|language" zero-padded] + [raw audio bytes]
+<- text: {"type":"partial","participant_id":"","text":"","variance":0.0}
+-> binary: [60-byte header "participantId|language" zero-padded] + [raw audio bytes]
+<- text: {"type":"final","participant_id":"","text":"","variance":0.0}
+# Last participant leaving sends a 1-byte EOF frame (single 0x00 byte) and closes.
+-> binary: 0x00
+# Reply contract: any "type" other than "final" is interim; "variance" becomes the result
+# confidence and is parsed as a JSON double. Empty string field values above are neutral
+# placeholders; no upstream sample reply text exists. Utterance UUID is minted on a
+# participant's first result and reused across partials; removed after a final.

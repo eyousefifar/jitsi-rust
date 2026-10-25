@@ -1,0 +1,17 @@
+
+{
+  "meeting-id": "test-meeting-id",
+  "create": true,
+  "connects": [
+    {
+      "id": "c-webhook",
+      "url": "wss://example.com/webhook",
+      "protocol": "mediajson",
+      "type": "recorder",
+      "audio": true,
+      "headers": {
+        "Authorization": "Bearer token123"
+      }
+    }
+  ]
+}

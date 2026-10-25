@@ -1,0 +1,12 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClient.kt
+# Source: reference/jibri/src/test/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClientTest.kt
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/webhooks/v1/WebhookClientTest.md
+Webhook endpoints and routing (verbatim paths from the client/test):
+  POST <subscriber-base>/v1/status          - body: JibriEvent.HealthEvent JSON (see health-event.json)
+  POST <subscriber-base>/v1/session/status  - body: JibriEvent.SessionEvent JSON
+Test routing table (MockEngine behaviors): url contains "success" -> 200 immediate;
+"delay" -> 200 after 1000 ms; "error" -> 400. Fan-out: every subscriber receives every
+update; errors and delays do not prevent delivery; repeat updates re-POST (no dedup,
+no backoff). SessionEvent carries fields sessionId, status, optional sipAddress, failure,
+shouldRetry (JibriSessionStatus properties); no upstream test builds its JSON body, so
+only the /v1/session/status path is pinned here.

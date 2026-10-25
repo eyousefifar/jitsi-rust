@@ -1,0 +1,9 @@
+{
+  "room_name": "",
+  "event": "LEAVE",
+  "timestamp": 2,
+  "participant": {
+    "name": "",
+    "id": ""
+  }
+}

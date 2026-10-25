@@ -1,0 +1,32 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.java
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/oracle/OracleRealtimeClient.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/OracleTranscriptionService.md
+OCI realtime transcription websocket connect (all literals from the two sources):
+
+  destUri = <server>:<port>/ws/transcribe/stream?<query>
+  default server config: org.jitsi.jigasi.transcription.oci.websocketUrl
+                         (default "ws://localhost:8000/ws")
+  port: 443 (hardcoded call site)
+  Content-Type header: <RealtimeParameters.encoding> (SDK-supplied value; not in tree)
+
+Query parameters, each appended only when non-null (values shown are the values jigasi
+sends; threshold defaults from the config keys below):
+  isAckEnabled=false
+  partialSilenceThresholdInMs=500
+  finalSilenceThresholdInMs=500
+  languageCode=<request locale toLanguageTag()>   (runtime value; not fixed upstream)
+  shouldIgnoreInvalidCustomizations=<bool>        (only when set)
+  modelDomain=<RealtimeParameters modelDomain value> (only when set)
+  customizations=<URL-encoded JSON>               (only when non-empty)
+
+Threshold config keys:
+  org.jitsi.jigasi.transcription.oci.finalThresholdMs   (default 500)
+  org.jitsi.jigasi.transcription.oci.interimThresholdMs (default 500)
+  org.jitsi.jigasi.transcription.oci.compartmentId      (required; missing = unconfigured)
+  org.jitsi.jigasi.transcription.oci.configFile         (default "~/.oci/config")
+
+First text frame after onConnect: authentication credentials message, serialized from the
+OCI SDK bean RealtimeMessageAuthenticationCredentials with fields
+  {"compartmentId":"<compartmentId>","headers":{...signed request headers...}}
+the headers map contains the OCI request-signer output plus key "uri" set to the
+destUri string. (Field names are the SDK bean names; the SDK jar is not in reference/.)

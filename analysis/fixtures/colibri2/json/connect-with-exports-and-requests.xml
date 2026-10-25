@@ -1,0 +1,20 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.md -->
+<!-- Note: golden mapping name='Connect with exports and requests' (verbatim raw string; round-trip paired with the JSON file) -->
+
+<iq xmlns="jabber:client" id="id" type="get">
+  <conference-modify xmlns="jitsi:colibri2" meeting-id="test-meeting-id" create="true">
+    <connects>
+      <connect id='c-webhook' url='wss://example.com/webhook' protocol='mediajson' type='translator'>
+        <exports>
+          <export name='523834112-a0'/>
+          <export name='2394a3432-a0'/>
+        </exports>
+        <requests>
+          <request name='523834112-a0.en'/>
+          <request name='2394a3432-a0.hi'/>
+        </requests>
+      </connect>
+    </connects>
+  </conference-modify>
+</iq>

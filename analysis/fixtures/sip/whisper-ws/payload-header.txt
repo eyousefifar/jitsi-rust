@@ -1,0 +1,11 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/WhisperWebsocket.md
+Whisper audio frame layout (fact 9 of the record):
+
+  [60-byte header][raw audio bytes]
+
+Header: ASCII "participantId|language" written with the platform default charset and
+zero-padded to exactly 60 bytes; the audio bytes follow. A header longer than 60 bytes
+throws BufferOverflowException. Upstream builds a second 60-byte buffer and copies the
+header into the full payload (dead allocation, see record); the wire format is the
+contract, the intermediate copy is not.

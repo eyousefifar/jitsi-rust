@@ -1,0 +1,22 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/VoskTranscriptionService.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/VoskTranscriptionService.md
+# One Vosk websocket session (one per participant). "->" client -> server, "<-" server -> client.
+# Text frames verbatim; binary frames are raw 16-bit PCM. Exact source spacing preserved
+# in the config frame ("{\"config\" : {\"sample_rate\" : N }}") and EOF frame.
+-> text: {"config" : {"sample_rate" : 16000 }}
+-> binary: <PCM audio frame>
+<- text: {"partial" : ""}
+-> binary: <PCM audio frame>
+<- text: {"partial" : ""}
+<- text: {"partial" : ""}
+-> binary: <PCM audio frame>
+<- text: {"text" : ""}
+-> text: {"eof" : 1}
+# Notes: the second/third partial above is an exact repeat of the first partial; upstream
+# suppresses a repeat of the last partial (lastResult dedupe). The 16000 sample rate comes
+# from PCMAudioSilenceMediaDevice (transcodes to 16 kHz PCM); the real rate is the
+# TranscriptionRequest format sample rate. Reply frames carry either "partial" (interim)
+# or "text" (final); empty results are dropped; confidence is fixed at 1.0 and the
+# transcription language tag defaults to "en-US" (set to the participant translation
+# language, falling back to source language). After each "text" final a fresh result UUID
+# is minted; partials of one utterance share one UUID.

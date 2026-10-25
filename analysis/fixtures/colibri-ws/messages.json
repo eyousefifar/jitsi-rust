@@ -1,0 +1,80 @@
+[
+
+            {
+              "colibriClass": "EndpointMessage",
+              "to": "to_value",
+              "other_field1": "other_value1",
+              "other_field2": 97,
+              "other_null": null
+            },
+{"colibriClass":"EndpointMessage","msgPayload":{"type":"face-box","faceBox":{"left":33,"right":64,"width":31}},"to":""},
+
+            {
+                "maxHeight": 1080,
+                "maxFrameRate": 15.0
+            },
+
+            {
+              "colibriClass": "ReceiverVideoConstraints",
+              "lastN": 3,
+              "defaultConstraints": { "maxHeight": 0 },
+              "constraints": {
+                "epOnStage": { "maxHeight": 720 },
+                "epThumbnail1": { "maxHeight": 180 },
+                "epThumbnail2": { "maxHeight": 180, "maxFrameRate": 30 }
+              }
+            },
+
+            {
+              "colibriClass": "ReceiverVideoConstraints"
+            },
+{
+    "colibriClass" : "VideoTypeMessage",
+    "videoType" : "desktop_high_fps"
+    },
+{
+        "colibriClass" : "SourceVideoTypeMessage",
+        "sourceName" : "source1234",
+        "videoType" : "desktop_high_fps"
+    },
+{"colibriClass":"VideoSourcesMap",
+ "mappedSources":[{"source":"source1234","owner":"endpoint1","ssrc":12345,"rtx":45678,"videoType":"CAMERA"},
+                  {"source":"source5678","owner":"endpoint2","ssrc":87654,"rtx":98765,"videoType":"DESKTOP"}
+                 ]
+    },
+{"colibriClass":"AudioSourcesMap",
+ "mappedSources":[{"source":"source1234-a","owner":"endpoint1","ssrc":23456},
+                  {"source":"source5678-a","owner":"endpoint2","ssrc":98765}
+                 ]
+    },
+{
+    "colibriClass": "ReceiverAudioSubscription",
+    "all": true,
+    "include": ["endpoint1", "endpoint2"],
+    "exclude": ["endpoint3"]
+},
+{
+    "colibriClass": "ReceiverAudioSubscription"
+},
+{
+    "colibriClass": "ReceiverAudioSubscription",
+    "mode": "All"
+},
+{
+    "colibriClass": "ReceiverAudioSubscription",
+    "mode": "None"
+},
+{
+    "colibriClass": "ReceiverAudioSubscription",
+    "mode": "Include",
+    "list": ["source1", "source2"]
+},
+{
+    "colibriClass": "ReceiverAudioSubscription",
+    "mode": "Exclude",
+    "list": ["source3"]
+},
+{"colibriClass": "DominantSpeakerEndpointChangeEvent", "dominantSpeakerEndpoint": [5] },
+{"colibriClass": "DominantSpeakerEndpointChangeEvent" },
+{"colibriClass": "invalid-colibri-class" }
+]

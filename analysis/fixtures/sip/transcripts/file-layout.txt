@@ -1,0 +1,19 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.java
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptPublisher.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/TranscriptServerBundleActivator.md
+Transcript server file layout (all literals from the two sources):
+
+  Jetty property prefix: org.jitsi.jigasi.transcription (both config prefixes)
+  handler: Jetty ResourceHandler over AbstractTranscriptPublisher.getLogDirPath()
+  dir listing disabled (setDirAllowed(false)); files are served statically
+
+Filenames written by the publishers (generateHardToGuessTimeString):
+  transcript_<Instant>_<UUID>.json   (LocalJsonTranscriptHandler)
+  transcript_<Instant>_<UUID>.txt    (LocalTxtTranscriptHandler)
+  template: String.format("%s%s_%s%s", prefix, Instant.now(), UUID.randomUUID(), suffix)
+  subdirectory per publish run: generateHardToGuessTimeString("", "") = <Instant>_<UUID>
+
+Description line published to the room:
+  Transcript will be saved in <baseURL>/<dirPath>/<fileName>
+Audio log files (same directory scheme, AudioLogsPublisher) use an empty prefix and
+suffix .wav with per-track names generated the same way.

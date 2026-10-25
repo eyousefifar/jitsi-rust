@@ -1,0 +1,10 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/health/SipHealthPeriodicChecker.md
+SIP health periodic check, per the record:
+  - no health-check URI configured -> checker disabled
+  - unregistered SIP provider -> check() fails
+  - a failed check triggers exactly one retry after 60 s
+  - a probe call (INVITE to the health URI answered 200/OK) passes when media flows within
+    the 10 s window; silence in the window fails with a message
+  - the probe audio is the Alone.opus sound asset (see ../sip-sounds/sounds.txt)
+A live SIP capture of the probe call is not in the tree and is not synthesized here.

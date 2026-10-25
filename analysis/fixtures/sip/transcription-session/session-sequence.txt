@@ -1,0 +1,18 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/Transcriber.java
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionRequest.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/Transcriber.md
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/TranscriptionRequest.md
+Transcription session sequence pinned by the Transcriber record (symbolic; audio bytes
+are not present upstream and are not synthesized):
+
+  start -> join -> audio frames (two SSRCs, one unknown SSRC) -> will-stop -> drain -> finished
+
+Rules from the records:
+  - Participant audio buffering: flush at 500 ms; mute flush (SourceInfo presence with a
+    key ending "a0" and "muted": true flushes that participant's buffer, see
+    ../transcription/source-info-presence.xml); silence-edge window send via SilenceFilter
+    (see ../vad-segments/vad-params.txt)
+  - unknown SSRC: logged warning, no failure
+  - stop(reason) fans out failed() to listeners; completion flips when the last
+    participant leaves
+  - interim results share one message UUID across interims; finals are stored

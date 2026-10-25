@@ -1,0 +1,15 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/TranslationManager.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/TranslationManager.md
+# Scenario pinned by the record: one final TranscriptionResult with two alternatives;
+# target languages en, de (record-specified); the speaker's source language equals one of
+# the targets, and that target is skipped (first alternative only is fed to the service;
+# interim results are never translated). Language counts drive stream add/remove on the
+# TranslationManager; `completed` clears the languages; duplicate listeners are rejected.
+fanout:
+  result(alternatives=[a1, a2], language=<source>)   # final only
+  -> translate(a1, source, en)   # skipped when en == source
+  -> translate(a1, source, de)
+emitted per translation (LocalJsonTranscriptHandler.createTranslationJSONObject):
+  {"event":"SPEECH","timestamp":0,"participant":{"name":"","id":""},
+   "type":"translation-result","language":"<target>","text":"<translated>","message_id":"<uuid>"}
+# The translated text and target language values are runtime; not present upstream.

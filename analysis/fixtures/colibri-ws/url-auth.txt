@@ -1,0 +1,20 @@
+# Record: analysis/records/jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.md
+# Record: analysis/records/lib-jitsi-meet/modules/RTC/BridgeChannel.md
+# Verbatim URL/auth material for the colibri-ws bridge channel.
+# Source: reference/jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocketServlet.java (lines 100-104, request-URI contract comment)
+# /colibri-ws/server-id/conf-id/endpoint-id?pwd=password
+# or /colibri-ws/relay/server-id/conf-id/relay-id?pwd=password
+# The "path" does not include "?pwd=password", which is in the "query"
+#   (auth: servlet lines 175-176/195-196 getPwd(query) then endpoint/relay.acceptWebSocket(pwd))
+
+# Source: reference/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/websocket/ColibriWebSocketService.kt (line 68, doc comment)
+# "wss://example.com/colibri-ws/server-id/conf-id/endpoint-id?pwd=123
+
+# Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt (golden 'Conference-modified with transport...', web-socket url attribute, verbatim)
+wss://beta-us-ashburn-1-global-2808-jvb-83-102-26.jitsi.net:443/colibri-ws/default-id/3d937bbdf97a23e0/79f0273e?pwd=1a5ejbent91k6io6a3fauikg22
+
+# Source: reference/jitsi-videobridge/doc/rest-colibri2.md (POST response example, web-sockets array entry, verbatim)
+wss://localhost:8443/colibri-ws/172.18.0.4/7e441eda3701676e/79f0273d?pwd=9q8uj7tg6j4rc4i6ulc1pmsq9
+
+# Source: reference/lib-jitsi-meet/modules/RTC/BridgeChannel.ts (line 90, data-channel fallback: subprotocol name, verbatim string)
+http://jitsi.org/protocols/colibri

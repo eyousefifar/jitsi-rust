@@ -1,0 +1,16 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/sounds/SoundNotificationManager.md
+# Sound resources played to the SIP leg (verbatim resource paths, .opus assets):
+sounds/RecordingOn.opus
+sounds/RecordingStopped.opus
+sounds/LiveStreamingOn.opus
+sounds/LiveStreamingOff.opus
+sounds/MaxOccupants.opus
+sounds/Alone.opus
+sounds/ParticipantLeft.opus
+sounds/ParticipantJoined.opus
+sounds/LobbyAccessGranted.opus
+sounds/LobbyAccessDenied.opus
+sounds/LobbyMeetingEnd.opus
+sounds/LobbyWait.opus
+# MAX_OCCUPANTS_SOUND_DURATION_SEC = 15: after MaxOccupants.opus the call hangs up after 15 s.

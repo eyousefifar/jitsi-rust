@@ -1,0 +1,19 @@
+{
+  "event": "SPEECH",
+  "timestamp": 1,
+  "participant": {
+    "name": "",
+    "id": ""
+  },
+  "transcript": [
+    {
+      "text": "",
+      "confidence": 1.0
+    }
+  ],
+  "language": "en-US",
+  "is_interim": true,
+  "message_id": "00000000-0000-0000-0000-000000000000",
+  "stability": 0.9,
+  "type": "transcription-result"
+}

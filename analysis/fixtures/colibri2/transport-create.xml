@@ -1,0 +1,46 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.md -->
+<!-- Note: golden mapping 'Update endpoint with transport and sources', xml verbatim: conference-modify request with an endpoint transport (ice-udp ufrag/pwd, fingerprint, rtcp-mux) -->
+
+<iq xmlns="jabber:client" id="id" type="get">
+  <conference-modify xmlns="jitsi:colibri2" meeting-id="beccf2ed-5441-4bfe-96d6-f0f3a6796378">
+    <endpoint xmlns="jitsi:colibri2" id="79f0273e" stats-id="Garett-w1o">
+      <transport>
+        <transport xmlns="urn:xmpp:jingle:transports:ice-udp:1" pwd="PirYicPKtYw4+mkIUOm1wWQm" ufrag="sXoJ">
+          <fingerprint xmlns="urn:xmpp:jingle:apps:dtls:0" setup="active" hash="sha-256">BB:50:EE:83:47:4C:EB:04:4F:9E:32:5D:EC:42:9C:33:1E:E5:DF:17:46:C3:AA:20:E1:F5:C6:0B:E7:C4:78:BF</fingerprint>
+          <rtcp-mux/>
+        </transport>
+      </transport>
+      <sources>
+        <media-source type="audio" id="79f0273e-a0">
+          <source xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" name="79f0273e-a0" ssrc="3166599606"/>
+        </media-source>
+        <media-source type="video" id="79f0273e-v0">
+          <source xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" name="79f0273e-v0" ssrc="437485591"/>
+          <source xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" name="79f0273e-v0" ssrc="2958490935"/>
+          <source xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" name="79f0273e-v0" ssrc="1565856603"/>
+          <source xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" name="79f0273e-v0" ssrc="1153580044"/>
+          <source xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" name="79f0273e-v0" ssrc="23279666"/>
+          <source xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" name="79f0273e-v0" ssrc="382686375"/>
+          <ssrc-group xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" semantics="FID">
+            <source ssrc="437485591"/>
+            <source ssrc="2958490935"/>
+          </ssrc-group>
+          <ssrc-group xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" semantics="SIM">
+            <source ssrc="437485591"/>
+            <source ssrc="1565856603"/>
+            <source ssrc="1153580044"/>
+          </ssrc-group>
+          <ssrc-group xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" semantics="FID">
+            <source ssrc="1565856603"/>
+            <source ssrc="23279666"/>
+          </ssrc-group>
+          <ssrc-group xmlns="urn:xmpp:jingle:apps:rtp:ssma:0" semantics="FID">
+            <source ssrc="1153580044"/>
+            <source ssrc="382686375"/>
+          </ssrc-group>
+        </media-source>
+      </sources>
+    </endpoint>
+  </conference-modify>
+</iq>

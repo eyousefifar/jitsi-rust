@@ -1,0 +1,5 @@
+<!-- Source: reference/jigasi/src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.java -->
+<!-- Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/TranscriptionGatewaySession.md -->
+<presence>
+  <SourceInfo xmlns='jabber:client'>{"a0":{"muted":true}}</SourceInfo>
+</presence>

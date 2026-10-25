@@ -1,0 +1,20 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQTest.kt -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ConferenceModifyIQ.md -->
+<!-- Note: four verbatim trimIndent raw strings (parse-ok meeting-id; parse-error missing meetingId; parse-error blank meetingId; traceparent extension). <fixtures> root added per fixture policy. -->
+<fixtures xmlns='jitsi:colibri2'>
+<iq type='get' from='example.com' to='example.com'>
+    <conference-modify xmlns='http://jitsi.org/protocol/colibri2' meeting-id='abc'/>
+</iq>
+<iq type='get' from='example.com' to='example.com'>
+    <conference-modify xmlns='http://jitsi.org/protocol/colibri2'/>
+</iq>
+<iq type='get' from='example.com' to='example.com'>
+    <conference-modify xmlns='http://jitsi.org/protocol/colibri2' meetingId='  '/>
+</iq>
+<iq type='get' from='example.com' to='example.com'>
+    <conference-modify xmlns='http://jitsi.org/protocol/colibri2' meeting-id='abc'>
+        <traceparent xmlns='jitsi:opentelemetry' trace_id='1586bb16ccd4475a9f494bf43563ce28'
+        parent_id='6e39899d78bfa0ae' trace_flags='35'/>
+    </conference-modify>
+</iq>
+</fixtures>

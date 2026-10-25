@@ -1,0 +1,50 @@
+
+{
+  "meeting-id": "beccf2ed-5441-4bfe-96d6-f0f3a6796378",
+  "endpoints": [
+    {
+      "id":"79f0273e",
+      "stats-id":"Garett-w1o",
+      "transport": {
+        "transport": {
+          "xmlns": "urn:xmpp:jingle:transports:ice-udp:1",
+          "ufrag":"sXoJ",
+          "pwd":"PirYicPKtYw4+mkIUOm1wWQm",
+          "fingerprints": [
+            {
+              "fingerprint": "BB:50:EE:83:47:4C:EB:04:4F:9E:32:5D:EC:42:9C:33:1E:E5:DF:17:46:C3:AA:20:E1:F5:C6:0B:E7:C4:78:BF",
+              "setup": "active",
+              "hash": "sha-256"
+            }
+          ],
+          "rtcp-mux": true
+        }
+      },
+      "sources": [
+        {
+          "type": "audio",
+          "id": "79f0273e-a0",
+          "sources": [{ "ssrc": 3166599606, "name": "79f0273e-a0"}]
+        },
+        {
+          "type": "video",
+          "id": "79f0273e-v0",
+          "sources": [
+            { "ssrc": 437485591, "name": "79f0273e-v0" },
+            { "ssrc": 2958490935, "name": "79f0273e-v0" },
+            { "ssrc": 1565856603, "name": "79f0273e-v0" },
+            { "ssrc": 1153580044, "name": "79f0273e-v0" },
+            { "ssrc": 23279666, "name": "79f0273e-v0" },
+            { "ssrc": 382686375, "name": "79f0273e-v0" }
+          ],
+          "ssrc-groups": [
+            { "semantics": "FID", "sources": [ 437485591, 2958490935 ] },
+            { "semantics": "SIM", "sources": [ 437485591, 1565856603, 1153580044 ] },
+            { "semantics": "FID", "sources": [ 1565856603, 23279666 ] },
+            { "semantics": "FID", "sources": [ 1153580044, 382686375 ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

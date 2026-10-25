@@ -1,0 +1,18 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/AbstractTranscriptPublisher.md
+# Structure golden for the events-dump.json input. The <time> fields render through
+# java.time localized (FormatStyle.MEDIUM, UTC) and are JVM-locale-dependent, so the
+# rendered time text is not part of this golden; line formats, order, and the delimiter
+# lines are.
+Transcript of conference held at <date> in room <room>
+Initial people present at <time>:
+	<participant name>
+Transcript, started at <time>:
+________________________________________________________________________________
+<time> <name> joined the conference
+<time> <name>: <transcription text, wrapped at 80 columns with base-width indent>
+<time> <name> raised their hand
+<time> <name> left the conference
+________________________________________________________________________________
+
+End of transcript at <date time>

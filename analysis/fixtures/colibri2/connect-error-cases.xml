@@ -1,0 +1,30 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/ConnectTest.kt -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/Connect.md -->
+<!-- Note: verbatim must-throw SmackParsingException samples from ConnectTest.kt (missing/invalid id, url, protocol, type; http-header missing name/value; ping missing interval/timeout; export and request missing name). $url expanded to its literal test value. All are error-path inputs, none parses. -->
+<fixtures xmlns='jitsi:colibri2'>
+<connect url='ws://example.com' protocol='mediajson' type='recorder'/>
+<connect id='conn' protocol='mediajson' type='recorder '></connect>
+<connect id='conn' url='in val id' protocol='mediajson' type='recorder'/>
+<connect id='conn' url='ws://example.com' type='recorder'/>
+<connect id='conn' url='ws://example.com' protocol='abc' type='recorder'/>
+<connect id='conn' url='ws://example.com' protocol='mediajson'/>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='inv'/>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'>
+  <http-header value='Bearer token123'/>
+</connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'>
+  <http-header name='Authorization'/>
+</connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'>
+  <ping timeout='5678'/>
+</connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='recorder'>
+  <ping interval='1234'/>
+</connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='translator'>
+  <exports><export/></exports>
+</connect>
+<connect id='conn' url='ws://example.com' protocol='mediajson' type='translator'>
+  <requests><request/></requests>
+</connect>
+</fixtures>

@@ -1,0 +1,16 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.md
+# pjsua.sh argv assembly (verbatim arg templates from the record; values are runtime):
+--id=<displayName> <scheme:userName>
+--registrar=<scheme:domain>
+--realm=*
+--username=<local part>
+--password=<raw>            (masked as --password=... in JibriSubprocess launch logs)
+--contact=<...>              (optional)
+--proxy=<...>                (optional)
+--auto-answer-timer=<n>      (auto-answer mode)
+--auto-answer=200            (auto-answer mode; then no target argument)
+<scheme>:<domain>;transport=tcp;hide   (default proxy when no explicit proxy and a user exists)
+<scheme>:[prefix]<sipAddress>          (the target; prefix from jibri.sip.outbound-prefix)
+# Launch: pjsua.launch(command, DISPLAY=:1). The `--id/--registrar/...` args are only
+# added when both userName and password are set.

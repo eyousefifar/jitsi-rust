@@ -1,0 +1,9 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/action/ActionServicesHandler.md
+# Action handler configuration (verbatim javadoc lines):
+org.jitsi.jigasi.transcription.action.action_name.PHRASE=Jitsi kick
+org.jitsi.jigasi.transcription.action.action_name.URL=https://jitsi.net/kick
+# action_name is the handler name; PHRASE is matched case-insensitively
+# (Pattern.quote(ph), Pattern.CASE_INSENSITIVE) anywhere in the transcription text;
+# the transcription text after the end of the phrase is what gets posted.
+# Property prefix: org.jitsi.jigasi.transcription.action ; multiple actions allowed.

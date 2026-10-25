@@ -1,0 +1,26 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/transcription/LocalTxtTranscriptHandler.md
+# Verbatim java.text format templates of LocalTxtTranscriptHandler. Times render through
+# java.time ofLocalizedTime/ofLocalizedDate(FormatStyle.MEDIUM).withZone(ZoneOffset.UTC),
+# which is JVM-locale-dependent, so no rendered body golden exists upstream; the templates,
+# the 80-char rule, and the delimiter line below are the byte-level contract.
+Header, room name known (UNFORMATTED_HEADER_ROOM_NAME_KNOWN):
+Transcript of conference held at %s in room %s%nInitial people present at %s:%n%s%nTranscript, started at %s:%n
+Header, room name unknown (UNFORMATTED_HEADER):
+Transcript of conference held at %s%nInitial people present at %s:%n%n%s%nTranscript, started at %s:%n
+Footer (UNFORMATTED_FOOTER):
+%nEnd of transcript at %s
+Event base (UNFORMATTED_EVENT_BASE):
+<%s> %s
+Speech (appended to base via UNFORMATTED_SPEECH):
+: %s
+Join:
+<%s> %s joined the conference
+Leave:
+<%s> %s left the conference
+Raise hand:
+<%s> %s raised their hand
+# MAX_LINE_WIDTH = 80; speech lines wrap at 80 with the base width kept as indent.
+# Initial participants render as tab-prefixed names joined by "\n\t".
+# The delimiter line: MAX_LINE_WIDTH copies of '_' then a newline:
+________________________________________________________________________________

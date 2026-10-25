@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/SctpTest.java; reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.java -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.md -->
+<!-- Note: role='client' is the exact upstream serialization of Sctp.Role.CLIENT (Sctp.java builder: role.toString().toLowerCase()); role='server' verbatim from SctpTest.java:36. Mirror rule: relay request carries role client, the answer carries role server (Sctp record, handler fact 18). -->
+<fixtures xmlns='jitsi:colibri2'>
+<sctp role='client'/>
+<sctp role='server'/>
+</fixtures>

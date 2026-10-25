@@ -1,0 +1,14 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/rest/MetricsHandler.java
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/metrics/JigasiMetricsContainer.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/MetricsHandler.md
+Metrics scrape contract (no captured scrape exists upstream; the record requires one):
+  - response status always 200
+  - body: Prometheus text from JigasiMetricsContainer, whose metric name prefix is the
+    verbatim literal "jitsi_jigasi" (MetricsContainer base name), so bodies contain
+    jitsi_jigasi_-prefixed names
+  - content negotiation: the request Accept header is split on ",", each entry trimmed,
+    parsed as a media type, sorted ascending by its q parameter (default q=1.0), and the
+    reduced list type/subtype is passed to getMetrics; a missing Accept header yields an
+    empty list. The response content type is whatever getMetrics selects.
+  - a live scrape (plain Accept and one with q-values) is required to pin the exact
+    content-type selection and is not in the tree.

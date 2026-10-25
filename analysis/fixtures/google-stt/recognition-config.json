@@ -1,0 +1,8 @@
+{
+  "encoding": "LINEAR16",
+  "sampleRateHertz": null,
+  "languageCode": "en-US",
+  "model": "latest_long",
+  "maxAlternatives": 0,
+  "speechContexts": []
+}

@@ -1,0 +1,17 @@
+{
+  "muteRequest": {
+    "type": "muteRequest",
+    "data": {
+      "audio": false
+    },
+    "id": ""
+  },
+  "muteResponse": {
+    "type": "muteResponse",
+    "data": {
+      "audio": true
+    },
+    "id": "",
+    "status": "OK"
+  }
+}

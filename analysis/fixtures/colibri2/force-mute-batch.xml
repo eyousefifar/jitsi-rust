@@ -1,0 +1,18 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/ForceMuteTest.java; reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.java -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/ForceMute.md -->
+<!-- Note: first four elements verbatim from ForceMuteTest.java:33-53; the batch of three endpoints carrying only <force-mute> is composed strictly from verbatim ids/stats-ids (Colibri2IQTest.java:38-39, Colibri2JSONSerializerTest.kt, 'Relay with endpoints') and verbatim force-mute variants; the third endpoint (6f14308e, not a member of this conference) plays the record's 'one unknown id' case. -->
+<fixtures xmlns='jitsi:colibri2'>
+<force-mute audio='true'/>
+<force-mute video='false'/>
+<force-mute xmlns='jitsi:colibri2'/>
+<force-mute xmlns='jitsi:colibri2' audio='true' video='true'/>
+<endpoint id='bd9b6765' stats-id='Jayme-Clv'>
+  <force-mute audio='true' video='true'/>
+</endpoint>
+<endpoint id='79f0273e' stats-id='Garett-w1o'>
+  <force-mute audio='true'/>
+</endpoint>
+<endpoint id='6f14308e'>
+  <force-mute video='false'/>
+</endpoint>
+</fixtures>

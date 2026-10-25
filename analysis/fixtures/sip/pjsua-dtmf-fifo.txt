@@ -1,0 +1,12 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.kt
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/sipgateway/pjsua/PjsuaClient.md
+DTMF FIFO contract (the only in-tree evidence; the deployed /opt/jitsi/jibri/pjsua.sh is
+outside the tree - see the record's open question 1):
+  config: jibri.sip.dtmf-fifo-path (required), jibri.sip.outbound-prefix (optional)
+  FIFO line format: lines starting with
+    DTMF_COMMAND:<command>
+  invoke the DTMF callback with the remainder after the prefix. The sample line upstream
+  exercises is:
+DTMF_COMMAND:*6
+  The FIFO is created (old one deleted, mkfifo) only when a callback was given; the reader
+  opens read-only (blocks until the script opens the write end); EOF or read error only logs.

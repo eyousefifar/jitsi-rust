@@ -1,0 +1,32 @@
+# Source: reference/jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/message/BridgeChannelMessageTest.kt
+# Record: analysis/records/jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/message/BridgeChannelMessageTest.md
+# Verbatim duplicate-key JSON literals; each must throw JsonParseException (Jackson
+# STRICT duplicate detection). Deliberately NOT valid JSON — kept as .txt.
+
+# duplicate colibriClass key
+{
+                  "colibriClass": "EndpointStats",
+                  "colibriClass": "duplicate"
+                }
+
+# duplicate 'to' key
+{
+                  "colibriClass": "EndpointStats",
+                  "to": "a",
+                  "to": "b"
+                }
+
+# duplicate 'from' key
+{
+                  "colibriClass": "EndpointStats",
+                  "from": "a",
+                  "from": "b"
+                }
+
+# duplicate non-defined-prop key
+{
+                  "colibriClass": "EndpointStats",
+                  "non-defined-prop": "a",
+                  "non-defined-prop": "b"
+                }
+

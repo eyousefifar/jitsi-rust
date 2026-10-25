@@ -1,0 +1,13 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.kt -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializer.md -->
+<!-- Note: golden mapping name='Connect with HTTP headers' (verbatim raw string; round-trip paired with the JSON file) -->
+
+<iq xmlns="jabber:client" id="id" type="get">
+  <conference-modify xmlns="jitsi:colibri2" meeting-id="test-meeting-id" create="true">
+    <connects>
+      <connect id='c-webhook' url='wss://example.com/webhook' protocol='mediajson' type='recorder' audio='true'>
+        <http-header name='Authorization' value='Bearer token123'/>
+      </connect>
+    </connects>
+  </conference-modify>
+</iq>

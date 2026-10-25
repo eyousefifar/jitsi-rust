@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_jigasi_invite.lua (invite_jigasi_stanza builder) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_jigasi_invite.md -->
+<iq xmlns='jabber:client' type='set' to='' from='' id=''>
+  <dial xmlns='urn:xmpp:rayo:1' from='fromnumber' to=''>
+    <header xmlns='urn:xmpp:rayo:1' name='JvbRoomName' value=''/>
+  </dial>
+</iq>

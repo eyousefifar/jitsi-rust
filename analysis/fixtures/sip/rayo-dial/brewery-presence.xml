@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_jigasi_invite.md -->
+<presence>
+  <stats xmlns='http://jitsi.org/protocol/colibri'>
+    <stat name='supports_sip' value='true'/>
+    <stat name='stress_level' value='0'/>
+  </stats>
+</presence>

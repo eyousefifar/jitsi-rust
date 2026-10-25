@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2ErrorExtensionTest.java; reference/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/ColibriV2SessionManager.kt -->
+<!-- Record: analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/colibri/Exceptions.md -->
+<!-- Note: verbatim colibri2 <error> extension variants from Colibri2ErrorExtensionTest.java:33-45: reason='invalid' must throw; 'conference_not_found' and case-insensitive 'CONFERENCE_not_FOUND' parse; absent reason = UNSPECIFIED. These are the application/error extension payloads of the IQ error conditions bad_request/item_not_found/conflict/service_unavailable that ColibriV2SessionManager.handleResponse branches on (ColibriV2SessionManager.kt:747-816); no verbatim full IQ error stanza exists upstream. -->
+<fixtures>
+<error xmlns='jitsi:colibri2' reason='invalid'/>
+<error xmlns='jitsi:colibri2' reason='conference_not_found'/>
+<error xmlns='jitsi:colibri2' reason='CONFERENCE_not_FOUND'/>
+<error xmlns='jitsi:colibri2'/>
+</fixtures>

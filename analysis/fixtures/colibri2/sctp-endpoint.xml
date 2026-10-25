@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/SctpTest.java -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri2/Sctp.md -->
+<!-- Note: first four elements verbatim parse-ok samples (SctpTest.java:32-43); last two verbatim must-throw error samples (SctpTest.java:46,50). Role-mirror note: endpoint transports carry the bridge's role, responses carry port 5000 per record. -->
+<fixtures xmlns='jitsi:colibri2'>
+<sctp/>
+<sctp role='server'/>
+<sctp role='sERVer'/>
+<sctp port='5000'/>
+<sctp port='abcd'/>
+<sctp role='abcd'/>
+</fixtures>

@@ -1,0 +1,9 @@
+{
+  "room_name": "",
+  "event": "JOIN",
+  "timestamp": 1,
+  "participant": {
+    "name": "",
+    "id": ""
+  }
+}

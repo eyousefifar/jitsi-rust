@@ -1,0 +1,17 @@
+# Source: reference/jigasi/src/main/java/org/jitsi/jigasi/rest/AbstractJSONHandler.java + HandlerImpl.java
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/AbstractJSONHandler.md
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/HandlerImpl.md
+# Record: analysis/records/jigasi/src/main/java/org/jitsi/jigasi/rest/AbstractJettyBundleActivator.md
+Jigasi REST JSON endpoints (verbatim target strings):
+  GET  /about/health                    - health JSON; a non-ready gateway means unhealthy
+  GET  /about/version                   - version JSON
+  GET  /debug                           - {"gateways":{ ... }} (see debug-state.json)
+  GET  /statistics                      - Statistics JSON; 503 when no gateways are available
+  /configure/call-control-muc/add|remove|list
+        - list "Returns an array of ids of configured XMPP call control MUC accounts."
+Error status mapping from IQ results (getHttpStatusCodeForResultIq):
+  not_authorized      -> 401
+  service_unavailable -> 503
+  any other error     -> 500
+Response conventions: content type JSON with charset (RESTUtil.JSON_CONTENT_TYPE_WITH_CHARSET)
+and CORS header "Access-Control-Allow-Origin: *" on every response.
