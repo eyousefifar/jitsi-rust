@@ -1,6 +1,7 @@
 <!-- Source: jibri/src/test/kotlin/org/jitsi/jibri/api/xmpp/XmppApiTest.kt "from a jicofo which does not support bad-request" (lines 243-280): start stream without supports_bad_request is answered with a pending result IQ (no bad-request child, no failure_reason), then the failure is reported on a later out-of-band stanza with status=off, failure_reason=error, should_retry=false and NO bad-request element; pending shape per XmppApiTest lines 253-259, async off shape per lines 268-280 -->
 <!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/BadRequestPacketExt.md and jibri/src/main/kotlin/org/jitsi/jibri/api/xmpp/XmppApi.md -->
 <!-- Request (no supports_bad_request attribute): -->
+<fixtures>
 <iq to='to_jid@xmppDomain' from='from_jid@xmppDomain' type='set'>
   <jibri xmlns='http://jitsi.org/protocol/jibri'
          action='start'
@@ -25,3 +26,4 @@
          should_retry='false'
          session_id='session_id'/>
 </iq>
+</fixtures>

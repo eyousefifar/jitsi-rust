@@ -1,0 +1,17 @@
+# Source: reference/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacketTest.kt:33-133 (tccRleData, tccMixedChunkTypeData, tccSvChunkData)
+# Record: analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.md
+# Three real transport-cc feedback packets (FMT=15, PT=205) as test literals. Binary twin: ../transport-cc-feedback.bin (the mixed-chunk packet).
+
+# lines 33-53: RLE chunk packet (32 bytes) — sender SSRC 839852602; media SSRC 2397376430; base seq 0xfffa, count 9; ref time 1683633, fb count 87; RLE small-delta chunk len 9; 9 deltas + padding
+8fcd0007320f223a8ee50faefffa000919b0b1572009d8001814181418141800
+
+# lines 71-98: mixed chunk types with a negative delta (40 bytes) — base seq 5376, count 12; ref time 1684065, fb count 88; RLE(len 9) + SV chunk (symbols LD,SD,SD); deltas 2,0,0,0 | 22,1,0,0 | 8,-1,1 | 0 + padding
+8fcd0009320f223a8ee50fae1500000c19b261582009e500080000005804000020fffc0400000000
+
+# lines 114-133: SV chunk packet (24 bytes) — base seq 6227, count 2; ref time 1684126, fb count 162; SV chunk NR,SD; delta 00 + padding
+8fcd0005320f223a8ee50fae1853000219b29ea2c4000000
+
+# Expected parse results (verbatim from the test):
+# RLE packet: seq 0xfffa..0x0002 -> deltaTicks 0xd8,0x00,0x18,0x14,0x18,0x14,0x18,0x14,0x18
+# Mixed packet: seq 5376..5387 -> deltaTicks 2,0,0,0 | 22,1,0,0 | 8,-1,1 | 0
+# SV packet: seq 6227 -> unreceived (-1); seq 6228 -> 107784064 + 27 (ms)

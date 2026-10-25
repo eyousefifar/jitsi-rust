@@ -42,7 +42,7 @@ Mounted under `@EnabledByConfig(RestApis.COLIBRI)` (Conferences.java:37-38). Con
 4. `POST` (create) parses the body as a JSON object (400 when the parse fails or the root is not an object) and deserializes it into a full `ConferenceModifyIQ` (Conferences.java:87-120). The meeting id comes from inside the JSON, not the URL.
 5. `PATCH /{meetingId}` 404s on unknown id, parses the body, deserializes a partial `ConferenceModifyIQ`, then forces `setMeetingId(meetingId)` from the URL (Conferences.java:122-163).
 6. Both POST and PATCH run `getVideobridgeIqResponseAsJson`: call `handleConferenceModifyIq`; an IQ error becomes HTTP 400 with the error's descriptive text; a non-error non-`ConferenceModifiedIQ` result becomes 500; success serializes to `conference-modified` JSON (Conferences.java:165-183). Status-code map: `colibri2` errors land as 400, internal shape mismatch lands as 500 (Conferences.java:169-178).
-7. The handler is synchronous: the HTTP thread blocks in `handleConferenceModifyIq` (Conferences.java:167). Upstream runs endpoint creation on executor queues inside the bridge; the REST thread just waits (unverified for the exact queue depth).
+7. The handler is synchronous: the HTTP thread blocks in `handleConferenceModifyIq` (Conferences.java:167). Upstream runs endpoint creation on executor queues inside the bridge; the REST thread just waits (the queue depth is TaskPools' pool configuration, outside this file).
 
 ## Rust design
 
@@ -61,4 +61,4 @@ No upstream REST test for this file. Required fixtures: `colibri2/rest-create-re
 
 ## Open questions
 
-1. Whether any shipped tool creates conferences over REST colibri2 in practice (jicofo uses XMPP only, per Colibri2Session record). Resolve with a jitsi-meet/jicofo grep; if none, this route is parity-only.
+1. Whether any shipped tool creates conferences over REST colibri2 in practice (jicofo uses XMPP only, per Colibri2Session record); if none, this route is parity-only. resolved: none found — grep of reference/jicofo and reference/jitsi-meet for `colibri/v2` REST usage returns no hits (jicofo drives conferences over XMPP only), so the route is parity-only for external tooling; see analysis/records/jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/rest/root/colibri/v2/conferences/Conferences.md fact 7 for the synchronous-handler consequence.

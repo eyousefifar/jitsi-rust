@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/TransferPacketExtension.java:31-55 (element transfer, ns urn:xmpp:jingle:transfer:0, attributes from/sid/to) and JingleIQProvider.java:327-330 (parsed as a direct jingle child, namespace-checked) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/TransferPacketExtension.md -->
+<!-- Constructed leniency case per record fact 3: a malformed from JID must read back as absent (never throw). -->
+<!-- 'not-a-jid' is the deliberate malformed value; the record requires the case but no upstream literal exists. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='transfer-2'><jingle xmlns='urn:xmpp:jingle:1' action='session-info' sid='sid'><transfer xmlns='urn:xmpp:jingle:transfer:0' from='not-a-jid' to='room@conference.example.com/ef01ef01' sid='sid'/></jingle></iq>

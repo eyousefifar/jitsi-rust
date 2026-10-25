@@ -66,8 +66,8 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No dedicated `LinkCapacityEstimatorTest` exists (unverified absence; grep of the test tree). `AimdRateControlTest.kt` exercises it through the decrease paths of `AimdRateControl`; port it, and add golden unit tests for the bounds (fact 2), the seeding (fact 6), the truncation of fact 5, and the deviation clamp (fact 7). Pure logic; no fixture needed.
+No dedicated `LinkCapacityEstimatorTest` exists (no test found under jitsi-media-transform/src/test — verified by grep of the test tree). `AimdRateControlTest.kt` exercises it through the decrease paths of `AimdRateControl`; port it, and add golden unit tests for the bounds (fact 2), the seeding (fact 6), the truncation of fact 5, and the deviation clamp (fact 7). Pure logic; no fixture needed.
 
 ## Open questions
 
-1. Whether any downstream consumer depends on the exact double bits of the estimate beyond comparisons. The stable-target path compares with `min` (GoogCcNetworkController.kt:497-498), which suggests comparisons only. Resolve when the SendSideBandwidthEstimation.kt record exists. Unverified.
+1. Whether any downstream consumer depends on the exact double bits of the estimate beyond comparisons. The stable-target path compares with `min` (GoogCcNetworkController.kt:497-498). resolved: comparisons only — `upper_limit`/`lower_limit`/`CapUpperLimit`/`CapLowerLimit` compare and clamp (LinkCapacityEstimator.kt), AimdRateControl clamps against the estimate, and GoogCcNetworkController's stable-target path uses `min` (GoogCcNetworkController.kt:497-498); no serialization or bit-exact arithmetic consumes it, so the Rust port may use any f64 representation; see analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/SendSideBandwidthEstimation.md (corpus complete).

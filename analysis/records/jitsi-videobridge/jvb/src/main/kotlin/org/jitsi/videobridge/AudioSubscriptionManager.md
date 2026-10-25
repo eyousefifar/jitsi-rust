@@ -69,4 +69,4 @@ Port `jvb/src/test/kotlin/org/jitsi/videobridge/AudioSubscriptionManagerTest.kt`
 
 ## Open questions
 
-1. Which callers consume `isExplicitlySubscribed` (Conference.java:1569) - likely transcription/translation keyframe gating. Resolve with the Conference record pass; it affects whether the subscriber index must live on the control task or can be a snapshot too.
+1. Which callers consume `isExplicitlySubscribed` (Conference.java:1569). resolved: the single caller is the audio energy-routing gate — Conference.java:1562-1570 returns false (toss the packet) when the source is explicitly Include-subscribed by another endpoint, so `isExplicitlySubscribed` runs on the audio packet path and must be readable as a snapshot without blocking; see analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/Conference.md (corpus complete).

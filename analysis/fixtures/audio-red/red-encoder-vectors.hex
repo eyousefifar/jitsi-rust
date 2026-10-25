@@ -1,0 +1,24 @@
+# Source: reference/lib-jitsi-meet/modules/red/red.spec.ts (expected RFC2198Encoder outputs, lines 16-205)
+# Record: analysis/records/lib-jitsi-meet/modules/red/red.spec.md
+# RED encoder outputs (RED payload only, no RTP header). Payload type 111. Format per RFC 2198.
+
+# addRedundancy with a redundancy of 1 / adds redundancy on the first packet (spec line 24)
+6f00
+
+# addRedundancy with a redundancy of 1 / adds redundancy on the first and second packet (spec line 40) ; also: addRedundancy with a redundancy of 1/does not add redundancy for the first packet on the third packet:L62, addRedundancy with a redundancy of 1/does not add redundancy for DTX packets with a 400ms timestamp gap:L85, addRedundancy with a redundancy of 2/adds redundancy on the first, second and third packet:L113, addRedundancy with a redundancy of 2/does not add redundancy for the first packet on the fourth packet:L141, setRedundancy/reduces the redundancy:L172, setRedundancy/increases the redundancy:L197
+6fde
+
+# addRedundancy with a redundancy of 1 / adds redundancy on the first and second packet (spec line 41) ; also: addRedundancy with a redundancy of 1/does not add redundancy for the first packet on the third packet:L63, addRedundancy with a redundancy of 2/adds redundancy on the first, second and third packet:L114, addRedundancy with a redundancy of 2/does not add redundancy for the first packet on the fourth packet:L142, setRedundancy/reduces the redundancy:L173, setRedundancy/increases the redundancy:L198
+ef0f00016fdeadbe
+
+# addRedundancy with a redundancy of 1 / does not add redundancy for the first packet on the third packet (spec line 65) ; also: addRedundancy with a redundancy of 1/does not add redundancy for DTX packets with a 400ms timestamp gap:L87, setRedundancy/reduces the redundancy:L175
+ef0f00026fadbeefffff
+
+# addRedundancy with a redundancy of 1 / does not add redundancy for DTX packets with a 400ms timestamp gap (spec line 86)
+6fadbe
+
+# addRedundancy with a redundancy of 2 / adds redundancy on the first, second and third packet (spec line 116) ; also: addRedundancy with a redundancy of 2/does not add redundancy for the first packet on the fourth packet:L144, setRedundancy/increases the redundancy:L200
+ef1e0001ef0f00026fdeadbeefffff
+
+# addRedundancy with a redundancy of 2 / does not add redundancy for the first packet on the fourth packet (spec line 146)
+ef1e0002ef0f00036fadbeeffffffa1ffa1f

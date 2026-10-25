@@ -35,7 +35,7 @@ One instance lives inside `RemoteBitrateEstimatorAbsSendTime.Detector` (RemoteBi
 ## Behavior notes
 
 1. The initial threshold comes from the config key `jmt.bwe.overuse-detector.initial-threshold`; the over-use time threshold comes from `jmt.bwe.overuse-detector.overusing-time-threshold` (OveruseDetector.java:50, 66; jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi_modified/impl/neomedia/rtp/remotebitrateestimator/config/OveruseDetectorConfig.kt:21-28).
-2. The adaptation rates are `kUp = 0` and `kDown = 0` (OveruseDetector.java:42-44). Therefore `updateThreshold` never moves the threshold: the product `k * (...)` is always zero. Only the clamp [6, 600] and `lastUpdateMs` bookkeeping have effect (OveruseDetector.java:184-194). The effective threshold is the configured constant. This diverges from stock libwebrtc, whose nonzero rates adapt the threshold (unverified; no libwebrtc mirror in `reference/`).
+2. The adaptation rates are `kUp = 0` and `kDown = 0` (OveruseDetector.java:42-44). Therefore `updateThreshold` never moves the threshold: the product `k * (...)` is always zero. Only the clamp [6, 600] and `lastUpdateMs` bookkeeping have effect (OveruseDetector.java:184-194). The effective threshold is the configured constant. This diverges from stock libwebrtc, whose nonzero rates adapt the threshold (`unverified` — blocker: no libwebrtc mirror under `reference/` to check `overuse_detector.cc`'s kUp/kDown).
 3. `detect` returns `kBwNormal` when fewer than 2 deltas exist (OveruseDetector.java:92-93).
 4. The signal is `T = min(numOfDeltas, 60) * offset` (OveruseDetector.java:99).
 5. Over-use branch, `T > threshold`: the first hit initializes `timeOverUsing = tsDelta / 2` (assume half the interval spent over-using); later hits add `tsDelta`; `overuseCounter` increments on every hit (OveruseDetector.java:103-117).
@@ -68,9 +68,9 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No upstream test covers this class (unverified absence, grep of the test tree); `tests_to_port` is empty for that reason. The port must add golden tests: fewer than 2 deltas returns normal; a sustained rising offset crosses `overusingTimeThreshold` after 2+ hits and only while `offset >= prevOffset`; a negative `T` yields under-using; the threshold never leaves the configured value nor the [6, 600] clamp (fact 2). Pure logic; no wire fixture.
+No upstream test covers this class (verified by grep of the test tree — no reference in jitsi-media-transform/src/test); `tests_to_port` is empty for that reason. The port must add golden tests: fewer than 2 deltas returns normal; a sustained rising offset crosses `overusingTimeThreshold` after 2+ hits and only while `offset >= prevOffset`; a negative `T` yields under-using; the threshold never leaves the configured value nor the [6, 600] clamp (fact 2). Pure logic; no wire fixture.
 
 ## Open questions
 
-1. The shipped defaults of the two config keys (fact 1) are defined outside this path. Resolve when the bridge configuration record exists. Unverified.
-2. Whether the zeroed `kUp`/`kDown` (fact 2) was deliberate tuning or an upstream copy lag. Resolve against libwebrtc history if a mirror is added; until then port the zeros for behavior parity.
+1. The shipped defaults of the two config keys (fact 1) are defined outside this path. resolved: `initial-threshold = 25.0` and `overusing-time-threshold = 100.0` (jitsi-videobridge:jitsi-media-transform/src/main/resources/reference.conf:42-44).
+2. Whether the zeroed `kUp`/`kDown` (fact 2) was deliberate tuning or an upstream copy lag; until then port the zeros for behavior parity. blocked: needs libwebrtc git history for `overuse_detector.cc` — no libwebrtc checkout under `reference/` (reference/webrtc is webrtc-rs).

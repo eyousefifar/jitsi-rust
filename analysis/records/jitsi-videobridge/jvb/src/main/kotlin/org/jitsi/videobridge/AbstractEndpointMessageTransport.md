@@ -64,8 +64,8 @@ Checklist answers (docs/10-performance-playbook.md#5): 1. Allocations: one parse
 
 ## Tests and fixtures
 
-No dedicated upstream unit test for this base class (its behavior is exercised by endpoint message tests, unverified for a dedicated suite). Required fixture: `bridge-channel/sample-messages.json` capturing one message of each `colibriClass` (the parse surface), reused by the BridgeChannelMessage record's tests. Port tests: parse-failure drop (fact 3), fail-fast queue drop accounting (facts 1, 6), response routing (fact 2).
+No dedicated upstream unit test for this base class (its behavior is exercised by endpoint message tests; no dedicated suite exists — verified by grep of the test tree). Required fixture: `bridge-channel/sample-messages.json` capturing one message of each `colibriClass` (the parse surface), reused by the BridgeChannelMessage record's tests. Port tests: parse-failure drop (fact 3), fail-fast queue drop accounting (facts 1, 6), response routing (fact 2).
 
 ## Open questions
 
-1. The two-arg `sendMessage(dst, msg)` logs but does not send in the base class (fact 4); confirm `EndpointMessageTransport` overrides it to route by source (WebSocket vs data channel). Resolve when the EndpointMessageTransport.java record is written.
+1. The two-arg `sendMessage(dst, msg)` logs but does not send in the base class (fact 4); confirm `EndpointMessageTransport` overrides it to route by source (WebSocket vs data channel). resolved: confirmed — `EndpointMessageTransport.sendMessage(Object dst, BridgeChannelMessage)` calls super (the base's log) then dispatches on dst type to `sendMessage(ColibriWebSocket)` or `sendMessage(DataChannel)` (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java:189-210); see analysis/records/jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.md (corpus complete).

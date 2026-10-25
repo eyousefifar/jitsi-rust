@@ -1,0 +1,11 @@
+# Source: reference/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpPacketTest.kt:29-65 (unsupportedRtcpData, invalidRtcpData, invalidRtcpLengthData); same literals in jitsi-media-transform/.../nlj/rtcp/CompoundRtcpParserTest.kt:39-51
+# Record: analysis/records/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpPacketTest.md (cited by the rtcp/ family record set, CompoundRtcpPacket.md)
+
+# Unsupported RTCP: V=2, PT=195, length=2 (12 bytes)
+80c300020000000000000000
+
+# Invalid RTCP (V=0): 16 zero bytes, throws InvalidRtcpException
+00000000000000000000000000000000
+
+# Invalid RTCP length: V=2, PT=195, length field 8 but only 12 bytes of data
+80c300080000000000000000

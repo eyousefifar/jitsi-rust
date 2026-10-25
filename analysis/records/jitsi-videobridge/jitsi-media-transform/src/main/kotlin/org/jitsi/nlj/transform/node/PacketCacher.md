@@ -58,4 +58,4 @@ No dedicated upstream test for `PacketCacher`; its behavior is covered by the RT
 
 ## Open questions
 
-1. Whether audio packets must ever be cached (upstream default predicate is video-only, fact 2); resolve when signaling records confirm no client NACKs audio through the bridge.
+1. Whether audio packets must ever be cached (upstream default predicate is video-only, fact 2). resolved: no — the only `PacketCache` construction uses the default `{ it is VideoRtpPacket }` predicate (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/PacketCacher.kt:23; jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/PacketCache.kt:32) and its only consumer is the video RTX path (`NackHandler`, RtpSenderImpl.kt:196), so no audio retransmission path exists through the bridge; the Rust port caches video only.

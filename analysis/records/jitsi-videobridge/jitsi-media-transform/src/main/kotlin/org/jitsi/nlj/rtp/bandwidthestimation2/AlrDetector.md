@@ -56,4 +56,4 @@ Port `AlrDetectorTest.kt`: ALR starts below 20% usage and ends above it (lines 8
 
 ## Open questions
 
-1. The unused `stopBudgetLevelRatio` and the `AlrDetectorConfig` defaults that never apply make the config surface misleading. Whether WebRTC upstream at the same revision uses the stop threshold in the exit branch. Resolve with a diff against `alr_detector.cc` in the pinned WebRTC tag during the second pass; the port currently follows this file.
+1. The unused `stopBudgetLevelRatio` and the `AlrDetectorConfig` defaults that never apply make the config surface misleading. Whether WebRTC upstream at the same revision uses the stop threshold in the exit branch; the port currently follows this file. blocked: needs a diff against `alr_detector.cc` in the pinned WebRTC tag (branch-heads/7204) — no libwebrtc checkout under `reference/` (reference/webrtc is webrtc-rs).

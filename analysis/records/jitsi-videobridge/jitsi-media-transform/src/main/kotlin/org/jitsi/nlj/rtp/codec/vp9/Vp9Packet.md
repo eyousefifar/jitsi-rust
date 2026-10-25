@@ -80,5 +80,5 @@ Checklist answers (docs/10-performance-playbook.md#5): allocations per packet â€
 
 ## Open questions
 
-1. Whether `meetsRoutingNeeds` should also require layer indices (upstream's own question, Vp9Packet.kt:72-76). Resolve by testing against stock Chrome VP9 simulcast/SVC captures; keep upstream behavior unless a capture proves it wrong.
-2. Whether any client emits a scalability structure with R > 0 P_DIFFs that the parser must skip correctly under truncation (fact 12). The 21 vectors include SS samples; a fuzz corpus extension would settle it.
+1. Whether `meetsRoutingNeeds` should also require layer indices (upstream's own question, Vp9Packet.kt:72-76); keep upstream behavior unless a capture proves it wrong. blocked: needs stock Chrome VP9 simulcast/SVC wire captures under analysis/fixtures/ to see whether Chrome ever sends picture IDs without layer indices; no such capture exists.
+2. Whether any client emits a scalability structure with R > 0 P_DIFFs that the parser must skip correctly under truncation (fact 12); the 21 vectors include SS samples. blocked: needs a fuzz-corpus extension with R > 0 P-DIFF truncation vectors (libwebrtc's vp9 tests are not cloned) â€” no capture or corpus covers it.

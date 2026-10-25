@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IceStatePacketExtension.java:32-46 (element ice-state, namespace ConferenceIq.NAMESPACE = http://jitsi.org/protocol/focus, raw text body) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IceStatePacketExtension.md -->
+<!-- Constructed fixture: 'closed' is chosen as an out-of-set value per the record's unknown-value case -->
+<!-- (old-lib-jitsi-meet value set was checking|connected|completed|failed|disconnected); jicofo logs and ignores. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='ice-state-2'><jingle xmlns='urn:xmpp:jingle:1' action='session-info' sid='sid'><ice-state xmlns='http://jitsi.org/protocol/focus'>closed</ice-state></jingle></iq>

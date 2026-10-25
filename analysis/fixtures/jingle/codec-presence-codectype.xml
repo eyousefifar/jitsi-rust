@@ -1,0 +1,6 @@
+<!-- Source: reference/jicofo/jicofo-common/src/test/kotlin/org/jitsi/jicofo/xmpp/muc/ChatRoomMemberImplTest.kt:139 (legacy codecType extension; value 'vp9' verbatim) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/qualitycontrol/CodecSelection.md -->
+<!-- The legacy codecType presence snapshot CodecSelection.ts falls back to for older peers. -->
+<presence xmlns="jabber:client" to="focus@auth.example" from="test@conference.example/deadbeef">
+    <jitsi_participant_codecType xmlns="jabber:client">vp9</jitsi_participant_codecType>
+</presence>

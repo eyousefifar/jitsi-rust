@@ -39,7 +39,7 @@ A name-only class. It is a companion object of static helpers that read and writ
 4. `getCsrcs` allocates a list per call; `setCsrcs` writes the CSRC words and updates the count field, and assumes room already exists (RtpHeader.kt:118-132).
 5. `getTotalLength` = 12 + 4*CSRC count + (extension block length when the X bit is set). The extension length comes from `HeaderExtensionHelpers.getExtensionsTotalLength`, which reads the block's 16-bit length field in 4-byte units (RtpHeader.kt:140-151; header_extensions/HeaderExtensionHelpers.kt:124-125).
 6. `getExtensionsProfileType` returns the raw 16-bit "defined by profile" word, or -1 when the X bit is clear (RtpHeader.kt:157-162). Values 0xC0DE/0xC2DE signal cryptex-encrypted extensions downstream (RtpParser.kt:70-72).
-7. All helpers trust the caller's offset bounds. There is no length validation anywhere in this class; the only check is `RtpPacket`'s headerLength > length throw (RtpPacket.kt:139-143). unverified beyond these two files: no other guard exists in the library.
+7. All helpers trust the caller's offset bounds. There is no length validation anywhere in this class — `RtpHeader.kt` contains no throw/require/check (grep), and in the rtp main tree only `RtpPacket.kt` (the headerLength > length throw, RtpPacket.kt:139-143), `RedPacketParser.kt` and `Av1DependencyDescriptorHeaderExtension.kt` raise guard exceptions.
 
 ## Rust design
 

@@ -48,7 +48,7 @@ Constants: burst delta threshold 5 ms, reordered-reset threshold 3 consecutive g
 11. Every packet accumulates `size += packetSize`, sets `completeTimeMs = arrivalTimeMs`, and sets `lastSystemTimeMs = systemTimeMs` (InterArrival.java:261-264).
 12. `TimestampGroup.copy` copies only `completeTimeMs`, `firstTimestamp`, `size`, and `timestamp`. It omits `lastSystemTimeMs`, so a group keeps the system time of its own last packet from its tenure as current group (InterArrival.java:354-360). This subtlety matters for fact 8 and must be reproduced.
 13. `Reset()` zeroes the reorder counter and allocates two fresh groups; it is the only steady-state allocation path, taken on the warning paths of facts 8-9 (InterArrival.java:368-373).
-14. `TimestampUtils.subtractAsUnsignedInt32` and `latestTimestamp` come from the external `jitsi-utils` artifact, not this repo. Their exact wraparound semantics are unverified here; fact 4 implies unsigned mod-2^32 subtraction.
+14. `TimestampUtils.subtractAsUnsignedInt32` and `latestTimestamp` come from the external `jitsi-utils` artifact, not this repo. Their exact wraparound semantics are `unverified` here — blocker: jitsi-utils source is not under `reference/`; fact 4 implies unsigned mod-2^32 subtraction.
 
 ## Rust design
 
@@ -78,9 +78,9 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No upstream test covers this class (unverified absence, grep of the test tree); `tests_to_port` is empty for that reason. The port must add golden tests: in-order packets across group boundaries, wraparound of the 32-bit timestamp space (fact 4), a burst chain (fact 6), a 3-reorder reset (fact 9), a clock-jump reset (fact 8), and the `lastSystemTimeMs` carry-over of fact 12. Pure logic; no wire fixture required.
+No upstream test covers this class (verified by grep of the test tree — no reference in jitsi-media-transform/src/test); `tests_to_port` is empty for that reason. The port must add golden tests: in-order packets across group boundaries, wraparound of the 32-bit timestamp space (fact 4), a burst chain (fact 6), a 3-reorder reset (fact 9), a clock-jump reset (fact 8), and the `lastSystemTimeMs` carry-over of fact 12. Pure logic; no wire fixture required.
 
 ## Open questions
 
-1. The `jitsi-utils` `TimestampUtils` semantics are external to this repo (fact 14). Resolve by reading the jitsi-utils source when its record exists; until then treat `u32::wrapping_sub` as the assumed equivalent. Unverified.
-2. Whether any deployment disables burst grouping. This tree hard-codes it enabled (RemoteBitrateEstimatorAbsSendTime.java:260-261). Unverified.
+1. The `jitsi-utils` `TimestampUtils` semantics are external to this repo (fact 14); until then treat `u32::wrapping_sub` as the assumed equivalent. blocked: jitsi-utils is not cloned under `reference/` — its `TimestampUtils` source cannot be read to confirm the mod-2^32 subtraction.
+2. Whether any deployment disables burst grouping. This tree hard-codes it enabled (RemoteBitrateEstimatorAbsSendTime.java:260-261). resolved: it cannot be disabled — no config key exposes burst grouping anywhere in the jvb or jitsi-media-transform trees (grep for `enableBurstGrouping`/burst config finds only the hard-coded constructor argument), so every deployment runs it enabled.

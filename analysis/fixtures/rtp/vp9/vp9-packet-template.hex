@@ -1,0 +1,5 @@
+# Source: reference/jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionTest.kt:1349-1365 (Vp9PacketGenerator.vp9PacketTemplate)
+# Record: analysis/records/jitsi-videobridge/jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionTest.md
+# The generator's packet template (seq/ts zeroed, SSRC cafebabe); the test randomizes seq/ts at runtime and toggles B/E/P flags via DePacketizer.
+# 80 60 0000 00000000 cafebabe | VP9 desc: 88 (I=1,B=1) e53e (PID=25918) | dummy payload 000000
+8060000000000000cafebabe88e53e000000

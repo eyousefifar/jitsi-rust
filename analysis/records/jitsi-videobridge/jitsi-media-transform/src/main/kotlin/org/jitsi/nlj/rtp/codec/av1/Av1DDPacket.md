@@ -76,4 +76,4 @@ Port `Av1DDPacketTest.kt`: hex sample packets including a non-scalable keyframe,
 
 ## Open questions
 
-1. Whether `layerIds` from `frameInfo.dtisPresent` can list multiple indexes for one packet (multi-DT frames); the base `layerIds` fallback shape then matters for pricing. Resolve by checking `FrameInfo` in the header-extension port and one L3T3 capture.
+1. Whether `layerIds` from `frameInfo.dtisPresent` can list multiple indexes for one packet (multi-DT frames); the base `layerIds` fallback shape then matters for pricing. resolved: yes — `dtisPresent` is the list of every decode-target index whose DTI is not NOT_PRESENT (jitsi-videobridge:rtp/src/main/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtension.kt:878-880), and any frame rendered into more than one decode target (the normal case in an L3T3-style structure, where each template's `dti` list spans all targets, Av1DependencyDescriptorHeaderExtension.kt:828-836) yields multiple indexes; the base-class fallback (Av1DDPacket.kt:105-107) only fires when `frameInfo` is null, so pricing must treat multi-element `layerIds` as the common case, not an edge.

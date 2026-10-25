@@ -1,0 +1,36 @@
+# Source: reference/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/RedRtpPacketTest.kt:370-525 (redPacketBytes* literals)
+# Record: analysis/records/jitsi-videobridge/rtp/src/main/kotlin/org/jitsi/rtp/rtp/RedPacketParser.md (cited by the rtp/ family record set)
+# Full RED-encapsulated RTP packets (PT=112) as wire literals. Block header encoding: [F|PT][ts-off hi8][ts-off lo6|len hi2][len lo8]; primary block 1 byte.
+
+# lines 370-442: redPacketBytes
+#   | RTP Header. PT=112, seq=0x7b2b
+#   | TS
+#   | SSRC
+#   | Extension
+90707b2b44b2836e16493f2dbede0001103d0000ef1e0041ef0f00446f682f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992682f3b08a508b1935b65413055cdb7cad266c85318959d49810aba67f242e3ad2673145262033d1edd58444ec9562f77f964f26e8c39351aba10e2851f2887b902a4686b682f3b2fb95fc465677f5ea046b093f5c35c69d71f75e9efd194dc472413f86eda18f3725b73038cc62c7aab38ad876c9b0885088fa372f1f47d88c31384
+
+# lines 444-477: redPacketBytesSingleBlock
+#   | RTP Header. PT=112, seq=0x7b2b
+#   | TS
+#   | SSRC
+#   | Extension
+90707b2b44b2836e16493f2dbede0001103d00006f682f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992
+
+# lines 479-498: redPacketBytesShortBlocks
+#   | RTP Header. PT=112, seq=35006
+#   | TS
+#   | SSRC
+#   | Extension
+907088be336ce37125354cf1bede000251ea4d10ff000000ef0f00036fd8fffed8fffe
+
+# lines 500-511: redPacketBytesZeroLengthBlocks
+#   | RTP Header. PT=112, seq=35006
+#   | TS
+#   | SSRC
+#   | RED Header block 1: follow=true, pt=0, ts_offset=0, length=0
+807088be336ce37125354cf18000000000
+
+# lines 23-25: BlockHeader.parse edge case - primary block header byte 0x05 (F=0, PT=5)
+05
+# lines 28-31: BlockHeader.parse edge case - redundancy block header 85 ff ff ff (F=1, PT=5, ts-offset=0x3fff max, length=0x3ff max)
+85ffffff

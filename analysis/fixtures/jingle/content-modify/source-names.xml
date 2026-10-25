@@ -1,0 +1,5 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/JingleSessionPC.spec.ts:19-24 (verbatim string literal, createContentModifyForSourceNames) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/JingleSessionPC.spec.md -->
+<!-- content-modify with senders + per-source source-frame-height (source-name keyed receiver constraints). -->
+<!-- Characters are the exact concatenation the upstream spec builds. -->
+<jingle action="content-modify" initiator="peer2" sid="sid12345" xmlns="urn:xmpp:jingle:1"><content name="video" senders="both"><source-frame-height maxHeight="180" sourceName="8d519815-v0" xmlns="http://jitsi.org/jitmeet/video"/><source-frame-height maxHeight="2160" sourceName="8d519815-v1" xmlns="http://jitsi.org/jitmeet/video"/></content></jingle>

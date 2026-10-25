@@ -1,0 +1,21 @@
+<!-- Source: reference/jicofo/jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceTest.kt:30-58 (ssrc 1, name 'name-1'/'source-name-value', videoType camera/desktop, msid 'msid'/'msid-value', owner 'abcdabcd') and SSRCInfoPacketExtension.java:41-46 (ssrc-info xmlns http://jitsi.org/jitmeet) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/SSRCInfoPacketExtension.md and analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQ.md and analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.md -->
+<!-- Constructed fixture per the SSRCInfo record: source-add whose <source> elements carry ssrc-info -->
+<!-- owner children, one with and one without video-type; serialization order per Source.toPacketExtension -->
+<!-- (ssrc, name, msid parameter, videoType, ssrc-info). -->
+<iq from='focus@auth.example.com' to='room@conference.example.com/abcdabcd' type='set' id='source-add-1'>
+<jingle xmlns='urn:xmpp:jingle:1' action='source-add' sid='sid'>
+  <content name='video'>
+    <description xmlns='urn:xmpp:jingle:apps:rtp:1' media='video'>
+      <source ssrc='1' name='name-1' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <parameter name='msid' value='msid'/>
+        <ssrc-info xmlns='http://jitsi.org/jitmeet' owner='abcdabcd'/>
+      </source>
+      <source ssrc='1' name='source-name-value' videoType='desktop' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <parameter name='msid' value='msid-value'/>
+        <ssrc-info xmlns='http://jitsi.org/jitmeet' owner='abcdabcd'/>
+      </source>
+    </description>
+  </content>
+</jingle>
+</iq>

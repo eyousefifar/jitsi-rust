@@ -67,4 +67,4 @@ No dedicated upstream test targets this class alone; it is exercised through `jv
 
 ## Open questions
 
-1. Fact 8 hard-codes two decoded spatial layers (wrap from layer 2 to 0). Whether any production encoder sends more than the 180p/360p/720p K-SVC pair this implies is unverified; the upstream test file would show it. Resolve when porting `Vp9AdaptiveSourceProjectionTest.kt`.
+1. Fact 8 hard-codes two decoded spatial layers (wrap from layer 2 to 0). Whether any production encoder sends more than the 180p/360p/720p K-SVC pair this implies; the upstream test file would show it. resolved: the upstream test set exercises only the two-layer pattern — Vp9AdaptiveSourceProjectionTest.kt drives its streams with 180p/360p K-SVC pairs (see analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionContext.md and the test file, jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9AdaptiveSourceProjectionTest.kt), so the port keeps the hard-coded two-layer wrap; a third spatial layer remains unsupported as upstream.

@@ -83,7 +83,7 @@ Checklist answers (docs/10-performance-playbook.md#5): 1. Per packet: one wrappe
 
 ## Tests and fixtures
 
-No upstream test targets `VideoParser` directly (unverified: none found in `jitsi-media-transform/src/test`). The dispatch logic gets coverage through the codec packet tests listed in `tests_to_port` (`Vp9PacketTest`, `Av1DDPacketTest`) plus a Rust dispatch unit test over the fixture directory `rtp/vp8-simulcast/` asserting facts 2-6, 8, 11-12: one VP8 stream with picture ids, one VP8 stream without (AV1-DD upgrade), one unknown PT, one H264 fall-through. This written plan is the gate for `decision: port` per docs/11 section 3.1 rule 2.
+No upstream test targets `VideoParser` directly (none found in `jitsi-media-transform/src/test` — verified by grep of the test tree). The dispatch logic gets coverage through the codec packet tests listed in `tests_to_port` (`Vp9PacketTest`, `Av1DDPacketTest`) plus a Rust dispatch unit test over the fixture directory `rtp/vp8-simulcast/` asserting facts 2-6, 8, 11-12: one VP8 stream with picture ids, one VP8 stream without (AV1-DD upgrade), one unknown PT, one H264 fall-through. This written plan is the gate for `decision: port` per docs/11 section 3.1 rule 2.
 
 ## Open questions
 

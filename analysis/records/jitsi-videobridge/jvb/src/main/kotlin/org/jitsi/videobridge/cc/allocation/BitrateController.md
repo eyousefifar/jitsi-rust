@@ -72,4 +72,4 @@ Port `BitrateControllerTest` (end-to-end behavior including layering-change upda
 
 ## Open questions
 
-1. `oversendingTimeTracker` (`BooleanStateTimeTracker`) has no upstream record yet; its semantics (total-on duration across state flips) must be ported when that utility gets its record. Resolve by analyzing `org.jitsi.videobridge.util.BooleanStateTimeTracker`.
+1. `oversendingTimeTracker` (`BooleanStateTimeTracker`) has no upstream record yet; its semantics must be ported when that utility gets its record. resolved: analyzed from source — `BooleanStateTimeTracker` accumulates `totalTimeOn`/`totalTimeOff` across flips and `totalTimeOn()` adds the in-progress on-interval live (`totalTimeOn + between(mostRecentStateChange, now)` while state, jitsi-videobridge:jvb/src/main/kotlin/org/jitsi/videobridge/util/BooleanStateTimeTracker.kt:24-33, lock-guarded); upstream has its own test at jvb/src/test/kotlin/org/jitsi/videobridge/util/BooleanStateTimeTrackerTest.kt — port both.

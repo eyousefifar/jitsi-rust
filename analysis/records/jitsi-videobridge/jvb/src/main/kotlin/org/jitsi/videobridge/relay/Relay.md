@@ -118,5 +118,5 @@ Upstream has no unit test for `Relay` itself (only `jvb/src/test/kotlin/org/jits
 
 ## Open questions
 
-1. Does any path register an RTCP listener on a relay notifier after media starts (the notifier is copy-on-write; late registration changes cost)? Resolve by grepping `addRtcpEventListener` callsites outside the constructors.
-2. `describeTransport`'s TODO (Relay.kt:552-554): whether relay WebSocket advertisement should depend on `videobridge.websockets.enabled`. Resolve with the bridge-team docs; port the current unconditional behavior until then.
+1. Does any path register an RTCP listener on a relay notifier after media starts (the notifier is copy-on-write; late registration changes cost)? resolved: no — all `addRtcpEventListener` callsites run at construction/setup time (grep of jvb/src/main and jitsi-media-transform/src/main finds registration only in constructor paths, e.g. Relay.kt:278-288 where the relay registers its own listener with `external = true`), so no late-registration path exists and the copy-on-write cost concern is theoretical.
+2. `describeTransport`'s TODO (Relay.kt:552-554): whether relay WebSocket advertisement should depend on `videobridge.websockets.enabled`; port the current unconditional behavior until then. blocked: product decision recorded by the bridge team (upstream TODO, Relay.kt:552-554) — no static source answers it; port the unconditional advertisement until the decision lands.

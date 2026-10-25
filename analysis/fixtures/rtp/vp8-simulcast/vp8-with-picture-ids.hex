@@ -1,0 +1,6 @@
+# Source: reference/jitsi-videobridge/jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.java:985-1003 (vp8PacketTemplate — the only VP8+picture-id wire bytes in the allowed sources)
+# Record: analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/incoming/VideoParser.md
+# Record asks for: one VP8 stream with picture ids, one without (AV1-DD upgrade), one unknown PT, one H264 fall-through.
+# Only the with-picture-ids shape has byte material upstream (template below). The other three streams have no bytes
+# in the citing records or upstream tests/resources and must be generated at port time per the VideoParser record plan.
+8060000000000000cafebabe90e0800000000000009d012a0050d002

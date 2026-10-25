@@ -52,7 +52,7 @@ Constructed by `DtlsClient`, which runs it through `DTLSClientProtocol.connect` 
 
 `decision: replace` because str0m/ring run the handshake (docs/07-rust-port-architecture.md#3.1, #3.2); no BouncyCastle callback surface is ported. The record is the acceptance checklist for the str0m configuration:
 
-- Offer DTLS 1.2 only at parity start; verify str0m does not silently offer 1.3 (fact 1). DTLS 1.3 clients must still interoperate with a 1.2-preferring bridge. `unverified` for str0m's version behavior.
+- Offer DTLS 1.2 only at parity start; verify str0m does not silently offer 1.3 (fact 1). DTLS 1.3 clients must still interoperate with a 1.2-preferring bridge. str0m's `Config` defaults to `DtlsVersion::Dtls12` and switches only on explicit `set_dtls_version` (reference/str0m/src/config.rs:779, 899; reference/str0m/crates/proto/src/crypto/provider.rs:121-129), so the port stays at 1.2 unless it opts in.
 - Enable the fact-2 suite set. The bridge certificate is ECDSA P-256 (see the DtlsUtils record), so the ECDSA suites must stay first.
 - str0m must send `use_srtp` with the fact-3 profile list and empty MKI, and select by bridge-preference order (fact 4). If str0m picks by peer order instead, selection diverges from upstream when both sides list GCM and SHA1_80 in different orders.
 - The `dtls_srtp` exporter output of length `2*(key+salt)` with the fact-7 split must feed the SRTP context factories; str0m exposes the keying material, so this is wiring, not logic.

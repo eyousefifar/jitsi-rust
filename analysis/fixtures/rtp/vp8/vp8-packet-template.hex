@@ -1,0 +1,5 @@
+# Source: reference/jitsi-videobridge/jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.java:985-1003 (Vp8PacketGenerator.vp8PacketTemplate)
+# Record: analysis/records/jitsi-videobridge/jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjectionTest.md
+# The generator's packet template (seq/ts zeroed, SSRC cafebabe); the test randomizes seq/ts at runtime.
+# 80 60 0000 00000000 cafebabe | VP8 desc: 90 e0 8000 00 00 00 | payload hdr 00 | 0000 9d012a 0050d002 (keyframe 1280x720)
+8060000000000000cafebabe90e0800000000000009d012a0050d002

@@ -1,8 +1,8 @@
 <!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_resource_validate.lua (check_resource lines 60-92: cancel/not-allowed 'Invalid resource' and 'Invalid anonymous user ID'; reject_nick_change lines 97-120: 'Nick changes are not allowed') -->
 <!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_resource_validate.md -->
-<!-- Resource validation rejections. Valid MUC resource: ^[a-zA-Z0-9][a-zA-Z0-9_]*$; with
-     anonymous_strict=true an anonymous-domain user must use the first 8 chars of the real JID
-     username (UUID prefix). Nick changes are always rejected. -->
+<!-- Resource validation rejections. Valid MUC resource: ^[a-zA-Z0-9][a-zA-Z0-9_]*$; with -->
+<!-- anonymous_strict=true an anonymous-domain user must use the first 8 chars of the real JID -->
+<!-- username (UUID prefix). Nick changes are always rejected. -->
 <presence type="error" from="room@conference.localhost/john.doe" to="user@example.com/john.doe">
     <x xmlns="http://jabber.org/protocol/muc"/>
     <error type="cancel">

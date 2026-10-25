@@ -114,4 +114,4 @@ Port the sender-side harnesses: `module_tests/RtpSenderHarness.kt` and `module_t
 
 ## Open questions
 
-1. Whether `GoogCcTransportCcEngine`'s probing callback signature (dataSize + probingData) maps onto str0m's pacing API without an adapter. Resolve when porting `bandwidthestimation2`.
+1. Whether `GoogCcTransportCcEngine`'s probing callback signature (dataSize + probingData) maps onto str0m's pacing API without an adapter. resolved: an adapter is required but the concepts map 1:1 — str0m's pacer exposes `start_probe(ProbeClusterConfig)`, `active_cluster() -> TwccClusterId` and `register_send(now, DataSize, MidRid)` (reference/str0m/src/pacer/mod.rs:26-50, 98), and its `PacerReason::{Probe1, Probe2, Padding, Paced}` (src/pacer/mod.rs:144-163) replaces the Kotlin (dataSize, probingData) callback: the engine's per-send `sendProbing(dataSize, probingData)` becomes pacer-enqueued packets tagged with the cluster id carried in `probingData` (see analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/GoogCcTransportCcEngine.md, corpus complete).

@@ -77,9 +77,9 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No upstream unit test exists (unverified: `jvb/src/test` has no ColibriWebSocketServlet test). Acceptance tests to write: (a) each rejection case maps to the exact status and message (facts 3-5, 7); (b) endpoint and relay paths resolve the right transport; (c) permessage-deflate stripped when disabled. Fixture `colibri2/`: a captured colibri-ws HTTP upgrade request (path, `pwd` query, negotiated extensions) and its 101 response, plus one 403 failure response — this is also the gate for the risk: medium (auth semantics must match stock clients).
+No upstream unit test exists (`jvb/src/test` has no ColibriWebSocketServlet test — verified by grep of the test tree). Acceptance tests to write: (a) each rejection case maps to the exact status and message (facts 3-5, 7); (b) endpoint and relay paths resolve the right transport; (c) permessage-deflate stripped when disabled. Fixture `colibri2/`: a captured colibri-ws HTTP upgrade request (path, `pwd` query, negotiated extensions) and its 101 response, plus one 403 failure response — this is also the gate for the risk: medium (auth semantics must match stock clients).
 
 ## Open questions
 
-1. Whether stock clients ever append extra query parameters after `pwd=`, which upstream's `getPwd` would reject (fact 7). Resolve by capturing a lib-jitsi-meet colibri-ws connect; the port must decide whether to parse a real query string or copy the naive prefix rule.
-2. Whether the `colibri-relay-ws` peer ever relies on compression being on by default. Resolve with a two-bridge capture during the Octo/relay cascade port.
+1. Whether stock clients ever append extra query parameters after `pwd=`, which upstream's `getPwd` would reject (fact 7); the port must decide whether to parse a real query string or copy the naive prefix rule. resolved: stock lib-jitsi-meet appends nothing — it connects with the bridge-advertised URL verbatim (`new WebSocket(this._wsUrl)`, reference/lib-jitsi-meet/modules/RTC/BridgeChannel.ts:114; the URL is taken unchanged from the offer's web-socket transport element, JitsiConference.ts:1743-1760), so the naive `?pwd=` prefix rule is safe for stock clients; a real query-string parser would only matter for non-stock clients.
+2. Whether the `colibri-relay-ws` peer ever relies on compression being on by default. blocked: needs a two-bridge colibri-relay-ws capture during the Octo/relay cascade port — no capture exists.

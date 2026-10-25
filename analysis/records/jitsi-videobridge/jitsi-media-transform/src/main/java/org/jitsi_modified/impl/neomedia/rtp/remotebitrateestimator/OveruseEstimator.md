@@ -76,8 +76,8 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No upstream test covers this class (unverified absence, grep of the test tree); `tests_to_port` is empty for that reason. The port must add golden tests: a constant-rate trace where offset converges near zero; a injected queue-growth trace where offset rises; the clamp of fact 7; the hypothesis-gated noise update of fact 8; and the call-order lag of fact 11. Pure logic; no wire fixture.
+No upstream test covers this class (verified by grep of the test tree — no reference in jitsi-media-transform/src/test); `tests_to_port` is empty for that reason. The port must add golden tests: a constant-rate trace where offset converges near zero; a injected queue-growth trace where offset rises; the clamp of fact 7; the hypothesis-gated noise update of fact 8; and the call-order lag of fact 11. Pure logic; no wire fixture.
 
 ## Open questions
 
-1. Golden numbers for the tests above are not present in this repo. Deriving them from first principles risks drift from the Java float order. Resolve by running the Java class on crafted traces once, or by extracting expected values from libwebrtc's `overuse_estimator_unittest.cc` if a mirror is added. Unverified.
+1. Golden numbers for the tests above are not present in this repo. Deriving them from first principles risks drift from the Java float order. blocked: needs either a one-off Java run of the class on crafted traces (JDK + maven build not provisioned in this environment) or libwebrtc's `overuse_estimator_unittest.cc`, which is not under `reference/` (reference/webrtc is webrtc-rs).

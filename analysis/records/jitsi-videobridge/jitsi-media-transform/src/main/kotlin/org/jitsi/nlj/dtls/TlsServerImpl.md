@@ -55,7 +55,7 @@ Constructed by `DtlsServer`, which runs it through `DTLSServerProtocol.accept` (
 
 - DTLS 1.2 server, fact-2 suites, `use_srtp` answer limited to one profile, selection by bridge-preference order (facts 1-4). If str0m answers with the full list instead of one profile, verify stock clients accept it; RFC 5764 allows one profile in the server answer, so keep one.
 - Client-certificate request is how the bridge obtains the peer certificate for fingerprint verification (fact 6). str0m must surface the peer certificate regardless of whether it requests one; if it verifies fingerprints itself, keep the RFC 8122 hash-preference semantics from the DtlsUtils record.
-- The EMS two-path export (fact 9) exists only to work around a BouncyCastle limitation. The Rust stack must produce the same exporter bytes on both EMS and non-EMS connections; test both paths against a non-EMS client. `unverified` whether str0m supports non-EMS peers at all.
+- The EMS two-path export (fact 9) exists only to work around a BouncyCastle limitation: str0m receives the SRTP keys as `dimpl::KeyingMaterial` rather than through a TLS exporter (reference/str0m/crates/proto/src/crypto/mod.rs:18), so there are no exporter bytes to reproduce; the Rust port re-derives client/server key/salt splits from that material (fact 10). `unverified` whether dimpl negotiates EMS with non-EMS peers — blocker: dimpl 0.7.4 source is not cloned under `reference/`; cover both peers in the M2 DTLS spike.
 - Keying material split and role wiring follow fact 10; see the SrtpUtil record for the context factories.
 
 ## Performance opportunities
@@ -64,7 +64,7 @@ None applies. Handshake-time policy, once per endpoint (docs/10-performance-play
 
 ## Tests and fixtures
 
-Port `DtlsTest` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsTest.kt:38-110), which exercises the server path against an in-memory client. Extend the `dtls/` fixture set with a handshake trace where the client does not send a certificate; stock Jitsi clients never send one, yet fingerprints must still verify from the server's own ClientHello/Certificate flight. `unverified` — confirm from a capture which flight carries the client cert in the no-cert case.
+Port `DtlsTest` (jitsi-videobridge:jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/dtls/DtlsTest.kt:38-110), which exercises the server path against an in-memory client. Extend the `dtls/` fixture set with a handshake trace where the client does not send a certificate; stock Jitsi clients never send one, yet fingerprints must still verify from the server's own ClientHello/Certificate flight. `unverified` which flight carries the client cert in the no-cert case — blocker: needs a Chrome-vs-bridge DTLS capture added to `analysis/fixtures/dtls/`; none exists yet.
 
 ## Open questions
 

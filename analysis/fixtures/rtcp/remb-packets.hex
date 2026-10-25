@@ -1,0 +1,11 @@
+# Source: reference/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacketTest.kt:27-54 (rembPacket1Buf..3Buf)
+# Record: analysis/records/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/payload_specific_fb/RtcpFbRembPacketTest.md (cited by the rtcp/ family record set, RembHandler.md, KeyframeRequester.md)
+
+# REMB FMT=15,PT=206,L=5; sender SSRC fe932303; media SSRC 0; 'REMB'; exp=1, mantissa 0x0ba45a (=1.9 Mbps); 1 SSRC 9e7201c1
+8fce0005fe9323030000000052454d42010ba45a9e7201c1
+
+# REMB L=6; exp=2 mantissa 0x0bb45a; 2 SSRCs 9e7201c1, 9e2354a3
+8fce0006fe9323030000000052454d42020bb45a9e7201c19e2354a3
+
+# REMB L=6; exp=2 mantissa 0xffffff (overflow case); 2 SSRCs
+8fce0006fe9323030000000052454d4202ffffff9e7201c19e2354a3

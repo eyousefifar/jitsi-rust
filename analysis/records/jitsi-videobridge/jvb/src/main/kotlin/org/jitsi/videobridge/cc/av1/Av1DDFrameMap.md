@@ -65,4 +65,4 @@ Port `Av1DDAdaptiveSourceProjectionTest.kt`; its reset, resumption, and reorder 
 
 ## Open questions
 
-1. Upstream `ArrayCache` is in jitsi-media-transform and shared with VP8; whether its `insertItem` returns false on any path other than a too-old index is unverified from this file alone. Resolve by reading the `ArrayCache` source when porting the shared ring.
+1. Upstream `ArrayCache` is in jitsi-media-transform and shared with VP8; whether its `insertItem` returns false on any path other than a too-old index. resolved: false only on too-old — `doInsert` returns false solely for `diff <= -size` (the too-old branch, jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/ArrayCache.kt:92-95); every other path stores the item (discarding an occupant if present) and returns true (ArrayCache.kt:104-111), so the Rust ring's only failure mode is the too-old insert.

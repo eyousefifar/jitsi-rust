@@ -1,0 +1,42 @@
+# Source: reference/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtensionTest.kt (getDtBitmaskForDt assertions, lines 161-172, 232-243, 303-309, 526-537)
+# Record: analysis/records/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/Av1DependencyDescriptorHeaderExtensionTest.md
+# Expected getDtBitmaskForDt(dt) values (binary, verbatim from the test)
+
+# descL3T3 (L3T3 SVC, Chrome 112) (assertions at lines 163-171)
+structure.getDtBitmaskForDt(0) shouldBe 0b000000001
+structure.getDtBitmaskForDt(1) shouldBe 0b000000011
+structure.getDtBitmaskForDt(2) shouldBe 0b000000111
+structure.getDtBitmaskForDt(3) shouldBe 0b000001001
+structure.getDtBitmaskForDt(4) shouldBe 0b000011011
+structure.getDtBitmaskForDt(5) shouldBe 0b000111111
+structure.getDtBitmaskForDt(6) shouldBe 0b001001001
+structure.getDtBitmaskForDt(7) shouldBe 0b011011011
+structure.getDtBitmaskForDt(8) shouldBe 0b111111111
+
+# descL3T3Key (K-SVC) (assertions at lines 234-242)
+structure.getDtBitmaskForDt(0) shouldBe 0b000000001
+structure.getDtBitmaskForDt(1) shouldBe 0b000000011
+structure.getDtBitmaskForDt(2) shouldBe 0b000000111
+structure.getDtBitmaskForDt(3) shouldBe 0b000001000
+structure.getDtBitmaskForDt(4) shouldBe 0b000011000
+structure.getDtBitmaskForDt(5) shouldBe 0b000111000
+structure.getDtBitmaskForDt(6) shouldBe 0b001000000
+structure.getDtBitmaskForDt(7) shouldBe 0b011000000
+structure.getDtBitmaskForDt(8) shouldBe 0b111000000
+
+# descL2T2KeyShift (L2T2_KEY_SHIFT) (assertions at lines 305-308)
+structure.getDtBitmaskForDt(0) shouldBe 0b0001
+structure.getDtBitmaskForDt(1) shouldBe 0b0011
+structure.getDtBitmaskForDt(2) shouldBe 0b0100
+structure.getDtBitmaskForDt(3) shouldBe 0b1100
+
+# descS3T3 (simulcast S3T3) (assertions at lines 528-536)
+structure.getDtBitmaskForDt(0) shouldBe 0b000000001
+structure.getDtBitmaskForDt(1) shouldBe 0b000000011
+structure.getDtBitmaskForDt(2) shouldBe 0b000000111
+structure.getDtBitmaskForDt(3) shouldBe 0b000001000
+structure.getDtBitmaskForDt(4) shouldBe 0b000011000
+structure.getDtBitmaskForDt(5) shouldBe 0b000111000
+structure.getDtBitmaskForDt(6) shouldBe 0b001000000
+structure.getDtBitmaskForDt(7) shouldBe 0b011000000
+structure.getDtBitmaskForDt(8) shouldBe 0b111000000

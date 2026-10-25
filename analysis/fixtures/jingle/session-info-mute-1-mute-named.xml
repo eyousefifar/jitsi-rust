@@ -1,0 +1,4 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/MuteSessionInfoPacketExtension.java:41-69 and JingleIQProvider.java:351-372 -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/MuteSessionInfoPacketExtension.md -->
+<!-- Constructed round-trip fixture case: mute with name. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='session-info-mute-1-mute-named.xml'><jingle xmlns='urn:xmpp:jingle:1' action='session-info' sid='sid'><mute xmlns='urn:xmpp:jingle:apps:rtp:info:1' name='audio'/></jingle></iq>

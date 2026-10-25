@@ -68,5 +68,5 @@ Port `jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilterTest.kt` 
 
 ## Open questions
 
-1. Fact 11 ignores `isSwitchingUpPoint` per the upstream TODO. Whether any encoder sets it false in a way that would change filtering is unverified. Resolve when porting `Vp9QualityFilterTest.kt`; if the test never varies it, port the behavior as-is and note it.
-2. Fact 2's marker rule for intra frames uses the external target sid even when that layer is not being encoded (upstream comment admits the wrong case). Keep exactly; do not "fix" without an upstream behavioral test.
+1. Fact 11 ignores `isSwitchingUpPoint` per the upstream TODO. Whether any encoder sets it false in a way that would change filtering is unverified. resolved: the upstream test does vary it — `isSwitchingUpPoint = false` in the base helper (jitsi-videobridge:jvb/src/test/kotlin/org/jitsi/videobridge/cc/vp9/Vp9QualityFilterTest.kt:459) and `tLayer > 0` in the other scenarios (:502, :550, :603, :657) — and the filter's asserted outcomes hold in both, so port the ignore-behavior as-is; the ported test covers the variation.
+2. Fact 2's marker rule for intra frames uses the external target sid even when that layer is not being encoded (upstream comment admits the wrong case). Keep exactly; do not "fix" without an upstream behavioral test. resolved: decision recorded — port the rule verbatim, no fix; changing it requires an upstream behavioral test that does not exist in this tree.

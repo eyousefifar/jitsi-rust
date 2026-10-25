@@ -1,0 +1,4 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/InputEvtPacketExtension.java:31-37 (element inputevt, namespace http://jitsi.org/protocol/inputevt, no attributes/children) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/InputEvtPacketExtension.md -->
+<!-- Constructed round-trip fixture per record: inputevt inside jingle content; parse-tolerance-only in production. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='inputevt-1'><jingle xmlns='urn:xmpp:jingle:1' action='content-modify' sid='sid'><content name='video'><inputevt xmlns='http://jitsi.org/protocol/inputevt'/></content></jingle></iq>

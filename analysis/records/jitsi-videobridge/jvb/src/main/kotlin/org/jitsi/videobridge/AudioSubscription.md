@@ -45,7 +45,7 @@ Owned by `AudioSubscriptionManager`, one instance per subscribing endpoint, crea
 
 ## Performance opportunities
 
-Checklist answers (docs/10-performance-playbook.md#5): `isSsrcWanted` runs per audio packet per receiver (Endpoint.kt:1013 reaches it via the manager). 1. Allocations: none per query. 2. Copies: none. 3. Locks: upstream takes the object monitor per `updateSubscription`/source event but NOT per `isSsrcWanted` read (fields are read without the lock, AudioSubscription.kt:48-52 - unverified whether that is a visibility hazard; the port must not copy this). 4. Syscalls: none. 5. At 10x: two set lookups per packet per endpoint is fine. 6. S3 applies at the manager level (snapshot read on the packet path).
+Checklist answers (docs/10-performance-playbook.md#5): `isSsrcWanted` runs per audio packet per receiver (Endpoint.kt:1013 reaches it via the manager). 1. Allocations: none per query. 2. Copies: none. 3. Locks: upstream takes the object monitor per `updateSubscription`/source event but NOT per `isSsrcWanted` read (fields are read without the lock, AudioSubscription.kt:48-52 — a JMM visibility hazard by construction, since the fields are plain non-volatile vars; the port must not copy this). 4. Syscalls: none. 5. At 10x: two set lookups per packet per endpoint is fine. 6. S3 applies at the manager level (snapshot read on the packet path).
 
 | Idea | Expected gain | Risk | First-principles reason |
 |---|---|---|---|
@@ -57,4 +57,4 @@ Port `jvb/src/test/kotlin/org/jitsi/videobridge/AudioSubscriptionTest.kt` (398 l
 
 ## Open questions
 
-1. `isSsrcWanted`/`isExplicitlyWanted` read the SSRC sets without holding `lock` while writers mutate them under it (AudioSubscription.kt:48-59 vs 36-43). In Java this is a data race tolerated by luck (reference swaps make it mostly benign). The port's snapshot design removes it; note for review that this is a deliberate, behavior-neutral change.
+1. `isSsrcWanted`/`isExplicitlyWanted` read the SSRC sets without holding `lock` while writers mutate them under it (AudioSubscription.kt:48-59 vs 36-43). In Java this is a data race tolerated by luck (reference swaps make it mostly benign). resolved: the port's snapshot design removes it — recorded for review as a deliberate, behavior-neutral change (reference-swap reads only risk a stale set, never a torn one).

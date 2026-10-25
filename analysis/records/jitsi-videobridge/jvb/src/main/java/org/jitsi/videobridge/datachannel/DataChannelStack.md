@@ -62,4 +62,4 @@ No upstream unit tests (no datachannel tests exist under `jvb/src/test`). Fixtur
 
 ## Open questions
 
-1. Confirm the intended `maxChannels` default value and whether stock clients ever open more than one channel. Resolve by reading reference jitsi/jitsi default config and a client capture.
+1. Confirm the intended `maxChannels` default value and whether stock clients ever open more than one channel. resolved (half): the shipped default is `videobridge.sctp.max-channels = 1` (jitsi-videobridge:jvb/src/main/resources/reference.conf:251); whether any stock client opens more than one channel needs a client datachannel capture — blocked on that capture for the second half.

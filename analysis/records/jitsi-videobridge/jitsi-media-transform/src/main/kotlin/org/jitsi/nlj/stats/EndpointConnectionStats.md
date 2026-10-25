@@ -73,4 +73,4 @@ Port `EndpointConnectionStatsTest` (jitsi-media-transform/src/test/kotlin/org/ji
 
 ## Open questions
 
-1. Whether the 7-second RTT ceiling (fact 6) ever rejects legitimate satellite-link values; upstream chose it deliberately. Resolve by a grep of upstream issues during the observability port; currently unverified.
+1. Whether the 7-second RTT ceiling (fact 6) ever rejects legitimate satellite-link values; upstream chose it deliberately. blocked: the rationale lives in the upstream issue tracker, not the code — the local jitsi-videobridge clone is too shallow for history (`git log -S` finds only the file's introduction commit), so the upstream-issues grep during the observability port remains the resolution path.

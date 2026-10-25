@@ -1,0 +1,11 @@
+# Source: reference/jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/test_utils/Pcap.kt:73-89 (ONE_PARTICIPANT_RTP_RTCP_SIM_RTX) and 118-133 (ONE_PARTICIPANT_RTP_RTCP; the outgoing decrypted pcap reuses this blob)
+# Record: analysis/records/jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/test_utils/Pcap.md
+# The two 60-byte SRTP keying-material blobs (16B key + 14B salt) needed to replay the three pcaps.
+# Profile (all three): cipherKeyLength=16, cipherSaltLength=14, cipherName=1, authFunctionName=1, authKeyLength=20, rtcpAuthTagLength=10, rtpAuthTagLength=10; TlsRole=CLIENT.
+# Payload types / RTX SSRC associations are declared in Pcap.kt (RtxPayloadType(96,apt=100), Vp8PayloadType(100), OpusPayloadType(111); RTX 1632300152->1929115835, 3232245189->3407277242, 1465075899->3483093671).
+
+# lines 59-103: ONE_PARTICIPANT_RTP_RTCP_SIM_RTX keyingMaterial (replays pcaps/1_incoming_participant_rtp_rtcp_sim_rtx.pcap)
+70d556b1c5b3c77ee631c3a2c2934eadbe53dd22b56ef2d9b667e9efd5b2886f6c6f16aca213df1d6360391f2374ba0c5b0b143e2e3e6d30ff6f545b
+
+# lines 104-143: ONE_PARTICIPANT_RTP_RTCP keyingMaterial (replays pcaps/capture_1_incoming_participant_1_rtp_and_rtcp.pcap and capture_1_incoming_participant_1_rtp_and_rtcp_decrypted_2.pcap)
+2d6c37c7a34925821f3b620d058a29646f49d604e6d648e06743f31f6d2f4b336a61d88400321a84008cc5c3cb18ce8d343c2c70622639057d5af9c7

@@ -1,0 +1,36 @@
+# Source: reference/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpPacketTest.kt:47-122 (header/extension literals)
+# Record: analysis/records/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/RtpPacketTest.md (cited by the rtp/ family record set)
+# The test composes: rtpPacketWithExtensions = rtpHeaderWithXBit + oneByteHeaderExtensions + dummyRtpPayload (and the padding/two-byte/cryptex/no-extension variants analogously).
+
+# lines 47-54: rtpHeaderWithXBit
+#   | V=2,P=false,X=true,CC=0,M=false,PT=111,SeqNum=5807
+#   | Timestamp: 1710483662
+#   | SSRC: 1208951354
+906f16af65f3e8ce480f223a
+
+# lines 56-67: oneByteHeaderExtensions
+#   | BEDE, length=1
+#   | ExtId=1,Length=0(1 byte),Data=FF,Padding
+bede000110ff0000
+
+# lines 69-76: oneByteHeaderExtensionsPaddingBetween
+#   | BEDE, length=2
+#   | ExtId=1,Length=1(2 bytes),Data=FF,Padding
+#   | ExtId=2,Length=0(1 byte),Data=FF,Padding
+bede000211ffff0020ff0000
+
+# lines 78-93: twoByteHeaderExtensions
+#   | 1000, length = 12
+1000000c01000201ff000304deadbeef0522737570657263616c6966726167696c697374696365787069616c69646f63696f7573
+
+# lines 95-104: cryptexHeaderExtensions
+c0de0001eb923652
+
+# lines 106-113: rtpHeaderWithNoExtensions
+#   | V=2,P=false,X=false,CC=0,M=false,PT=111,SeqNum=5807
+#   | Timestamp: 1710483662
+#   | SSRC: 1208951354
+806f16af65f3e8ce480f223a
+
+# lines 115-121: dummyRtpPayload
+4242424242424242424242424242424242424242

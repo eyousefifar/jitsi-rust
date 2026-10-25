@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoType.java:32-62 (element names active/hold/mute/ringing/unhold/unmute) and JingleIQProvider.java:351-372 (namespace-first session-info dispatch) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoPacketExtension.md and analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoType.md -->
+<!-- Constructed round-trip fixture: the ringing session-info (the only type a server-side producer sends). -->
+<!-- The mute-with-name case required by the same record is session-info-mute-1-mute-named.xml. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='session-info-1'><jingle xmlns='urn:xmpp:jingle:1' action='session-info' sid='sid'><ringing xmlns='urn:xmpp:jingle:apps:rtp:info:1'/></jingle></iq>

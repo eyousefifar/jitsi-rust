@@ -80,9 +80,9 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No upstream test covers this class; `jitsi-media-transform/src/test` has no reference to this package (unverified absence, grep of the test tree). `tests_to_port` is empty for that reason. The port must add golden tests: seed sequences for facts 2, 6, 7, 9, 12, 13 (timestamps, incoming rates, RTT) with expected `current_bitrate_bps` after each step. Model them on `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControlTest.kt`, which tests the newer GoogCC2 AimdRateControl, a different class. No wire fixture is needed; this is pure logic.
+No upstream test covers this class; `jitsi-media-transform/src/test` has no reference to this package (verified by grep of the test tree). `tests_to_port` is empty for that reason. The port must add golden tests: seed sequences for facts 2, 6, 7, 9, 12, 13 (timestamps, incoming rates, RTT) with expected `current_bitrate_bps` after each step. Model them on `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/AimdRateControlTest.kt`, which tests the newer GoogCC2 AimdRateControl, a different class. No wire fixture is needed; this is pure logic.
 
 ## Open questions
 
-1. The webrtc C++ constants this file diverges from cannot be checked in `reference/` (no libwebrtc checkout). Resolve against `webrtc/modules/remote_bitrate_estimator/aimd_rate_control.cc` if a mirror is added. Currently unverified.
-2. The config default for `jmt.bwe.overuse-detector.initial-threshold` and `overusing-time-threshold` lives in the Jitsi config layer, not this file. Resolve the shipped defaults when porting configuration. Unverified.
+1. The webrtc C++ constants this file diverges from cannot be checked in `reference/` (reference/webrtc is webrtc-rs, whose checkout here contains only the high-level API — no bandwidth-estimation internals). Resolve against `webrtc/modules/remote_bitrate_estimator/aimd_rate_control.cc` if a mirror is added. blocked: needs a libwebrtc C++ checkout under `reference/`; neither jitsi-videobridge nor webrtc-rs carries `aimd_rate_control.cc`.
+2. The config default for `jmt.bwe.overuse-detector.initial-threshold` and `overusing-time-threshold` lives in the Jitsi config layer, not this file. resolved: shipped defaults are `initial-threshold = 25.0` and `overusing-time-threshold = 100.0` (jitsi-videobridge:jitsi-media-transform/src/main/resources/reference.conf:42-44).

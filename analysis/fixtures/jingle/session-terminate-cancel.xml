@@ -1,0 +1,4 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.java:153 (createCancel: Reason.CANCEL, "Oops!") -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.md and analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/ReasonPacketExtension.md -->
+<!-- Constructed round-trip fixture, createCancel values verbatim. -->
+<iq from='focus@auth.example.com' to='room@conference.example.com/abcdabcd' type='set' id='terminate-2'><jingle xmlns='urn:xmpp:jingle:1' action='session-terminate' sid='sid'><reason><cancel/><text>Oops!</text></reason></jingle></iq>

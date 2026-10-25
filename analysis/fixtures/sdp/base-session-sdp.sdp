@@ -1,0 +1,7 @@
+# Source: reference/lib-jitsi-meet/modules/sdp/SampleSdpStrings.ts (verbatim string-concat literals) (const baseSessionSdp)
+# Record: analysis/records/lib-jitsi-meet/modules/sdp/SampleSdpStrings.md
+v=0
+o=- 814997227879783433 5 IN IP4 127.0.0.1
+s=-
+t=0 0
+a=msid-semantic: WMS 0836cc8e-a7bb-47e9-affb-0599414bc56d

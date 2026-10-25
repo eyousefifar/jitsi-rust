@@ -1,0 +1,4 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/JingleSessionPC.ts:3127-3133 (terminate adds <bridge-session id restart xmlns='http://jitsi.org/protocol/focus'/>) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.md and analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.md -->
+<!-- Constructed fixture; ids 'sid12345'/'bridge-session-1' are verbatim from JingleSessionPC.spec.ts:36,654. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='terminate-3'><jingle xmlns='urn:xmpp:jingle:1' action='session-terminate' initiator='focus@auth.example.com' sid='sid12345'><reason><success/></reason><bridge-session xmlns='http://jitsi.org/protocol/focus' id='bridge-session-1' restart='true'/></jingle></iq>

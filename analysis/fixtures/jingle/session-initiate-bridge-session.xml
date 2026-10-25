@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.java:33-63 (attributes id, region, restart, ice-restart; namespace http://jitsi.org/protocol/focus); jicofo attaches it to session-initiate -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.md and analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.md -->
+<!-- Constructed fixture for the jingle/ directory family (BridgeSession record fixture requirement). -->
+<!-- Region value is a placeholder string; region is deployment-specific and never validated. -->
+<iq from='focus@auth.example.com' to='room@conference.example.com/abcdabcd' type='set' id='initiate-bs-1'><jingle xmlns='urn:xmpp:jingle:1' action='session-initiate' initiator='focus@auth.example.com' sid='sid'><bridge-session xmlns='http://jitsi.org/protocol/focus' id='bridge-session-1' region='default'/></jingle></iq>

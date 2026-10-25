@@ -64,4 +64,4 @@ Port `Av1DDPacketTest.kt` (chained structure packets exercise `createFrom` conte
 
 ## Open questions
 
-1. The exact eviction behavior of the jicoco `LRUCache` (access-ordered vs insertion-ordered edge cases at capacity). The port's LRU must evict the same SSRC under the same access sequence. Resolve by reading jicoco's `LRUCache` (not present in `reference/`) or by matching `Av1DDAdaptiveSourceProjectionTest` behavior.
+1. The exact eviction behavior of the jicoco `LRUCache` (access-ordered vs insertion-ordered edge cases at capacity). The port's LRU must evict the same SSRC under the same access sequence. blocked: jicoco's `LRUCache` source is not under `reference/`, and `Av1DDAdaptiveSourceProjectionTest` does not pin the eviction order; needs the jicoco clone or a golden trace of its eviction under a fixed access sequence.

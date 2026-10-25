@@ -1,0 +1,5 @@
+# Source: reference/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacketTest.kt:69-86 (srPacketData)
+# Record: analysis/records/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtcp/RtcpSrPacketTest.md (cited by analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/RtcpRrGenerator.md and the rtcp/ family record set)
+
+# SR: V=2,RC=0,PT=200,L=6; sender SSRC 1829790331; NTP 3761595357.17218523; RTP ts 3960153838; 72 pkts / 76643 octets; no report blocks
+80c800066d10627be03563dd0106bbdbec0b26ee0000004800012b63

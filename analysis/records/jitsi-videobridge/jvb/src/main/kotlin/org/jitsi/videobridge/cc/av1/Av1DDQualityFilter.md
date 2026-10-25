@@ -49,7 +49,7 @@ One instance lives inside `Av1DDAdaptiveSourceProjectionContext`, which calls `a
 12. `acceptKeyframe` picks `indexIfSwitched`: the external target index when the encodings match; `getIndex(currentEncoding, internalTargetDt)` when the incoming encoding matches the internal target and `internalTargetDt != -1`; otherwise the highest DT present in the frame. The keyframe need is cleared regardless of the outcome (Av1DDQualityFilter.kt:339-353).
 13. Out of switching phase (first keyframe of a group): accept and adopt `indexIfSwitched` only when the incoming encoding is at or below the internal target and its DTI is not NOT_PRESENT — a 720p first keyframe is skipped because a lower one must follow (Av1DDQualityFilter.kt:354-376).
 14. Within the 300 ms window: accept upscale (`current <= incoming <= internalTarget`) or downscale (`incoming <= internalTarget < current`) under the same DTI condition (Av1DDQualityFilter.kt:377-412).
-15. `internalTargetDt` is initialized to SUSPENDED_DT and never written again in this file, so the second branch of fact 12 is dead code as shipped (Av1DDQualityFilter.kt:77, 342-343). unverified whether a sibling (e.g. VP9) shares the pattern by design.
+15. `internalTargetDt` is initialized to SUSPENDED_DT and never written again in this file, so the second branch of fact 12 is dead code as shipped (Av1DDQualityFilter.kt:77, 342-343) — verified by grep of the file; whether a sibling (e.g. VP9) shares the pattern by design stays `unverified` — blocker: needs upstream git history (shallow clone).
 
 ## Rust design
 
@@ -69,4 +69,4 @@ Port `Av1DDQualityFilterTest.kt` (constructs the filter directly over a frame ma
 
 ## Open questions
 
-1. Whether `internalTargetDt` (fact 15) was meant to track the last non-suspended DT for faster keyframe switches, and a git-history check should decide if the port keeps the field. Resolve by reading upstream git blame for Av1DDQualityFilter.kt; until then the port ships the dead branch as a comment.
+1. Whether `internalTargetDt` (fact 15) was meant to track the last non-suspended DT for faster keyframe switches, and a git-history check should decide if the port keeps the field; until then the port ships the dead branch as a comment. blocked: needs upstream git blame/history for Av1DDQualityFilter.kt — the local clone is too shallow to reach the introduction commit; port ships the dead branch as a comment meanwhile.

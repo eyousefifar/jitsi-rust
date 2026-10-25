@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.java:45-51 (createRinging) and SessionInfoPacketExtension.java:31,44-48 -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JinglePacketFactory.md and analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/SessionInfoPacketExtension.md -->
+<!-- Constructed round-trip fixture (no verbatim upstream XML): createRinging derives from/to/sid from the -->
+<!-- received session-initiate (from=sessionInitiate.to, to=sessionInitiate.from); JIDs are placeholders. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='ringing-1'><jingle xmlns='urn:xmpp:jingle:1' action='session-info' sid='sid'><ringing xmlns='urn:xmpp:jingle:apps:rtp:info:1'/></jingle></iq>

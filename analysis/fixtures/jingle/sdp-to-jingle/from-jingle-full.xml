@@ -1,0 +1,71 @@
+<!-- Source: reference/lib-jitsi-meet/modules/sdp/SDP.spec.ts:1021-1076 (verbatim template literal, fromJingle 'gets converted to SDP' vector) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/sdp/SDP.spec.md -->
+<!-- fromJingle input: full session-initiate (see from-jingle-expected.sdp for the SDP result). -->
+<iq>
+<jingle action='session-initiate' initiator='focus' sid='123' xmlns='urn:xmpp:jingle:1'>
+    <content creator='initiator' name='audio' senders='both'>
+        <description media='audio' maxptime='60' xmlns='urn:xmpp:jingle:apps:rtp:1'>
+            <payload-type channels='2' clockrate='48000' name='opus' id='111'>
+                <parameter name='minptime' value='10'/>
+                <parameter name='useinbandfec' value='1'/>
+                <rtcp-fb type='transport-cc' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+            </payload-type>
+            <payload-type clockrate='16000' name='ISAC' id='103'/>
+            <payload-type clockrate='32000' name='ISAC' id='104'/>
+            <payload-type clockrate='8000' name='telephone-event' id='126'>
+                <parameter name="" value="0-15"/>
+            </payload-type>
+            <rtp-hdrext uri='urn:ietf:params:rtp-hdrext:ssrc-audio-level' id='1' xmlns='urn:xmpp:jingle:apps:rtp:rtp-hdrext:0'/>
+            <rtp-hdrext uri='http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01' id='5' xmlns='urn:xmpp:jingle:apps:rtp:rtp-hdrext:0'/>
+            <extmap-allow-mixed xmlns='urn:xmpp:jingle:apps:rtp:rtp-hdrext:0'/>
+            <rtcp-mux/>
+            <source ssrc='4039389863' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+                <parameter name='cname' value='mixed'/>
+                <parameter name='label' value='mixedlabelaudio0'/>
+                <parameter name='msid' value='mixedmslabel mixedlabelaudio0'/>
+                <parameter name='mslabel' value='mixedmslabel'/>
+            </source>
+        </description>
+        <transport ufrag='someufrag' pwd='somepwd' xmlns='urn:xmpp:jingle:transports:ice-udp:1'>
+            <fingerprint hash='sha-256' required='false' setup='actpass' xmlns='urn:xmpp:jingle:apps:dtls:0'>09:B1:51:0F:85:4C:80:19:A1:AF:81:73:47:EE:ED:3D:00:3A:84:C7:76:C1:4E:34:BE:56:F6:42:AD:15:D5:D7</fingerprint>
+            <candidate foundation='1' id='3cbe5aea5bde0c1401a60bbc2' network='0' protocol='udp' generation='0' port='10000' priority='2130706431' type='host' ip='10.0.0.1' component='1'/>
+            <candidate rel-addr='10.0.0.1' network='0' foundation='2' id='dfcfd075bde0c140ffffffff927646ba' port='10000' protocol='udp' generation='0' rel-port='10000' priority='1694498815' type='srflx' ip='10.0.0.2' component='1'/>
+        </transport>
+    </content>
+    <content creator='initiator' name='video' senders='both'>
+        <description media='video' xmlns='urn:xmpp:jingle:apps:rtp:1'>
+            <payload-type clockrate='90000' name='VP8' id='100'>
+                <rtcp-fb subtype='fir' type='ccm' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+                <rtcp-fb type='nack' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+                <rtcp-fb subtype='pli' type='nack' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+                <rtcp-fb type='goog-remb' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+                <rtcp-fb type='transport-cc' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+            </payload-type>
+            <payload-type clockrate='90000' name='rtx' id='96'>
+                <rtcp-fb subtype='fir' type='ccm' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+                <rtcp-fb type='nack' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+                <rtcp-fb subtype='pli' type='nack' xmlns='urn:xmpp:jingle:apps:rtp:rtcp-fb:0'/>
+                <parameter name='apt' value='100'/>
+            </payload-type>
+            <rtp-hdrext uri='http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time' id='3' xmlns='urn:xmpp:jingle:apps:rtp:rtp-hdrext:0'/>
+            <rtp-hdrext uri='http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01' id='5' xmlns='urn:xmpp:jingle:apps:rtp:rtp-hdrext:0'/>
+            <extmap-allow-mixed xmlns='urn:xmpp:jingle:apps:rtp:rtp-hdrext:0'/>
+            <rtcp-mux/>
+            <source ssrc='3758540092' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+                <parameter name='cname' value='mixed'/>
+                <parameter name='label' value='mixedlabelvideo0'/>
+                <parameter name='msid' value='mixedmslabel mixedlabelvideo0'/>
+                <parameter name='mslabel' value='mixedmslabel'/>
+            </source>
+        </description>
+        <transport ufrag='someufrag' pwd='somepwd' xmlns='urn:xmpp:jingle:transports:ice-udp:1'>
+            <fingerprint hash='sha-256' required='false' setup='actpass' xmlns='urn:xmpp:jingle:apps:dtls:0'>09:B1:51:0F:85:4C:80:19:A1:AF:81:73:47:EE:ED:3D:00:3A:84:C7:76:C1:4E:34:BE:56:F6:42:AD:15:D5:D7</fingerprint>
+            <candidate foundation='1' id='3cbe5aea5bde0c1401a60bbc2' network='0' protocol='udp' generation='0' port='10000' priority='2130706431' type='host' ip='10.0.0.1' component='1'/>
+            <candidate rel-addr='10.0.0.1' network='0' foundation='2' id='dfcfd075bde0c140ffffffff927646ba' port='10000' protocol='udp' generation='0' rel-port='10000' priority='1694498815' type='srflx' ip='10.0.0.2' component='1'/>
+        </transport>
+    </content>
+    <group semantics='BUNDLE' xmlns='urn:xmpp:jingle:apps:grouping:0'>
+        <content name='audio'/>
+        <content name='video'/>
+    </group>
+</jingle></iq>

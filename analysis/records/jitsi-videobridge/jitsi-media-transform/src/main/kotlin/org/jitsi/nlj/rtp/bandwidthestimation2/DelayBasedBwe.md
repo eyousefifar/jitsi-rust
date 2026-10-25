@@ -69,5 +69,5 @@ Port `DelayBasedBweTest.kt` and `DelayBasedBweUnittestHelper.kt` together: the h
 
 ## Open questions
 
-1. `triggerOveruse` has no main-tree caller. Whether Jitsi intended it for a future loss-triggered path or kept it only to mirror the WebRTC API. Resolve during the controller port; keeping it is free.
-2. Fact 6 resets `InterArrivalDelta` after a 2 s gap using feedback time, not send time. Whether WebRTC at the pinned revision matches exactly. Resolve with a diff against `delay_based_bwe.cc` in branch-heads/7204 during the second pass.
+1. `triggerOveruse` has no main-tree caller. Whether Jitsi intended it for a future loss-triggered path or kept it only to mirror the WebRTC API; keeping it is free. resolved: keep for parity — it mirrors WebRTC's `DelayBasedBwe::TriggerOveruse` (the class is a straight port of delay_based_bwe), and no GoogCC2 path calls it (grep); the Rust port can keep it behind the same API or drop it with zero behavior change — parity choice: keep.
+2. Fact 6 resets `InterArrivalDelta` after a 2 s gap using feedback time, not send time. Whether WebRTC at the pinned revision matches exactly. blocked: needs a diff against `delay_based_bwe.cc` in branch-heads/7204 — no libwebrtc checkout under `reference/` (reference/webrtc is webrtc-rs).

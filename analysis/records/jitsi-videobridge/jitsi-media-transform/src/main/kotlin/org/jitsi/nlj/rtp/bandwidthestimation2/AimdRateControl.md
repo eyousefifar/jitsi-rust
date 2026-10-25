@@ -71,5 +71,5 @@ Port `AimdRateControlTest.kt` wholesale: minimum increase rate on low bandwidth 
 
 ## Open questions
 
-1. `getFeedbackInterval` has no caller in this tree. Whether the Rust port should keep it for parity or drop it. Resolve when `bridge::bwe` API surface is finalized; dropping is safe because nothing reads it.
-2. Upstream comment mismatch at AimdRateControl.kt:137-139 ("first half second" vs the 5 s constant) is inherited from WebRTC; the test pins 5 s (AimdRateControlTest.kt:163-180), so the port follows the code, not the comment. No action needed beyond keeping the test.
+1. `getFeedbackInterval` has no caller in this tree. Whether the Rust port should keep it for parity or drop it; dropping is safe because nothing reads it. resolved: drop it — no main-tree or test caller exists (grep of jitsi-media-transform finds only the definition at AimdRateControl.kt:106); the legacy bwe1 twin is the one with periodic-update callers, and this GoogCC2 class is driven by the engine's onProcessInterval.
+2. Upstream comment mismatch at AimdRateControl.kt:137-139 ("first half second" vs the 5 s constant) is inherited from WebRTC; the test pins 5 s (AimdRateControlTest.kt:163-180), so the port follows the code, not the comment. No action needed beyond keeping the test. resolved: recorded — keep the code behavior and the pinning test; do not "fix" the comment.

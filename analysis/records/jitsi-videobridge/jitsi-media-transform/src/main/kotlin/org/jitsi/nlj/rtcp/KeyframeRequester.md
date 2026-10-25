@@ -70,7 +70,7 @@ Constructed once in `RtpSenderImpl` (jitsi-videobridge:jitsi-media-transform/src
 
 17. Defaults: `min-interval = 200 ms`, `max-requests = 3` per `max-request-interval = 10 s` (per receiver); `source-wide-min-interval = 2 s`, `source-wide-max-requests = 1` per `source-wide-max-request-interval = 2 s`; the rationale text ties the source-wide values to encoder budget and VP9 K-SVC degradation (jitsi-videobridge:jitsi-media-transform/src/main/resources/reference.conf:69-87).
 18. Counters distinguish forwarded/generated/dropped per type, per-limiter drops, floor vs budget-lengthened sends, and bridge-generated (`api`) subsets; `getNodeStats` snapshots waiter counts under the limiter lock (KeyframeRequester.kt:70-146, 367-404). `KeyframeRequesterStats` exposes six counters for bridge-wide aggregation (KeyframeRequester.kt:431-442).
-19. The `RateLimit` windowing algorithm itself (jitsi-utils) is `unverified`: the corpus does not include that source. Its constructor and `wouldAccept(now, interval)` / `record(now)` surface are verified from this file.
+19. The `RateLimit` windowing algorithm itself (jitsi-utils) is `unverified` — blocker: jitsi-utils source is not cloned under `reference/`, so the corpus does not include it. Its constructor and `wouldAccept(now, interval)` / `record(now)` surface are verified from this file.
 
 ## Rust design
 
@@ -98,5 +98,5 @@ Port `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester
 
 ## Open questions
 
-1. The `RateLimit` algorithm (jitsi-utils `RateLimit.java`) is not in the corpus; the exact sliding-window semantics must be read from jitsi-utils before porting fact 9. Resolve by adding the jitsi-utils source or capturing its behavior in a fixture test.
-2. Whether the per-receiver limiter map needs eviction upstream (it does not bound it). Resolve during Rust design; record the chosen policy against the M3 bot-mesh gate (docs/10 section 6).
+1. The `RateLimit` algorithm (jitsi-utils `RateLimit.java`) is not in the corpus; the exact sliding-window semantics must be read from jitsi-utils before porting fact 9. blocked: jitsi-utils clone not under `reference/` (no `RateLimit.java` to read); add the clone or capture its sliding-window behavior in a fixture test.
+2. Whether the per-receiver limiter map needs eviction upstream (it does not bound it). Record the chosen policy against the M3 bot-mesh gate (docs/10 section 6). resolved: upstream never evicts — `perReceiverKeyframeLimiter` is only populated via `computeIfAbsent` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtcp/KeyframeRequester.kt:63, 212-219) and has no removal path (grep); the Rust port should evict per-receiver limiters on endpoint teardown to avoid the unbounded growth upstream tolerates.

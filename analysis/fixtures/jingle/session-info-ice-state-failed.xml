@@ -1,0 +1,4 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IceStatePacketExtension.java:32-46 (element ice-state, namespace ConferenceIq.NAMESPACE = http://jitsi.org/protocol/focus, raw text body) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IceStatePacketExtension.md -->
+<!-- Constructed fixture: the only value jicofo acts on is 'failed' (Participant.kt:475-483). -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='ice-state-1'><jingle xmlns='urn:xmpp:jingle:1' action='session-info' sid='sid'><ice-state xmlns='http://jitsi.org/protocol/focus'>failed</ice-state></jingle></iq>

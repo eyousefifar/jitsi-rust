@@ -1,0 +1,18 @@
+# Source: reference/jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/AudioRedHandlerTest.kt:164-181 (createAudioPacket over audioPacketBytes from .../nlj/rtp/Utils.kt:3-33)
+# Record: analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/AudioRedHandler.md
+# The test's Opus stream: seq 0-6, timestamp = seq*960, payload byte 0 = seq (packet 4 lost in the handler scenarios).
+# One full RTP packet per line (85 bytes: 12B header + audio-level extension 8B + 65B Opus payload).
+# seq=0 ts=0 payload0=0
+906f00000000000016493f2dbede000110bd0000002f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992
+# seq=1 ts=960 payload0=1
+906f0001000003c016493f2dbede000110bd0000012f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992
+# seq=2 ts=1920 payload0=2
+906f00020000078016493f2dbede000110bd0000022f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992
+# seq=3 ts=2880 payload0=3
+906f000300000b4016493f2dbede000110bd0000032f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992
+# seq=4 ts=3840 payload0=4
+906f000400000f0016493f2dbede000110bd0000042f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992
+# seq=5 ts=4800 payload0=5
+906f0005000012c016493f2dbede000110bd0000052f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992
+# seq=6 ts=5760 payload0=6
+906f00060000168016493f2dbede000110bd0000062f3b25ab1a72fb752df09ba2a3fc2051f79ce875e902d6c1e4a1510200595504565eed3155b5049df61c407bb7000cd97b5d134ceb7df174f8d5b907da181992

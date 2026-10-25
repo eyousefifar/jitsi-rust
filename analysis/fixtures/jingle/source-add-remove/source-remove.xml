@@ -1,0 +1,12 @@
+<!-- Source: reference/lib-jitsi-meet/modules/sdp/SDPDiffer.spec.ts:16-74 (asserted ssrc/name/msid values) and SDPDiffer.ts:67-121 (toJingle element shape) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/sdp/SDPDiffer.spec.md -->
+<!-- Constructed expected XML for the 'source-names' case (new SDP -> old SDP removes the audio source). -->
+<jingle xmlns='urn:xmpp:jingle:1' action='source-remove'>
+  <content name='audio'>
+    <description media='audio' xmlns='urn:xmpp:jingle:apps:rtp:1'>
+      <source xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' name='a8f7g30-a0' ssrc='2002'>
+        <parameter name='msid' value='26D16D51-503A-420B-8274-3DD1174E498F 8205D1FC-50B4-407C-87D5-9C45F1B779F0'/>
+      </source>
+    </description>
+  </content>
+</jingle>

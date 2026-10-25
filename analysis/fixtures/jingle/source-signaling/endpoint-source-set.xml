@@ -1,0 +1,26 @@
+<!-- Source: reference/jicofo/jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSetTest.kt:134-144 (s1..s6 video, s7 audio, SIM(1,2,3), FID(1,4)/(2,5)/(3,6)) and EndpointSourceSet.kt:205-236 (toJingle per-media-type contents) -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/EndpointSourceSet.md -->
+<!-- Constructed full Jingle content pair (audio and video) with sources and groups for the test endpoint set; -->
+<!-- the upstream toJingle round trip regenerates exactly this shape. The source-add envelope is scaffolding -->
+<!-- so the pair is a single well-formed document. -->
+<jingle xmlns='urn:xmpp:jingle:1' action='source-add' sid='sid'>
+<content name='video'>
+  <description xmlns='urn:xmpp:jingle:apps:rtp:1' media='video'>
+    <source ssrc='1' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+    <source ssrc='2' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+    <source ssrc='3' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+    <source ssrc='4' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+    <source ssrc='5' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+    <source ssrc='6' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+    <ssrc-group semantics='SIM' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'><source ssrc='1'/><source ssrc='2'/><source ssrc='3'/></ssrc-group>
+    <ssrc-group semantics='FID' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'><source ssrc='1'/><source ssrc='4'/></ssrc-group>
+    <ssrc-group semantics='FID' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'><source ssrc='2'/><source ssrc='5'/></ssrc-group>
+    <ssrc-group semantics='FID' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'><source ssrc='3'/><source ssrc='6'/></ssrc-group>
+  </description>
+</content>
+<content name='audio'>
+  <description xmlns='urn:xmpp:jingle:apps:rtp:1' media='audio'>
+    <source ssrc='7' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+  </description>
+</content>
+</jingle>

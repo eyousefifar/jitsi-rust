@@ -56,7 +56,7 @@ The upstream comment flags the threading: probing runs on the bandwidth-probing 
 9. `sendDummyData` returns zero bytes unless a video payload type and the local video SSRC are known (ProbingDataSender.kt:160-163).
 10. Dummy packets are 12-byte fixed header plus at most 255 padding bytes, because the padding-length byte is 8 bits. The loop emits packets until fewer than 12 bytes remain (ProbingDataSender.kt:165-171).
 11. Each dummy packet is a `PaddingVideoPacket` from the buffer pool with zeroed bytes, payload type from the first collected video type, the local SSRC, the current dummy timestamp and sequence number; the sequence increments per packet (ProbingDataSender.kt:173-184; jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/PaddingVideoPacket.kt:38-50).
-12. After each `sendDummyData` burst, the dummy timestamp advances by 3000 ticks — one 33.3 ms frame at the 90 kHz video clock (ProbingDataSender.kt:186). The timestamp is constant within a burst (unverified: no upstream comment states intent; inferred from placement outside the loop).
+12. After each `sendDummyData` burst, the dummy timestamp advances by 3000 ticks — one 33.3 ms frame at the 90 kHz video clock (ProbingDataSender.kt:186). The timestamp is constant within a burst — verified from source: the send loop reads `currDummyTimestamp` per packet and the `+= 3000` advance sits after the loop (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/transform/node/outgoing/ProbingDataSender.kt:158-189).
 13. `SetLocalSsrcEvent` for VIDEO sets the SSRC used for dummy packets (ProbingDataSender.kt:191-199).
 14. Byte counters for RTX and dummy paths feed `debugState`; FULL mode adds ssrc, dummy counters, and payload types (ProbingDataSender.kt:66-68, 202-212).
 
@@ -87,9 +87,9 @@ Checklist (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No upstream unit test exists for this class (unverified: `src/test` contains no ProbingDataSender test). Acceptance tests to write: (a) RTX path with a filled cache asserts bytes sent, RTX origins, and budget stop; (b) fallback to dummy when RTX is unsignaled; (c) mixed fill when the cache is short; (d) dummy packet shape — 12-byte header, padding flag, payload type, random-start seq/timestamp, 255-byte cap; (e) null-SSRC reuse of `lastMediaSsrcs`. Fixture `rtp/`: one cached-packet set and one golden dummy padding packet (this satisfies the risk: high gate together with the tests).
+No upstream unit test exists for this class (`src/test` contains no ProbingDataSender test — verified by grep of the test tree). Acceptance tests to write: (a) RTX path with a filled cache asserts bytes sent, RTX origins, and budget stop; (b) fallback to dummy when RTX is unsignaled; (c) mixed fill when the cache is short; (d) dummy packet shape — 12-byte header, padding flag, payload type, random-start seq/timestamp, 255-byte cap; (e) null-SSRC reuse of `lastMediaSsrcs`. Fixture `rtp/`: one cached-packet set and one golden dummy padding packet (this satisfies the risk: high gate together with the tests).
 
 ## Open questions
 
-1. Whether the timestamp constant within a dummy burst (fact 12) is load-bearing for estimator measurement. A pass over libwebrtc `PaddingPacket` behavior would resolve it; port keeps upstream behavior either way.
-2. The exact bwe1 (classic) padding path through `BandwidthProbing` is out of this file's scope; covered when the jvb `cc` package gets records.
+1. Whether the timestamp constant within a dummy burst (fact 12) is load-bearing for estimator measurement; the port keeps upstream behavior either way. blocked: needs a pass over libwebrtc `PaddingPacket`/pacing behavior, and no libwebrtc checkout exists under `reference/` (reference/webrtc is webrtc-rs).
+2. The exact bwe1 (classic) padding path through `BandwidthProbing` is out of this file's scope. resolved: see analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/cc/BandwidthProbing.md (corpus complete).

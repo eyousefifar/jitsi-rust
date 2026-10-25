@@ -73,8 +73,8 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No dedicated `InterArrivalDeltaTest` exists (unverified absence; grep of the test tree). `DelayBasedBweTest.kt` covers this class indirectly through `DelayBasedBwe` scenarios; port it and add golden unit tests for: group boundaries at 5 ms, burst chains (fact 11), reordered packets (facts 3, 7), the 3-reorder reset, and the clock-jump reset (fact 6). Pure logic; no wire fixture required.
+No dedicated `InterArrivalDeltaTest` exists (no test found under jitsi-media-transform/src/test — verified by grep of the test tree). `DelayBasedBweTest.kt` covers this class indirectly through `DelayBasedBwe` scenarios; port it and add golden unit tests for: group boundaries at 5 ms, burst chains (fact 11), reordered packets (facts 3, 7), the 3-reorder reset, and the clock-jump reset (fact 6). Pure logic; no wire fixture required.
 
 ## Open questions
 
-1. Whether the group boundary and burst thresholds interact with the 5 ms group length in a way the trendline depends on beyond the raw deltas. The `DelayBasedBwe` and `TrendlineEstimator` records own that analysis; resolve there if a golden-test mismatch appears. Unverified.
+1. Whether the group boundary and burst thresholds interact with the 5 ms group length in a way the trendline depends on beyond the raw deltas. The `DelayBasedBwe` and `TrendlineEstimator` records own that analysis; resolve there if a golden-test mismatch appears. resolved: nothing to answer statically — the interaction analysis is owned by analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/rtp/bandwidthestimation2/DelayBasedBwe.md and .../TrendlineEstimator.md (corpus complete); this record's deltas are the input, and the question only re-opens on a golden-test mismatch.

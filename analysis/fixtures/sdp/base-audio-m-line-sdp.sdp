@@ -1,0 +1,24 @@
+# Source: reference/lib-jitsi-meet/modules/sdp/SampleSdpStrings.ts (verbatim string-concat literals) (const baseAudioMLineSdp)
+# Record: analysis/records/lib-jitsi-meet/modules/sdp/SampleSdpStrings.md
+m=audio 54405 RTP/SAVPF 111 103 104 126
+c=IN IP4 172.29.32.39
+a=rtpmap:111 opus/48000/2
+a=rtpmap:103 ISAC/16000
+a=rtpmap:104 ISAC/32000
+a=rtpmap:126 telephone-event/8000
+a=fmtp:111 minptime=10;useinbandfec=1
+a=rtcp:9 IN IP4 0.0.0.0
+a=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level
+a=extmap:3 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time
+a=setup:passive
+a=mid:audio
+a=msid:- 40abf2d3-a415-4c68-8c17-2a038e8bebcf
+a=sendrecv
+a=ice-ufrag:adPg
+a=ice-pwd:Xsr05Mq8S7CR44DAnusZE26F
+a=fingerprint:sha-256 6A:39:DE:11:24:AD:2E:4E:63:D6:69:D3:85:05:53:C7:3C:38:A4:B7:91:74:C0:91:44:FC:94:63:7F:01:AB:A9
+a=candidate:1581043602 1 udp 2122260223 172.29.32.39 54405 typ host generation 0
+a=ssrc:124723944 cname:peDGrDD6WsxUOki/
+a=ssrc:124723944 msid:dcbb0236-cea5-402e-9e9a-595c65ffcc2a 40abf2d3-a415-4c68-8c17-2a038e8bebcf
+a=ssrc:124723944 mslabel:dcbb0236-cea5-402e-9e9a-595c65ffcc2a
+a=ssrc:124723944 label:40abf2d3-a415-4c68-8c17-2a038e8bebcf

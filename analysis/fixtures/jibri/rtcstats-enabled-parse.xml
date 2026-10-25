@@ -1,5 +1,6 @@
 <!-- Source: jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/jibri/JibriIqProviderTest.java testParseRtcStatsEnabled (lines 74-98), verbatim string literals -->
 <!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jibri/JibriIq.md -->
+<fixtures>
 <iq to='t' from='f' type='set'>
   <jibri xmlns='http://jitsi.org/protocol/jibri' action='start' rtcstats_enabled='true'/>
 </iq>
@@ -11,3 +12,4 @@
 <iq to='t' from='f' type='set'>
   <jibri xmlns='http://jitsi.org/protocol/jibri' action='start'/>
 </iq>
+</fixtures>

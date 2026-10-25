@@ -60,8 +60,8 @@ Checklist answers (docs/10-performance-playbook.md#5): 1. Allocations: one queue
 
 ## Tests and fixtures
 
-No dedicated upstream unit test (behavior exercised through conference/expire tests, unverified). Port tests: request answered after close with `conference_not_found` (fact 2), full-queue `internal_server_error` path (fact 2), every-request-answered invariant (facts 2-3). Fixtures: reuse the Colibri2Util record's `conference_not_found` error fixture; none new.
+No dedicated upstream unit test (behavior is exercised through conference/expire tests; no dedicated ColibriQueueTest exists — verified by grep of the test tree). Port tests: request answered after close with `conference_not_found` (fact 2), full-queue `internal_server_error` path (fact 2), every-request-answered invariant (facts 2-3). Fixtures: reuse the Colibri2Util record's `conference_not_found` error fixture; none new.
 
 ## Open questions
 
-1. The `Clock.systemUTC()` TODO comment says using the Videobridge clock breaks tests (ColibriQueue.kt:42-43); no port impact, but note the delay-stats clock source when porting `colibriDelayStats` (XmppConnection record scope).
+1. The `Clock.systemUTC()` TODO comment says using the Videobridge clock breaks tests (ColibriQueue.kt:42-43); no port impact, but note the delay-stats clock source when porting `colibriDelayStats` (XmppConnection record scope). resolved: noted — no port impact; the delay-stats clock source is an XmppConnection-record concern (see analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.md, corpus complete).

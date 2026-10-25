@@ -58,7 +58,7 @@ The `PeriodicRunnable` plus recurring-runnable executor becomes one interval arm
 
 `bytes_left_over` stays `f64`: the fractional accumulation is load-bearing (fact 7); do not switch to integer math. The snapshot supplier closure disappears — the endpoint task already owns the `BitrateController`, so `run_tick` reads the snapshot directly, removing one allocation per tick.
 
-The byte quota continues to flow into the `ProbingDataSender` port per its record; the interface stays `send_probing(ssrcs: &[u32], num_bytes: usize) -> usize`. `Instant::now()` is never needed here: upstream uses receive times from `PacketInfo`, and this file uses none (unverified for `PeriodicRunnable` internals, which live in jicoco).
+The byte quota continues to flow into the `ProbingDataSender` port per its record; the interface stays `send_probing(ssrcs: &[u32], num_bytes: usize) -> usize`. `Instant::now()` is never needed here: upstream uses receive times from `PacketInfo`, and this file uses none (`unverified` for `PeriodicRunnable` internals — blocker: the class lives in jicoco/jitsi-utils, neither cloned under `reference/`).
 
 ## Performance opportunities
 
@@ -78,9 +78,9 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No upstream unit test exists for this class (unverified: `jvb/src/test` has no BandwidthProbing test). Acceptance tests to write: (a) disabled tick sends nothing and zeroes stats; (b) needed-below-1-bps and no-non-ideal-layer early-outs reset leftover; (c) ideal-below-BWE early-out; (d) min(needed, affordable) sizing; (e) fractional leftover accumulation across ticks with partial `sendProbing` return (e.g. budget 1.5 packets/tick); (f) `latestBwe = -1` sends nothing. Fixture `rtp/`: none specific to this file; it shares the sender's cached-packet fixture set.
+No upstream unit test exists for this class (`jvb/src/test` has no BandwidthProbing test — verified by grep of the test tree). Acceptance tests to write: (a) disabled tick sends nothing and zeroes stats; (b) needed-below-1-bps and no-non-ideal-layer early-outs reset leftover; (c) ideal-below-BWE early-out; (d) min(needed, affordable) sizing; (e) fractional leftover accumulation across ticks with partial `sendProbing` return (e.g. budget 1.5 packets/tick); (f) `latestBwe = -1` sends nothing. Fixture `rtp/`: none specific to this file; it shares the sender's cached-packet fixture set.
 
 ## Open questions
 
-1. Fact 4 zeroes stats without resetting the leftover, unlike fact 3. Whether the difference is intentional is unverified. Resolve by upstream git history of `run()`; the port copies the current behavior either way.
-2. The exact thread the recurring-runnable executor runs this on relative to the transceiver's BWE callback determines which unsynchronized fields can tear upstream (facts 3, 6). Resolve when porting `TaskPools`/`RecurringRunnableExecutor` ([jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/util/TaskPools.java]); the single-task port makes the question moot.
+1. Fact 4 zeroes stats without resetting the leftover, unlike fact 3. Whether the difference is intentional; the port copies the current behavior either way. blocked: needs upstream git history of `run()` — the local jitsi-videobridge clone is too shallow to answer it (`git log -S` cannot reach the introduction commit).
+2. The exact thread the recurring-runnable executor runs this on relative to the transceiver's BWE callback determines which unsynchronized fields can tear upstream (facts 3, 6); the single-task port makes the question moot. resolved: moot for the port — the Rust design runs probing and the BWE update on one task (docs/10#2 S3), so no unsynchronized fields remain; upstream, the executor is the shared `RecurringRunnableExecutor` on Endpoint.kt:1211 whose internals live in jitsi-utils (not cloned), so the exact upstream thread relationship stays open there.

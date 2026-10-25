@@ -83,5 +83,5 @@ Port the four suites listed in `tests_to_port`. `BitrateControllerTest` (1722 lo
 
 ## Open questions
 
-1. The exact default of `maxTimeBetweenCalculations` lives in the reference.conf defaults, not in this file. Resolve when porting config loading; the Rust constant must match (unverified here).
-2. Whether `allocations` must remain a set for wire-visible ordering of debug output. The Rust port uses `Vec`; confirm no consumer depends on set iteration order (unverified).
+1. The exact default of `maxTimeBetweenCalculations` lives in the reference.conf defaults, not in this file; the Rust constant must match. resolved: shipped default is `max-time-between-calculations = 5 seconds` (jitsi-videobridge:jvb/src/main/resources/reference.conf:69, read via BitrateControllerConfig at BandwidthAllocator.kt:372).
+2. Whether `allocations` must remain a set for wire-visible ordering of debug output. The Rust port uses `Vec`. resolved: Vec is fine — the only consumers are `size`, `any {}` in `isTheSameAs` (order-insensitive, BandwidthAllocation.kt:42-45) and debug rendering (`joinToString`/`forEach`, BandwidthAllocation.kt:53, 63); iteration order surfaces only in debug text, never wire behavior.

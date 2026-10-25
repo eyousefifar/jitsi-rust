@@ -1,0 +1,5 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/JingleSessionPC.spec.ts:698-729 (buildBridgeTransport default expansion: generation=1, ufrag='brnewfrag', pwd='brnewpwd', candidates cand0/cand1) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/JingleSessionPC.spec.md and analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/JingleIQProvider.md -->
+<!-- Constructed fixture: exact expansion of the upstream builder template with its default parameters; -->
+<!-- every value is the builder's verbatim default. -->
+<jingle action='transport-info' initiator='focus' sid='sid12345' xmlns='urn:xmpp:jingle:1'><content name='audio'><transport xmlns='urn:xmpp:jingle:transports:ice-udp:1' ice-generation='1' ufrag='brnewfrag' pwd='brnewpwd'><candidate component='1' foundation='1' generation='0' id='cand0' ip='10.0.0.1' network='0' port='10000' priority='2130706431' protocol='udp' type='host'/><candidate component='1' foundation='2' generation='0' id='cand1' ip='10.0.0.2' network='0' port='10001' priority='2130706431' protocol='udp' type='host'/></transport></content></jingle>

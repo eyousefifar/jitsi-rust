@@ -1,0 +1,62 @@
+{
+  "codec": "AV1",
+  "videoType": "camera",
+  "trackHeight": 720,
+  "simulcast": true,
+  "heights": {
+    "720": {
+      "activeState": [
+        true,
+        false,
+        false
+      ],
+      "maxBitrates": [
+        1000000,
+        null,
+        null
+      ],
+      "scalabilityModes": [
+        "L3T3_KEY",
+        null,
+        null
+      ],
+      "scaleFactor0": 1
+    },
+    "360": {
+      "activeState": [
+        true,
+        false,
+        false
+      ],
+      "maxBitrates": [
+        300000,
+        null,
+        null
+      ],
+      "scalabilityModes": [
+        "L2T3_KEY",
+        null,
+        null
+      ],
+      "scaleFactor0": 2
+    },
+    "180": {
+      "activeState": [
+        true,
+        false,
+        false
+      ],
+      "maxBitrates": [
+        100000,
+        null,
+        null
+      ],
+      "scalabilityModes": [
+        "L1T3",
+        null,
+        null
+      ],
+      "scaleFactor0": 4
+    }
+  }
+}

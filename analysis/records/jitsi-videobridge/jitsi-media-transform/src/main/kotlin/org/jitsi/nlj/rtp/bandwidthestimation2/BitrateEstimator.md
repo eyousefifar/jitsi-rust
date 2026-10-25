@@ -58,4 +58,4 @@ No dedicated upstream test exists for `BitrateEstimator` alone. Its observable c
 
 ## Open questions
 
-1. The upstream WebRTC test for this estimator was not ported by Jitsi. Whether a reference trace (sample in, estimate out) should be generated from the Kotlin implementation as a golden fixture. Resolve by generating a trace fixture when porting `bridge::bwe`.
+1. The upstream WebRTC test for this estimator was not ported by Jitsi. Whether a reference trace (sample in, estimate out) should be generated from the Kotlin implementation as a golden fixture. resolved: yes — generate the sample-in/estimate-out trace from the Kotlin implementation during the `bridge::bwe` port; with no upstream test to port, the trace is the only golden source for `BitrateEstimator`'s windowed-rate math.

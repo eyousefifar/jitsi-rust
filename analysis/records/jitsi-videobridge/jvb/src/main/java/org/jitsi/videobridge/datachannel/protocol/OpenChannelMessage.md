@@ -55,4 +55,4 @@ No upstream tests exist; `tests_to_port` is empty for that reason. Required Rust
 
 ## Open questions
 
-1. Whether the ack the peer expects depends on the parsed priority/reliability (str0m may enforce RFC 8832 channel types). Resolve by reading str0m's DCEP handling in M2.
+1. Whether the ack the peer expects depends on the parsed priority/reliability (str0m may enforce RFC 8832 channel types). resolved: str0m parses priority and reliability_parameter off the wire (`OpenChannel{priority, reliability_parameter}`, reference/str0m/src/sctp/dcep.rs:51-76) and models the RFC 8832 channel type as `ChannelConfig.reliability` (reference/str0m/src/sctp/mod.rs:190-204), with ack/confirm handled inside the channel state machine (`Channel::confirm`, reference/str0m/src/channel.rs:231) — the port neither builds acks by hand nor enforces priority semantics beyond str0m's Reliability mapping.

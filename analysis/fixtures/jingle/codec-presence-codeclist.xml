@@ -1,0 +1,6 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantCodecListTest.kt:27-31 (sampleXml literal, verbatim) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/qualitycontrol/CodecSelection.md -->
+<!-- The codecList presence snapshot CodecSelection.ts consumes (new model). Verbatim stanza. -->
+<presence xmlns="jabber:client" xml:lang="en" to="focus@auth.example" from="test@conference.example/deadbeef">
+  <jitsi_participant_codecList>vp9,vp8,h264</jitsi_participant_codecList>
+</presence>

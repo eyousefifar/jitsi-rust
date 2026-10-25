@@ -84,4 +84,4 @@ Port `jvb/src/test/java/org/jitsi/videobridge/cc/vp8/VP8AdaptiveSourceProjection
 
 ## Open questions
 
-1. Whether real streams ever hit the `validateConsistency` failure path often enough that the warn log needs sampling in Rust. Resolve by running a capture through the ported map and counting mismatches.
+1. Whether real streams ever hit the `validateConsistency` failure path often enough that the warn log needs sampling in Rust. blocked: needs a real capture replayed through the ported map to count mismatches — a runtime measurement with no static substitute; revisit with the `rtp/vp8-simulcast/` fixture replay.

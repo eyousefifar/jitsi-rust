@@ -64,7 +64,7 @@ Certificate and verification:
 
 Timeout and retransmission:
 
-14. The handshake is bounded by the configured 30-second timeout passed through the role implementations (TlsClientImpl.kt:132; TlsServerImpl.kt:119; jitsi-videobridge:jitsi-media-transform/src/main/resources/reference.conf:47-49). DTLS flight retransmission inside that window is BouncyCastle-internal. `unverified`
+14. The handshake is bounded by the configured 30-second timeout passed through the role implementations (TlsClientImpl.kt:132; TlsServerImpl.kt:119; jitsi-videobridge:jitsi-media-transform/src/main/resources/reference.conf:47-49). DTLS flight retransmission inside that window is BouncyCastle-internal: the tree only calls `DTLSClientProtocol.connect`/`DTLSServerProtocol.accept` (DtlsClient.kt:35, 45) and contains no retransmit timer of its own (grep of jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/dtls).
 
 ## Rust design
 

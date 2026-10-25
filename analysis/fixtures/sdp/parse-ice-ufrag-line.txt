@@ -1,0 +1,4 @@
+# Source: reference/lib-jitsi-meet/modules/sdp/SDPUtil.spec.ts:5-11 (verbatim line and expected value)
+# Record: analysis/records/lib-jitsi-meet/modules/sdp/SDPUtil.spec.md
+line: a=ice-ufrag:3jlcc1b3j1rqt6
+expected-ufrag: 3jlcc1b3j1rqt6

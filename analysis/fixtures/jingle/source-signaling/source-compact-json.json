@@ -1,0 +1,8 @@
+{
+  "comment": "compactJson vectors, verbatim assertions from SourceTest.kt:59-77",
+  "vectors": [
+    { "source": { "ssrc": 1, "mediaType": "video", "name": "test-name", "msid": "msid" }, "compactJson": {"s":1,"n":"test-name","m":"msid"} },
+    { "source": { "ssrc": 1, "mediaType": "video", "name": "test-name", "msid": "msid", "videoType": "desktop" }, "compactJson": {"s":1,"n":"test-name","m":"msid","v":"d"} },
+    { "source": { "ssrc": 1, "mediaType": "audio" }, "compactJson": {"s":1} }
+  ]
+}

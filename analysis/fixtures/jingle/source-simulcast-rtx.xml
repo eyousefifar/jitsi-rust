@@ -1,0 +1,36 @@
+<!-- Source: reference/jitsi-videobridge/jvb/src/test/java/org/jitsi/videobridge/xmpp/MediaSourceFactoryTest.java:100-144,244-263 (SIM primaries 12345/23456/34567, RTX 54321/43215/32154, name 'endpoint1-v0', owner 'chat@server.com/nick1') and SourceGroupPacketExtension.java:36-41 (ssrc-group, urn:xmpp:jingle:apps:rtp:ssma:0) -->
+<!-- Record: analysis/records/jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/xmpp/MediaSourceFactory.md -->
+<!-- Constructed fixture per the MediaSourceFactory record: a 3-SIM-stream + 3-RTX source set as it arrives -->
+<!-- inside a jingle description (the same element family createMediaSource consumes from colibri2). -->
+<iq from='focus@auth.example.com' to='room@conference.example.com/abcdabcd' type='set' id='source-simulcast-rtx-1'>
+<jingle xmlns='urn:xmpp:jingle:1' action='source-add' sid='sid'>
+  <content name='video'>
+    <description xmlns='urn:xmpp:jingle:apps:rtp:1' media='video'>
+      <source ssrc='12345' name='endpoint1-v0' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <ssrc-info xmlns='http://jitsi.org/jitmeet' owner='chat@server.com/nick1'/>
+      </source>
+      <source ssrc='23456' name='something else' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <ssrc-info xmlns='http://jitsi.org/jitmeet' owner='chat@server.com/nick1'/>
+      </source>
+      <source ssrc='34567' name='something3' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <ssrc-info xmlns='http://jitsi.org/jitmeet' owner='chat@server.com/nick1'/>
+      </source>
+      <source ssrc='54321' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+      <source ssrc='43215' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+      <source ssrc='32154' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'/>
+      <ssrc-group semantics='SIMULCAST' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <source ssrc='12345'/><source ssrc='23456'/><source ssrc='34567'/>
+      </ssrc-group>
+      <ssrc-group semantics='FID' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <source ssrc='12345'/><source ssrc='54321'/>
+      </ssrc-group>
+      <ssrc-group semantics='FID' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <source ssrc='23456'/><source ssrc='43215'/>
+      </ssrc-group>
+      <ssrc-group semantics='FID' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+        <source ssrc='34567'/><source ssrc='32154'/>
+      </ssrc-group>
+    </description>
+  </content>
+</jingle>
+</iq>

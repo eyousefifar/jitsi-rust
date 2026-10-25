@@ -79,8 +79,8 @@ Checklist answers (docs/10-performance-playbook.md#5):
 
 ## Tests and fixtures
 
-No dedicated unit test exists for this file (unverified absence; grep of the test tree shows no NetworkTypesTest). The types are exercised by `GoogCcNetworkControllerTest.kt`, which constructs `SentPacket`, `PacketResult`, and `TransportPacketsFeedback` directly (GoogCcNetworkControllerTest.kt:57-72, 100-107). Port that test with the types. No wire fixtures needed.
+No dedicated unit test exists for this file (no NetworkTypesTest in the test tree — verified by grep). The types are exercised by `GoogCcNetworkControllerTest.kt`, which constructs `SentPacket`, `PacketResult`, and `TransportPacketsFeedback` directly (GoogCcNetworkControllerTest.kt:57-72, 100-107). Port that test with the types. No wire fixtures needed.
 
 ## Open questions
 
-1. Whether `Bandwidth.INFINITY` participates in arithmetic that depends on its exact double representation. The port must check `org.jitsi.nlj.util.Bandwidth` when that record exists before choosing `i64::MAX` vs `f64::INFINITY` semantics. Unverified.
+1. Whether `Bandwidth.INFINITY` participates in arithmetic that depends on its exact double representation. The port must check `org.jitsi.nlj.util.Bandwidth` when that record exists before choosing `i64::MAX` vs `f64::INFINITY` semantics. resolved: it is not a double at all — `Bandwidth` is bps-backed and `INFINITY = Bandwidth(Long.MAX_VALUE)` (jitsi-videobridge:jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Bandwidth.kt:97-99; see analysis/records/jitsi-videobridge/jitsi-media-transform/src/main/kotlin/org/jitsi/nlj/util/Bandwidth.md, corpus complete), and bwe2 uses it only as a min/max sentinel (NetworkTypes.kt:141, 207; AimdRateControl.kt:240, 265), so the Rust port should mirror i64::MAX semantics with saturating comparisons, not f64::INFINITY.

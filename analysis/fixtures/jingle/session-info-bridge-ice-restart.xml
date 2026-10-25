@@ -1,0 +1,5 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/JingleSessionPC.ts:1798-1811 (restartIce builds session-info + bridge-session) and JingleSessionPC.spec.ts:807-811 (asserted attribute values) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/BridgeSessionPacketExtension.md and analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/jingle/JingleSession.md -->
+<!-- Constructed fixture; ids 'sid12345'/'bridge-session-1' verbatim from the spec. The upstream IQ also -->
+<!-- carries an initiator attribute whose value the test does not pin, so it is omitted here. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='ice-restart-1'><jingle xmlns='urn:xmpp:jingle:1' action='session-info' sid='sid12345'><bridge-session xmlns='http://jitsi.org/protocol/focus' id='bridge-session-1' ice-restart='true'/></jingle></iq>

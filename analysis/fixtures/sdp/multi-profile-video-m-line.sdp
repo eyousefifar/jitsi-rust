@@ -1,0 +1,40 @@
+# Source: reference/lib-jitsi-meet/modules/sdp/SampleSdpStrings.ts (verbatim string-concat literals) (const multiProfileVideoMLine)
+# Record: analysis/records/lib-jitsi-meet/modules/sdp/SampleSdpStrings.md
+m=video 9 RTP/SAVPF 45 46 98 99 100 101 96 97 108 109 114 115 102 103
+c=IN IP4 0.0.0.0
+a=rtpmap:45 AV1/90000
+a=rtpmap:46 rtx/90000
+a=rtpmap:98 VP9/90000
+a=rtpmap:99 rtx/90000
+a=rtpmap:100 VP9/90000
+a=rtpmap:101 rtx/90000
+a=rtpmap:96 VP8/90000
+a=rtpmap:97 rtx/90000
+a=rtpmap:108 H264/90000
+a=rtpmap:109 rtx/90000
+a=rtpmap:114 H264/90000
+a=rtpmap:115 rtx/90000
+a=rtpmap:102 H264/90000
+a=rtpmap:103 rtx/90000
+a=rtcp:9 IN IP4 0.0.0.0
+a=fmtp:45 level-idx=5;profile=0;tier=0
+a=fmtp:46 apt=45
+a=fmtp:98 max-fs=12288;max-fr=60
+a=fmtp:99 apt=98
+a=fmtp:100 profile-id=2
+a=fmtp:101 apt=100
+a=fmtp:96 max-fs=12288;max-fr=60
+a=fmtp:97 apt=96
+a=fmtp:108 level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=42e01f
+a=fmtp:109 apt=108
+a=fmtp:114 level-asymmetry-allowed=1;packetization-mode=1;profile-level-id=64001f
+a=fmtp:115 apt=114
+a=fmtp:102 level-asymmetry-allowed=1;packetization-mode=1
+a=fmtp:103 apt=102
+a=setup:passive
+a=mid:video
+a=sendrecv
+a=ice-ufrag:adPg
+a=ice-pwd:Xsr05Mq8S7CR44DAnusZE26F
+a=fingerprint:sha-256 6A:39:DE:11:24:AD:2E:4E:63:D6:69:D3:85:05:53:C7:3C:38:A4:B7:91:74:C0:91:44:FC:94:63:7F:01:AB:A9
+a=ssrc:984899560 cname:peDGrDD6WsxUOki/

@@ -1,0 +1,8 @@
+<!-- Source: reference/lib-jitsi-meet/modules/sdp/SDP.spec.ts:1008-1012 (verbatim template literal) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/sdp/SDP.spec.md -->
+<!-- fromJingle edge case: contents with bare descriptions and no sources. -->
+<jingle xmlns='urn:xmpp:jingle:1'>
+                    <content name='audio'>
+                        <description xmlns='urn:xmpp:jingle:apps:rtp:1' media='audio'/>
+                    </content>
+                </jingle>

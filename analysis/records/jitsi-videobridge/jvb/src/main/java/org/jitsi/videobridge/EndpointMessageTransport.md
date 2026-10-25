@@ -83,5 +83,5 @@ Port `EndpointMessageTransportTests.kt` (active-transport selection, message rou
 
 ## Open questions
 
-1. Whether the dropped-message counter (`numOutgoingMessagesDropped`) is surfaced anywhere clients can see or only in debug state (471-482 suggests debug only). `unverified` — resolve by grepping `getDebugState` consumers.
-2. Binary data channel support is silently absent (fact 5). Confirm no client uses it before dropping the code path entirely. Resolve by searching lib-jitsi-meet for binary bridge-channel sends.
+1. Whether the dropped-message counter (`numOutgoingMessagesDropped`) is surfaced anywhere clients can see or only in debug state. resolved: debug only — the counter appears solely in the transport's `debugState` (jitsi-videobridge:jvb/src/main/java/org/jitsi/videobridge/EndpointMessageTransport.java:475; the relay twin at RelayMessageTransport.kt:419) and nowhere in VideobridgeStatistics or `/colibri/stats` (grep of jvb/src/main).
+2. Binary data channel support is silently absent (fact 5). Confirm no client uses it before dropping the code path entirely. resolved: confirmed — lib-jitsi-meet's BridgeChannel sends only `JSON.stringify` strings and types received messages as strings (reference/lib-jitsi-meet/modules/RTC/BridgeChannel.ts:334, 507; no binary usage in modules/RTC), so the Rust port can drop the binary path.

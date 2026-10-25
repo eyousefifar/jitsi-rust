@@ -63,4 +63,4 @@ Port `Vp9PacketTest.kt` (scalability-structure semantics this parser consumes) a
 
 ## Open questions
 
-1. Whether any stock client relies on the layering-changed signal timing (flag set on the structure packet, not on the next packet). Resolve during the `BitrateController` port by replaying a VP9 K-SVC capture.
+1. Whether any stock client relies on the layering-changed signal timing (flag set on the structure packet, not on the next packet). blocked: needs a VP9 K-SVC wire capture replayed through the ported BitrateController — no capture exists under analysis/fixtures/; resolve during the BitrateController port.

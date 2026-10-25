@@ -1,0 +1,18 @@
+# Source: reference/jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacketTest.kt:57-193 (full RTP packets with AV1 DD extension; DD header extension id 11)
+# Record: analysis/records/jitsi-videobridge/jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/rtp/codec/av1/Av1DDPacketTest.md
+# 5 vectors; hex is the verbatim concatenation of the Kotlin string literals, one vector per line, labeled with its test description
+
+# lines 58-73: non-scalable keyframe
+902939b91ff6a695114ed316bede00063248c482510002bc80000180003a410180ef808680000000680b0800000004477e1a00d004301061
+
+# lines 83-101: scalable keyframe
+906519aed780a8f32ab2873c1000001a030302228e050219f90b5a8003ca80081485214eaaaaa8000600004000100002aa80a8000600004000100002a000a800060000400016d549241b5524906d54923157e001974ca864330e222396eca8655304224390eca87753013f00b3027f016704ff02cf000000aabbdc101a58014000b4028001680500
+
+# lines 120-135: non-scalable following packet
+90a939ba1ff6a695114ed316bede00033248d02a510003b2400001009057f7c3f51ba803b0c397e938589750
+
+# lines 138-153: scalable following packet changing available DTs
+90e519c2d780b1bd2ab2873cbede00043202f824511a19b4c303cd401c000000edbbdd501a87000000027e016704ff02
+
+# lines 163-180: temporally-scalable portrait-mode keyframe
+906487db2fb5ae06481d4dca1000000f030387b1a40502827e0b178023c58002044eaaaf2860414d34538a094040b3c13fc00c17a1009601f403dc0b00b3013f060167027f0602cf04ff0600109096029d012ad0020005396b00

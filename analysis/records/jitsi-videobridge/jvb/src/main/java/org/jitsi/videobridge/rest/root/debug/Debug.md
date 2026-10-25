@@ -64,4 +64,4 @@ Port `jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/debug/DebugTest.kt` (2
 
 ## Open questions
 
-1. `TRANSIT_STATS`/`TASK_POOL_STATS` setters are TODO upstream (Debug.java:304-311); decide whether the port keeps them as no-ops or implements them. Resolve at review with the metrics team decision; keep no-op for parity.
+1. `TRANSIT_STATS`/`TASK_POOL_STATS` setters are TODO upstream (Debug.java:304-311); decide whether the port keeps them as no-ops or implements them. resolved: keep no-ops for parity — upstream has no implementation to copy, so implementing them would invent behavior; revisit only if the metrics team requests it.

@@ -75,5 +75,5 @@ Port `SingleSourceAllocationTest` (420 loc): camera layer sets with/without cons
 
 ## Open questions
 
-1. Fact 15's threshold of 180 px and the config defaults for `onstage-preferred-height-px`/`onstage-preferred-framerate` come from reference.conf; their default values were not verified here. Resolve when porting config loading.
-2. Whether `enableSmoothedBitrate`/`disableSmoothedBitrate` side effects on `RtpLayerDesc` (fact 11) can race when two receivers allocate the same source concurrently — unverified; the Rust port should own layer trackers per sender task, which removes the question.
+1. Fact 15's threshold of 180 px and the config defaults for `onstage-preferred-height-px`/`onstage-preferred-framerate` come from reference.conf; their default values were not verified here. resolved: shipped defaults are `onstage-preferred-height-px = 360` and `onstage-preferred-framerate = 30` (jitsi-videobridge:jvb/src/main/resources/reference.conf:55-56).
+2. Whether `enableSmoothedBitrate`/`disableSmoothedBitrate` side effects on `RtpLayerDesc` (fact 11) can race when two receivers allocate the same source concurrently; the Rust port should own layer trackers per sender task, which removes the question. resolved: per-sender ownership removes it — recorded as the port design (layer trackers live on the sender task); upstream's allocation runs on the scheduled pool so a shared `RtpLayerDesc` is the race site, but no wire-visible interleaving is preserved by the port.

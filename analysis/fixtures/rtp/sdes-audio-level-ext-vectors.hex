@@ -1,0 +1,29 @@
+# Source: reference/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtensionTest.kt:28-70 and .../header_extensions/AudioLevelHeaderExtensionTest.kt:30-36
+# Record: analysis/records/jitsi-videobridge/rtp/src/test/kotlin/org/jitsi/rtp/rtp/header_extensions/SdesHeaderExtensionTest.md and AudioLevelHeaderExtensionTest.md (cited by the rtp/ family record set)
+
+# lines 28-35: rtpHeaderWithEmptyExtension
+#   | V=2,P=false,X=true,CC=0,M=false,PT=111,SeqNum=5807
+#   | Timestamp: 1710483662
+#   | SSRC: 1208951354
+906f16af65f3e8ce480f223a
+
+# lines 37-43: dummyRtpPayload
+4242424242424242424242424242424242424242
+
+# lines 45-56: rtpHeaderSimpleSdesExtension
+#   | BEDE, length=1
+#   | ExtId=1,Length=0(1 byte),Data='1',Padding
+bede000110310000
+
+# lines 58-64: rtpHeaderEmojiSdesExtension
+#   | BEDE, length=2
+#   | ExtId=5,Length=3(4 byte),Data='Poop emoji',Padding
+bede000253f09f92a9000000
+
+# lines 66-75: rtpHeaderMaxSdesExtension
+#   | BEDE, length=5
+#   | ExtId=15,Length=15(16 byte),Data='abcdefghijklmnop',Padding
+bede0005ff6162636465666768696a6b6c6d6e6f70000000
+
+# lines 30-34: header
+806f16af65f3e8ce480f223a

@@ -57,4 +57,4 @@ No upstream unit tests for this class (grep of `jvb/src/test` finds no datachann
 
 ## Open questions
 
-1. Does str0m's channel API deliver the peer's protocol string and let us set it on locally opened channels? Resolve by reading str0m's `ChannelConfig` during M2.
+1. Does str0m's channel API deliver the peer's protocol string and let us set it on locally opened channels? resolved: yes to both — str0m parses the DCEP protocol field off the wire (`OpenChannel.protocol`, reference/str0m/src/sctp/dcep.rs:34, 66-76) and `ChannelConfig.protocol` ("Defaults to \"\"", reference/str0m/src/sctp/mod.rs:190-204) is settable on locally opened channels (`new_channel(config)`, reference/str0m/src/channel.rs:198).

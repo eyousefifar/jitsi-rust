@@ -1,0 +1,11 @@
+# Source: reference/lib-jitsi-meet/modules/sdp/SampleSdpStrings.ts (verbatim string-concat literals) (const baseDataMLineSdp)
+# Record: analysis/records/lib-jitsi-meet/modules/sdp/SampleSdpStrings.md
+m=application 9 UDP/DTLS/SCTP webrtc-datachannel
+c=IN IP4 0.0.0.0
+b=AS:30
+a=setup:passive
+a=mid:data
+a=ice-ufrag:adPg
+a=ice-pwd:Xsr05Mq8S7CR44DAnusZE26F
+a=fingerprint:sha-256 6A:39:DE:11:24:AD:2E:4E:63:D6:69:D3:85:05:53:C7:3C:38:A4:B7:91:74:C0:91:44:FC:94:63:7F:01:AB:A9
+a=sctp-port:5000

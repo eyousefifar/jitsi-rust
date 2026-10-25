@@ -67,4 +67,4 @@ No dedicated upstream test; map behavior (reset detection, collision refusal, wi
 
 ## Open questions
 
-1. Fact 2's `2 * PICTURE_MAP_SIZE * 90000` timestamp-jump bound assumes ~1 fps as the slowest picture rate. Whether ultra-low-fps screenshare can false-positive a reset is unverified. Resolve by adding a boundary case to the Rust unit tests when porting.
+1. Fact 2's `2 * PICTURE_MAP_SIZE * 90000` timestamp-jump bound assumes ~1 fps as the slowest picture rate. Whether ultra-low-fps screenshare can false-positive a reset. resolved: add the boundary case at port time — with PICTURE_MAP_SIZE entries at 90 kHz, the bound fires only below ~1 fps sustained for the whole map window; record a Rust unit test with a sub-1-fps trace when porting (a static analysis cannot rule out ultra-low-fps screenshare, but the port test pins the boundary either way).

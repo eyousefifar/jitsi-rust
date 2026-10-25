@@ -31,7 +31,7 @@ Consumed within the jitsi-videobridge rtp wire-codec workstream; collaborator re
 
 ## Behavior notes
 
-1. See Purpose and Tests; the assertions pin the behavior contract. `unverified` until the port pass exercises it.
+1. See Purpose and Tests; the assertions pin the behavior contract — the suite lives at jitsi-videobridge:rtp/src/test/kotlin/org/jitsi/rtp/rtcp/rtcpfb/transport_layer_fb/tcc/RtcpFbTccPacketTest.kt:31. The Rust port pass replays them.
 
 ## Rust design
 

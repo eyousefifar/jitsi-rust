@@ -1,0 +1,7 @@
+<!-- Source: reference/jicofo/jicofo-common/src/test/kotlin/org/jitsi/jicofo/conference/source/SourceTest.kt:30-58 (ssrc 1, name 'name-1'/'source-name-value', videoType camera/desktop, msid 'msid'/'msid-value', owner 'abcdabcd') and Source.kt:56-75 (toPacketExtension serialization order) -->
+<!-- Record: analysis/records/jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/conference/source/Source.md -->
+<!-- Constructed wire form of one <source> with name, msid parameter and video-type, plus its ssrc-info owner child. -->
+<source ssrc='1' name='source-name-value' videoType='desktop' xmlns='urn:xmpp:jingle:apps:rtp:ssma:0'>
+  <parameter name='msid' value='msid-value'/>
+  <ssrc-info xmlns='http://jitsi.org/jitmeet' owner='abcdabcd'/>
+</source>

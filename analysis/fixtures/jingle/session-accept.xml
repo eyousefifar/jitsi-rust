@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtensionTest.kt:34-39 (verbatim parseStanza literal) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/jitsimeet/ClientVersionPacketExtension.md -->
+<!-- session-accept carrying the focus client-version extension (exact wire form parsed upstream; -->
+<!-- whitespace matters: no character data between elements). -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='id'><jingle xmlns='urn:xmpp:jingle:1' action='session-accept' sid='sid'><client-version xmlns='http://jitsi.org/protocol/focus' version='abc1234'/></jingle></iq>

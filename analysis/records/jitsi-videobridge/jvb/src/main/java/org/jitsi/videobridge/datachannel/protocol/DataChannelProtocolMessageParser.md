@@ -56,4 +56,4 @@ No upstream tests exist (`tests_to_port` empty for that reason). Rust unit tests
 
 ## Open questions
 
-1. Do stock clients ever send PPIDs other than 50/51/53 on this stream? Resolve from a libwebrtc datachannel capture in the fixture set.
+1. Do stock clients ever send PPIDs other than 50/51/53 on this stream? blocked: needs a libwebrtc datachannel capture under analysis/fixtures/ — none exists; statically, the bridge's own handler only treats 50/51/53 (per this record's facts) and dcsctp4j exposes the others raw, so unexpected PPIDs would be ignored either way.

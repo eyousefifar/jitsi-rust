@@ -1,0 +1,4 @@
+<!-- Source: reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/TransferredPacketExtension.java:32-45 (element transferred, ns urn:xmpp:jingle:transfer:0, no attributes/children) -->
+<!-- Record: analysis/records/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jingle/TransferredPacketExtension.md -->
+<!-- Constructed round-trip fixture: the empty <transferred/> element as a direct jingle child. -->
+<iq from='room@conference.example.com/abcdabcd' to='focus@auth.example.com' type='set' id='transfer-3'><jingle xmlns='urn:xmpp:jingle:1' action='session-info' sid='sid'><transferred xmlns='urn:xmpp:jingle:transfer:0'/></jingle></iq>

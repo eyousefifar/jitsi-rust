@@ -1,0 +1,20 @@
+<!-- Source: reference/lib-jitsi-meet/modules/sdp/SDPDiffer.spec.ts:16-74 (asserted ssrc/name/msid values) and SDPDiffer.ts:67-121 (toJingle element shape) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/sdp/SDPDiffer.spec.md -->
+<!-- Constructed expected XML for the 'source-names' case (old SDP -> new SDP adds the video sources): -->
+<!-- element shape per SDPDiffer.toJingle; ssrc/name/msid values verbatim from the spec's testSdpOld/New. -->
+<jingle xmlns='urn:xmpp:jingle:1' action='source-add'>
+  <content name='video'>
+    <description media='video' xmlns='urn:xmpp:jingle:apps:rtp:1'>
+      <source xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' name='a8f7g30-v0' ssrc='4004'>
+        <parameter name='msid' value='7C0035E5-2DA1-4AEA-804A-9E75BF9B3768 225E9CDA-0384-4C92-92DD-E74C1153EC68'/>
+      </source>
+      <source xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' name='a8f7g30-v0' ssrc='4005'>
+        <parameter name='msid' value='7C0035E5-2DA1-4AEA-804A-9E75BF9B3768 225E9CDA-0384-4C92-92DD-E74C1153EC68'/>
+      </source>
+      <ssrc-group xmlns='urn:xmpp:jingle:apps:rtp:ssma:0' semantics='FID'>
+        <source ssrc='4004'/>
+        <source ssrc='4005'/>
+      </ssrc-group>
+    </description>
+  </content>
+</jingle>

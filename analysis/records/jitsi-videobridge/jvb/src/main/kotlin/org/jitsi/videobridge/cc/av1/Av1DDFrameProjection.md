@@ -65,4 +65,4 @@ Port `Av1DDAdaptiveSourceProjectionTest.kt`; it asserts projected seq/timestamp/
 
 ## Open questions
 
-1. Whether any client sends a DD extension whose re-encoded length differs from the original (forcing the remove-plus-add path in `reencodeDdExt`, Av1DDPacket.kt:151-154) — affects buffer headroom needs in the Rust port. unverified; resolve with a capture of Chrome AV1 SVC traffic.
+1. Whether any client sends a DD extension whose re-encoded length differs from the original (forcing the remove-plus-add path in `reencodeDdExt`, Av1DDPacket.kt:151-154) — affects buffer headroom needs in the Rust port. blocked: needs a capture of Chrome AV1 SVC traffic; no capture exists under analysis/fixtures/.

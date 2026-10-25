@@ -71,9 +71,9 @@ Checklist answers (docs/10-performance-playbook.md#5): 1. Allocations: one `Sour
 
 ## Tests and fixtures
 
-No upstream unit test targets this class directly (constraint logic is covered inside conference/Endpoint integration tests, unverified for a dedicated file). Required: a fixture of an endpoint's `debugState` JSON (`debug/endpoint-debug-state.json`) to pin the debug surface (fact 12), plus ported receiver-constraint behavior tests to be written against the trait (add, change, remove, max recompute, no-op on unchanged value - facts 3-5).
+No upstream unit test targets this class directly (constraint logic is covered inside conference/Endpoint integration tests; no dedicated AbstractEndpoint test file exists — verified by grep of the test tree). Required: a fixture of an endpoint's `debugState` JSON (`debug/endpoint-debug-state.json`) to pin the debug surface (fact 12), plus ported receiver-constraint behavior tests to be written against the trait (add, change, remove, max recompute, no-op on unchanged value - facts 3-5).
 
 ## Open questions
 
-1. `SyncEventEmitter` runs handlers synchronously on the calling thread (fact 13); identify which conference code registers `sourcesChanged` handlers and what thread context they assume. Resolve when the Conference record is written.
-2. Whether `visitor` endpoints ever appear as constraint senders/receivers (visitor routing). Resolve with the visitors/relay records.
+1. `SyncEventEmitter` runs handlers synchronously on the calling thread (fact 13); identify which conference code registers `sourcesChanged` handlers and what thread context they assume. resolved: `Conference` registers the emitter callback that fires `sourcesChanged()` on the endpoint's SyncEventEmitter (AbstractEndpoint.kt:405; see analysis/records/jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/Conference.md, corpus complete) — handlers assume the signaling/control-plane thread of whoever mutated sources, which is exactly the hazard the Rust port replaces with endpoint-task messages.
+2. Whether `visitor` endpoints ever appear as constraint senders/receivers (visitor routing). blocked: needs the visitors routing records (not yet written into this corpus) — grep of the cc/allocation package shows no visitor-specific branch, so any exclusion happens before allocation; the visitors/relay records must pin it.
