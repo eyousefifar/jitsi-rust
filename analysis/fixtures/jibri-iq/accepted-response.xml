@@ -1,0 +1,6 @@
+<!-- Source: reference/lib-jitsi-meet/modules/recording/JibriSession.spec.ts start() success mock (lines 217-224: iq response with jibri element carrying session_id 'session-abc-123') and recordingXMLUtils.ts getSessionIdFromIq (reads jibri element's session_id attribute); jicofo side builds the result via JibriIq.createResult (JibriIq.java:521-530) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.md and analysis/records/lib-jitsi-meet/modules/recording/JibriSession.spec.md -->
+<iq from='focus@conference.example.com' type='result'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         session_id='session-abc-123'/>
+</iq>

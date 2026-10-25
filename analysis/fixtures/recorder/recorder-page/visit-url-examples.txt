@@ -1,0 +1,14 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt visit() (lines 48-72) and ExternalAPIPageTest.kt (lines 36-68), verbatim
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPageTest.md
+# The recorder page is recorder.html extracted to a local file and loaded with query params:
+#   file://...?room=<room>&baseUrl=<baseUrl>[&tenant=<tenant>][&config=<json>]
+# room = callName.substringAfterLast('/').lowercase()
+# tenant = explicit tenant with "." -> "/" (e.g. a.b -> a/b), else the baseUrl path when set
+# config = urlParams parsed into a nested JSON object ("config.a.b" -> {"config":{"a":{"b":...}}})
+# URL-join table from ExternalAPIPageTest (callName input -> room, tenant):
+#   roomname            -> room=roomname  tenant=(empty)
+#   tenant/roomname     -> room=roomname  tenant=tenant
+#   tenant/abc/roomname -> room=roomname  tenant=abc
+#   org/tenant/abc/test -> room=test      tenant=abc
+# baseUrl-path tenant case (ExternalAPIPageTest "derive tenant from baseUrl path"):
+#   CallUrlInfo("https://meet.example.com/tenant-test", "room-test", "") -> room=room-test tenant=tenant-test

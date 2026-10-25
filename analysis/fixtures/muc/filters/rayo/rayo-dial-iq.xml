@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/helpers/xmpp_client.js (sendRayoIq lines 344-399: iq set to roomJid/focus with <dial xmlns='urn:xmpp:rayo:1' to='sip:test@example.com' from='fromdomain'> and header children name=JvbRoomName/JvbRoomPassword) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_iq_rayo.md ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_iq_rayo.md (dial forwarded to jigasi with stripped/rewritten headers) -->
+<!-- Rayo dial IQ as the test helper sends it: the dial targets the focus occupant, JvbRoomName must -->
+<!-- match the room (mod_filter_iq_rayo strips client headers and re-adds its own). -->
+<iq type="set" to="room@conference.localhost/focus" id="rayo-1">
+    <dial xmlns="urn:xmpp:rayo:1" to="sip:test@example.com" from="fromdomain">
+        <header xmlns="urn:xmpp:rayo:1" name="JvbRoomName" value="room@conference.localhost"/>
+    </dial>
+</iq>

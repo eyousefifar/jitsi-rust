@@ -59,4 +59,4 @@ Upstream reference test: `Worker.spec.ts` (lib-jitsi-meet:modules/e2ee/Worker.sp
 
 ## Open questions
 
-1. `RTCTransformEvent` support is probed at script load (Worker.ts:145). Confirm Safari and Firefox coverage claims against caniuse when we test E2EE on web targets. Marked unverified.
+1. `RTCTransformEvent` support is probed at script load (Worker.ts:145). Confirm Safari and Firefox coverage claims against caniuse when we test E2EE on web targets. Marked unverified. blocked: caniuse verification at web E2EE testing time

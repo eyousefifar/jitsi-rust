@@ -58,4 +58,4 @@ Upstream reference test: `JitsiConferenceErrors.spec.ts` checks the exported con
 
 ## Open questions
 
-1. Which exact stanza each server plugin sends for `no-main-participants` versus `no-visitors-lobby`. `ChatRoom.ts:1886-1936` reads the client side. Resolve with the Prosody plugin records (`mod_muc_...` in the jitsi-meet prosody-plugins worklist).
+1. Which exact stanza each server plugin sends for `no-main-participants` versus `no-visitors-lobby`. `ChatRoom.ts:1886-1936` reads the client side. Resolve with the Prosody plugin records (`mod_muc_...` in the jitsi-meet prosody-plugins worklist). resolved: see analysis/records/jitsi-meet/resources/prosody-plugins/mod_visitors.md (corpus complete)

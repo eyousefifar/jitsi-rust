@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_room_metadata_component.lua (getMetadataJSON lines 135-149: {"type":"room_metadata","metadata":{...}}; broadcastMetadata/send_metadata send it as a <json-message> to occupants) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_room_metadata_component.md -->
+<!-- 2/2 Metadata broadcast: the full jitsiMetadata table wrapped in the room_metadata envelope -->
+<!-- (jicofo-only fields like recordingParams are stripped from client copies). Metadata content is -->
+<!-- the server-maintained table; the sample shows the well-known lobbyEnabled flag written by -->
+<!-- mod_muc_lobby_rooms. -->
+<message from="metadata.localhost" to="user@localhost/res">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"room_metadata","metadata":{"lobbyEnabled":true}}</json-message>
+</message>

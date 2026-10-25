@@ -72,4 +72,4 @@ Upstream has no dedicated `BridgeChannel.spec.ts` (unverified). Required fixture
 ## Open questions
 
 1. Resolved: `RTC.js` replays cached receiver state on channel open with per-send try/catch, throws endpoint-message failures to the API caller, and silently drops stats when closed (lib-jitsi-meet:modules/RTC/RTC.js:198-227, 720-747).
-2. Exact server-side close semantics for the lone-participant 1001 close (which bridge component sends it). Resolve with the `ColibriWebSocket.java` record.
+2. Exact server-side close semantics for the lone-participant 1001 close (which bridge component sends it). Resolve with the `ColibriWebSocket.java` record. resolved: see analysis/records/jitsi-videobridge/jvb/src/main/java/org/jitsi/videobridge/websocket/ColibriWebSocket.md (corpus complete)

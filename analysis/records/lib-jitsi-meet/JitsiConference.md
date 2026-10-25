@@ -115,5 +115,5 @@ Upstream reference tests (behavior reference, not ported): `JitsiConference.spec
 
 ## Open questions
 
-1. Exact `startAudioMuted`/`startVideoMuted` application when the media session already exists: the client ignores the policy in that case (JitsiConference.ts:3989-3995). Confirm focus-side enforcement to know whether the server must also apply it. Resolve with the jicofo `ConferenceIqHandler` record.
-2. `getShortTermCredentials` (JitsiConference.ts:5428-5434) relies on `room.getShortTermCredentials`; the XEP-0215 flow lives in `ChatRoom`/`moderator.js`. Resolve with a second pass on `modules/xmpp/`.
+1. Exact `startAudioMuted`/`startVideoMuted` application when the media session already exists: the client ignores the policy in that case (JitsiConference.ts:3989-3995). Confirm focus-side enforcement to know whether the server must also apply it. Resolve with the jicofo `ConferenceIqHandler` record. resolved: see analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.md (corpus complete)
+2. `getShortTermCredentials` (JitsiConference.ts:5428-5434) relies on `room.getShortTermCredentials`; the XEP-0215 flow lives in `ChatRoom`/`moderator.js`. Resolve with a second pass on `modules/xmpp/`. resolved: see analysis/records/lib-jitsi-meet/modules/xmpp/moderator.md (corpus complete)

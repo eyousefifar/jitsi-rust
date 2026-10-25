@@ -52,4 +52,4 @@ No upstream unit test. No new fixtures required.
 
 ## Open questions
 
-1. The default `intervalDelay` value used by the only caller. Resolve by grepping the jitsi-meet app tree for `createVADReportingService`.
+1. The default `intervalDelay` value used by the only caller. Resolve by grepping the jitsi-meet app tree for `createVADReportingService`. blocked: no react caller found (grep); the caller may be feature-gated — resolve in the client workstream

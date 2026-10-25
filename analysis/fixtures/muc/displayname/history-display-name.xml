@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_displayname.lua (muc-add-history hook lines 116-155: <display-name xmlns='http://jitsi.org/protocol/display-name' source='token|guest|visitor'>; muc-broadcast-message lines 110-114 strips nick/display-name from live messages) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_displayname.md -->
+<!-- Message history copy with the display-name extension injected (name from the token context for -->
+<!-- authenticated users, from the presence <nick> for guests, or from a visitor relay's own -->
+<!-- display-name element). Live broadcast copies carry no nick/display-name; only history does. -->
+<message xmlns="jabber:client" to="room@conference.localhost" from="room@conference.localhost/abc123" type="groupchat" id="msg-1">
+    <body>Hello everyone</body>
+    <display-name xmlns="http://jitsi.org/protocol/display-name" source="token">John Doe</display-name>
+</message>

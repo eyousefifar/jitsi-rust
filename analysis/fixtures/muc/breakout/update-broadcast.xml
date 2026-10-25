@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.lua (broadcast_breakout_rooms lines 160-204: {"type":"breakout_rooms","event":"features/breakout-rooms/update","roomCounter":N,"rooms":{...}}; on_message lines 344-366: move-to-room event json to the participant) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.md -->
+<!-- 2/2 Update broadcast from the breakout_rooms component to all non-admin occupants of the main room and -->
+<!-- every breakout room: the rooms map is keyed by internal room jid with subject/participants, and -->
+<!-- targeted move-to-room events are delivered to a moved participant. -->
+<message from="breakout.jitmeet.example.com" to="user@jitmeet.example.com/res">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"breakout_rooms","event":"features/breakout-rooms/update","roomCounter":2,"rooms":{}}</json-message>
+</message>

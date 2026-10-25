@@ -1,0 +1,13 @@
+{
+  "iss": "jitsi",
+  "aud": "jitsi",
+  "sub": "*",
+  "iat": 1750000000,
+  "exp": 1750003600,
+  "room": "room",
+  "context": {
+    "user": {
+      "moderator": true
+    }
+  }
+}

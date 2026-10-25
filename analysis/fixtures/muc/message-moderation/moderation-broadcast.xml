@@ -1,0 +1,14 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.lua (build_moderation_broadcast lines 226-242: message from room.jid type groupchat, apply-to fasten, moderated by, retract, reason, no-store hint) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.md -->
+<!-- 2/4 The broadcast the room emits for a successful moderation: carries no body, by is the sending -->
+<!-- occupant's nick, no-store hint keeps it out of client-side archives. id.medium() generates the -->
+<!-- stanza id (the upstream spec stubs it as 'generated-id'). -->
+<message from="room@conference.example.com" type="groupchat" id="generated-id">
+    <apply-to xmlns="urn:xmpp:fasten:0" id="msg-1">
+        <moderated xmlns="urn:xmpp:message-moderate:1" by="room@conference.example.com/moderator-nick">
+            <retract xmlns="urn:xmpp:message-retract:1"/>
+            <reason>spam</reason>
+        </moderated>
+    </apply-to>
+    <no-store xmlns="urn:xmpp:hints"/>
+</message>

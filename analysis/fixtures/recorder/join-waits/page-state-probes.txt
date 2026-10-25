@@ -1,0 +1,9 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt visit() (lines 76-86) and ExternalAPIPageTest.kt (lines 16-33), scripts verbatim
+# Record: analysis/records/jibri/src/test/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPageTest.md
+# return window.jibriPageState?.apiError;
+#   -> null while joining; non-null string aborts the join with IllegalStateException("API error: ...")
+# return window.jibriPageState?.conferenceJoined === true;
+#   -> the join gate; must become exactly Boolean true within 30 s
+# Test expectations (ExternalAPIPageTest, verbatim):
+#   apiError=null + conferenceJoined=true  -> visit() == true
+#   apiError=null + conferenceJoined=false -> visit() == false

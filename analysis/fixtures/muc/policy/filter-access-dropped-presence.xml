@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_filter_access.lua (incoming_presence_filter lines 14-23: presence from domains outside muc_filter_whitelist is silently dropped) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_filter_access.md -->
+<!-- Access filter: presence sent to the MUC component from a sender domain not in muc_filter_whitelist -->
+<!-- is dropped (returns true) with only an error log of the top tag; no error reply goes back. -->
+<!-- Example stanza shape that would be filtered: -->
+<presence from="user@unauthorized.example.com/res" to="room@conference.localhost/user">
+    <x xmlns="http://jabber.org/protocol/muc"/>
+</presence>

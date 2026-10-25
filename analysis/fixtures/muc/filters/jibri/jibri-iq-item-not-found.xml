@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filter_iq_jibri.lua (line 43: cancel/item-not-found when the room does not exist) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_iq_jibri.md -->
+<!-- 3/3 Jibri IQ for an unknown room: cancel/item-not-found. -->
+<iq type="error" to="user@example.com/res" id="jibri-1">
+    <jibri xmlns="http://jitsi.org/protocol/jibri" action="start" recording_mode="file"/>
+    <error type="cancel">
+        <item-not-found xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+    </error>
+</iq>

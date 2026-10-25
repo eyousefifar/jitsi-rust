@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_limit_messages.lua (error_text line 33; announcement broadcast lines 87-89; rejection via st.error_reply(stanza,'cancel','not-allowed',error_text) line 96) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_limit_messages.md -->
+<!-- 1/2 Message-limit announcement: on the first message above muc_limit_messages_count the room -->
+<!-- broadcasts this groupchat message (from the room jid, id.medium() stanza id). -->
+<message from="room@conference.localhost" type="groupchat" id="generated-id">
+    <body>The message limit for the room has been reached. Messaging is now disabled.</body>
+</message>

@@ -1,0 +1,7 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/AVModeration.ts (enable(), lines 81-102); reference/jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.lua (on_message lines 188-262) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.md ; analysis/records/lib-jitsi-meet/modules/xmpp/AVModeration.md -->
+<!-- Moderator enables AV moderation for a media type: message to the av_moderation component with -->
+<!-- <av_moderation enable='true' mediaType='audio'/>. mediaType must be audio, video or desktop. -->
+<message to="avmoderation.jitmeet.example.com">
+    <av_moderation enable="true" mediaType="audio"/>
+</message>

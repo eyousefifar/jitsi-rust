@@ -51,4 +51,4 @@ No upstream test. No fixture needed: the wire surface is only the shared `e2ee.e
 
 ## Open questions
 
-1. The `kind` string in the receiver setup is passed but unused by the worker (E2EEContext.js:101-117). Resolve with a WebRTC API doc check when we build a headless client.
+1. The `kind` string in the receiver setup is passed but unused by the worker (E2EEContext.js:101-117). Resolve with a WebRTC API doc check when we build a headless client. blocked: WebRTC API doc check at headless-client build time

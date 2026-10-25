@@ -1,0 +1,12 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_end_meeting.lua (handle_terminate_meeting lines 123-129: silent-reconnect destroys with alternate-venue jid and reason 'The meeting has been terminated silently', otherwise nil jid and 'The meeting has been terminated') -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_end_meeting.md -->
+<!-- 1/2 End-meeting (backend POST /end-meeting?conference=<room-jid>) room-destroy presence: -->
+<!-- clients see MUC_DESTROYED with this reason and no alternate venue. -->
+<presence to="user@example.com/res" from="room@conference.localhost/user" type="unavailable">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <destroy>
+            <reason>The meeting has been terminated</reason>
+        </destroy>
+    </x>
+</presence>

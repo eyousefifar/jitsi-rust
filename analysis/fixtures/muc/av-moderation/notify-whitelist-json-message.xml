@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.lua (notify_whitelist_change lines 83-132: whitelists/removed/approved/mediaType keys, empty-whitelist sanitization) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.md -->
+<!-- AV moderation whitelist change: moderators receive the whitelists map, the approved participant -->
+<!-- receives the approved:true form. Empty whitelists are dropped so they never encode as {}. -->
+<message from="avmoderation.jitmeet.example.com" to="user@jitmeet.example.com/res">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"av_moderation","room":"room@conference.jitmeet.example.com","whitelists":{"audio":["room@conference.jitmeet.example.com/focus"]},"mediaType":"audio"}</json-message>
+</message>

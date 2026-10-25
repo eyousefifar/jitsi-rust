@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_speakerstats_component.lua (on_message lines 67-72: inbound <speakerstats xmlns='http://jitsi.org/jitmeet' room=... silence=.../>; broadcast lines 264-291: {"type":"speakerstats","users":{nick:{displayName,totalDominantSpeakerTime,faceLandmarks}}}) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_speakerstats_component.md -->
+<!-- 1/2 Dominant speaker event from a client to the speakerstats component (room attribute is the -->
+<!-- rewritten room jid; silence marks a silent dominant-speaker interval). -->
+<message to="speakerstats.jitmeet.example.com" from="user@jitmeet.example.com/deadbeef">
+    <speakerstats xmlns="http://jitsi.org/jitmeet" room="room@conference.jitmeet.example.com" silence="false"/>
+</message>

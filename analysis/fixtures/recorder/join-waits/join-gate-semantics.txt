@@ -1,0 +1,19 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt visit() (lines 25-62), ExternalAPIPage.kt visit() (lines 48-93), JibriSelenium.kt joinCall (lines 350-405)
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.md (fact 1) and jibri/src/main/kotlin/org/jitsi/jibri/selenium/JibriSelenium.md (fact 5)
+# Join-gate semantics pinned from the source. NOTE: a recorded join TIMELINE of poll results
+# against a stock jitsi-meet page (per AppCallPage.md "Tests and fixtures") requires a live
+# browser capture and is not extractable from reference/ - it is recorded here as unavailable.
+# Gate 1 (CallPage/AppCallPage):
+#   WebDriverWait 30 s, polling APP.conference._room.isJoined();
+#   Boolean result drives the gate; a caught error message string = not joined;
+#   TimeoutException -> log "Timed out waiting for call page to load", return false.
+# Gate 2 (ExternalAPIPage, when jibri.selenium.use-external-api is true):
+#   WebDriverWait 30 s polling two scripts:
+#     "return window.jibriPageState?.apiError;" - non-null raises IllegalStateException("API error: $apiError")
+#     "return window.jibriPageState?.conferenceJoined === true;" - must be Boolean true
+#   TimeoutException -> "Failed to join conference: timeout waiting for conferenceJoined event", false.
+# After the gate (JibriSelenium.joinCall):
+#   unmute() failure or visit() failure -> FailedToJoinCall;
+#   success -> inject tracker scripts, store call URL, emit CallJoined.
+# Poll cadence: WebDriverWait default poll (500 ms in Selenium) is unverified for this setup
+# (AppCallPage.md open question 1); the Rust port should poll on a similar cadence.

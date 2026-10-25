@@ -68,5 +68,5 @@ Fixture on our side: a `VideoTypeMessage` with `desktop-high-fps` captured from 
 
 ## Open questions
 
-1. `resolution` in track constraints is enabled only under `testing.testMode` and may crash Chromium on window resize (ScreenObtainer.ts:332-338). Confirm no production path sets it; resolve by grepping `jitsi-meet:config.js` for `desktopSharingResolution`.
-2. The engine-version gates of fact 6 go up to Chromium 111 (ScreenObtainer.ts:264-283). Confirm the current libwebrtc M155 build in react-native-webrtc maps to the RN variant path, which uses none of these gates (docs/05-client-integration-rn.md#2). Resolve with the client workstream at RN integration time.
+1. `resolution` in track constraints is enabled only under `testing.testMode` and may crash Chromium on window resize (ScreenObtainer.ts:332-338). Confirm no production path sets it; resolve by grepping `jitsi-meet:config.js` for `desktopSharingResolution`. blocked: config audit: confirm no production path sets testing.testMode (deployment-config second pass)
+2. The engine-version gates of fact 6 go up to Chromium 111 (ScreenObtainer.ts:264-283). Confirm the current libwebrtc M155 build in react-native-webrtc maps to the RN variant path, which uses none of these gates (docs/05-client-integration-rn.md#2). Resolve with the client workstream at RN integration time. blocked: runtime verification against the react-native-webrtc M155 build

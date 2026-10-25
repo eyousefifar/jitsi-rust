@@ -1,0 +1,13 @@
+# Source: reference/docker-jitsi-meet/prosody/rootfs/defaults/rules.d/jvb_muc_presence_filter.pfw (defaults from the template variables, lines 1-4)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/mod_firewall.md ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/conditions.lib.md ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/actions.lib.md
+# The same rule with the template defaults filled in (all four values are verbatim upstream defaults).
+# FROM/TO use the mod_firewall zone conditions; INSPECT uses the conditions.lib.lua stanza inspection
+# syntax {ns}tag/child@attr=value; DROP. is an actions.lib.lua action.
+FROM: jvbbrewery@muc.jvb.meet.jitsi
+TO: jvb@auth.jvb.meet.jitsi
+KIND: presence
+# Seems safer to allow all "unavailable" to pass
+TYPE: available
+# Allow self-presence (code=110)
+NOT INSPECT: {http://jabber.org/protocol/muc#user}x/status@code=110
+DROP.

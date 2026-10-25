@@ -1,0 +1,8 @@
+<!-- Source: reference/lib-jitsi-meet/modules/recording/JibriSession.spec.ts "should handle 503 service-unavailable error" (lines 246-256: iq type=error, error code 503, service-unavailable child, text 'No Jibri instances available'); jicofo answers item_not_found when no conference accepts per JibriIqHandler.kt:67-72 (fact 3) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.md -->
+<iq from='focus@conference.example.com' type='error'>
+  <error code='503'>
+    <service-unavailable xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/>
+    <text xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'>No Jibri instances available</text>
+  </error>
+</iq>

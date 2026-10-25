@@ -1,0 +1,31 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/service/JibriServiceStateMachine.kt (events lines 23-28, initial state line 46, StartingUp rules 48-68, Running rules 70-79, terminal 81-91, notify-on-change 93-100, registerSubComponent 105-108)
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/service/JibriServiceStateMachine.md (facts 2-7)
+# Component states: StartingUp | Running | Error(JibriError) | Finished
+# Events: SubComponent(id, state). toJibriServiceEvent maps ComponentState variants 1:1.
+# registerSubComponent(id): seeds state map[id] = StartingUp (no machine transition).
+# Initial machine state: StartingUp.
+#
+# In StartingUp:
+#   SubComponent(_, Error)      -> Error
+#   SubComponent(_, Finished)   -> Finished
+#   SubComponent(_, Running)    -> Running ONLY if every registered subcomponent is Running,
+#                                  otherwise hold StartingUp
+#   SubComponent(_, StartingUp) -> no-op (hold)
+#
+# In Running:
+#   SubComponent(_, Error)      -> Error
+#   SubComponent(_, Finished)   -> Finished
+#   SubComponent(_, StartingUp | Running) -> invalid transition (tinder machine would throw;
+#                                  no upstream rule exists)
+#
+# Terminal states Error and Finished: every event ignored (no transition, no notify).
+#
+# Notify rule: handlers are notified only when the state CLASS actually changes
+# (onTransition, lines 93-100); JibriManager stops the service on Error/Finished.
+#
+# Fixture sequences (per JibriServiceStateMachine.md "Tests and fixtures"):
+#   [SubComponent("Selenium", Running), SubComponent("Ffmpeg Capturer", Running)] -> StartingUp, StartingUp, Running
+#   Running; SubComponent("Ffmpeg Capturer", Error)                               -> Error
+#   Error; SubComponent(_, Running)                                               -> ignored
+# Observed sequences recorded against a stock jibri run are unavailable (no live capture in
+# reference/); this table is extracted from the source rules.

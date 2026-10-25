@@ -1,0 +1,13 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/Caps.ts (_fixChatRoomPresenceMap lines 160-172: <c hash='sha-1' node=... ver=... xmlns=Strophe.NS.CAPS>; node default 'http://jitsi.org/jitsimeet' line 99; HASH='sha-1' line 15; Strophe.NS.CAPS = http://jabber.org/protocol/caps; _updateRoomWithExternalFeatures lines 206-222: features element with feature var children) -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/Caps.md -->
+<!-- XEP-0115 capabilities in MUC presence: the c node carries the sha-1 ver generated from the -->
+<!-- client's disco identities+features (generateSha lines 46-60, base64 sha-1 - opaque runtime -->
+<!-- value, placeholder shown); external features (e.g. jicofo-provided) ride along in the features -->
+<!-- element. Feature var http://jitsi.org/protocol/jigasi is the upstream jicofo signal. -->
+<presence to="room@conference.localhost/abc123" from="user@example.com/res">
+    <x xmlns="http://jabber.org/protocol/muc"/>
+    <c xmlns="http://jabber.org/protocol/caps" hash="sha-1" node="http://jitsi.org/jitsimeet" ver="sha1.b64_sha1(identities+features)"/>
+    <features xmlns="jabber:client">
+        <feature var="http://jitsi.org/protocol/jigasi"/>
+    </features>
+</presence>

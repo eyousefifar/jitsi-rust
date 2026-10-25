@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_allowners.lua (muc-occupant-joined promotion line 80: room:set_affiliation(true, occupant.bare_jid, "owner"); filter_stanza lines 103-143) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_allowners.md -->
+<!-- Allowners: every occupant is promoted to owner affiliation on join. The filter drops the interim -->
+<!-- 'participant' presences so clients only ever see the final owner/moderator presence. -->
+<presence to="user@example.com/res" from="room@conference.localhost/user">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <item affiliation="owner" jid="user@example.com/res" role="moderator"/>
+    </x>
+</presence>

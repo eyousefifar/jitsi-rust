@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.lua (on_message lines 34-127); tests/prosody/mod_filesharing_component_spec.js line 139 (upstream payload literal {fileId:'file1', name:'test.pdf'}); tests/prosody/mod_filesharing_component_spec.js header lines 14-15 (component filesharing.localhost) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.md ; analysis/records/lib-jitsi-meet/modules/xmpp/FileSharing.md -->
+<!-- Add-file request: client sends <file-sharing type='add'> whose text is the file metadata JSON. -->
+<!-- Sender must be a room occupant with the file-upload feature; Prosody overwrites -->
+<!-- authorParticipantId/Jid/Name and conferenceFullName to prevent spoofing. -->
+<message to="filesharing.localhost" from="user@localhost/res">
+    <file-sharing xmlns="http://jitsi.org/jitmeet" type="add">{"fileId":"file1","name":"test.pdf"}</file-sharing>
+</message>

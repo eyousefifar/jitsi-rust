@@ -70,5 +70,5 @@ Fixture needed on our side before the SSRC-rewriting conformance pass: a recorde
 
 ## Open questions
 
-1. The Chrome wedge itself is only described in the class comment (RemoteAudioWedgeDetector.ts:75-81). No upstream bug link is cited. A second pass should find the chromium issue to document the trigger conditions for our test lab; resolve by searching the jitsi git history and issue tracker.
-2. `_maybeStartAudioWedgeDetector` gates on `FeatureFlags.isSsrcRewritingSupported()` (JingleSessionPC.ts:678). Confirm which server versions advertise the `ssrc-rewriting` capability and whether our bridge must advertise it; resolve with the jicofo and bridge capability records.
+1. The Chrome wedge itself is only described in the class comment (RemoteAudioWedgeDetector.ts:75-81). No upstream bug link is cited. A second pass should find the chromium issue to document the trigger conditions for our test lab; resolve by searching the jitsi git history and issue tracker. blocked: needs the upstream chromium issue reference (second pass over upstream issue tracker, not in the clone)
+2. `_maybeStartAudioWedgeDetector` gates on `FeatureFlags.isSsrcRewritingSupported()` (JingleSessionPC.ts:678). Confirm which server versions advertise the `ssrc-rewriting` capability and whether our bridge must advertise it; resolve with the jicofo and bridge capability records. resolved: the bridge advertises ssrc-rewriting via caps (docs/04 section 8 lists 'ssrc-rewriting-1'; jvb capabilities records); server versions without it keep the legacy path behind the feature flag

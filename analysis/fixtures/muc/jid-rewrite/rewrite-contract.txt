@@ -1,0 +1,16 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/util.lib.lua (room_jid_match_rewrite lines 66-90, internal_room_jid_match_rewrite lines 93-120, get_room_by_name_and_subdomain lines 147-152; muc_mapper_domain_prefix default 'conference' line 20, muc_mapper_domain_base line 23)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/util.lib.md
+#
+# JID rewrite contract (muc_mapper). With muc_mapper_domain_base=example.com and
+# muc_mapper_domain_prefix=conference (the default):
+#
+#   virtual (client-visible) room jid:   room1@conference.foo.example.com
+#   internal (server) room jid:          [foo]room1@conference.example.com
+#
+# room_jid_match_rewrite maps virtual -> internal ("[foo]room1@conference.example.com when it has
+# a subdomain"); internal_room_jid_match_rewrite maps internal -> virtual. Subdomains are extracted
+# with the bracket node form "[subdomain]node". get_room_by_name_and_subdomain joins
+# jid.join("["..subdomain.."]"..room_name, muc_domain).
+# A MUC stanza fixture exercising the rewrite must therefore use both spellings of the same room,
+# e.g. from="room1@conference.foo.example.com/nick" on client-facing stanzas and
+# "[foo]room1@conference.example.com/nick" inside component-internal routing.

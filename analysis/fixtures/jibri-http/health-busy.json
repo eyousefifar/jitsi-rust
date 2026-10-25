@@ -1,0 +1,10 @@
+{
+  "busyStatus": "BUSY",
+  "health": {
+    "healthStatus": "HEALTHY",
+    "details": {}
+  },
+  "environmentContext": {
+    "name": "meet.jit.si"
+  }
+}

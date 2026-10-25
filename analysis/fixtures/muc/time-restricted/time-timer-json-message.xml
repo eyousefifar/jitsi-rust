@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_time_restricted.lua (send_time_timer lines 58-86; TIME_RESTRICTED_MESSAGE_TYPE line 62; json keys type/durationSeconds/elapsedSeconds) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_time_restricted.md ; analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md (jsonMessage literal, lines 1397-1408) -->
+<!-- Time-timer json-message sent to each occupant on join, from the room JID so lib-jitsi-meet -->
+<!-- surfaces it as NON_PARTICIPANT_MESSAGE_RECEIVED. durationSeconds is the full meeting length -->
+<!-- (conference_max_minutes * 60); the payload here is the verbatim literal from ChatRoom.spec.ts -->
+<!-- ({"type":"time_restricted","durationSeconds":300,"elapsedSeconds":0}). -->
+<message from="someroom@muc.example.com" to="user@example.com/res" xmlns="jabber:client">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"time_restricted","durationSeconds":300,"elapsedSeconds":0}</json-message>
+</message>

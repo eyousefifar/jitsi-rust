@@ -67,4 +67,4 @@ Upstream reference test: `JitsiMeetJS.spec.ts` (lib-jitsi-meet:JitsiMeetJS.spec.
 
 ## Open questions
 
-1. `setNetworkInfo` forwards to `NetworkInfo.updateNetworkInfo` (lib-jitsi-meet:JitsiMeetJS.ts:650-652); confirm whether React Native is the only caller. Resolve by grepping the jitsi-meet app tree.
+1. `setNetworkInfo` forwards to `NetworkInfo.updateNetworkInfo` (lib-jitsi-meet:JitsiMeetJS.ts:650-652); confirm whether React Native is the only caller. Resolve by grepping the jitsi-meet app tree. resolved: not RN-only: the react web app also dispatches setNetworkInfo via its net-info middleware (jitsi-meet:react/features/base/net-info/middleware.ts:5,40)

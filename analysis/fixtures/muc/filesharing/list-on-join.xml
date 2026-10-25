@@ -1,0 +1,6 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.lua (occupant_joined lines 129-154: list json-message on join); fileId 'file1' from tests/prosody/mod_filesharing_component_spec.js line 139 -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.md -->
+<!-- 3/3 New occupant gets the current file set on join: {"type":"file-sharing","event":"list","files":...}. -->
+<message from="filesharing.localhost" to="user@localhost/res">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"file-sharing","event":"list","files":{"file1":{"fileId":"file1","name":"test.pdf"}}}</json-message>
+</message>

@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ANALYSIS = ROOT / "analysis"
 RECORDS = ANALYSIS / "records"
 INDEXES = ANALYSIS / "indexes"
+FIXTURES = ANALYSIS / "fixtures"
 REFERENCE = ROOT / "reference"
 DOCS = ROOT / "docs"
 
@@ -225,6 +226,22 @@ def build_indexes(items: list, records: dict) -> None:
         proto[k]["records"] = sorted(set(proto[k]["records"]))
         proto[k]["fixtures"] = sorted(set(proto[k]["fixtures"]))
     (INDEXES / "protocol-index.json").write_text(json.dumps(dict(sorted(proto.items())), indent=1) + "\n")
+
+    # fixture coverage summary (M0.9): families referenced vs present under analysis/fixtures
+    fams = sorted({f for v in proto.values() for f in v["fixtures"]})
+    have = sorted(str(p.relative_to(FIXTURES)) for p in FIXTURES.rglob("*") if p.is_file() and p.name != ".gitkeep")
+
+    def covered(fam: str) -> bool:
+        if fam.endswith("/"):
+            return any(h.startswith(fam) for h in have)
+        return fam in have or any(h.startswith(fam.rsplit(".", 1)[0] + ".") for h in have)
+
+    extracted = [f for f in fams if covered(f)]
+    lines = ["# Fixture coverage (generated)", "",
+             f"{len(extracted)}/{len(fams)} referenced fixture families have files under analysis/fixtures/.",
+             "Authoritative per-family detail: analysis/FIXTURE-REPORT.json (tools/fixture_report.py).",
+             "Families not yet extracted are listed with reasons in analysis/FIXTURE-TODO.md.", ""]
+    (INDEXES / "fixture-coverage.md").write_text("\n".join(lines) + "\n")
 
 
 _status_of = {}

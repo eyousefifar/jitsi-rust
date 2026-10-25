@@ -56,4 +56,4 @@ Behavior reference only. Fixture: a disco presence with the `https://jitsi.org/m
 
 ## Open questions
 
-1. `config.e2ee.externallyManagedKey` mode is used by our own apps for external key management; confirm the react app side contract. Resolve with a second pass on `jitsi-meet/react/features/e2ee`.
+1. `config.e2ee.externallyManagedKey` mode is used by our own apps for external key management; confirm the react app side contract. Resolve with a second pass on `jitsi-meet/react/features/e2ee`. blocked: second pass over jitsi-meet/react/features/e2ee for the externallyManagedKey contract

@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_time_restricted.lua (muc-room-pre-create lines 131-143: cancel/resource-constraint for a blocked room name; destroy reason format line 104) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_time_restricted.md ; analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md (resourceConstraintPresence literal lines 1340-1358) -->
+<!-- Re-creating a room name that reached its conference_max_minutes limit is refused: the stanza is -->
+<!-- the verbatim resourceConstraintPresence from ChatRoom.spec.ts (error type cancel by=muc.example.com, -->
+<!-- resource-constraint, no <text/>). The destroy reason is 'This meeting reached its %g-minute time -->
+<!-- limit and has ended.' with MIN = conference_max_minutes (default 5). -->
+<presence to="user@example.com/res" from="someroom@muc.example.com/me" type="error">
+    <error type="cancel" by="muc.example.com">
+        <resource-constraint xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+    </error>
+</presence>

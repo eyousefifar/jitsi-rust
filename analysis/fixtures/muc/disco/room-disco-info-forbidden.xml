@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_hide_all.lua (disco#info guard lines 16-33: auth/forbidden for non-occupant queries) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_hide_all.md (family is the room disco surface) -->
+<!-- Rooms hide from disco#items and disco#info from non-occupants: rooms are created hidden and a -->
+<!-- disco#info query on a room from a sender that is not an occupant gets auth/forbidden -->
+<!-- (non-existent rooms fall through to prosody's item-not-found). -->
+<iq type="error" from="room@conference.localhost" to="user@example.com/res" id="disco-1">
+    <query xmlns="http://jabber.org/protocol/disco#info"/>
+    <error type="auth">
+        <forbidden xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+    </error>
+</iq>

@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.lua (jitsi-filesharing-add hook lines 165-204: broadcast {"type":"file-sharing","event":"add","file":...}); fileId 'file1' and name 'test.pdf' from tests/prosody/mod_filesharing_component_spec.js line 139 -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.md -->
+<message from="filesharing.localhost" to="user@localhost/res2">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"file-sharing","event":"add","file":{"fileId":"file1","name":"test.pdf","authorParticipantId":"res","authorParticipantJid":"user@localhost/res","authorParticipantName":"John Doe","conferenceFullName":"room@conference.localhost"}}</json-message>
+</message>

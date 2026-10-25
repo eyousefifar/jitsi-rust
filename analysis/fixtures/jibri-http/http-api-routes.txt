@@ -1,0 +1,12 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/api/http/HttpApi.kt (routing block), internal/InternalHttpApi.kt (routing block), and jibri/src/main/resources/reference.conf jibri.api.http (external-api-port 2222, internal-api-port 3333)
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/health/JibriHealth.md and jibri/src/test/kotlin/org/jitsi/jibri/api/http/HttpApiTest.md
+# External API (port 2222):
+#   GET  /jibri/api/v1.0/health       -> 200 application/json: JibriHealth (health-idle.json / health-busy.json;
+#                                        environmentContext key omitted when null, HttpApiTest "shouldNotContain environmentContext")
+#   POST /jibri/api/v1.0/startService -> body: StartServiceParams (start-service-request.json);
+#                                        200 on accepted start, 412 when busy (JibriBusyException) or missing params,
+#                                        500 on error; the start is async
+# Internal API (port 3333):
+#   POST /jibri/api/internal/v1.0/gracefulShutdown    -> 200 (shut down when idle)
+#   POST /jibri/api/internal/v1.0/notifyConfigChanged -> 200 (reload config when idle)
+#   POST /jibri/api/internal/v1.0/shutdown            -> 200 (stop services and shut down)

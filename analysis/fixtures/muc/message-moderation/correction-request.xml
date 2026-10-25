@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.lua (header example lines 33-46); correction_request builder in tests/prosody/lua/mod_muc_message_moderation_spec.lua lines 282-287 with upstream literals: body 'corrected', id 'msg-1', author jid author@example.com/device2 -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.md -->
+<!-- XEP-0308 correction request (author-only): a new body carrying <replace id> pointing at the
+     corrected message; honoured only when the original was authored by the same occupant. -->
+<message from="author@example.com/device2" to="room@conference.example.com" type="groupchat">
+    <body>corrected</body>
+    <replace xmlns="urn:xmpp:message-correct:0" id="msg-1"/>
+</message>

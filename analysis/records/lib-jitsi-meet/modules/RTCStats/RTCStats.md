@@ -56,4 +56,4 @@ No dedicated upstream unit test. Port the pending-entry cap and replay order as 
 
 ## Open questions
 
-1. Whether `rtcstatsPollInterval` default 10000 ms matches the `pcStatsInterval` used elsewhere. Resolve by grepping statistics.ts for `pcStatsInterval`.
+1. Whether `rtcstatsPollInterval` default 10000 ms matches the `pcStatsInterval` used elsewhere. Resolve by grepping statistics.ts for `pcStatsInterval`. resolved: they match: Statistics.pcStatsInterval defaults to 10000 (lib-jitsi-meet:modules/statistics/statistics.ts:76) and rtcstatsPollInterval defaults to 10000 as the record states

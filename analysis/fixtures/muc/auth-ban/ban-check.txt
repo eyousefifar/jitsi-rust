@@ -1,0 +1,12 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_auth_ban.lua (shouldAllow lines 42-95; jitsi-access-ban-check handler lines 97-99)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_auth_ban.md
+#
+# No XMPP stanza of its own: the module checks a JWT session against an external access manager
+# (muc_prosody_jitsi_access_manager_url) when the room tenant starts with 'vpaas-magic-cookie-'.
+# HTTP request:  GET <muc_prosody_jitsi_access_manager_url>
+#                Authorization: Bearer <session.auth_token>
+# Banned response (HTTP 200, verbatim key from the module):
+{"access": false}
+#
+# On access=false the session is closed with session:close() and the token is cached as banned
+# for 5 minutes (CACHE_DURATION = 5*60). Non-200 responses are logged and retried on the next check.

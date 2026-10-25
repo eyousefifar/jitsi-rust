@@ -1,0 +1,12 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.lua (verbatim header example lines 8-18); reference/jitsi-meet/tests/prosody/lua/mod_muc_message_moderation_spec.lua moderation_request builder (lines 269-280) with upstream literals: id 'msg-1', reason 'spam', actor jid moderator@example.com/device1, room@conference.example.com -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.md -->
+<!-- 1/4 XEP-0425 moderation request. The module ignores any 'by' attribute and takes the moderator -->
+<!-- identity from the sender's occupant JID; the request must come from a moderator role occupant. -->
+<message from="moderator@example.com/device1" to="room@conference.example.com" type="groupchat">
+    <apply-to xmlns="urn:xmpp:fasten:0" id="msg-1">
+        <moderated xmlns="urn:xmpp:message-moderate:1">
+            <retract xmlns="urn:xmpp:message-retract:1"/>
+            <reason>spam</reason>
+        </moderated>
+    </apply-to>
+</message>

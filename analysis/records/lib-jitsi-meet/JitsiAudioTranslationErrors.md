@@ -48,4 +48,4 @@ No upstream unit test targets this enum alone. Add each condition string to the 
 
 ## Open questions
 
-1. Which IQ namespace the audio-translation component uses for requests and replies. This file does not name it; resolve by grepping the jitsi-meet prosody-plugins tree for `policy-violation` translation handlers.
+1. Which IQ namespace the audio-translation component uses for requests and replies. This file does not name it; resolve by grepping the jitsi-meet prosody-plugins tree for `policy-violation` translation handlers. resolved: the component's element is <audio-translation> (jitsi-meet:resources/prosody-plugins/mod_audio_translation_component.lua:77) and errors reply as message error type='error' condition policy-violation (:269)

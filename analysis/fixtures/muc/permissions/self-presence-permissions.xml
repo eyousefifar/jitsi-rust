@@ -1,0 +1,22 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_jitsi_permissions.lua (filter_stanza lines 162-228: <permissions xmlns='http://jitsi.org/jitmeet'> with <p name=... val=.../> children; default_permissions table lines 67-80) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_jitsi_permissions.md -->
+<!-- Permissions element injected into a moderator's self-presence (status 110). The feature names are -->
+<!-- the upstream jitsi_default_permissions defaults, verbatim from the config table. -->
+<presence to="user@example.com/res" from="room@conference.localhost/focus">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <item affiliation="owner" jid="user@example.com/res" role="moderator"/>
+    </x>
+    <permissions xmlns="http://jitsi.org/jitmeet">
+        <p name="livestreaming" val="true"/>
+        <p name="recording" val="true"/>
+        <p name="transcription" val="true"/>
+        <p name="outbound-call" val="true"/>
+        <p name="create-polls" val="true"/>
+        <p name="send-groupchat" val="true"/>
+        <p name="send-private-message" val="true"/>
+        <p name="flip" val="true"/>
+        <p name="live-translation" val="true"/>
+        <p name="live-translation-subscribe" val="true"/>
+    </permissions>
+</presence>

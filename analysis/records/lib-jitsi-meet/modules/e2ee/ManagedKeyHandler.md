@@ -63,5 +63,5 @@ Behavior reference. Upstream reference tests: `OlmAdapter.spec.js` covers the ad
 
 ## Open questions
 
-1. `_onParticipantLeft` cleans up the worker context with the id argument but `_onParticipantPropertyChanged` uses the participant object; verify no id mismatch across breakout room moves. Resolve with a breakout-room test pass.
-2. Ratchet-on-join assumes every peer holds the same key index. Confirm behavior when a peer joins while a rotation is in flight. Resolve with an `OlmAdapter.spec.js` second pass.
+1. `_onParticipantLeft` cleans up the worker context with the id argument but `_onParticipantPropertyChanged` uses the participant object; verify no id mismatch across breakout room moves. Resolve with a breakout-room test pass. blocked: second pass over breakout-room participant-id flows (id vs object mismatch)
+2. Ratchet-on-join assumes every peer holds the same key index. Confirm behavior when a peer joins while a rotation is in flight. Resolve with an `OlmAdapter.spec.js` second pass. blocked: second pass over OlmAdapter.spec.js for rotation-in-flight joins

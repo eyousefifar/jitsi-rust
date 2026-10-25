@@ -1,0 +1,8 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/RoomMetadata.ts (_sendMessage lines 103-116: <room_metadata room='<roomjid>' xmlns='http://jitsi.org/jitmeet'> with JSON text {type:'room_metadata', ...command}); tests/prosody/mod_room_metadata_component_spec.js line 9 (component metadata.localhost) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_room_metadata_component.md -->
+<!-- 1/2 Metadata update request to the room metadata component (moderator-only unless a -->
+<!-- jitsi-metadata-allow-moderation hook overrides): key/value set command inside the room_metadata -->
+<!-- element text. -->
+<message to="metadata.localhost" from="user@localhost/res">
+    <room_metadata xmlns="http://jitsi.org/jitmeet" room="metadata-1@conference.localhost">{"type":"room_metadata","key":"subject","value":"Team sync"}</room_metadata>
+</message>

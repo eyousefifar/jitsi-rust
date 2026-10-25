@@ -1,0 +1,11 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt visit() (lines 25-62), script verbatim
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.md (fact 1)
+# Probe: executed against the joined call page;WebDriverWait 30 s poll; a Boolean result drives
+# the gate, a string result is the caught error message and counts as not joined, timeout -> false
+# (JibriSelenium turns false into FailedToJoinCall).
+try {
+    return APP.conference._room.isJoined();
+} catch (e) {
+    return e.message;
+}
+# Result contract: Boolean true -> joined; any string -> error message (not joined).

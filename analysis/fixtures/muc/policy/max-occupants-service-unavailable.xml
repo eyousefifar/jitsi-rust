@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_max_occupants.lua (check_for_max_occupants lines 19-68: cancel/service-unavailable reply when the room is full) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_max_occupants.md -->
+<!-- Max-occupants join rejection: muc_max_occupants (default -1 disabled) or room._data.max_occupants -->
+<!-- exhausted; occupants in muc_access_whitelist (e.g. recorder@jitsi.meeet.example.com per the header -->
+<!-- comment) are not counted. -->
+<presence type="error" from="room@conference.localhost/user" to="user@example.com/res">
+    <x xmlns="http://jabber.org/protocol/muc"/>
+    <error type="cancel">
+        <service-unavailable xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+    </error>
+</presence>

@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/helpers/xmpp_client.js (sendJibriIqTo lines 330-339: iq set with <jibri xmlns='http://jitsi.org/protocol/jibri' action recording_mode/>; sendJibriIq line 311: to = roomJid/focus) ; reference/jitsi-meet/resources/prosody-plugins/mod_filter_iq_jibri.lua (pre-iq/full lines 34-80: start/stop check, auth/forbidden and wait/policy-violation replies) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_iq_jibri.md ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_jibri_session.md -->
+<!-- 1/3 Jibri IQ as the test helper sends it (action start, recording_mode file). Allowed when the JWT -->
+<!-- features grant recording (file) / livestreaming (stream) or the sender is a room moderator; -->
+<!-- status IQs always pass through. -->
+<iq type="set" to="room@conference.localhost/focus" id="jibri-1">
+    <jibri xmlns="http://jitsi.org/protocol/jibri" action="start" recording_mode="file"/>
+</iq>

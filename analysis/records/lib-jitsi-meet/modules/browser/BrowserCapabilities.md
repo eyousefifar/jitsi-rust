@@ -55,4 +55,4 @@ Upstream tests live in TPCUtils.spec and CodecSelection.spec per-feature branche
 
 ## Open questions
 
-1. `supportsInsertableStreams` probes by posting a ReadableStream through `window.postMessage`; whether React Native's polyfill passes it (lib-jitsi-meet:modules/browser/BrowserCapabilities.ts:364-381). Resolve with the e2ee Context record and an RN device probe.
+1. `supportsInsertableStreams` probes by posting a ReadableStream through `window.postMessage`; whether React Native's polyfill passes it (lib-jitsi-meet:modules/browser/BrowserCapabilities.ts:364-381). Resolve with the e2ee Context record and an RN device probe. blocked: runtime check of the RN ReadableStream polyfill

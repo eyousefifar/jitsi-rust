@@ -69,4 +69,4 @@ Upstream reference tests live in the jitsi-meet app and react-native tests, not 
 
 ## Open questions
 
-1. Where exactly `setSsrc` is called in `JingleSessionPC` (local description processing) and whether it is called per simulcast layer or only for the primary SSRC. Resolve with the `JingleSessionPC.ts` record.
+1. Where exactly `setSsrc` is called in `JingleSessionPC` (local description processing) and whether it is called per simulcast layer or only for the primary SSRC. Resolve with the `JingleSessionPC.ts` record. resolved: see analysis/records/lib-jitsi-meet/modules/xmpp/JingleSessionPC.md (corpus complete)

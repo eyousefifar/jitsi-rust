@@ -1,0 +1,7 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/AVModeration.ts (approve(), lines 109-128: jidToWhitelist) ; reject() uses jidToBlacklist -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.md ; analysis/records/lib-jitsi-meet/modules/xmpp/AVModeration.md -->
+<!-- Moderator approves a participant to unmute: message to the av_moderation component with -->
+<!-- <av_moderation jidToWhitelist='<occupant jid>' mediaType='video'/>. -->
+<message to="avmoderation.jitmeet.example.com">
+    <av_moderation jidToWhitelist="room@conference.jitmeet.example.com/whitelisted-nick" mediaType="video"/>
+</message>

@@ -1,0 +1,13 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt getTileLayout (lines 162-178), script verbatim
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.md (fact 6)
+# Probe: tile count and tile size read in ONE script so a join between two reads cannot mix
+# layouts. Result contract: List of 3 Numbers -> TileLayout(count, width, height); null or
+# anything else -> null (the request is then refused, Screen.kt tile-canvases).
+try {
+    var state = APP.store.getState();
+    var size = state['features/filmstrip'].tileViewDimensions?.thumbnailSize;
+    var count = state['features/base/participants'].remote.size;
+    return size ? [count, Math.round(size.width), Math.round(size.height)] : null;
+} catch (e) {
+    return null;
+}

@@ -1,0 +1,7 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/Polls.ts (answerPoll lines 70-83: JSON.stringify({answers:[bool], command:'answer-poll', pollId, type:'polls'})) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_polls_component.md ; analysis/records/lib-jitsi-meet/modules/xmpp/Polls.md -->
+<!-- 2/3 Answer-poll request: answers is a boolean array matching the poll's answer positions. -->
+<!-- mod_muc_limit_messages exempts answer-poll json-messages from the room message cap. -->
+<message to="polls.jitmeet.example.com" from="user@jitmeet.example.com/deadbeef">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"answers":[true,false],"command":"answer-poll","pollId":"poll-id-1","type":"polls"}</json-message>
+</message>

@@ -76,5 +76,5 @@ Upstream reference tests (behavior reference, not ported): `modules/RTC/RTCUtils
 
 ## Open questions
 
-1. The `desktopSharingSourceDevice` fake-screen path (fact 10) is a legacy option (RTCUtils.js:596-597). Confirm whether any current config still sets it; resolve by a second pass over `jitsi-meet:config.js` and the React settings code.
-2. The `effects` array passes through track metadata into `JitsiLocalTrack` (fact 11). How virtual-background effects attach and whether they change renegotiation is out of scope here; resolve with the `JitsiLocalTrack` record.
+1. The `desktopSharingSourceDevice` fake-screen path (fact 10) is a legacy option (RTCUtils.js:596-597). Confirm whether any current config still sets it; resolve by a second pass over `jitsi-meet:config.js` and the React settings code. blocked: config second pass over jitsi-meet config.js for desktopSharingSourceDevice
+2. The `effects` array passes through track metadata into `JitsiLocalTrack` (fact 11). How virtual-background effects attach and whether they change renegotiation is out of scope here; resolve with the `JitsiLocalTrack` record. blocked: effects/virtual-background second pass (renegotiation impact)

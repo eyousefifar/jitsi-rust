@@ -1,0 +1,8 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/BreakoutRooms.js (_sendMessage lines 269-275: $msg({to: componentAddress}).c('breakout_rooms', message); BREAKOUT_ROOM_ACTIONS lines 7-12: features/breakout-rooms/add|move-to-room|remove|rename) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.md ; analysis/records/lib-jitsi-meet/modules/xmpp/BreakoutRooms.md -->
+<!-- 1/2 Moderator add command to the breakout_rooms component (breakout.<domain> per
+     docker-jitsi-meet conf.d/jitsi-meet.cfg.lua). add creates a room with an optional subject;
+     remove/rename carry breakoutRoomJid; move-to-room carries participantJid and roomJid. -->
+<message to="breakout.jitmeet.example.com">
+    <breakout_rooms type="features/breakout-rooms/add" subject="Team A"/>
+</message>

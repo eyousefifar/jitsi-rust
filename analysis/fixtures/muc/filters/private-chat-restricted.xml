@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filter_messages.lua (on_private_message line 134: cancel/not-allowed 'Sending private messages not allowed') -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_messages.md -->
+<message type="error" from="room@conference.localhost/participant" to="user@example.com/res">
+    <body>hi</body>
+    <error type="cancel">
+        <not-allowed xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Sending private messages not allowed</text>
+    </error>
+</message>

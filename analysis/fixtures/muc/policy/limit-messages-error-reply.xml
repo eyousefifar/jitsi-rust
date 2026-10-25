@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_limit_messages.lua (rejection via st.error_reply(stanza,'cancel','not-allowed',error_text) line 96: a message type=error reply to the sender) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_limit_messages.md -->
+<!-- 2/2 Message-limit rejection: every further message after the cap is rejected with this reply. -->
+<message type="error" from="room@conference.localhost" to="user@example.com/res" id="msg-2">
+    <body>another message</body>
+    <error type="cancel">
+        <not-allowed xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">The message limit for the room has been reached. Messaging is now disabled.</text>
+    </error>
+</message>

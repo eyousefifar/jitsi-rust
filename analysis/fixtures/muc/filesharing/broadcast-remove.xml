@@ -1,0 +1,5 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.lua (jitsi-filesharing-remove hook lines 205-239: {"type":"file-sharing","event":"remove","fileId":id}); fileId 'file1' from tests/prosody/mod_filesharing_component_spec.js -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filesharing_component.md -->
+<message from="filesharing.localhost" to="user@localhost/res2">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"file-sharing","event":"remove","fileId":"file1"}</json-message>
+</message>

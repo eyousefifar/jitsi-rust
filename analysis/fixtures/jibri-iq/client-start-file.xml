@@ -1,0 +1,7 @@
+<!-- Source: reference/lib-jitsi-meet/modules/recording/JibriSession.ts _createIQ with JibriSession.spec.ts (line 39 focusMucJid 'focus@conference.example.com', mode 'file', start() lines 229-233) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.md -->
+<iq to='focus@conference.example.com' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='start'
+         recording_mode='file'/>
+</iq>

@@ -1,0 +1,10 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt getNumParticipants (lines 92-110) and PARTICIPANT_FILTER_SCRIPT (line 678), verbatim
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.md (fact 3)
+# Probe: participant count; +1 for jibri itself. isCallEmpty() = getNumParticipants() <= 1.
+# Result contract: Number -> toInt(); anything else (error message string) -> 1 (a broken probe
+# looks like "empty call", never like a dead call).
+try {
+    return (APP.conference._room.getParticipants().filter(p => !(p.isHidden() || p.isHiddenFromRecorder()))).length + 1;
+} catch (e) {
+    return e.message;
+}

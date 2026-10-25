@@ -1,0 +1,17 @@
+# Source: reference/docker-jitsi-meet/prosody/rootfs/defaults/rules.d/jvb_muc_presence_filter.pfw (verbatim, templated form)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/mod_firewall.md ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_firewall/conditions.lib.md
+# Firewall script installed by docker-jitsi-meet for brewery prosody mode (referenced from
+# prosody.cfg.lua firewall_scripts when PROSODY_MODE=brewery). Templated .pfw as shipped.
+{{ $JVB_XMPP_AUTH_DOMAIN := .Env.JVB_XMPP_AUTH_DOMAIN | default "auth.jvb.meet.jitsi" -}}
+{{ $JVB_XMPP_INTERNAL_MUC_DOMAIN := .Env.JVB_XMPP_INTERNAL_MUC_DOMAIN | default "muc.jvb.meet.jitsi" -}}
+{{ $JVB_AUTH_USER := .Env.JVB_AUTH_USER | default "jvb" -}}
+{{ $JVB_BREWERY_MUC := .Env.JVB_BREWERY_MUC | default "jvbbrewery" -}}
+# Drop all presence from a jvb in a MUC to a jvb
+FROM: {{ $JVB_BREWERY_MUC }}@{{ $JVB_XMPP_INTERNAL_MUC_DOMAIN }}
+TO: {{ $JVB_AUTH_USER }}@{{ $JVB_XMPP_AUTH_DOMAIN }}
+KIND: presence
+# Seems safer to allow all "unavailable" to pass
+TYPE: available
+# Allow self-presence (code=110)
+NOT INSPECT: {http://jabber.org/protocol/muc#user}x/status@code=110
+DROP.

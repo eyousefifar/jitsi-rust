@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_speakerstats_component.lua (broadcast lines 264-291: {"type":"speakerstats","users":{...}} sent as a json-message from the component to each occupant on request or on join) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_speakerstats_component.md -->
+<!-- 2/2 Speakerstats update: users map keyed by occupant nick with displayName, -->
+<!-- totalDominantSpeakerTime (ms) and faceLandmarks array. -->
+<message from="speakerstats.jitmeet.example.com" to="user@jitmeet.example.com/res">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"speakerstats","users":{"abc123":{"displayName":"John Doe","totalDominantSpeakerTime":15000,"faceLandmarks":[]}}}</json-message>
+</message>

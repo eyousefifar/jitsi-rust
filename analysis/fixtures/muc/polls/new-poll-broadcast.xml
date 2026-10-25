@@ -1,0 +1,8 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_polls_component.lua (new-poll broadcast lines 259-276: relayed payload with type='polls', command='new-poll', pollId, senderId/senderName from occupant nick and <nick>, answers sanitized to name-only; send_polls_message lines 94-103) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_polls_component.md -->
+<!-- 3/3 Poll broadcast from the component: senderId/senderName are read from the creator's occupant -->
+<!-- nick (occupant id) and presence <nick xmlns='http://jabber.org/protocol/nick'/>, never trusted -->
+<!-- from the client payload; answers are name-only. -->
+<message from="polls.jitmeet.example.com" to="user@jitmeet.example.com/res">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"polls","command":"new-poll","pollId":"poll-id-1","senderId":"deadbeef","senderName":"John Doe","question":"Continue?","answers":[{"name":"Yes"},{"name":"No"}]}</json-message>
+</message>

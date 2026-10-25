@@ -1,0 +1,7 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/BreakoutRooms.js (_sendMessage lines 269-275; BREAKOUT_ROOM_ACTIONS lines 7-12: features/breakout-rooms/move-to-room); mod_muc_breakout_rooms.lua on_message lines 344-366 -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.md ; analysis/records/lib-jitsi-meet/modules/xmpp/BreakoutRooms.md -->
+<!-- Moderator moves a participant into a breakout (or back to the main) room: participantJid is the -->
+<!-- occupant nick jid, roomJid must be a known breakout room or the main room (internal jid form). -->
+<message to="breakout.jitmeet.example.com">
+    <breakout_rooms type="features/breakout-rooms/move-to-room" participantJid="room@conference.jitmeet.example.com/abc123" roomJid="[main]room@conference.jitmeet.example.com"/>
+</message>

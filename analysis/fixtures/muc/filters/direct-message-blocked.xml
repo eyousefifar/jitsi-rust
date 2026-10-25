@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filter_direct_messages.lua (on_message lines 76-96: cancel/not-allowed 'Messages to this address are not allowed') -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_direct_messages.md -->
+<!-- Client-to-client message addressed to an account JID (not a MUC, component, or muc-prefixed host) -->
+<!-- is rejected so client messages keep to room-controlled routes. -->
+<message type="error" to="user@example.com/res" from="user2@example.com">
+    <body>direct</body>
+    <error type="cancel">
+        <not-allowed xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Messages to this address are not allowed</text>
+    </error>
+</message>

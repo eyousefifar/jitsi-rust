@@ -57,7 +57,7 @@ def items_of(section_text: str) -> list:
         m = ITEM_RE.match(line.strip())
         if m:
             text = m.group(1).strip()
-            out.append((len(out) + 1, text, "resolved:" in text))
+            out.append((len(out) + 1, text, "resolved:" in text.lower()))
     return out
 
 

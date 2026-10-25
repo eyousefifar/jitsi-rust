@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_token_affiliation.lua (affiliation_from_token lines 28-45: claims affiliation owner|moderator|teacher or moderator true|'true' grant owner, otherwise member; muc-occupant-pre-join hook lines 51-86) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_token_affiliation.md -->
+<!-- Token affiliation: the first self-presence of a JWT-authenticated occupant already carries the -->
+<!-- token-derived affiliation/role (owner/moderator for moderator claims, member for any other -->
+<!-- authenticated user). Room JID and nick follow the upstream test conventions. -->
+<presence to="user@example.com/res" from="room@conference.localhost/Alice">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <item affiliation="owner" jid="user@example.com/res" role="moderator"/>
+    </x>
+</presence>

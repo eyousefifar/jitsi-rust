@@ -1,0 +1,6 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.ts (onMessage display-name tests, verbatim literals lines 1112-1117: source 'guest') -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md -->
+<message to="jid" from="fromjid" type="groupchat" id="msg127b" xmlns="jabber:client">
+    <body>Hello from guest user</body>
+    <display-name xmlns="http://jitsi.org/protocol/display-name" source="guest">Guest User</display-name>
+</message>

@@ -1,0 +1,12 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_allowners.lua (filter_admin_set_query lines 153-173: revoke attempts get auth/forbidden unless allowners_disable_revoke_owners) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_allowners.md -->
+<!-- Owner-revoke rejection: on non-moderated rooms any muc#admin item with affiliation none/outcast/member -->
+<!-- is rejected with auth/forbidden so everyone stays an owner. -->
+<iq type="error" to="user@example.com/res" id="admin-1">
+    <query xmlns="http://jabber.org/protocol/muc#admin">
+        <item affiliation="none" jid="user2@example.com"/>
+    </query>
+    <error type="auth">
+        <forbidden xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+    </error>
+</iq>

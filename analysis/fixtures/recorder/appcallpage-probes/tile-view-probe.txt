@@ -1,0 +1,10 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt setTileView (lines 140-160), script verbatim (enabled is interpolated true/false)
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.md (fact 5)
+# Probe: dispatches the raw Redux action because the client exposes no action creator.
+# Result contract: Boolean true -> success; anything else -> false.
+try {
+    APP.store.dispatch({ type: 'SET_TILE_VIEW', enabled: true });
+    return true;
+} catch (e) {
+    return false;
+}

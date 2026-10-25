@@ -57,4 +57,4 @@ Upstream reference tests: `JitsiConference.spec.ts` participant creation paths. 
 
 ## Open questions
 
-1. Who sets `supportsDTMF` on a participant. The field exists (lib-jitsi-meet:JitsiParticipant.ts:85, 431-433) but this file has no setter; resolve by grepping `JitsiConference.ts` for `_supportsDTMF`.
+1. Who sets `supportsDTMF` on a participant. The field exists (lib-jitsi-meet:JitsiParticipant.ts:85, 431-433) but this file has no setter; resolve by grepping `JitsiConference.ts` for `_supportsDTMF`. resolved: set from the caps feature 'urn:xmpp:jingle:dtmf:0' (lib-jitsi-meet:JitsiConference.ts:1616), consumed at :4398

@@ -1,0 +1,7 @@
+<!-- Source: reference/lib-jitsi-meet/modules/recording/JibriSession.ts static stop (lines 276-283: action 'stop', focusMucJid, mode) with JibriSession.spec.ts stop test ('focus@conference.example.com', mode 'file') -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.md -->
+<iq to='focus@conference.example.com' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='stop'
+         recording_mode='file'/>
+</iq>

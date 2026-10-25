@@ -1,0 +1,13 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_room_destroy.lua (handle_room_destroy lines 4-12: maybe-destroy-room global hook sets persistent false and destroys with the event reason) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_room_destroy.md -->
+<!-- Room destroy handling: mod_room_destroy is the hook target other lifecycle modules call through -->
+<!-- the global maybe-destroy-room event (mod_muc_end_meeting, mod_muc_cleanup_backend_services,
+     mod_persistent_lobby). The destroy presence below carries the upstream end-conference reason. -->
+<presence to="user@example.com/res" from="room@conference.localhost/user" type="unavailable">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <destroy>
+            <reason>The meeting has been terminated</reason>
+        </destroy>
+    </x>
+</presence>

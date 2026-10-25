@@ -53,4 +53,4 @@ No upstream unit test for this file. Fixture: fixed input material plus the expe
 
 ## Open questions
 
-1. The HKDF salt is used as the info-parameter style label; confirm the exact parameter mapping against a captured key schedule if a cross-implementation mismatch ever appears. Resolve by replaying the fixture through the Rust port.
+1. The HKDF salt is used as the info-parameter style label; confirm the exact parameter mapping against a captured key schedule if a cross-implementation mismatch ever appears. Resolve by replaying the fixture through the Rust port. blocked: replay against a captured key schedule if a cross-implementation mismatch appears

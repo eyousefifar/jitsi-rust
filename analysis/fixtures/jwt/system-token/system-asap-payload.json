@@ -1,0 +1,8 @@
+{
+  "iss": "jitsi",
+  "aud": "jitsi",
+  "sub": "system.localhost",
+  "room": "*",
+  "iat": 1750000000,
+  "exp": 1750003600
+}

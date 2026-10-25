@@ -54,4 +54,4 @@ Upstream has no dedicated unit test. Port the `getTarget`/`rampUp` formulas as R
 
 ## Open questions
 
-1. Exact quality formula coefficients in `_calculateConnectionQuality` beyond the packet-loss path (lib-jitsi-meet:modules/connectivity/ConnectionQuality.ts:306-410). Resolve in a second pass if a conformance client must reproduce the number.
+1. Exact quality formula coefficients in `_calculateConnectionQuality` beyond the packet-loss path (lib-jitsi-meet:modules/connectivity/ConnectionQuality.ts:306-410). Resolve in a second pass if a conformance client must reproduce the number. blocked: second pass over ConnectionQuality.ts:306-410 during the client workstream

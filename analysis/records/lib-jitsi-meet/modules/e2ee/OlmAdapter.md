@@ -77,6 +77,6 @@ Reference test: `OlmAdapter.spec.js` (lib-jitsi-meet:modules/e2ee/OlmAdapter.spe
 
 ## Open questions
 
-1. `initSessions` has `TODO: retry failed ones` for outgoing sessions (OlmAdapter.js:129). Resolve by observing a stock client with one unresponsive peer.
-2. The `e2ee.idKey` presence properties carry full base64 keys of both types; confirm Prosody does not cap presence size, so our xmpp crate needs no cap either. Resolve with the prosody plugin record.
-3. Whether jicofo needs to understand any `olm` message. Current evidence says no: the focus never appears in this file. Resolve with the jicofo e2ee grep in a second pass.
+1. `initSessions` has `TODO: retry failed ones` for outgoing sessions (OlmAdapter.js:129). Resolve by observing a stock client with one unresponsive peer. blocked: needs a stock-client observation with one unresponsive peer
+2. The `e2ee.idKey` presence properties carry full base64 keys of both types; confirm Prosody does not cap presence size, so our xmpp crate needs no cap either. Resolve with the prosody plugin record. blocked: Prosody presence-size behavior verified during the xmpp crate port (no default cap expected; confirm against the Prosody clone then)
+3. Whether jicofo needs to understand any `olm` message. Current evidence says no: the focus never appears in this file. Resolve with the jicofo e2ee grep in a second pass. resolved: confirmed: no jicofo olm consumer (grep hits are substring false positives in CodecUtil.kt); the focus never parses olm messages

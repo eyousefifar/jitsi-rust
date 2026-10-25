@@ -1,0 +1,8 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/Polls.ts (createPoll lines 50-63: JSON.stringify({answers, command:'new-poll', pollId, question, type:'polls'}) sent via sendPrivateMessage to pollsComponentAddress with 'json-message') -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_polls_component.md ; analysis/records/lib-jitsi-meet/modules/xmpp/Polls.md -->
+<!-- 1/3 New-poll request to the polls component: a non-groupchat message without body carrying the -->
+<!-- json-message payload. Question/answer names are illustrative; command/pollId/type keys are the -->
+<!-- upstream contract. -->
+<message to="polls.jitmeet.example.com" from="user@jitmeet.example.com/deadbeef">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"answers":[{"name":"Yes"},{"name":"No"}],"command":"new-poll","pollId":"poll-id-1","question":"Continue?","type":"polls"}</json-message>
+</message>

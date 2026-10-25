@@ -1,0 +1,20 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_presence_identity.lua (on_message lines 7-19: pre-presence/bare and /full call util.update_presence_identity) ; reference/jitsi-meet/resources/prosody-plugins/util.lib.lua (update_presence_identity lines 237-275: strips any client-sent <identity>, injects <identity><user>key=value children from the JWT context plus <group>) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_presence_identity.md -->
+<!-- Presence identity injection: the server rewrites every outgoing presence with the identity from -->
+<!-- the authenticated JWT context, so clients cannot spoof it. User field values are the upstream -->
+<!-- ChatRoom.spec.ts identity literals; hidden-from-recorder/moderator style keys are handled by the -->
+<!-- same loop. -->
+<presence to="room@conference.localhost/abc123" from="user@jitmeet.example.com/deadbeef">
+    <x xmlns="http://jabber.org/protocol/muc"/>
+    <identity>
+        <user>
+            <id>google-oauth2|123456</id>
+            <name>John Doe</name>
+            <avatar>https://example.com/avatar.png</avatar>
+            <email>john@example.com</email>
+            <moderator>true</moderator>
+            <customField>customValue</customField>
+        </user>
+        <group>engineering</group>
+    </identity>
+</presence>

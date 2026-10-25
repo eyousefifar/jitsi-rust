@@ -1,0 +1,6 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.lua (on_message move-to-room branch lines 344-366: targeted json event {"type":"breakout_rooms","event":"features/breakout-rooms/move-to-room","roomJid":...} to the moved participant) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_breakout_rooms.md -->
+<!-- Targeted move-to-room event delivered to the participant being moved (client moves its MUC join). -->
+<message from="breakout.jitmeet.example.com" to="user@jitmeet.example.com/abc123">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"breakout_rooms","event":"features/breakout-rooms/move-to-room","roomJid":"[main]room@conference.jitmeet.example.com"}</json-message>
+</message>

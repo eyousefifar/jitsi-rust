@@ -56,4 +56,4 @@ This file is the upstream test infrastructure itself. The fixture to extract is 
 
 ## Open questions
 
-1. Which spec files import `MockClasses.ts`. Resolve with a repo-wide grep in a second pass; the list identifies which behaviors these doubles actually cover.
+1. Which spec files import `MockClasses.ts`. Resolve with a repo-wide grep in a second pass; the list identifies which behaviors these doubles actually cover. resolved: importers: LocalSdpMunger.spec.ts, QualityController.spec.ts, CodecSelection.spec.ts, TPCUtils.spec.ts (grep)

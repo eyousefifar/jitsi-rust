@@ -1,0 +1,7 @@
+<!-- Source: reference/lib-jitsi-meet/modules/recording/JibriSession.spec.ts error case (lines 400-407: iq with error element containing internal-server-error child) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.md -->
+<iq from='focus@conference.example.com' type='error'>
+  <error>
+    <internal-server-error xmlns='urn:ietf:params:xml:ns:xmpp-stanzas'/>
+  </error>
+</iq>

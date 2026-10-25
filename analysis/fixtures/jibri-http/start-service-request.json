@@ -1,0 +1,18 @@
+{
+  "sessionId": "session_id",
+  "callParams": {
+    "baseUrl": "baseUrl",
+    "callName": "room_jid",
+    "tenant": "",
+    "urlParams": []
+  },
+  "callLoginParams": {
+    "domain": "callXmppDomain",
+    "username": "xmppCallUsername",
+    "password": "xmppCallPassword",
+    "port": 5222
+  },
+  "sinkType": "FILE",
+  "youTubeStreamKey": null,
+  "sipClientParams": null
+}

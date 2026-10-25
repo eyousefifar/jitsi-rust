@@ -1,0 +1,9 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.kt isIceConnected (lines 333-349), script verbatim
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/AppCallPage.md (fact 11)
+# Result contract: result.toString().lowercase() == "connected"; other values are logged as
+# warnings and read as false.
+try {
+    return APP.conference.getConnectionState();
+} catch(e) {
+    return e.message;
+}

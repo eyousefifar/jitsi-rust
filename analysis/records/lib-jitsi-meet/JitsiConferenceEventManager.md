@@ -67,4 +67,4 @@ No dedicated upstream spec exists for this class (no `JitsiConferenceEventManage
 
 ## Open questions
 
-1. `EventEmitterForwarder` argument semantics when a constant is appended (forward with extra argument). Resolve by reading `modules/util/EventEmitterForwarder.ts` in a second pass.
+1. `EventEmitterForwarder` argument semantics when a constant is appended (forward with extra argument). Resolve by reading `modules/util/EventEmitterForwarder.ts` in a second pass. blocked: second pass over modules/util/EventEmitterForwarder.ts

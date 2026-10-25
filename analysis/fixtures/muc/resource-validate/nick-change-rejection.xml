@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_resource_validate.lua (reject_nick_change lines 97-120: cancel/not-allowed 'Nick changes are not allowed') -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_resource_validate.md -->
+<!-- MUC nick (resource) change rejection: the occupant resource is the stable per-session identity. -->
+<presence type="error" from="room@conference.localhost/newnick" to="user@example.com/abc123">
+    <x xmlns="http://jabber.org/protocol/muc"/>
+    <error type="cancel">
+        <not-allowed xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Nick changes are not allowed</text>
+    </error>
+</presence>

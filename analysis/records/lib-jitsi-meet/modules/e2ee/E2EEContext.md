@@ -58,4 +58,4 @@ No upstream unit test targets this file directly; `Worker.spec.ts` covers the wo
 
 ## Open questions
 
-1. `baseUrl` detection fails when lib-jitsi-meet is bundled without a script tag; the worker then loads from the entry point directory (E2EEContext.js:31-45). Resolve with the jitsi-meet webpack config record when it exists.
+1. `baseUrl` detection fails when lib-jitsi-meet is bundled without a script tag; the worker then loads from the entry point directory (E2EEContext.js:31-45). Resolve with the jitsi-meet webpack config record when it exists. blocked: webpack/bundling second pass (worker baseUrl resolution)

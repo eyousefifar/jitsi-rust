@@ -1,0 +1,11 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filter_iq_jibri.lua (lines 56-59: auth/forbidden for disallowed start/stop; lines 71-75: wait/policy-violation when the per-IP or per-room throttle trips) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_iq_jibri.md -->
+<!-- 2/3 Filter replies: forbidden when the token features or moderator role do not allow the action, -->
+<!-- policy-violation (wait) when max_number_ip_attempts_per_minute (default 9) or -->
+<!-- max_number_room_attempts_per_minute (default 3) is exceeded. -->
+<iq type="error" from="room@conference.localhost/focus" to="user@example.com/res" id="jibri-1">
+    <jibri xmlns="http://jitsi.org/protocol/jibri" action="start" recording_mode="file"/>
+    <error type="auth">
+        <forbidden xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+    </error>
+</iq>

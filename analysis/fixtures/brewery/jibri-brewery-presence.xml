@@ -1,0 +1,7 @@
+<!-- Source: reference/jicofo/jicofo/src/main/resources/reference.conf (brewery-jid examples lines 160-197: jibribrewery@example.com, jibrisipbrewery@example.com, jigasibrewery@example.com); reference/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.kt (brewery pool comment line 38) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jibri/JibriDetector.md ; analysis/records/jicofo/jicofo-common/src/main/java/org/jitsi/jicofo/xmpp/BaseBrewery.md -->
+<!-- Jibri brewery presence: jibri instances join the brewery MUC (jibribrewery@example.com per the -->
+<!-- jicofo reference.conf example) and jicofo's JibriDetector tracks them through MUC presence. -->
+<presence to="jibribrewery@example.com/jibri-nick" from="recorder@recorder.example.com/res">
+    <x xmlns="http://jabber.org/protocol/muc"/>
+</presence>

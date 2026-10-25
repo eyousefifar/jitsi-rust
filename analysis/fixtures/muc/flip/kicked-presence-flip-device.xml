@@ -1,0 +1,13 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_flip.lua (muc-broadcast-presence hook lines 163-171: <flip_device/> added to the kicked participant's unavailable presence; muc-occupant-joined lines 117-161 transfer role and kick the first device) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_flip.md ; analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md (flip_device stanza, lines 262-269) -->
+<!-- Participant replacement: the new device joins with <flip_device/> in its presence (see the -->
+<!-- ChatRoom.spec.ts verbatim stanza), the old device is kicked with role none, and its unavailable -->
+<!-- presence gets a <flip_device/> tag to silence notifications. -->
+<presence to="user@example.com/res" from="room@conference.localhost/participant" type="unavailable">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <status code="307"/>
+        <item affiliation="none" jid="user@example.com/res-old" role="none"/>
+    </x>
+    <flip_device/>
+</presence>

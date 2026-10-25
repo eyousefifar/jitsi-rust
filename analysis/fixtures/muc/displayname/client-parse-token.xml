@@ -1,0 +1,6 @@
+<!-- Source: reference/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.ts (onMessage display-name tests, verbatim literals lines 1089-1094: source 'token') -->
+<!-- Record: analysis/records/lib-jitsi-meet/modules/xmpp/ChatRoom.spec.md -->
+<message to="jid" from="fromjid" type="groupchat" id="msg127" xmlns="jabber:client">
+    <body>Hello from token user</body>
+    <display-name xmlns="http://jitsi.org/protocol/display-name" source="token">Token User</display-name>
+</message>

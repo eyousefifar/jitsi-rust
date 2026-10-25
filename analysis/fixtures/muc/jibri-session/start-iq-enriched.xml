@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_jibri_session.lua (attachJibriSessionId lines 38-125); tests/prosody/mod_jibri_session_spec.js lines 104-116 (initiator literal {id:'user-1', group:'group-A'} from setSessionContext, session_id = room meetingId) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_jibri_session.md ; analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_meeting_id.md -->
+<!-- Jibri start iq to the focus occupant after mod_jibri_session enrichment: app_data carries -->
+<!-- file_recording_metadata.conference_details.session_id = room meetingId (uuid_gen() output, opaque) -->
+<!-- and file_recording_metadata.initiator from the sender's session identity. Client-sent values for -->
+<!-- both are replaced. -->
+<iq type="set" to="room@conference.localhost/focus" id="jibri-1">
+    <jibri xmlns="http://jitsi.org/protocol/jibri" action="start" recording_mode="file"
+           app_data='{"file_recording_metadata":{"conference_details":{"session_id":"uuid_gen()"},"initiator":{"id":"user-1","group":"group-A"}}}'/>
+</iq>

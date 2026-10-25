@@ -50,4 +50,4 @@ No upstream test. Fixture: one `olm` error payload per code, captured from a sto
 
 ## Open questions
 
-1. Does jitsi-meet (the app) branch on any of these codes for UI state? Resolve with a grep over `jitsi-meet/react/features/e2ee` in a second pass.
+1. Does jitsi-meet (the app) branch on any of these codes for UI state? Resolve with a grep over `jitsi-meet/react/features/e2ee` in a second pass. blocked: second pass over jitsi-meet/react/features/e2ee

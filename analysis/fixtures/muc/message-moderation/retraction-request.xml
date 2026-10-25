@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.lua (header example lines 47-58); retraction_request builder in tests/prosody/lua/mod_muc_message_moderation_spec.lua lines 290-297: fallback body and store hint exactly as sendMessageRetraction builds it -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_message_moderation.md -->
+<!-- XEP-0424 retraction request (author-only): the history entry is removed outright, together with
+     the corrections the author stored for it. -->
+<message from="author@example.com/device2" to="room@conference.example.com" type="groupchat">
+    <retract xmlns="urn:xmpp:message-retract:1" id="msg-1"/>
+    <fallback xmlns="urn:xmpp:fallback:0" for="urn:xmpp:message-retract:1"/>
+    <body>I retracted a previous message, but it is unsupported by your client.</body>
+    <store xmlns="urn:xmpp:hints"/>
+</message>

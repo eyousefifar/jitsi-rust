@@ -1,0 +1,7 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.lua (send_json_message lines 42-46; notify_occupants_enable lines 54-75) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_av_moderation_component.md -->
+<!-- AV moderation enable notification: json-message from the component to each occupant; the json keys are -->
+<!-- upstream literals (type/enabled/room/actor/mediaType); the room/actor values are the rewritten room jid. -->
+<message from="avmoderation.jitmeet.example.com" to="user@jitmeet.example.com/res">
+    <json-message xmlns="http://jitsi.org/jitmeet">{"type":"av_moderation","enabled":true,"room":"room@conference.jitmeet.example.com","actor":"room@conference.jitmeet.example.com/focus","mediaType":"audio"}</json-message>
+</message>

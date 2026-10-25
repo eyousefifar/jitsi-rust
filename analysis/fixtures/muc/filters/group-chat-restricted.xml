@@ -1,0 +1,9 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_filter_messages.lua (reject() lines 53-62; on_message lines 82-88) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_messages.md -->
+<message type="error" from="room@conference.localhost" to="user@example.com/res">
+    <body>hello</body>
+    <error type="cancel">
+        <not-allowed xmlns="urn:ietf:params:xml:ns:xmpp-stanzas"/>
+        <text xmlns="urn:ietf:params:xml:ns:xmpp-stanzas">Sending group messages not allowed</text>
+    </error>
+</message>

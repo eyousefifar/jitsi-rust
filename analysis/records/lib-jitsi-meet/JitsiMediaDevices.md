@@ -55,4 +55,4 @@ No dedicated upstream unit test for this class alone. The Nitro device module sh
 
 ## Open questions
 
-1. Whether `PERMISSION_PROMPT_IS_SHOWN` is emitted anywhere in the current tree. Grep found no emitter in this file; resolve by grepping `RTCUtils` for the event name.
+1. Whether `PERMISSION_PROMPT_IS_SHOWN` is emitted anywhere in the current tree. Grep found no emitter in this file; resolve by grepping `RTCUtils` for the event name. resolved: the constant exists (lib-jitsi-meet:JitsiMediaDevicesEvents.ts:29 with a spec assertion) but no emitter exists in the current tree (grep) — retained for API parity

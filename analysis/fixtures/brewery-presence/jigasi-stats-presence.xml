@@ -1,0 +1,12 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/helpers/xmpp_client.js (joinWithJigasi lines 66-79: stats extension with supports_sip/stress_level stat entries, brewery jid example 'jigasibrewery@internal.auth.localhost'); reference/jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.java (ELEMENT="stats", xmlns http://jitsi.org/protocol/colibri) -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/jigasi/JigasiDetector.md ; analysis/records/jicofo/jicofo-selector/src/main/kotlin/org/jitsi/jicofo/bridge/BridgeMucDetector.md -->
+<!-- Brewery presence carrying a colibri stats extension: the values supports_sip=true and -->
+<!-- stress_level=0.1 are the upstream helper defaults; jigasi instances advertise these so -->
+<!-- mod_muc_jigasi_invite can select them for dial-out. -->
+<presence to="jigasibrewery@internal.auth.localhost/nick" from="jigasi@internal.auth.localhost/res">
+    <x xmlns="http://jabber.org/protocol/muc"/>
+    <stats xmlns="http://jitsi.org/protocol/colibri">
+        <stat name="supports_sip" value="true"/>
+        <stat name="stress_level" value="0.1"/>
+    </stats>
+</presence>

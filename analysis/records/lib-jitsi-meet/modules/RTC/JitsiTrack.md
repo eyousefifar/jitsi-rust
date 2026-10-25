@@ -60,4 +60,4 @@ No upstream spec for this base class beyond `JitsiTrackEvents.spec.ts` constants
 
 ## Open questions
 
-1. Whether any caller relies on `attach` being called twice with the same container (duplicate entry in `containers`). Resolve with the `jitsi-meet` UI worklist records, not this repo.
+1. Whether any caller relies on `attach` being called twice with the same container (duplicate entry in `containers`). Resolve with the `jitsi-meet` UI worklist records, not this repo. resolved: see analysis/records/lib-jitsi-meet/JitsiConferenceEventManager.md (corpus complete)

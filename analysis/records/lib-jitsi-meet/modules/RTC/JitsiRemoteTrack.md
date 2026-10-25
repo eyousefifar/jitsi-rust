@@ -65,4 +65,4 @@ No dedicated upstream spec (unverified). Testable without WebRTC: the lazy init 
 
 ## Open questions
 
-1. The exact timeout defaults and state transitions of `TrackStreamingStatusImpl` (`DEFAULT_RESTORING_TIMEOUT` referenced at lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts:43). Resolve with the `TrackStreamingStatusImpl.ts` record.
+1. The exact timeout defaults and state transitions of `TrackStreamingStatusImpl` (`DEFAULT_RESTORING_TIMEOUT` referenced at lib-jitsi-meet:modules/RTC/JitsiRemoteTrack.ts:43). Resolve with the `TrackStreamingStatusImpl.ts` record. blocked: waiting on the lib-jitsi-meet/modules/RTC/TrackStreamingStatusImpl.md record (corpus gap)

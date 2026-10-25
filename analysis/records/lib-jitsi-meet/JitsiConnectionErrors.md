@@ -52,4 +52,4 @@ Upstream reference test: `JitsiConnectionErrors.spec.ts` checks the exported con
 
 ## Open questions
 
-1. Which component decides `notLiveError` versus `conferenceRequestFailed` for a not-yet-live room. Resolve by reading the conference-request reply handling in the Prosody plugins and jicofo `ConferenceIqHandler`.
+1. Which component decides `notLiveError` versus `conferenceRequestFailed` for a not-yet-live room. Resolve by reading the conference-request reply handling in the Prosody plugins and jicofo `ConferenceIqHandler`. resolved: see analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.md (corpus complete)

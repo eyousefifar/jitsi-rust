@@ -1,0 +1,10 @@
+<!-- Source: reference/jitsi-meet/tests/prosody/lua/rayo_dial_header_crlf_spec.lua (lines 132-144: malicious = "room@conference.example.com\r\nInjected-Header: evil"; Prosody escape table maps CR->&#13; LF->&#10;) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_filter_iq_rayo.md -->
+<!-- CRLF-injected JvbRoomName header as serialized by Prosody's util.stanza: the raw CR/LF becomes -->
+<!-- &#13;&#10; so a client cannot inject extra lines into the XMPP stream or the SIP headers jigasi -->
+<!-- builds from these values. Verbatim malicious value from the upstream spec. -->
+<iq type="set" to="room@conference.localhost/focus" id="rayo-1">
+    <dial xmlns="urn:xmpp:rayo:1" to="sip:test@example.com" from="fromdomain">
+        <header xmlns="urn:xmpp:rayo:1" name="JvbRoomName" value="room@conference.example.com&#13;&#10;Injected-Header: evil"/>
+    </dial>
+</iq>

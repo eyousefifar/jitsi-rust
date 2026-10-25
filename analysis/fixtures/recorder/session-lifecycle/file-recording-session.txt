@@ -1,0 +1,20 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.kt (start lines ~168-215, stop lines 225-262) and FileRecordingJibriServiceTest.kt (lines 186-198)
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/service/impl/FileRecordingJibriService.md
+# File recording session lifecycle pinned from the source (event literals verbatim):
+# 1. start: register sub-components "Selenium" (JibriSelenium.kt:447) and "Ffmpeg Capturer"
+#    (FfmpegCapturer.kt:63) with the service state machine; create the session directory
+#    <recordings-directory>/<sessionId>.
+# 2. Wait for Selenium Running, then start the FfmpegCapturer (start() waits for Running,
+#    FileRecordingJibriService.kt:199-209). Service publishes Running when every subcomponent
+#    is Running (JibriServiceStateMachine.md fact 3).
+# 3. Session runs; tile-size extra check registered for file recording
+#    (FileRecordingJibriService.kt:124-126, metric tile-size-mismatch).
+# 4. stop / failure: stop the capturer, leave the call and quit the browser.
+#    - If no media was recorded: log "No media was recorded, deleting directory and skipping
+#      metadata file & finalize" and delete <recordings-directory>/<sessionId> (no metadata, no
+#      finalize script run).
+#    - Else: collect participants via getParticipants() (on error: log "An error occurred while
+#      trying to get the participants list, proceeding with an empty participants list" and use
+#      an empty list), write metadata.json (see recorder/metadata-json/), then run the finalize
+#      script (config jibri.recording.finalize-script).
+#    - Metadata write failure publishes ComponentState.Error(CouldntWriteMeetingMetadata).

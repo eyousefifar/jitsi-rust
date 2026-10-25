@@ -1,0 +1,15 @@
+# Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_rate_limit.lua (header comment lines 1-45, PRESENCE_QUEUE_MAX_SIZE line 42, defaults muc_rate_joins=3 / muc_rate_leaves=5 lines 31-32 and 44-45)
+# Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_rate_limit.md
+#
+# No distinctive wire stanza exists for this module: throttled joins and leaves are NOT rejected.
+# Excess presence events are held in a per-room FIFO queue (max 1000 entries) and replayed at the
+# allowed rate by a 1-second recurring timer through room:handle_normal_presence, so the wire
+# artifacts are the ordinary join/leave presences (see muc/join and muc/kick fixtures), only delayed.
+#
+# Configuration (set on the MUC component):
+#   muc_rate_joins  (number, default 3)  - max join events per second per room
+#   muc_rate_leaves (number, default 5)  - max leave events per second per room
+#
+# Join limiting hook runs at priority 9 (after muc_max_occupants at 10, so a full-room rejection
+# is never queued); leave limiting sets role nil and saves the leaver immediately while deferring
+# the unavailable-presence broadcast until the timer processes the event.

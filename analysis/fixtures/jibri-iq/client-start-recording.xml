@@ -1,0 +1,10 @@
+<!-- Source: reference/lib-jitsi-meet/modules/recording/JibriSession.ts _createIQ (lines 311-326: $iq to focusMucJid, type set, child jibri with action/app_data/recording_mode/streamid/xmlns/you_tube_broadcast_id) and JibriSession.spec.ts (lines 39, 358-390: focusMucJid 'focus@conference.example.com', appData '{"app":"youtube"}', broadcastId 'youtube-broadcast-id', streamId 'youtube-stream-key', mode 'stream') -->
+<!-- Record: analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/JibriIqHandler.md -->
+<iq to='focus@conference.example.com' type='set'>
+  <jibri xmlns='http://jitsi.org/protocol/jibri'
+         action='start'
+         app_data='{"app":"youtube"}'
+         recording_mode='stream'
+         streamid='youtube-stream-key'
+         you_tube_broadcast_id='youtube-broadcast-id'/>
+</iq>

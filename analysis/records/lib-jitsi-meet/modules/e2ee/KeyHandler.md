@@ -62,4 +62,4 @@ No dedicated upstream test. Behavior is covered indirectly by conference specs (
 
 ## Open questions
 
-1. `_restartMediaSessions` on first enable tears down and rebuilds Jingle sessions. Confirm the focus tolerates the re-invite burst when several participants enable E2EE at once. Resolve with the jicofo session record.
+1. `_restartMediaSessions` on first enable tears down and rebuilds Jingle sessions. Confirm the focus tolerates the re-invite burst when several participants enable E2EE at once. Resolve with the jicofo session record. resolved: see analysis/records/jicofo/jicofo/src/main/java/org/jitsi/jicofo/conference/JitsiMeetConferenceImpl.md (corpus complete)

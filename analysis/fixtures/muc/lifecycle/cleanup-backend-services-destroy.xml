@@ -1,0 +1,14 @@
+<!-- Source: reference/jitsi-meet/resources/prosody-plugins/mod_muc_cleanup_backend_services.lua (destroy timer lines 65-67: reason 'Empty room with recording and/or transcribing.', services_empty_meeting_timeout default 20 s; JID prefixes recorder@recorder./transcriber@recorder. lines 7-11) -->
+<!-- Record: analysis/records/jitsi-meet/resources/prosody-plugins/mod_muc_cleanup_backend_services.md -->
+<!-- Backend-services-only room cleanup: when only jibri recorders (recorder@recorder.*,
+     jibria@recorder.*, jibrib@recorder.*) or transcribers (transcriber@recorder.*, transcribera@recorder.*,
+     transcriberb@recorder.*) remain for services_empty_meeting_timeout (default 20 s), the room is
+     destroyed with this reason. -->
+<presence to="user@example.com/res" from="room@conference.localhost/user" type="unavailable">
+    <x xmlns="http://jabber.org/protocol/muc#user">
+        <status code="110"/>
+        <destroy>
+            <reason>Empty room with recording and/or transcribing.</reason>
+        </destroy>
+    </x>
+</presence>

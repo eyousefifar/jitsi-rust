@@ -73,5 +73,5 @@ Behavior reference tests live in `Context.spec.ts` (lib-jitsi-meet:modules/e2ee/
 
 ## Open questions
 
-1. The 4-bit key id limits the ring to 16 slots. Confirm whether the react app ever wraps the index past 15 in practice. Resolve with a second pass on `jitsi-meet/react/features/e2ee`.
-2. `TODO: notify the application about error status` (Context.ts:173) and the encrypt-failure log (Context.ts:359) mean frame drops are silent. Resolve by checking react-side stats if we ever surface drop counters.
+1. The 4-bit key id limits the ring to 16 slots. Confirm whether the react app ever wraps the index past 15 in practice. Resolve with a second pass on `jitsi-meet/react/features/e2ee`. blocked: second pass over jitsi-meet/react/features/e2ee for key-index wrap behavior
+2. `TODO: notify the application about error status` (Context.ts:173) and the encrypt-failure log (Context.ts:359) mean frame drops are silent. Resolve by checking react-side stats if we ever surface drop counters. blocked: react-side stats second pass if the port surfaces frame-drop telemetry

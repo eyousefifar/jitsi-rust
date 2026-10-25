@@ -1,0 +1,18 @@
+# Source: reference/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.kt callRecorderApiAsync (lines 126-140) and executeRecorderCommand (lines 155-168), scripts verbatim
+# Record: analysis/records/jibri/src/main/kotlin/org/jitsi/jibri/selenium/pageobjects/ExternalAPIPage.md
+# Async API call wrapper (executeAsyncScript, script timeout 20 s set in init):
+const cb = arguments[arguments.length - 1];
+const api = window.jibriRecorderApi;
+if (!api || typeof api.$methodName !== 'function') {
+    cb(null);
+    return;
+}
+$script
+# Result contract: null = API or method not ready/errored; method results decoded per call site.
+# Unmute result contract (unmuteMedia): success is a String starting with "ok"; anything else
+# logs "Failed to unmute <mediaType>: <result>" and reads false.
+# Sync command wrapper (executeScript):
+if (!window.jibriRecorderApi) return false;
+window.jibriRecorderApi.executeCommand('$command', ...arguments);
+return true;
+# Result contract: Boolean -> as-is; throwable/other -> false.

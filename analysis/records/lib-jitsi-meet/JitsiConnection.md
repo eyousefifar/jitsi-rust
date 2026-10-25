@@ -61,4 +61,4 @@ Upstream reference test: `JitsiConnection.spec.ts` covers option plumbing and co
 
 ## Open questions
 
-1. Does `sendConferenceRequest` rejection being swallowed (`logger.trace` at lib-jitsi-meet:JitsiConnection.ts:119) mean servers must tolerate XMPP connect without a prior successful request? Resolve by reading `modules/xmpp/moderator.js` `sendConferenceRequest`.
+1. Does `sendConferenceRequest` rejection being swallowed (`logger.trace` at lib-jitsi-meet:JitsiConnection.ts:119) mean servers must tolerate XMPP connect without a prior successful request? Resolve by reading `modules/xmpp/moderator.js` `sendConferenceRequest`. resolved: see analysis/records/jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/ConferenceIqHandler.md (corpus complete)
