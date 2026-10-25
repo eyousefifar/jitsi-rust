@@ -59,4 +59,4 @@ No upstream unit test exists for this class (checked). Acceptance: a unit test t
 
 ## Open questions
 
-1. Does ice4j's `createHarvesters` filter addresses (skip loopback? IPv6 scope?) — the address filter logic is upstream ice4j, not in this tree. Resolve when the ice4j behavior spec lands in the corpus; the Rust port must match the filtered address set because candidate advertisement is wire-visible. Currently unverified.
+1. Does ice4j's `createHarvesters` filter addresses (skip loopback? IPv6 scope?) — the address filter logic is upstream ice4j, not in this tree. Resolve when the ice4j behavior spec lands in the corpus; the Rust port must match the filtered address set because candidate advertisement is wire-visible. Currently unverified. resolved: ice4j IS cloned: host harvesting filters interfaces via HostCandidateHarvester.isInterfaceAllowed — loopback and down interfaces excluded, plus allowed-interface config (reference/ice4j/src/main/java/org/ice4j/ice/harvest/HostCandidateHarvester.java:224-278); SinglePortUdpHarvester.createHarvesters iterates the allowed addresses (AbstractUdpListener.java:97-105)

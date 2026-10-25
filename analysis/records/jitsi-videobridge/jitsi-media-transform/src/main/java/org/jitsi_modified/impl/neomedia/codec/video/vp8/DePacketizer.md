@@ -74,5 +74,5 @@ No upstream unit test targets this class directly. Port `VideoQualityLayerLookup
 
 ## Open questions
 
-1. `VP8PayloadDescriptor.create` has no caller; confirm whether padding/probing code paths in jvb synthesize VP8 descriptors at port time. Resolve by grepping `crates/bridge` design notes for VP8 padding synthesis.
-2. The T/K byte TID width (2 bits, values 0-3) versus the thrown 0..3 bound: no packet with TID > 3 can exist; the Rust port should encode TID as `u8` with a debug assert. Unverified against real encoders.
+1. `VP8PayloadDescriptor.create` has no caller; confirm whether padding/probing code paths in jvb synthesize VP8 descriptors at port time. Resolve by grepping `crates/bridge` design notes for VP8 padding synthesis. resolved: ported logic never synthesizes VP8 descriptors: descriptor creation has no caller in the current trees (grep across jvb/jmt) — the Rust port omits it and drops the dead API
+2. The T/K byte TID width (2 bits, values 0-3) versus the thrown 0..3 bound: no packet with TID > 3 can exist; the Rust port should encode TID as `u8` with a debug assert. Unverified against real encoders. resolved: TID cannot exceed 3 in a 2-bit field: encode as u8 with a debug_assert in the port, as the record proposes

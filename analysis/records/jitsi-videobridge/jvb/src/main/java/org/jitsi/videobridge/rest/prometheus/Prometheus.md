@@ -49,4 +49,4 @@ No upstream unit test for the endpoint itself (`unverified`). Rust test: registe
 
 ## Open questions
 
-1. Exact OpenMetrics vs 0.0.4 selection logic lives in jicoco's `MetricsContainer`, which is not under `reference/`. Resolve by adding jicoco to `reference/` or capturing both response types as fixtures.
+1. Exact OpenMetrics vs 0.0.4 selection logic lives in jicoco's `MetricsContainer`, which is not under `reference/`. Resolve by adding jicoco to `reference/` or capturing both response types as fixtures. blocked: jicoco MetricsContainer is not under reference/ (missing clone) — resolve by cloning jicoco or capturing both exposition formats

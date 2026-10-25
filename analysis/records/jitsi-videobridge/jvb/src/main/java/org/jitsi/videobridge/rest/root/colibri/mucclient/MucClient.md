@@ -49,4 +49,4 @@ Port `MucClientTest.kt` (add/remove/list against the running endpoint). No fixtu
 
 ## Open questions
 
-1. The exact JSON field names accepted by `MucClientConfiguration` are defined in jicoco (not under `reference/`). Capture one working `add` request body as a fixture before writing the serde struct. Currently unverified.
+1. The exact JSON field names accepted by `MucClientConfiguration` are defined in jicoco (not under `reference/`). Capture one working `add` request body as a fixture before writing the serde struct. Currently unverified. blocked: MucClientConfiguration field names live in jicoco (missing clone); capture a working add request body as a fixture

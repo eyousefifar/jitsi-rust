@@ -64,4 +64,4 @@ Port `jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/transform/NodeVisitorT
 
 ## Open questions
 
-1. Exact JSON key layout upstream emits for debug state (`NodeStatsBlock` key names) must be captured when `NodeStatsBlock` gets its record, so `/debug` output stays diff-comparable. Resolve by extracting a debug-state fixture from a running bridge.
+1. Exact JSON key layout upstream emits for debug state (`NodeStatsBlock` key names) must be captured when `NodeStatsBlock` gets its record, so `/debug` output stays diff-comparable. Resolve by extracting a debug-state fixture from a running bridge. resolved: NodeStatsBlock's record pins the key names (corpus complete); the /debug JSON stays diff-compatible by using those names

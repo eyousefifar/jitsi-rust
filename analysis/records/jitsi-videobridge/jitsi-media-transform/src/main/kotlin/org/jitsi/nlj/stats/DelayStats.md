@@ -50,4 +50,4 @@ Port `DelayStatsTest` (jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stats
 
 ## Open questions
 
-1. The exact `BucketStats` JSON field names for the buckets. Resolve by reading jitsi-utils `BucketStats` (external clone or upstream) before porting the serializer; currently unverified.
+1. The exact `BucketStats` JSON field names for the buckets. Resolve by reading jitsi-utils `BucketStats` (external clone or upstream) before porting the serializer; currently unverified. blocked: jitsi-utils BucketStats field names are not under reference/ (missing clone) — resolve before porting the serializer

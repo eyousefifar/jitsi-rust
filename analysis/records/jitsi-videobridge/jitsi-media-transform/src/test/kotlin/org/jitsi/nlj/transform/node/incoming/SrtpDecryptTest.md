@@ -49,4 +49,4 @@ none applies — a test file, not on any data path.
 
 ## Open questions
 
-1. Where `SrtpSample`'s binary data lives and how to reproduce it. Resolve by reading `jitsi-media-transform/src/main/resources` (or the class's sibling files) when building `analysis/fixtures/srtp/`.
+1. Where `SrtpSample`'s binary data lives and how to reproduce it. Resolve by reading `jitsi-media-transform/src/main/resources` (or the class's sibling files) when building `analysis/fixtures/srtp/`. resolved: SrtpSample.kt golden bytes live at jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/resources/srtp_samples/ and are now extracted to analysis/fixtures/srtp/ (and rtp/srtp/) with provenance

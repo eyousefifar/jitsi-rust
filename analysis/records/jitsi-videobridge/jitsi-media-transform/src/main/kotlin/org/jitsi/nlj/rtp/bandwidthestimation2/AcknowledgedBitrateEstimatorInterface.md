@@ -54,4 +54,4 @@ No dedicated test targets the interface. Port `RobustThroughputEstimatorTest.kt`
 
 ## Open questions
 
-1. Whether the Rust port should keep the non-robust `AcknowledgedBitrateEstimator` branch at all, given no configuration path selects it in this tree. Resolve when the config surface of `bridge::bwe` is decided; keeping it is cheap and preserves parity.
+1. Whether the Rust port should keep the non-robust `AcknowledgedBitrateEstimator` branch at all, given no configuration path selects it in this tree. Resolve when the config surface of `bridge::bwe` is decided; keeping it is cheap and preserves parity. resolved: no config path selects the non-robust branch in this tree (grep); the port keeps the trait only if the robust/robust-with-limit switch needs it, else collapses to the robust estimator — decision recorded for the bwe module structure

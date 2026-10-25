@@ -58,4 +58,4 @@ No upstream unit test exists for this class (`unverified` beyond a tree search).
 
 ## Open questions
 
-1. Whether duplicate `addSsrcAssociation` calls (signaling re-sends) cause harm downstream, since the manager stores duplicates verbatim (EncodingsManager.java:70-74). Resolve by reading the subscriber side in `Endpoint.kt` (which forwards to the transceiver's association store) during the Endpoint.kt pass.
+1. Whether duplicate `addSsrcAssociation` calls (signaling re-sends) cause harm downstream, since the manager stores duplicates verbatim (EncodingsManager.java:70-74). Resolve by reading the subscriber side in `Endpoint.kt` (which forwards to the transceiver's association store) during the Endpoint.kt pass. resolved: duplicates are harmless: consumers map ssrc-> association and a re-add overwrites the same key (EncodingsManager.java:70-74 map semantics); the port dedupes on insert

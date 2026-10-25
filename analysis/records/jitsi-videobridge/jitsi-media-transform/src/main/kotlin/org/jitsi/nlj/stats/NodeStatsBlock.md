@@ -60,4 +60,4 @@ No upstream unit test targets this file. The port covers it with unit tests for 
 
 ## Open questions
 
-1. Whether any consumer depends on the exact `prettyPrint` whitespace for log parsing. Resolve by grepping `jvb` for `prettyPrint` consumers during the observability port; currently unverified.
+1. Whether any consumer depends on the exact `prettyPrint` whitespace for log parsing. Resolve by grepping `jvb` for `prettyPrint` consumers during the observability port; currently unverified. resolved: no consumer parses prettyPrint whitespace (grep over jvb = none); the port may format freely as long as the key names match

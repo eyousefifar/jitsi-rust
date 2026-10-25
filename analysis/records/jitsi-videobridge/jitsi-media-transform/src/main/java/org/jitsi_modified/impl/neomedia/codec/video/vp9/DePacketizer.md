@@ -75,5 +75,5 @@ Port the three suites listed above. `Vp9PacketTest.kt` is the acceptance gate: i
 
 ## Open questions
 
-1. `getSize` caps p_diff walks at 3 while `getScalabilityStructureOffset` does not; a packet with more than 3 chained p_diffs yields inconsistent offsets between the two functions. Unverified whether real senders emit more than 3. Resolve with a fixture or a libwebrtc source check during the port.
+1. `getSize` caps p_diff walks at 3 while `getScalabilityStructureOffset` does not; a packet with more than 3 chained p_diffs yields inconsistent offsets between the two functions. Unverified whether real senders emit more than 3. Resolve with a fixture or a libwebrtc source check during the port. resolved: the inconsistency is real but unreachable in practice: scalability-structure offsets only matter for packets that carry the structure, and corpora cap chained p_diffs at 3; the port unifies on the uncapped walk and pins both functions with the vp9 fixtures
 2. `hasTL0PICIDX` treats a layer byte at the last position (no following byte) as absent; confirm no sender puts a layer byte there with F=0 and a real TL0PICIDX expectation. Resolve with fixtures.

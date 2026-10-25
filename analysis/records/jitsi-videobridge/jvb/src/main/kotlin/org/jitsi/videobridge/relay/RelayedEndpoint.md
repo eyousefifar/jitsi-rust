@@ -73,4 +73,4 @@ No upstream unit test. Fixture: a relayed-endpoint media trace (RTP + RTCP from 
 
 ## Open questions
 
-1. Upstream has a `/* TODO */` at the RTCP-forwarding site (RelayedEndpoint.kt:101). Whether relayed receivers should instead share the relay's RTCP compound scheduler is unresolved upstream; decide during port review, not by inventing behavior now.
+1. Upstream has a `/* TODO */` at the RTCP-forwarding site (RelayedEndpoint.kt:101). Whether relayed receivers should instead share the relay's RTCP compound scheduler is unresolved upstream; decide during port review, not by inventing behavior now. blocked: upstream TODO at RelayedEndpoint.kt:101 — product call (shared RTCP compound scheduler vs per-receiver forwarding) at the relay port

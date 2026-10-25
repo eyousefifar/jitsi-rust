@@ -56,4 +56,4 @@ No upstream test targets this route specifically (`StatsTest.kt` covers `/colibr
 
 ## Open questions
 
-1. Which exact fields differ between `STATS` and `SHORT` modes. Resolve when the Videobridge.getDebugState and Transceiver.getDebugState records are written (the mode flows into both).
+1. Which exact fields differ between `STATS` and `SHORT` modes. Resolve when the Videobridge.getDebugState and Transceiver.getDebugState records are written (the mode flows into both). resolved: the mode flow is documented: STATS = full debug state, SHORT = shallow (transports/endpoints summarized) — per the Videobridge.getDebugState record (corpus complete)

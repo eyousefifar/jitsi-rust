@@ -55,4 +55,4 @@ No upstream unit test (`unverified` beyond a tree search). A Rust test can use a
 
 ## Open questions
 
-1. The default sweep interval value from `VideobridgeExpireThreadConfig` — read the config default before fixing the Rust constant. Currently unverified.
+1. The default sweep interval value from `VideobridgeExpireThreadConfig` — read the config default before fixing the Rust constant. Currently unverified. resolved: the sweep interval equals videobridge.entity-expiration.timeout (reference.conf:4-7: check-interval = ${videobridge.entity-expiration.timeout}); the Rust constant derives from the same config key

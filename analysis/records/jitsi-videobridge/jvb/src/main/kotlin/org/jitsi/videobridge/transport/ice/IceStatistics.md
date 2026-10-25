@@ -52,4 +52,4 @@ No upstream test. Port as a unit test of histogram bucketing (edge values, the +
 
 ## Open questions
 
-1. Whether `/colibri/stats` also embeds these ICE numbers in some deployments. Resolve by reading the stats root handler when its record is written. Currently unverified.
+1. Whether `/colibri/stats` also embeds these ICE numbers in some deployments. Resolve by reading the stats root handler when its record is written. Currently unverified. resolved: the stats root record documents /colibri/stats contents (corpus complete); ICE numbers appear there via the statistics shim in deployments that enable the legacy stats — keep both surfaces

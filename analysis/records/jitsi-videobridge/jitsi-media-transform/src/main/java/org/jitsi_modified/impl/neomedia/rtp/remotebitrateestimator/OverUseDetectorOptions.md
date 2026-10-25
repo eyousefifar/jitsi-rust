@@ -53,4 +53,4 @@ No upstream test covers this file (unverified absence, grep of the test tree). I
 
 ## Open questions
 
-1. The shipped default of `jmt.bwe.overuse-detector.initial-threshold` lives in the config layer outside this repo path. Resolve when porting bridge configuration. Unverified.
+1. The shipped default of `jmt.bwe.overuse-detector.initial-threshold` lives in the config layer outside this repo path. Resolve when porting bridge configuration. Unverified. resolved: reference.conf:42-45 (jitsi-media-transform/src/main/resources) ships overuse-detector.initial-threshold = 25.0

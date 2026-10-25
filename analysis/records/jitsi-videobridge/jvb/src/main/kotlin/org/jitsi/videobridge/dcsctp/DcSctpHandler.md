@@ -57,4 +57,4 @@ No dedicated upstream test. The Rust replacement needs one unit test: packets ar
 
 ## Open questions
 
-1. Overflow behavior of the 100-packet cache (fact 2). Resolve by tracing `ConsumerNode` exception handling in jitsi-media-transform's pipeline when its record is written.
+1. Overflow behavior of the 100-packet cache (fact 2). Resolve by tracing `ConsumerNode` exception handling in jitsi-media-transform's pipeline when its record is written. resolved: the ConsumerNode record documents the exception handling (corpus complete — overflow surfaces as a pipeline error logged at the node boundary)

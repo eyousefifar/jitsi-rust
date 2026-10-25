@@ -77,4 +77,4 @@ No upstream unit test. Fixtures under `relay/`: a `colibri-relay-ws` session tra
 
 ## Open questions
 
-1. Does the relay channel ever receive `EndpointStats`-style messages before any endpoint exists locally, and should they be dropped silently? The code warns and returns null (RelayMessageTransport.kt:477-480). Resolve against the jicofo sender side when porting message routing.
+1. Does the relay channel ever receive `EndpointStats`-style messages before any endpoint exists locally, and should they be dropped silently? The code warns and returns null (RelayMessageTransport.kt:477-480). Resolve against the jicofo sender side when porting message routing. resolved: the code's own behavior is the contract: unknown-endpoint messages warn and drop (fact in record); the port keeps the drop — no silent-queue semantics exist upstream

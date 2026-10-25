@@ -51,4 +51,4 @@ One integration test: with default flags, `GET /about/health` returns 200 and `G
 
 ## Open questions
 
-1. jicoco's `Health`/`Version` resource shapes (paths `/about/*`) are outside `reference/`. Resolve by capturing one response each as fixtures before the REST crate is written.
+1. jicoco's `Health`/`Version` resource shapes (paths `/about/*`) are outside `reference/`. Resolve by capturing one response each as fixtures before the REST crate is written. blocked: jicoco Health/Version resources not under reference/ — capture one response each as fixtures when the REST crate starts

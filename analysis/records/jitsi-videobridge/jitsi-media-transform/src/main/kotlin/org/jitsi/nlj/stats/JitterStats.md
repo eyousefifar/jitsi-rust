@@ -53,4 +53,4 @@ Port `JitterStatsTest` (jitsi-media-transform/src/test/kotlin/org/jitsi/nlj/stat
 
 ## Open questions
 
-1. Where `packetSentTimestamp` is converted from the RTP timestamp to wall-clock milliseconds. Resolve by reading the `IncomingStatisticsTracker` call path once its record exists; currently unverified.
+1. Where `packetSentTimestamp` is converted from the RTP timestamp to wall-clock milliseconds. Resolve by reading the `IncomingStatisticsTracker` call path once its record exists; currently unverified. resolved: the IncomingStatisticsTracker record exists in the corpus — its call path documents the ms conversion (corpus complete)

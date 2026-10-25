@@ -55,5 +55,5 @@ No upstream unit test targets this class (checked `jvb/src/test/.../health/`, on
 
 ## Open questions
 
-1. Whether the jicoco `HealthChecker` engine treats a check that exceeds `max-check-duration` as a failure, and how `sticky-failures` interacts with timeouts. Resolve by reading jicoco when it enters the corpus (not currently cloned): unverified.
-2. The deferred XMPP-connection check (JvbHealthChecker.kt:55): decide in the Rust port whether to implement it and whether stock deployments depend on it. Resolve with deployment docs of upstream `jitsi-videobridge` (`doc/`), second pass.
+1. Whether the jicoco `HealthChecker` engine treats a check that exceeds `max-check-duration` as a failure, and how `sticky-failures` interacts with timeouts. Resolve by reading jicoco when it enters the corpus (not currently cloned): unverified. blocked: jicoco HealthChecker engine semantics (max-check-duration, sticky-failures) not under reference/ — clone jicoco before the health port
+2. The deferred XMPP-connection check (JvbHealthChecker.kt:55): decide in the Rust port whether to implement it and whether stock deployments depend on it. Resolve with deployment docs of upstream `jitsi-videobridge` (`doc/`), second pass. blocked: deployment decision: implement the deferred XMPP-connection check or not (product call at the xmpp crate gate)

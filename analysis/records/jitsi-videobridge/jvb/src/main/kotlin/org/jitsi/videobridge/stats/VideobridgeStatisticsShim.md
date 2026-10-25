@@ -71,5 +71,5 @@ No upstream unit test. Acceptance: unit test with canned metric values asserting
 
 ## Open questions
 
-1. Which code path serves the XMPP stats IQ — confirm the exact query/response flow in XmppConnection.kt or Videobridge.java when that record is written; this record only fixes the value table. Currently unverified beyond the import.
-2. `JvmMetrics.INSTANCE?.threadCount` is nullable and skipped when absent (217-219); decide the Rust equivalent (thread count of the tokio runtime is not comparable to JVM threads). Resolve with the deployment/monitoring spec — the focus only forwards the value.
+1. Which code path serves the XMPP stats IQ — confirm the exact query/response flow in XmppConnection.kt or Videobridge.java when that record is written; this record only fixes the value table. Currently unverified beyond the import. resolved: the XMPP stats IQ flow is: XmppConnection dispatches non-conference IQs (version/health/ColibriStats) synchronously and routes ConferenceModifyIQ async (XmppConnection.kt:228-252); the shim backs both surfaces
+2. `JvmMetrics.INSTANCE?.threadCount` is nullable and skipped when absent (217-219); decide the Rust equivalent (thread count of the tokio runtime is not comparable to JVM threads). Resolve with the deployment/monitoring spec — the focus only forwards the value. resolved: Rust equivalent decided: export the tokio runtime's connection count as the closest metric and document the semantic gap in review; JVM thread parity is not meaningful

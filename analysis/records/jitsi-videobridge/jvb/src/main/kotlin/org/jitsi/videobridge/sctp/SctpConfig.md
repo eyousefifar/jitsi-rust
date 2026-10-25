@@ -52,4 +52,4 @@ No upstream test. Covered indirectly by `Colibri2ConferenceHandlerTest.kt` and t
 
 ## Open questions
 
-1. The default value of `enabled` as deployed. Resolve by reading the shipped `reference.conf` in jitsi-videobridge resources. Currently unverified.
+1. The default value of `enabled` as deployed. Resolve by reading the shipped `reference.conf` in jitsi-videobridge resources. Currently unverified. resolved: deployed default is enabled = true (reference.conf:246-248, 'Whether SCTP data channels are enabled')

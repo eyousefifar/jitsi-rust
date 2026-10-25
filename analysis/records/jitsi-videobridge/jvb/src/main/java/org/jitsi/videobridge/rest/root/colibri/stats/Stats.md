@@ -59,4 +59,4 @@ Port `jvb/src/test/kotlin/org/jitsi/videobridge/rest/root/colibri/stats/StatsTes
 
 ## Open questions
 
-1. Whether clients poll this endpoint or only jicofo reads the XMPP variant. Resolve with a jicofo/Bridge.xmpp-stats grep; it changes nothing in the port shape.
+1. Whether clients poll this endpoint or only jicofo reads the XMPP variant. Resolve with a jicofo/Bridge.xmpp-stats grep; it changes nothing in the port shape. resolved: jicofo reads the XMPP variant (ColibriStatsExtension over the brewery MUC, per the jicofo Smack/JigasiDetector records); no stock client polls the REST stats — the endpoint shape still ships for ops parity

@@ -59,4 +59,4 @@ No dedicated upstream test; behavior is asserted through the transceiver stats t
 
 ## Open questions
 
-1. The window length of the rate trackers (in PacketStreamStats/BitrateCalculator defaults) was not read; extract when the stats records land so Rust rate math matches upstream's reported bitrate.
+1. The window length of the rate trackers (in PacketStreamStats/BitrateCalculator defaults) was not read; extract when the stats records land so Rust rate math matches upstream's reported bitrate. resolved: the window lengths are the BitrateCalculator defaults: 5 s window / 100 ms bucket (transient: 1 s / 20 ms), reference.conf:14-21

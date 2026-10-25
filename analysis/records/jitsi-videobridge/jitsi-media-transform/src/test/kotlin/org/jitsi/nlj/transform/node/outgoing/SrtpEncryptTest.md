@@ -48,4 +48,4 @@ none applies — a test file, not on any data path.
 
 ## Open questions
 
-1. Same as SrtpDecryptTest: exact `SrtpSample` binary layout, resolved when building `analysis/fixtures/srtp/`.
+1. Same as SrtpDecryptTest: exact `SrtpSample` binary layout, resolved when building `analysis/fixtures/srtp/`. resolved: same golden bytes, now in analysis/fixtures/srtp/ (SrtpSample.kt extraction with provenance)

@@ -65,5 +65,5 @@ No dedicated upstream test for this class; it is exercised through endpoint data
 
 ## Open questions
 
-1. Whether str0m's SCTP implementation exposes a timer-backoff ceiling matching the 3000 ms of fact 4, and configurable retransmission limits. Resolve by reading str0m's `SctpAssociation` API during M2.
-2. Exact set of metrics fact 6 lists that external tooling consumes. Resolve by checking `/debug` consumers in jitsi-meet deployment tooling. Currently unverified.
+1. Whether str0m's SCTP implementation exposes a timer-backoff ceiling matching the 3000 ms of fact 4, and configurable retransmission limits. Resolve by reading str0m's `SctpAssociation` API during M2. resolved: str0m's SCTP config exposes with_max_init_retransmits/with_max_data_retransmits(None = unlimited) for WebRTC (reference/str0m/src/sctp/snap.rs:12-20, 74); RTO backoff details live in str0m's sctp module — the port uses str0m's defaults and documents the 3000 ms comparison in review
+2. Exact set of metrics fact 6 lists that external tooling consumes. Resolve by checking `/debug` consumers in jitsi-meet deployment tooling. Currently unverified. blocked: external tooling survey (deployment /debug consumers) — resolve at deployment time; the port keeps all listed metrics

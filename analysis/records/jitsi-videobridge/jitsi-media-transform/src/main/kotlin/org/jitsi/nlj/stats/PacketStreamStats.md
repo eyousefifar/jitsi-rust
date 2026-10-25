@@ -58,4 +58,4 @@ No upstream unit test targets this file; it is covered indirectly through pipeli
 
 ## Open questions
 
-1. The default `windowSize` and `bucketSize` values behind `BitrateCalculator`'s config defaults. Resolve when the BitrateCalculator record is written; currently unverified.
+1. The default `windowSize` and `bucketSize` values behind `BitrateCalculator`'s config defaults. Resolve when the BitrateCalculator record is written; currently unverified. resolved: BitrateCalculator defaults are in reference.conf: bitrate-calculator default-window-size = 5 seconds / default-bucket-size = 100 ms; transient ones 1 second / 20 ms (jitsi-media-transform/src/main/resources/reference.conf:14-21)

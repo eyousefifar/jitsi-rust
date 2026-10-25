@@ -72,4 +72,4 @@ No dedicated upstream unit test for this class; DTLS behavior is covered by `jit
 
 ## Open questions
 
-1. Whether any deployment tooling reads the debug counters of fact 9 by name. Resolve by checking `/debug` consumers as in the DcSctpTransport record. Currently unverified.
+1. Whether any deployment tooling reads the debug counters of fact 9 by name. Resolve by checking `/debug` consumers as in the DcSctpTransport record. Currently unverified. blocked: external tooling survey (same blocker as DcSctpTransport #2); the port keeps the debug counters by name

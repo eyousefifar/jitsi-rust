@@ -51,4 +51,4 @@ No dedicated test targets the interface. Its contract is pinned by `TrendlineEst
 
 ## Open questions
 
-1. Whether to keep the trait in Rust given a single implementation. Resolve when `bridge::bwe` module structure is finalized; dropping it costs nothing behaviorally.
+1. Whether to keep the trait in Rust given a single implementation. Resolve when `bridge::bwe` module structure is finalized; dropping it costs nothing behaviorally. blocked: port design decision at the bridge::bwe module structure step (trait vs direct type); behavior identical either way
