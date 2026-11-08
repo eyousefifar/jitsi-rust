@@ -8,6 +8,11 @@
 //! media with RTP payload types, ICE transport with an empty `sctp` element,
 //! media sources with SSRCs, force-mute, capabilities, and initial-last-N.
 //!
+//! On top of the codec the module carries a [`MeetingTable`], the slice of
+//! bridge state those flags drive: applying a parsed `conference-modify`
+//! with `create='true'` inserts the meeting id, one with `expire='true'`
+//! removes it, and anything else leaves the table unchanged.
+//!
 //! Serialization is byte-compatible with the reference Java output (the
 //! `expectedXml` literals in `Colibri2IQTest.java` of jitsi-xmpp-extensions):
 //! attributes are written in canonical order with single quotes, and both
@@ -18,6 +23,7 @@
 //! The parser is strict: it accepts exactly the elements and attributes the
 //! fixtures use. Unknown attributes and unknown child elements are errors.
 
+use std::collections::BTreeSet;
 use std::fmt;
 use std::str::FromStr;
 
@@ -270,6 +276,43 @@ pub struct Capability {
 pub struct InitialLastN {
     /// The limit (`value` attribute).
     pub value: i32,
+}
+
+/// Table of live Colibri2 meetings keyed by meeting id.
+///
+/// The meeting lifecycle a bridge follows for one room: a `conference-modify`
+/// IQ with `create='true'` opens the meeting, the later IQ with
+/// `expire='true'` closes it. Applying any other `conference-modify` — no
+/// flags, or `create='false'` — does not create a meeting and leaves the
+/// table unchanged.
+#[derive(Debug, Clone, PartialEq, Eq, Default)]
+pub struct MeetingTable {
+    meetings: BTreeSet<String>,
+}
+
+impl MeetingTable {
+    /// An empty table.
+    pub fn new() -> Self {
+        Self::default()
+    }
+
+    /// Apply one parsed `conference-modify`:
+    ///
+    /// - `create='true'` without `expire='true'` inserts the meeting id,
+    /// - `expire='true'` removes the meeting id,
+    /// - anything else does not create a meeting.
+    pub fn apply(&mut self, modify: &ConferenceModify) {
+        if modify.expire == Some(true) {
+            self.meetings.remove(&modify.meeting_id);
+        } else if modify.create == Some(true) {
+            self.meetings.insert(modify.meeting_id.clone());
+        }
+    }
+
+    /// Whether the meeting id is currently in the table.
+    pub fn contains(&self, meeting_id: &str) -> bool {
+        self.meetings.contains(meeting_id)
+    }
 }
 
 impl ConferenceModifyIq {
