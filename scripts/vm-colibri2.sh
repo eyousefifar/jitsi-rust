@@ -111,6 +111,9 @@ for expected in "MEETING_AFTER_CREATE=present" "MEETING_AFTER_EXPIRE=absent"; do
 done
 
 echo "Both test targets passed in the guest; required lines appeared:"
+echo "----- guest cargo log -----"
+cat "${LOG}"
+echo "----- end guest cargo log -----"
 echo "MEETING_AFTER_CREATE=present"
 echo "MEETING_AFTER_EXPIRE=absent"
 echo "PASS"
