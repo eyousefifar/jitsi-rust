@@ -4,7 +4,7 @@ A full Rust port of the Jitsi server stack: the video bridge (SFU), the conferen
 
 ## Status
 
-Phase M0 — research and documentation. No Rust code yet. See `docs/07-rust-port-architecture.md` for the milestone roadmap (M0 to M9).
+The code that exists is `jitsi-protocol` (workspace crate under `crates/protocol/`): typed models plus a byte-exact XML round-trip for the Colibri2 `conference-modify` IQ. M2–M9 are not in progress. See `docs/07-rust-port-architecture.md` for the milestone roadmap (M0 to M9).
 
 ## Directory map
 

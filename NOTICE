@@ -1,0 +1,1 @@
+This repository contains test fixture text taken from the Jitsi project (the jitsi-xmpp-extensions repository, in particular Colibri2IQTest.java). That text is copyright the Jitsi project contributors and licensed under the Apache License, Version 2.0. It is used here as wire-format test material; no other source from the Jitsi repositories is copied.
