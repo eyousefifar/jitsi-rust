@@ -3,7 +3,6 @@
 STOMP frame encoding (NEW_LINE='\n', END=U+0000, ':' delimiter), CONNECT and
 SUBSCRIBE headers verbatim:
 
-{
     final static String NEW_LINE = "\n";
     final static String END = "\u0000";
     final static String EMPTY_LINE = "";
@@ -18,9 +17,16 @@ SUBSCRIBE headers verbatim:
         }
         else
         {
+            return key + NEW_LINE;
+        }
+    }
+
+    /**
+     * Builds the connect message to send.
         String headers = buildHeader("CONNECT", null);
         headers += buildHeader("accept-version", "1.2,1.1,1.0");
         headers += buildHeader("heart-beat", heartbeatOutgoing + "," + heartbeatIncoming);
+        headers += buildHeader("Authorization", "Bearer " + token);
         String headers = buildHeader("SUBSCRIBE", null);
         headers += buildHeader("destination", topic);
 

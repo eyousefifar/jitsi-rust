@@ -5,12 +5,11 @@ Connection-level wire items named by the records:
 1. WebSocket keep-alive: a plain HTTP GET on the websocket URL; the response
    must carry the same x-jitsi-shard header value or the shard mismatch is
    detected (verbatim excerpts):
-                    return;
-                }
 
                 const responseShard = response.headers.get('x-jitsi-shard');
 
                 !responseShard && logger.warn('No x-jitsi-shard header present in keep-alive response');
+
 
 2. SASL failure (xmpp.md): an xmpp-sasl <failure> carrying <not-authorized/>
    and <text>; see sasl/sasl-anonymous.txt and sasl/sasl-plain.txt. The exact

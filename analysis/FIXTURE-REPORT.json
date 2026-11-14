@@ -24,13 +24,13 @@
   ]
  },
  "auth-iq/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AuthenticationIqHandler.md"
   ]
  },
  "av-moderation/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jigasi/src/main/java/org/jitsi/jigasi/AudioModeration.md"
   ]
@@ -72,7 +72,7 @@
   ]
  },
  "clientrequirements/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/conference/ClientRequirementsHandler.md",
    "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/extensions/clientrequirements/ClientRequirementsIq.md",
@@ -246,7 +246,7 @@
   ]
  },
  "conference-iq/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jigasi/src/main/java/org/jitsi/jigasi/JvbConference.md",
    "lib-jitsi-meet/modules/xmpp/moderator.spec.md"
@@ -297,14 +297,14 @@
   ]
  },
  "disco/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-meet/resources/prosody-plugins/mod_conference_duration.md",
    "jitsi-meet/resources/prosody-plugins/mod_features_identity.md"
   ]
  },
  "disco/jiconop/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-meet/resources/prosody-plugins/mod_jiconop.md"
   ]
@@ -417,7 +417,7 @@
   ]
  },
  "healthcheck/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo-selector/src/main/java/org/jitsi/jicofo/bridge/JvbDoctor.md"
   ]
@@ -630,7 +630,7 @@
   ]
  },
  "jingle/codec-presence": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "lib-jitsi-meet/modules/qualitycontrol/CodecSelection.md"
   ]
@@ -648,7 +648,7 @@
   ]
  },
  "jingle/sdp-to-jingle-sample": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "lib-jitsi-meet/modules/sdp/SDP.md",
    "lib-jitsi-meet/modules/sdp/SampleSdpStrings.md"
@@ -777,7 +777,7 @@
   ]
  },
  "json-message/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/AvModerationHandler.md",
    "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/RoomMetadataHandler.md"
@@ -1149,7 +1149,7 @@
   ]
  },
  "mute-iq/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/MuteIqHandler.md"
   ]
@@ -1261,7 +1261,7 @@
   ]
  },
  "room-metadata/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-meet/resources/prosody-plugins/mod_audio_translation_component.md"
   ]
@@ -1414,7 +1414,7 @@
   ]
  },
  "rtp/red-encode": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "lib-jitsi-meet/modules/red/red.md"
   ]
@@ -1464,14 +1464,14 @@
   ]
  },
  "s2s/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "docker-jitsi-meet/prosody/rootfs/defaults/conf.d/visitors.cfg.md",
    "jitsi-meet/resources/prosody-plugins/mod_certs_s2soutinjection.md"
   ]
  },
  "sasl/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "docker-jitsi-meet/prosody/rootfs/defaults/conf.d/jitsi-meet.cfg.md",
    "jitsi-meet/resources/prosody-plugins/mod_auth_jitsi-anonymous.md",
@@ -1480,7 +1480,7 @@
   ]
  },
  "sasl/session-query/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-meet/resources/prosody-plugins/mod_jitsi_session.md"
   ]
@@ -1748,13 +1748,13 @@
   ]
  },
  "visitors-iq/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo/src/main/kotlin/org/jitsi/jicofo/xmpp/VisitorsManager.md"
   ]
  },
  "visitors/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jigasi/src/main/java/org/jitsi/jigasi/JvbConference.md",
    "jigasi/src/main/java/org/jitsi/jigasi/visitor/StompUtils.md",
@@ -1777,14 +1777,14 @@
   ]
  },
  "xep-0215/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-meet/resources/prosody-plugins/mod_short_lived_token.md",
    "jitsi-meet/resources/prosody-plugins/mod_turncredentials_http.md"
   ]
  },
  "xep0425/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "docker-jitsi-meet/prosody/rootfs/prosody-plugins/mod_muc_moderation.md"
   ]
@@ -1796,7 +1796,7 @@
   ]
  },
  "xmpp/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "lib-jitsi-meet/modules/xmpp/XmppConnection.md",
    "lib-jitsi-meet/modules/xmpp/xmpp.md"
@@ -1809,26 +1809,26 @@
   ]
  },
  "xmpp/caps.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.md"
   ]
  },
  "xmpp/colibri-modify-iq.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.md"
   ]
  },
  "xmpp/colibri-stats-presence.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/MucPublisher.md",
    "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/stats/VideobridgeStatisticsShim.md"
   ]
  },
  "xmpp/colibri-stats.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsExtension.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ColibriStatsIQ.md",
@@ -1836,25 +1836,25 @@
   ]
  },
  "xmpp/colibri2-conference-modify.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/test/java/org/jitsi/xmpp/extensions/colibri2/Colibri2IQTest.md"
   ]
  },
  "xmpp/colibri2-json-golden.json": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/test/kotlin/org/jitsi/xmpp/extensions/colibri2/json/Colibri2JSONSerializerTest.md"
   ]
  },
  "xmpp/colibri2-transport.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/WebSocketPacketExtension.md"
   ]
  },
  "xmpp/conference-iq.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIq.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ConferenceIqProvider.md",
@@ -1862,33 +1862,33 @@
   ]
  },
  "xmpp/disco-info.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/XmppProvider.md",
    "lib-jitsi-meet/modules/xmpp/strophe.disco.md"
   ]
  },
  "xmpp/extdisco.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "lib-jitsi-meet/modules/xmpp/strophe.jingle.md"
   ]
  },
  "xmpp/health-check-iq.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-videobridge/jvb/src/main/kotlin/org/jitsi/videobridge/xmpp/XmppConnection.md"
   ]
  },
  "xmpp/healthcheck-iq.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQ.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/health/HealthCheckIQProvider.md"
   ]
  },
  "xmpp/jid-cases.txt": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/kotlin/org/jitsi/xmpp/stringprep/JitsiXmppStringprep.md"
   ]
@@ -1900,21 +1900,21 @@
   ]
  },
  "xmpp/json-message.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jicofo/jicofo-common/src/main/kotlin/org/jitsi/jicofo/xmpp/JsonMessage.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JsonMessageExtension.md"
   ]
  },
  "xmpp/login-url.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIq.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LoginUrlIqProvider.md"
   ]
  },
  "xmpp/logout.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIq.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/LogoutIqProvider.md",
@@ -1922,37 +1922,37 @@
   ]
  },
  "xmpp/multitenancy/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-meet/resources/prosody-plugins/mod_muc_domain_mapper.md"
   ]
  },
  "xmpp/ping.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "lib-jitsi-meet/modules/xmpp/strophe.ping.md"
   ]
  },
  "xmpp/presence-identity.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/IdentityPacketExtension.md"
   ]
  },
  "xmpp/presence-region.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/JitsiParticipantRegionPacketExtension.md"
   ]
  },
  "xmpp/presence-stats-id.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StatsId.md"
   ]
  },
  "xmpp/presence-transcription.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionLanguageExtension.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/TranscriptionRequestExtension.md",
@@ -1961,7 +1961,7 @@
   ]
  },
  "xmpp/presence-userinfo.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/UserInfoPacketExt.md"
   ]
@@ -1973,7 +1973,7 @@
   ]
  },
  "xmpp/rayo-dial.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/DialIq.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/rayo/HangUp.md",
@@ -1985,7 +1985,7 @@
   ]
  },
  "xmpp/reservation-error.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-meet/resources/prosody-plugins/mod_reservations.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/ReservationErrorPacketExt.md"
@@ -1999,7 +1999,7 @@
   ]
  },
  "xmpp/shutdown-iq.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIQ.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/ForcefulShutdownIqProvider.md",
@@ -2008,13 +2008,13 @@
   ]
  },
  "xmpp/source-ssma.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/colibri/SourcePacketExtension.md"
   ]
  },
  "xmpp/startmuted.xml": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedPacketExtension.md",
    "jitsi-xmpp-extensions/src/main/java/org/jitsi/xmpp/extensions/jitsimeet/StartMutedProvider.md"
@@ -2027,7 +2027,7 @@
   ]
  },
  "xmpp/xep-0198/": {
-  "extracted": false,
+  "extracted": true,
   "records": [
    "lib-jitsi-meet/modules/xmpp/strophe.stream-management.md"
   ]

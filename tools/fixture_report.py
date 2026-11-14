@@ -51,10 +51,11 @@ def collected_fixture_paths() -> list:
 
 
 def family_covered(family: str, have: list) -> bool:
-    if family.endswith("/"):
-        return any(p.startswith(family) for p in have)
-    return any(p == family or p.startswith(family + ".") or p.startswith(family.rsplit(".", 1)[0] + ".")
-               for p in have) or family in have
+    base = family.rstrip("/")
+    if base in have:
+        return True
+    return any(p.startswith(base + "/") or p.startswith(base + ".") or p.startswith(base + "-")
+               for p in have)
 
 
 def main() -> int:

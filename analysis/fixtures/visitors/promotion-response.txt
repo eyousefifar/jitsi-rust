@@ -19,7 +19,7 @@ path). The room JID and requester jid/username are per-connection values:
             -- send promotion request to all moderators
 
 Wire shape assembled from the construction above:
-  <iq type='set' from='visitors.example.com'>
+  <iq type='set'>
     <visitors xmlns='jitsi:visitors' room='' focusjid=''>
       <promotion-response xmlns='jitsi:visitors' jid='' username='' allow='true'/>
     </visitors>
