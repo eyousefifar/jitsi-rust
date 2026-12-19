@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="260" viewBox="0 0 1600 260" fill="none" role="img" aria-label="jitsi-rust — A ground-up Rust port of the Jitsi stack: video bridge, focus, and XMPP.">
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#1D2A38"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2A65A" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#F2A65A" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#F2A65A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CD1C2" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#5CD1C2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2A65A" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#F2A65A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#5CD1C2" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="260" fill="#0A0E13"/>
+  <rect x="0" y="0" width="1120" height="260" fill="url(#dots)" opacity="0.75"/>
+  <rect x="1120" y="0" width="480" height="260" fill="#0D131A"/>
+  <rect x="1120" y="0" width="480" height="260" fill="url(#dots)" opacity="0.5"/>
+  <line x1="1120" y1="0" x2="1120" y2="260" stroke="#22303F" stroke-width="1"/>
+  <circle cx="1335" cy="130" r="250" fill="url(#glow)"/>
+  <circle cx="1335" cy="130" r="150" fill="url(#glow2)"/>
+
+  <g>
+    <rect x="72" y="48" width="9" height="9" fill="#F2A65A"/>
+    <text x="94" y="58" font-family="'Fira Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="500" fill="#F2A65A" letter-spacing="3.2">03 / REAL-TIME INFRASTRUCTURE</text>
+    <text x="70" y="133" font-family="'Fira Sans', system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="700" fill="#EEF3F8" letter-spacing="0.2">jitsi-rust</text>
+    <text x="72" y="180" font-family="'Fira Sans', system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="400" fill="#8A99AA">A ground-up Rust port of the Jitsi stack: video bridge, focus, and XMPP.</text>
+    <text x="72" y="222" font-family="'Fira Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" fill="#5A6877" letter-spacing="2.2">RUST  ·  COLIBRI2  ·  XMPP  ·  SFU</text>
+  </g>
+
+  <g transform="translate(1150,45)">
+    
+    <circle cx="190" cy="86" r="64" stroke="#22303F" stroke-width="1.4" fill="none" stroke-dasharray="3 7"/>
+    <path d="M 104 44 L 172 78 M 276 44 L 208 78 M 104 130 L 172 94 M 276 130 L 208 94" stroke="#5CD1C2" stroke-width="1.8" opacity="0.65"/>
+    <path d="M 120 44 L 262 128" stroke="#F2A65A" stroke-width="2" stroke-dasharray="4 6" opacity="0.9"/>
+    <rect x="22" y="21" width="82" height="46" rx="9" fill="#101821" stroke="#8A99AA" stroke-width="1.8"/><circle cx="44" cy="44" r="7" fill="#5CD1C2" opacity="0.85"/><path d="M 32 59 q 12 -12 24 0" stroke="#5CD1C2" stroke-width="2" fill="none" opacity="0.7"/><line x1="62" y1="39" x2="90" y2="39" stroke="#5A6877" stroke-width="2.5" stroke-linecap="round"/><line x1="62" y1="49" x2="82" y2="49" stroke="#22303F" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="276" y="21" width="82" height="46" rx="9" fill="#101821" stroke="#8A99AA" stroke-width="1.8"/><rect x="292" y="49.0" width="5" height="12" rx="2.5" fill="#5CD1C2" opacity="0.55"/><rect x="303" y="43.0" width="5" height="24" rx="2.5" fill="#5CD1C2" opacity="0.64"/><rect x="314" y="46.0" width="5" height="18" rx="2.5" fill="#5CD1C2" opacity="0.73"/><rect x="325" y="40.0" width="5" height="30" rx="2.5" fill="#5CD1C2" opacity="0.82"/><rect x="336" y="48.0" width="5" height="14" rx="2.5" fill="#5CD1C2" opacity="0.91"/>
+    <rect x="22" y="107" width="82" height="46" rx="9" fill="#101821" stroke="#8A99AA" stroke-width="1.8"/><circle cx="46" cy="123" r="2.6" fill="#5A6877"/><circle cx="46" cy="137" r="2.6" fill="#5A6877"/><circle cx="62" cy="123" r="2.6" fill="#5A6877"/><circle cx="62" cy="137" r="2.6" fill="#5A6877"/><circle cx="78" cy="123" r="2.6" fill="#5A6877"/><circle cx="78" cy="137" r="2.6" fill="#5A6877"/>
+    <rect x="276" y="107" width="82" height="46" rx="9" fill="#101821" stroke="#8A99AA" stroke-width="1.8"/><circle cx="298" cy="130" r="7" fill="#5CD1C2" opacity="0.85"/><path d="M 286 145 q 12 -12 24 0" stroke="#5CD1C2" stroke-width="2" fill="none" opacity="0.7"/><line x1="316" y1="125" x2="344" y2="125" stroke="#5A6877" stroke-width="2.5" stroke-linecap="round"/><line x1="316" y1="135" x2="336" y2="135" stroke="#22303F" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="190" cy="86" r="24" fill="#101821" stroke="#F2A65A" stroke-width="2.5"/>
+    <circle cx="190" cy="86" r="9" fill="#F2A65A"/>
+    <circle cx="190" cy="86" r="38" stroke="#F2A65A" stroke-width="1.4" opacity="0.35" fill="none"/>
+  </g>
+
+  <rect x="0" y="256" width="1600" height="4" fill="url(#bar)"/>
+  <rect x="0" y="259" width="1600" height="1" fill="#22303F" opacity="0.7"/>
+</svg>
