@@ -1,6 +1,9 @@
 # Cloned upstream repositories are reference material, not project source.
 reference/
 
+# Rust build output
+target/
+
 # Local scratch
 *.swp
 .DS_Store

@@ -16,6 +16,37 @@ Research and architecture documents for the Rust port of the Jitsi server stack.
 | [09](09-rustdesk-transport-lessons.md) | RustDesk Transport Lessons | Production Rust video-pipeline patterns we adopt (and reject) |
 | [10](10-performance-playbook.md) | Performance Playbook | The checklist every hot-path record must answer |
 | [11](11-agent-knowledge-base.md) | Agent Knowledge Base | Record format, linking rules, and how reimplementation agents consume the corpus |
+| [12](12-upstream-defect-ledger.md) | Upstream Defect Ledger | Verified upstream defects and the port stance for each |
+| [13](13-port-review-and-execution-plan.md) | Port Review and Execution Plan | Current-state review, risks, revised roadmap, immediate backlog |
+| [14](14-calls-meets-and-live.md) | Calls, Meets, and One-to-Many Live | Why live is a different product; architecture options; phased plan |
+
+## Platform implementation set (docs/20-platform/)
+
+The implementation blueprint for calls, meets, live, recording, and the RN client. Start at `20-platform/00-index.md`.
+
+| Doc | Title |
+|---|---|
+| [00](20-platform/00-index.md) | Index, decisions, reading order |
+| [01](20-platform/01-product-slo.md) | Product, scale, SLOs |
+| [02](20-platform/02-system-architecture.md) | System architecture and data flow |
+| [03](20-platform/03-protocols-codecs.md) | Protocol and codec decisions |
+| [04](20-platform/04-meets-plane.md) | Meets media plane |
+| [05](20-platform/05-live-studio.md) | Live studio and guests |
+| [06](20-platform/06-live-ingest.md) | Live ingest |
+| [07](20-platform/07-live-transcode.md) | Live transcode and ladder |
+| [08](20-platform/08-live-distribution.md) | Live distribution and edge |
+| [09](20-platform/09-live-control.md) | Live control plane |
+| [10](20-platform/10-chat-reactions.md) | Chat and reactions |
+| [11](20-platform/11-recording-replay.md) | Recording and replay |
+| [12](20-platform/12-rust-workspace.md) | Rust workspace and modules |
+| [13](20-platform/13-performance-architecture.md) | Performance architecture |
+| [14](20-platform/14-observability-testing.md) | Observability and testing |
+| [15](20-platform/15-deployment-scaling.md) | Deployment and scaling |
+| [16](20-platform/16-security-auth.md) | Security and auth |
+| [17](20-platform/17-roadmap-workstreams.md) | Roadmap and agent workstreams |
+| [18](20-platform/18-adr-index-glossary.md) | ADR index and glossary |
+| [19](20-platform/19-open-source-research.md) | Open-source library and project research |
+| [20](20-platform/20-research-handoff.md) | Research handoff, locked decisions, spike plans |
 
 ## The analysis loop
 
